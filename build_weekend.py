@@ -4,15 +4,47 @@ Merges the structured feeds (feed_test.csv, feed_test_elite.csv) with Haiku-scou
 format), keeps START..END, dedupes on date + title (an org's own row beats an aggregator's), and writes
 weekend_feed.csv (main list) and weekend_feed_elite.csv (Elite list). A source in both lists goes to both."""
 import csv, html, re, sys
+import prefs   # Nov 28: preferences.json, the only place banned patterns live
+
+if sys.argv[1:2] == ["--refilter"]:
+    # Nov 28: apply preferences.json to the committed weekend feeds in place (no scouts re-run): drops banned rows and
+    # rows from excluded lists (nightlife), appends them to weekend_filtered_out.csv with Reason and Rule.
+    excl = {r["name"] for k in prefs.EXCLUDED_LISTS for r in csv.DictReader(open(f"{k}_methods.csv"))}
+    dropped = []
+    for out in ("weekend_feed.csv", "weekend_feed_elite.csv"):
+        rs = list(csv.DictReader(open(out, encoding="utf-8")))
+        kept = []
+        for r in rs:
+            m = prefs.match(r["Title"] + " | " + r["Source"])
+            if not m and r["Source"] in excl:
+                m = ("excluded list", "nightlife list is off (no bars, no shows)", r["Source"])
+            if m:
+                dropped.append((r, m))
+            else:
+                kept.append(r)
+        with open(out, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=list(rs[0].keys())); w.writeheader(); w.writerows(kept)
+        print(out, len(rs), "->", len(kept))
+    seen, uniq = set(), []
+    for r, m in dropped:   # a source in both lists appears in both feeds; list the row once
+        k = (r["Date"], r["Time"], r["Title"], r["Source"])
+        if k not in seen:
+            seen.add(k); uniq.append((r, m))
+    with open("weekend_filtered_out.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f); w.writerow(["Date", "Time", "Title", "Source", "Link", "Reason", "Rule"])
+        for r, (why, rule, hit) in sorted(uniq, key=lambda x: (x[1][0], x[0]["Date"], x[0]["Time"])):
+            w.writerow([r["Date"], r["Time"], r["Title"], r["Source"], r["Link"], why, f'{rule} (matched "{hit}")'])
+    print("weekend_filtered_out.csv", len(uniq), "rows")
+    sys.exit(0)
 
 start, end, tsvs = sys.argv[1], sys.argv[2], sys.argv[3:]
-lists = {"main": list(csv.DictReader(open("sources_methods.csv"))), "elite": list(csv.DictReader(open("elite_methods.csv"))),
-         "nightlife": list(csv.DictReader(open("nightlife_methods.csv")))}   # Nov 27: nightlife sources feed the main tab
+lists = {"main": list(csv.DictReader(open("sources_methods.csv"))), "elite": list(csv.DictReader(open("elite_methods.csv")))}
+# Nov 28: nightlife list no longer merged (PREFERENCES.md: no bars, no shows); nightlife_* files are kept, just not loaded
 meta = {}
 for key, rows in lists.items():
     for r in rows:
         m = meta.setdefault(r["name"], {"lists": set(), "category": r["category"], "url": r["url"]})
-        m["lists"].add("main" if key == "nightlife" else key)
+        m["lists"].add(key)
 
 def match(src):
     if src in meta:
@@ -23,13 +55,13 @@ def match(src):
 
 rows = []
 desc = {}
-for f in ("feed_desc.csv", "feed_desc_elite.csv", "feed_desc_nightlife.csv"):
+for f in ("feed_desc.csv", "feed_desc_elite.csv"):
     try:
         for r in csv.DictReader(open(f)):
             desc[(r.get("title"), r.get("source"))] = r.get("desc", "")
     except FileNotFoundError:
         pass
-for f in ("feed_test.csv", "feed_test_elite.csv", "feed_test_nightlife.csv"):
+for f in ("feed_test.csv", "feed_test_elite.csv"):
     try:
         fr = list(csv.DictReader(open(f)))
     except FileNotFoundError:
@@ -63,6 +95,23 @@ def keep(r):
         return False
     return True
 
+# Nov 28, PREFERENCES.md: Eric's hard preferences. The patterns live only in preferences.json (via prefs.py);
+# dropped rows go to weekend_filtered_out.csv with a reason, so nothing is lost silently. check.py enforces it.
+def pref_match(r):
+    return prefs.match(html.unescape(r["Title"]) + " | " + r["Source"])
+
+def pref_reason(r):
+    m = pref_match(r)
+    return m[0] if m else ""
+
+def write_filtered(dropped):
+    with open("weekend_filtered_out.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["Date", "Time", "Title", "Source", "Link", "Reason", "Rule"])
+        for r, (why, rule, hit) in sorted(dropped, key=lambda x: (x[1][0], x[0]["Date"], x[0]["Time"] or "")):
+            w.writerow([r["Date"], r["Time"], html.unescape(r["Title"]), r["Source"], r["Link"], why, f'{rule} (matched "{hit}")'])
+    print("weekend_filtered_out.csv", len(dropped), "rows dropped by preferences.json")
+
 def ampm(t):   # Nov 27: Eric reads 12-hour time ("7:30 PM"); sorting still uses the 24-hour value
     m = re.match(r"(\d\d):(\d\d)", t or "")
     if not m:
@@ -88,8 +137,11 @@ def blurb(r):
         return " ".join(w[:12]).rstrip(",.;:") + ("..." if len(w) > 12 else "")
     return f"{meta.get(r['Source'], {}).get('category', 'Event')} at {r['Source']}"
 
+dropped = [(dict(r, Time=ampm(r["Time"])), pref_match(r)) for r in rows if keep(r) and pref_match(r)]   # Nov 28: see PREFERENCES.md
+write_filtered(dropped)
+
 for lst, out in (("main", "weekend_feed.csv"), ("elite", "weekend_feed_elite.csv")):
-    sel = sorted(dedupe([r for r in rows if keep(r) and lst in meta.get(r["Source"], {"lists": {"main"}})["lists"]]),
+    sel = sorted(dedupe([r for r in rows if keep(r) and not pref_reason(r) and lst in meta.get(r["Source"], {"lists": {"main"}})["lists"]]),
                  key=lambda r: (r["Date"], r["Time"] or "99:99", r["Source"]))
     with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)

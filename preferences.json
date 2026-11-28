@@ -1,0 +1,112 @@
+{
+ "_about": "Eric's hard preferences (Nov 28, 2026). Single source of truth: prefs.py reads this; build_weekend.py, build_regulars.py and check.py use prefs.py. Do not relax without Eric saying so. Patterns are case-insensitive Python regexes matched against title + source (+ series format for Regulars).",
+ "banned": [
+  {
+   "reason": "alcohol-centred",
+   "rule": "Eric does not drink: no bars, drinks, happy hours, breweries, wine events",
+   "patterns": [
+    "\\bbars?\\b",
+    "\\bpubs?\\b",
+    "pub crawl",
+    "bar crawl",
+    "brewer(y|ies)",
+    "\\bbrewing\\b",
+    "taproom",
+    "beer garden",
+    "happy hour",
+    "wine tasting",
+    "\\bwines?\\b",
+    "\\bcocktails?\\b",
+    "\\bbeers?\\b",
+    "whisk(e)?y",
+    "bourbon",
+    "\\bdrinks\\b",
+    "nightclub",
+    "speakeasy",
+    "mixology",
+    "\\bbooze"
+   ],
+   "unless": [
+    "kiddush",
+    "havdalah",
+    "\\bseders?\\b",
+    "shabbat",
+    "sacramental",
+    "communion"
+   ]
+  },
+  {
+   "reason": "dance (not tango)",
+   "rule": "no dance socials or classes except tango",
+   "patterns": [
+    "salsa",
+    "bachata",
+    "swing (danc|lesson|class|social|night)",
+    "west coast swing",
+    "east coast swing",
+    "\\blindy",
+    "kizomba",
+    "\\bzouk",
+    "ballroom",
+    "line danc",
+    "ecstatic dance",
+    "contra danc",
+    "contact improv",
+    "\\bmambo",
+    "\\bdance\\b",
+    "\\bdances\\b",
+    "\\bdancing\\b"
+   ],
+   "unless": [
+    "\\btango",
+    "milonga",
+    "pr[aá]ctica",
+    "exhibition",
+    "highlights tour",
+    "lecture",
+    "\\btalk\\b",
+    "conversation",
+    "panel"
+   ]
+  },
+  {
+   "reason": "comedy",
+   "rule": "no comedy shows",
+   "patterns": [
+    "\\bcomedy\\b",
+    "comedian",
+    "stand-?up comed",
+    "stand-?up show",
+    "\\bstandup\\b",
+    "improv show",
+    "\\bimprov\\b",
+    "open mic comedy"
+   ],
+   "unless": []
+  }
+ ],
+ "allow_phrases": [
+  "b[ae]r mitzvah",
+  "bat mitzvah",
+  "b'nai mitzvah",
+  "bnai mitzvah",
+  "bar association",
+  "bar exam",
+  "\\bbar (and|&) bat"
+ ],
+ "_allow_note": "allow_phrases are cut out of the text before the banned patterns run (Bar Mitzvah, bar association). A rule's 'unless' skips that rule entirely when it matches: ritual wine (kiddush, havdalah, seder, Shabbat) is not an alcohol event; tango, milonga and practica stay.",
+ "wanted": {
+  "recurring": "same people, same time, weekly or monthly, first",
+  "chat_after": "lectures/talks with Q&A or a reception, discussion groups, learning circles, sits with tea, meals",
+  "small": "small groups over big public events",
+  "free": "mostly free"
+ },
+ "not_wanted": [
+  "one-off shows",
+  "concerts",
+  "big public events"
+ ],
+ "excluded_lists": [
+  "nightlife"
+ ]
+}

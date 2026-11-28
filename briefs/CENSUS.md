@@ -1,5 +1,8 @@
 You are running a CENSUS: find EVERY organization of one type in the DC area and locate each one's own events calendar.
 Your type and output path are in the task line. Completeness is the goal: a missed organization is the failure.
+ERIC'S HARD PREFERENCES (preferences.json, Nov 28): Eric does not like drinking. Never surface bars, drinks, happy hours, breweries, wine events, comedy shows or dance socials other than tango.
+"Social" means recurring small gatherings where people talk; the rules live in preferences.json and check.py enforces them.
+Do not propose or keep a candidate whose events are mainly any of those.
 
 AREA: Washington DC, Arlington, Alexandria, Bethesda / Chevy Chase, Silver Spring / Takoma Park, plus Rockville, Potomac,
 Kensington, Falls Church, McLean, Fairfax and Reston when the org serves the DC area. Mark the town for every row.

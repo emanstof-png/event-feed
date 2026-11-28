@@ -19,9 +19,16 @@ Sources → saved pages → scouts → merge and dedupe → Feed → you tick �
 - Feed: upcoming events from the main list. You tick rows here.
 - Elite Feed: the same for the elite list.
 - Itinerary: events you picked.
+- Regulars: recurring groups you could join, same people at the same time each week or month, scored against your preferences (PREFERENCES.md). Tick the ones you will commit to.
+- Filtered Out: what your filter removed from the Feed and the Regulars list, with the reason, so you can check nothing good was lost.
 - Do Not Scrape: groups we skip, because they have no public calendar or their site blocks us.
 - Accuracy Check: where you compare our results with live sites.
 - Suggested: not built yet.
+
+## Your filter
+
+You do not like drinking, so the feed never shows bars, drinks, happy hours, breweries, wine events, comedy shows or dance socials other than tango.
+"Social" means recurring small gatherings where people talk. The rules are in preferences.json and a check fails if one slips through.
 
 ## Words we use
 
@@ -31,7 +38,7 @@ Sources → saved pages → scouts → merge and dedupe → Feed → you tick �
 - Do not scrape: a group we leave alone.
 - Census: finding every group of one type.
 - Scout: a small AI model that reads saved pages.
-- Lists: main (most groups), elite (higher-end institutions) and nightlife (late-night venues, kept in the background).
+- Lists: main (most groups), elite (higher-end institutions) and nightlife (late-night venues; switched off Nov 28, not loaded into any feed).
   Since Nov 28 also jewish, meditation and thinktanks: every new group the three censuses found, one tab each on the Sheet.
 
 ## What to say

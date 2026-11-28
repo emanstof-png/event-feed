@@ -4,6 +4,18 @@ You are reading the events of DC-area organizations into one Google Sheet. Read 
 whole file before doing anything. It exists because the first attempt got most of
 these wrong.
 
+## Eric's hard preferences (programmed, Nov 28)
+
+- He does not like drinking. Never recommend or surface bars, drinks, happy hours, breweries, wine events,
+  comedy shows, or dance socials/classes other than tango (tango, milonga, practica are fine).
+- "Social" here means recurring small gatherings where people talk: learning circles, discussion groups,
+  meditation sits, meals, lectures with Q&A or a reception. Mostly free. Not bars, not shows.
+- Recommendations in chat come only from the Regulars tab (`regulars.csv`) or the filtered Feed.
+- The rules live in `preferences.json` (read through `prefs.py` by build_weekend.py and build_regulars.py);
+  `python check.py` fails if a banned row reaches weekend_feed*.csv or regulars.csv, or if the nightlife list
+  is loaded. Removed rows are on the Filtered Out tab. Do not relax any of this without Eric saying so.
+  Models keep reverting to "social = bars and drinks"; he has corrected it dozens of times. See PREFERENCES.md.
+
 ## Where things are
 
 - `SPEC_SPEED.md`: the approved speed/accuracy plan (Oct 24), executed Oct 24; results at its end.
@@ -227,6 +239,9 @@ The manual run, step by step (first done Oct 18, 2:50am; 673 events with categor
 
 ## Working rules
 
+- `PREFERENCES.md` (Nov 28) is Eric's standing filter: recurring small groups first, talk-afterwards
+  formats, mostly free; no comedy, no bars, no dance except tango, no one-off shows. Read it before
+  building, filtering or suggesting anything; every feed and list must respect it.
 - Haiku for scouts, 4 sources per agent, in parallel. 26 agents finished in 2 minutes.
 - Haiku scouts in chat stand in for the API key when testing: a GitHub job renders or fetches and
   commits raw text; scouts read the committed files and extract events. No key, same proof.

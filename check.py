@@ -85,6 +85,35 @@ def check_feed():
         if not r.get("Date") or not r.get("Title"): problems.append(f"feed_test.csv row {i}: missing Date or Title"); break
 
 
+def check_preferences():
+    """Nov 28, Eric's hard preferences (preferences.json via prefs.py): no banned row may reach a feed or Regulars,
+    and build_weekend.py must not load an excluded list (nightlife). This stops a later agent quietly reverting."""
+    import re as _re
+    sys.path.insert(0, ".")
+    try:
+        import prefs
+    except Exception as e:
+        problems.append(f"prefs.py / preferences.json do not load: {e}"); return
+    for f, cols in (("weekend_feed.csv", ("Title", "Source")), ("weekend_feed_elite.csv", ("Title", "Source")),
+                    ("regulars.csv", ("Series", "Group", "Format"))):
+        if not os.path.exists(f):
+            continue
+        hits = []
+        for i, r in enumerate(csv.DictReader(open(f, newline="", encoding="utf-8")), start=2):
+            m = prefs.match(" | ".join(r.get(c, "") for c in cols))
+            if m: hits.append(f"row {i} {r.get(cols[0], '')[:40]!r}: {m[0]} (matched {m[2]!r})")
+        if hits: problems.append(f"PREFERENCES: {len(hits)} banned row(s) in {f}; run python build_weekend.py --refilter: " + "; ".join(hits[:5]))
+    for f in ("build_weekend.py", "build_regulars.py"):
+        if not os.path.exists(f):
+            continue
+        src = open(f, encoding="utf-8").read()
+        for k in prefs.EXCLUDED_LISTS:
+            if _re.search(rf"{k}_methods\.csv|feed_test_{k}|feed_desc_{k}", src):
+                problems.append(f"PREFERENCES: {f} loads the excluded {k} list")
+        if "import prefs" not in src:
+            problems.append(f"PREFERENCES: {f} must read preferences.json through prefs.py")
+
+
 def check_code():
     for f in ["fetch.py", "sync_playbook.py", "check.py"] + [f"readers/{m}.py" for m in set(MODULE.values())] + ["readers/common.py", "readers/haiku.py"]:
         try: py_compile.compile(f, doraise=True)
@@ -126,7 +155,7 @@ def check_sheet(rows):
 
 if __name__ == "__main__":
     rows = load()
-    check_rows(rows); check_playbook(rows); check_code(); check_feed(); check_do_not_scrape()
+    check_rows(rows); check_playbook(rows); check_code(); check_feed(); check_do_not_scrape(); check_preferences()
     for key, L in LISTS.items():   # every other list: same rules (Elite Sources, Oct 24)
         if key != "main" and os.path.exists(L["csv"]):
             n0 = len(problems); other = load(L["csv"]); check_rows(other); check_playbook(other, L["playbook"])

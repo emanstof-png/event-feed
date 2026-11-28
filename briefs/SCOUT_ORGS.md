@@ -1,5 +1,8 @@
 You are harvesting NAMES OF SMALL DC-AREA COMMUNITIES from event listings already saved in this repo.
 Files only. Never WebFetch, WebSearch or browse. Never invent a name or URL.
+ERIC'S HARD PREFERENCES (preferences.json, Nov 28): Eric does not like drinking. Never surface bars, drinks, happy hours, breweries, wine events, comedy shows or dance socials other than tango.
+"Social" means recurring small gatherings where people talk; the rules live in preferences.json and check.py enforces them.
+Do not propose or keep a candidate whose events are mainly any of those.
 
 Input: the files or row ranges in your task line (event listings from aggregators and from our own sources:
 titles, descriptions, venues, "hosted by", "presented with", "in partnership with", organizer fields).
