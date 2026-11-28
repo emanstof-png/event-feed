@@ -220,7 +220,7 @@ def candidates():
           f"{len(pre)} dropped by preferences.json before tagging")
 
 
-BAD_AUD = re.compile(r"kid|child|teen|famil|tot|parent|members only|online|virtual|women only|men only|seniors? only|students only|enrolled", re.I)
+BAD_AUD = re.compile(r"kid|child|teen|famil|tot|parent|members only|online|virtual|women only|men only|senior|students only|enrolled", re.I)
 
 
 def final():

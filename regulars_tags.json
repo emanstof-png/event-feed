@@ -1,0 +1,1405 @@
+{
+"_about": "Nov 28: tags from invoke_llm (Composio workbench), 6 batches of up to 25 rows of regulars_candidates.csv at commit 4a65051; the prompt stated the preferences.json rules (drinks, comedy, non-tango dance = fit 0)",
+"tags": {
+"1": {
+"series": "Satsang",
+"format": "meditation",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly Thursday satsang with a recurring group; cost and chat not stated"
+},
+"2": {
+"series": "In-Person Living Dharma Circle",
+"format": "discussion",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly Saturday dharma discussion circle; cost and size not stated"
+},
+"3": {
+"series": "Break My Game playtest",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "small",
+"audience_note": "",
+"fit": 1,
+"reason": "Monthly playtest held at a tavern, so drinks setting is a concern"
+},
+"4": {
+"series": "One Shot wheel class",
+"format": "class",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Pottery wheel class; mostly instruction, little conversation time"
+},
+"5": {
+"series": "Weekly Meditation Practices and Dharma Study",
+"format": "meditation",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly Saturday meditation and dharma study; venue and cost missing"
+},
+"6": {
+"series": "Saturday Language Exchange",
+"format": "learning",
+"chat_after": "yes",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly conversation exchange, but schedule and location conflict in sources"
+},
+"7": {
+"series": "Sunday meditation sit",
+"format": "meditation",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly Sunday sit, likely with tea; cost not stated"
+},
+"8": {
+"series": "Friday lecture, then social hour at Pizzeria Paradiso",
+"format": "lecture+Q&A",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Social hour is a Happy Hour at a pizzeria, which is drinks-centred"
+},
+"9": {
+"series": "Evening Minyan (Sun-Wed)",
+"format": "service",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Religious evening service; limited conversation, and time conflicts with sources"
+},
+"10": {
+"series": "Senior Lunch (Mon-Wed)",
+"format": "meal",
+"chat_after": "yes",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "seniors",
+"fit": 2,
+"reason": "Weekly shared lunch with a recurring group; cost not stated"
+},
+"11": {
+"series": "Beginner Hebrew",
+"format": "learning",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly beginner Hebrew class; recurring small group, cost unknown"
+},
+"12": {
+"series": "Iyun from the Parsha Chabura",
+"format": "discussion",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly Wednesday Torah study discussion; cost not stated"
+},
+"13": {
+"series": "Monday in-person meditation and topic",
+"format": "meditation",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Biweekly in-person meditation with topic discussion; cost unknown"
+},
+"14": {
+"series": "Black Studies Book Club",
+"format": "discussion",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Monthly book club with recurring members; cost not stated"
+},
+"15": {
+"series": "Women's Parashah",
+"format": "discussion",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "women only",
+"fit": 0,
+"reason": "Women only, so likely excludes Eric"
+},
+"16": {
+"series": "First Friday ArtWalk",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "large",
+"audience_note": "",
+"fit": 1,
+"reason": "Monthly public art walk; large open event, not a small group"
+},
+"17": {
+"series": "Third Thursday Artist Talk",
+"format": "lecture+Q&A",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Monthly artist talk with Q&A; cost and reception not stated"
+},
+"18": {
+"series": "Caregiver and Me Group",
+"format": "other",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "families",
+"fit": 0,
+"reason": "Caregiver and child group; family program, not wanted"
+},
+"19": {
+"series": "Yoga Kabbalat Shabbat",
+"format": "class",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Monthly yoga with Shabbat service; not a recurring conversation format"
+},
+"20": {
+"series": "Parashat HaShavua Class",
+"format": "learning",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly Torah class with discussion; cost not stated"
+},
+"21": {
+"series": "Saturday Afternoon Chess: Open Play",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "medium",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly open chess play with regulars; cost unknown"
+},
+"22": {
+"series": "Argentine Tango 1 (beginners)",
+"format": "dance",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly beginner Argentine tango class; tango is allowed"
+},
+"23": {
+"series": "Argentine Tango 2 (int/adv)",
+"format": "dance",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly intermediate Argentine tango class; tango is allowed"
+},
+"24": {
+"series": "Friends Book Sale",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "large",
+"audience_note": "",
+"fit": 0,
+"reason": "Drop-in book sale shopping, not a recurring small group"
+},
+"25": {
+"series": "Books and Boxing",
+"format": "class",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "kids",
+"fit": 0,
+"reason": "Youth boxing and reading program, not for Eric"
+},
+"26": {
+"series": "Yogalates with Kaya: The mindfulness of yoga, the strength of Pilates",
+"format": "class",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Fitness class with little built-in chatting; cost not stated"
+},
+"27": {
+"series": "Yogalates with Kaya: The mindfulness of yoga, the strength of Pilates",
+"format": "class",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Fitness class with little built-in chatting; cost not stated"
+},
+"28": {
+"series": "Daily Antidote of Song",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "large",
+"audience_note": "online",
+"fit": 1,
+"reason": "Large online singing sessions; little chance for repeated small-group contact"
+},
+"29": {
+"series": "MTG Commander",
+"format": "games",
+"chat_after": "likely",
+"cost": "paid",
+"size": "medium",
+"audience_note": "",
+"fit": 1,
+"reason": "Recurring Commander pods, but $5.99 entry fee applies"
+},
+"30": {
+"series": "MTG Commander",
+"format": "games",
+"chat_after": "likely",
+"cost": "paid",
+"size": "medium",
+"audience_note": "",
+"fit": 1,
+"reason": "Recurring Commander pods, but $5.99 entry fee applies"
+},
+"31": {
+"series": "Friends of Tenley Library Book Sale",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Book sale rather than a group; items cost money"
+},
+"32": {
+"series": "Yu-Gi-Oh! Weekly Play (TCG)",
+"format": "games",
+"chat_after": "likely",
+"cost": "paid",
+"size": "medium",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly card play, but $10 entry fee"
+},
+"33": {
+"series": "One Piece - Constructed (TCG)",
+"format": "games",
+"chat_after": "likely",
+"cost": "paid",
+"size": "medium",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly card play, but $10 entry fee"
+},
+"34": {
+"series": "MTG Commander ALL DAY",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Recurring Commander games; cost and details not stated"
+},
+"35": {
+"series": "Board Games",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Recurring board game group; good for chatting, cost unverified"
+},
+"36": {
+"series": "Board Games",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Recurring board game group; good for chatting, cost unverified"
+},
+"37": {
+"series": "Pokemon Casual Play (TCG)",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Casual weekly Pokemon play; cost not stated"
+},
+"38": {
+"series": "Old School and Cold Brew",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Recurring Sunday tabletop group; cold brew is coffee; cost unverified"
+},
+"39": {
+"series": "Lorcana Organized Play - Core Constructed (TCG)",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Competitive Swiss-pairing event; little casual socializing; cost not stated"
+},
+"40": {
+"series": "Lorcana Weekly Event",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly Lorcana play; cost and details not stated"
+},
+"41": {
+"series": "Lorcana Weekly Event",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly Lorcana play; cost and details not stated"
+},
+"42": {
+"series": "MTG: To Boldly Go! Sealed League",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Competitive sealed league; cost not stated"
+},
+"43": {
+"series": "MTG Draft",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Competitive draft with $25 entry fee"
+},
+"44": {
+"series": "Pokemon",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly Pokemon play; cost not stated"
+},
+"45": {
+"series": "MTG Modern",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly MTG play; cost not stated"
+},
+"46": {
+"series": "MTG Modern",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly MTG play; cost not stated"
+},
+"47": {
+"series": "Middle-Earth Strategy Battle Game",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Competitive match play; cost not stated"
+},
+"48": {
+"series": "Magic - Standard Showdown (TCG)",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Timed tournament rounds; little conversation; cost not stated"
+},
+"49": {
+"series": "Magic the Gathering: Pauper Meetup (TCG)",
+"format": "games",
+"chat_after": "likely",
+"cost": "free",
+"size": "medium",
+"audience_note": "",
+"fit": 2,
+"reason": "Free recurring casual meetup; some chatting, less structured"
+},
+"50": {
+"series": "Gundam Tournament (TCG)",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Competitive tournament with $10 entry fee"
+},
+"51": {
+"series": "Digimon casual play (TCG)",
+"format": "games",
+"chat_after": "likely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Free weekly casual play; chatting depends on regulars"
+},
+"52": {
+"series": "Mobile Meals - Northern Virginia",
+"format": "service",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "kids",
+"fit": 0,
+"reason": "Serves kids on a bus; kids program not wanted"
+},
+"53": {
+"series": "Casual Magic Commander (TCG)",
+"format": "games",
+"chat_after": "likely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Free weekly casual Commander; social play with regulars"
+},
+"54": {
+"series": "All-Levels Yoga",
+"format": "class",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Biweekly yoga class; little built-in conversation time"
+},
+"55": {
+"series": "Modern Monday",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Paid competitive MTG event; not a conversation format"
+},
+"56": {
+"series": "A Tibetan Bowl Sound Bath for Mental Health and Emotional Well-Being",
+"format": "meditation",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly sound bath; no mention of talk afterwards"
+},
+"57": {
+"series": "Open Hac",
+"format": "other",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly open hackerspace night; community chat likely, location unclear"
+},
+"58": {
+"series": "MTG Commander",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly store Commander; description missing, cost unknown"
+},
+"59": {
+"series": "East Capitol Walk-In Center",
+"format": "volunteering",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Recurring volunteer shifts serving seniors; not a conversation format"
+},
+"60": {
+"series": "East Capitol Walk-In Center",
+"format": "volunteering",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Biweekly volunteer shifts serving seniors; limited conversation focus"
+},
+"61": {
+"series": "NOVA: Tuesday Morning",
+"format": "volunteering",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Biweekly packing and sorting; little conversation built in"
+},
+"62": {
+"series": "NOVA: Thursday Morning",
+"format": "volunteering",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Packing and sorting shifts; little conversation built in"
+},
+"63": {
+"series": "Former Gov Coworking at Eaton House",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Coworking day; no structured conversation time"
+},
+"64": {
+"series": "DC: Tuesday Afternoon",
+"format": "volunteering",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Sort and pack volunteering; little conversation built in"
+},
+"65": {
+"series": "Portuguese Conversation Hour",
+"format": "discussion",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly conversation group; eligibility and location unclear"
+},
+"66": {
+"series": "Interfaith Prayer for Peace and Justice",
+"format": "other",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly interfaith prayer; post-gathering talk uncertain"
+},
+"67": {
+"series": "Paint Night (MIN) (RPG)",
+"format": "other",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 3,
+"reason": "Weekly hang-out painting session; chatting built in, cost unclear"
+},
+"68": {
+"series": "DC: Tuesday Evening",
+"format": "volunteering",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Sort and pack volunteering; little conversation built in"
+},
+"69": {
+"series": "DC: Thursday Evening",
+"format": "volunteering",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Biweekly sort and pack shifts; little conversation built in"
+},
+"70": {
+"series": "Yoga: Move, breathe, and reconnect, en español.",
+"format": "class",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly Spanish-language yoga class; little conversation built in"
+},
+"71": {
+"series": "Flesh & Blood Armory - Silver Age (TCG)",
+"format": "games",
+"chat_after": "likely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Paid biweekly card play; Discord chat helps but cost applies"
+},
+"72": {
+"series": "How to be a Jewish Adult",
+"format": "learning",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Community-building discussion series, but limited to eight weeks"
+},
+"73": {
+"series": "Star Wars Unlimited Weekly Play",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Competitive weekly card tournament; little conversation time"
+},
+"74": {
+"series": "Riftbound Nexus Nights (TCG)",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Paid $10 TCG play; competitive, not conversation-focused"
+},
+"75": {
+"series": "Magic the Gathering Standard",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly card play; description missing, cost unknown"
+},
+"76": {
+"series": "Nexus Night at Victory Comics",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly competitive card night; prizes, little structured chat, entry cost unstated"
+},
+"77": {
+"series": "Wednesday morning Sangha - online",
+"format": "meditation",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "online",
+"fit": 1,
+"reason": "Online sangha; no in-person contact or chat afterward"
+},
+"78": {
+"series": "DC: Wednesday Morning",
+"format": "volunteering",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "large",
+"audience_note": "",
+"fit": 1,
+"reason": "Recurring food packing shifts, but rotating crowd and limited conversation"
+},
+"79": {
+"series": "Russian Conversation Hour",
+"format": "learning",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly conversation hour; cost and openness to non-students unclear"
+},
+"80": {
+"series": "Warhammer Free Play (MIN)",
+"format": "games",
+"chat_after": "likely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Free weekly tabletop play; social at tables, game-focused"
+},
+"81": {
+"series": "Lorcana League",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly card league; competitive points focus, cost unstated"
+},
+"82": {
+"series": "Star Wars: Unlimited Organized Play - Premier Constructed (TCG)",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Paid competitive card tournament; little conversation"
+},
+"83": {
+"series": "Riftbound Nexus Night",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly card event with no description; cost unknown"
+},
+"84": {
+"series": "MTG Standard Constructed Tournament",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Paid $12 entry competitive tournament; tournament-focused"
+},
+"85": {
+"series": "R&B Yoga Class with Sydnea",
+"format": "class",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly yoga class; little chat, cost unstated"
+},
+"86": {
+"series": "R&B Yoga: Where good vibes and soulful beats combine",
+"format": "class",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly yoga class; little chat, cost unstated"
+},
+"87": {
+"series": "Battletech Demo - Classic and Alpha Strike (MIN)",
+"format": "learning",
+"chat_after": "likely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Free monthly learn-to-play demos; small group, rotating formats"
+},
+"88": {
+"series": "Cyberpunk Night City Brawl (TCG)",
+"format": "games",
+"chat_after": "likely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Biweekly TCG night with paid entry; friend-making stated"
+},
+"89": {
+"series": "Magic the Gathering Value Vintage",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly card play; game-focused, cost unstated"
+},
+"90": {
+"series": "WASHINGTON 🇺🇸 Practical Philosophy Meetup",
+"format": "discussion",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "small",
+"audience_note": "",
+"fit": 3,
+"reason": "Weekly philosophy discussion group building community; cost unstated"
+},
+"91": {
+"series": "Star Wars: Legion & Shatterpoint free play (MIN)",
+"format": "games",
+"chat_after": "likely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Free weekly wargaming; Discord community, game-focused"
+},
+"92": {
+"series": "Board Game Knights (BRD)",
+"format": "games",
+"chat_after": "likely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Free drop-in weekly board game night; social but game-focused"
+},
+"93": {
+"series": "WH40k Kill Team",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Biweekly casual miniatures game; cost unstated, game-focused"
+},
+"94": {
+"series": "Drop-In RPG Night (RPG)",
+"format": "games",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly drop-in RPG; makes new friends, cost truncated"
+},
+"95": {
+"series": "Heroclix Organized Play",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly organized card play; competitive focus, cost unstated"
+},
+"96": {
+"series": "Recalibrate Your Vibes: Soundbath Journey & Expression Session",
+"format": "meditation",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly soundbath session; little discussion, cost unstated"
+},
+"97": {
+"series": "Sound Meditation & Music Medicine Recline in savasana, slow down, and surrender",
+"format": "meditation",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly sound meditation; little discussion, cost unstated"
+},
+"98": {
+"series": "Blood on the Clocktower meetup (BRD)",
+"format": "games",
+"chat_after": "likely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Free biweekly social deduction meetup; drop-in, chatty"
+},
+"99": {
+"series": "Legacy Magic the Gathering",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly Magic play; game-focused, no description, cost unknown"
+},
+"100": {
+"series": "Hardware Hacking Night",
+"format": "learning",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly hackerspace project night; collaborative group, cost unstated"
+},
+"101": {
+"series": "OHMC Friday Noon Sangha-HYBRID",
+"format": "meditation",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "online",
+"fit": 2,
+"reason": "Recurring sangha every other week; cost and chat afterward unstated."
+},
+"102": {
+"series": "Riftbound Draft Night",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly draft at game store; competitive, cost unstated."
+},
+"103": {
+"series": "FNM Sealed or Draft (Your Choice!)",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly card event, but paid entry and competitive format."
+},
+"104": {
+"series": "Friday Night Magic Legacy",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly Magic event, $12 entry, competitive rounds."
+},
+"105": {
+"series": "Digimon Store tournament (TCG)",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "paid",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly tournament, $10 entry, competitive focus."
+},
+"106": {
+"series": "MTG Draft",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly draft at game store; competitive, cost unstated."
+},
+"107": {
+"series": "FNM Standard",
+"format": "games",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly Standard event at game store; competitive, cost unstated."
+},
+"108": {
+"series": "PSW SCIENCE",
+"format": "lecture+Q&A",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "large",
+"audience_note": "",
+"fit": 2,
+"reason": "Recurring lecture series with Q&A; large auditorium limits conversation."
+},
+"109": {
+"series": "Memory Café",
+"format": "class",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "memory change and care partners",
+"fit": 0,
+"reason": "Aimed at people with memory changes and their care partners."
+},
+"110": {
+"series": "Gunboat Philadelphia: Save the Revolution! Virtual Reality Experience",
+"format": "show",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "large",
+"audience_note": "",
+"fit": 0,
+"reason": "Virtual reality show, not a conversational group."
+},
+"111": {
+"series": "Spark!Lab",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "kids",
+"fit": 0,
+"reason": "Children ages 6-12 hands-on invention program."
+},
+"112": {
+"series": "Wonderplace",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "kids",
+"fit": 0,
+"reason": "Early learning space for children six and under."
+},
+"113": {
+"series": "Slavery and Freedom Highlights Tour",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Drop-in museum tour for visitors, not a recurring group."
+},
+"114": {
+"series": "Interactive Programs",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Drop-in docent museum tours for visitors."
+},
+"115": {
+"series": "Highlights Tour",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Drop-in museum highlights tour for visitors."
+},
+"116": {
+"series": "Highlights Tour",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Drop-in museum highlights tour for visitors."
+},
+"117": {
+"series": "Tours | Arts of China",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Docent-led museum tour for visitors."
+},
+"118": {
+"series": "Permanent Collection Tour",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Docent-led museum tour for visitors."
+},
+"119": {
+"series": "Tour | From the Louvre",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Docent-led museum tour for visitors."
+},
+"120": {
+"series": "DC | Story Time",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "families",
+"fit": 0,
+"reason": "Family story time for children and caregivers."
+},
+"121": {
+"series": "Printing Press Demonstration",
+"format": "show",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Live demonstration, one-off performance style event."
+},
+"122": {
+"series": "Tours | Arts of Japan",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Free drop-in museum tour for visitors, not wanted."
+},
+"123": {
+"series": "Virtual Story Time",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "kids",
+"fit": 0,
+"reason": "Children's virtual story time for ages 4-7."
+},
+"124": {
+"series": "Portrait Gallery Kids",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "kids",
+"fit": 0,
+"reason": "Kids and families program with hands-on activities."
+},
+"125": {
+"series": "Tour | The Peacock Room at 150",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Free drop-in museum tour for visitors, not wanted."
+},
+"126": {
+"series": "DC | Cradleboards and Crawlers",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "kids",
+"fit": 0,
+"reason": "Drop-in early-learning program for ages 0-2 and families; not wanted."
+},
+"127": {
+"series": "Flights of Fancy Story Time: The Blanket Where Violet Sits by Allan Wolf",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "kids",
+"fit": 0,
+"reason": "Children's story time with craft; kids program, not wanted."
+},
+"128": {
+"series": "Meditation and Mindfulness",
+"format": "meditation",
+"chat_after": "unlikely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "online",
+"fit": 1,
+"reason": "Free recurring meditation, but online with no mention of chatting afterward."
+},
+"129": {
+"series": "DC | Welcome to a Native Place",
+"format": "lecture+Q&A",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "large",
+"audience_note": "",
+"fit": 1,
+"reason": "Short drop-in song presentation with Q&A; atrium audience, not a stable group."
+},
+"130": {
+"series": "Big Objects, Big Stories: Point of Pines Plantation Slave Cabin",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 0,
+"reason": "Drop-in docent tour aimed at visitors; museum tour, not wanted."
+},
+"131": {
+"series": "Defending Freedom, Defining Freedom Highlights Tour",
+"format": "other",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Docent highlights tour with conversation, but drop-in museum tour format."
+},
+"132": {
+"series": "Story Time",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "families",
+"fit": 0,
+"reason": "Family story time with kids activities; not wanted."
+},
+"133": {
+"series": "Big Moments, Little Stories",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "kids",
+"fit": 0,
+"reason": "Children and caregivers story time; kids program, not wanted."
+},
+"134": {
+"series": "Free Guided Tour of The Arts Club",
+"format": "other",
+"chat_after": "unlikely",
+"cost": "free",
+"size": "unknown",
+"audience_note": "",
+"fit": 1,
+"reason": "Free guided building tour; tour format, no stated group continuity."
+},
+"135": {
+"series": "DINING - Club Lunch",
+"format": "meal",
+"chat_after": "likely",
+"cost": "unknown",
+"size": "unknown",
+"audience_note": "",
+"fit": 2,
+"reason": "Weekly shared club lunch fosters repeat contact; cost not stated."
+},
+"136": {
+"series": "The Friday Noon Concert Series",
+"format": "show",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "medium",
+"audience_note": "",
+"fit": 0,
+"reason": "Concert series; performances are not wanted."
+},
+"137": {
+"series": "Art Walk",
+"format": "learning",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "small",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly sketching tour with educators; drop-in and cost unclear."
+},
+"138": {
+"series": "Art Studio",
+"format": "class",
+"chat_after": "likely",
+"cost": "free",
+"size": "medium",
+"audience_note": "",
+"fit": 1,
+"reason": "Free weekly drop-in art making; all-ages, no fixed group."
+},
+"139": {
+"series": "DC | Look, Learn, Create: Water's Edge for Families",
+"format": "learning",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "small",
+"audience_note": "families",
+"fit": 0,
+"reason": "Family-friendly museum tour for families; not wanted."
+},
+"140": {
+"series": "Revelation: A Journey into Abstraction",
+"format": "learning",
+"chat_after": "unlikely",
+"cost": "unknown",
+"size": "small",
+"audience_note": "",
+"fit": 1,
+"reason": "Weekly museum art talk tour; drop-in format, weak group continuity."
+}
+}
+}
