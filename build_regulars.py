@@ -232,6 +232,7 @@ def final():
             sys.exit(f"regulars_tags.json is for another candidates file (id {c['id']}: {t.get('series')!r} vs {c['series']!r}); re-tag")
         fit = int(t.get("fit", 0) or 0)
         why = ""
+        lf = prefs.low_fit(c["series"])   # preferences.json "low_fit": game-store play nights -> fit 1
         m = prefs.match(" | ".join([c["series"], c["group"], t.get("format", "")]))
         if m:
             why = f"{m[0]}: {m[1]}"
@@ -239,13 +240,19 @@ def final():
             why = f"format {t.get('format')}"
         elif BAD_AUD.search(t.get("audience_note", "") or ""):
             why = f"audience: {t['audience_note']}"
+        elif lf:
+            fit = lf[0]
+            why = f"fit {fit}: {lf[1]}"
         elif fit < 2:
             why = f"fit {fit}: {t.get('reason', '')}"
         if why:
             drop.append((c, t, why)); continue
         keep.append((c, t, fit))
-    cost_rank = {"free": 0, "unknown": 1, "paid": 2}
-    keep.sort(key=lambda x: (-x[2], cost_rank.get(x[1].get("cost"), 1), int(x[0]["wd"]), x[0]["next"]))
+    fp, cp, kp = prefs.P["format_priority"], prefs.P["chat_priority"], prefs.P["cost_priority"]
+    rank = lambda lst, v, dflt: lst.index(v) if v in lst else dflt
+    # Fit desc, format priority (unlisted formats just before the last, i.e. before games), chat after, cost, weekday from Sunday
+    keep.sort(key=lambda x: (-x[2], rank(fp, x[1].get("format"), len(fp) - 1.5), rank(cp, x[1].get("chat_after"), len(cp)),
+                             rank(kp, x[1].get("cost"), 1), int(x[0]["wd"]), x[0]["next"]))
     with open("regulars.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["Commit", "Fit", "Group", "Series", "When", "Where", "Cost", "Format", "Chat after", "Next date", "Link", "Why", "Source list"])
@@ -258,7 +265,7 @@ def final():
         w.writerow(["Date", "Time", "Title", "Source", "Link", "Reason", "Rule"])
         w.writerows(rows)
         for c, t, why in drop:
-            w.writerow([c["next"], "", c["series"], c["group"], c["link"], why.split(":")[0], f"Regulars: {why}; recurring {c['when']}"])
+            w.writerow([c["next"], "", c["series"], c["group"], c["link"], why.split(": ", 1)[1] if why.startswith("fit 1: game-store") else why.split(":")[0], f"Regulars: {why}; recurring {c['when']}"])
     print(f"regulars.csv {len(keep)} kept (fit 3: {sum(1 for x in keep if x[2] == 3)}, fit 2: {sum(1 for x in keep if x[2] == 2)}); "
           f"regulars_dropped.csv {len(rows) + len(drop)}")
 

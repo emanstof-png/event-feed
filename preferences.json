@@ -108,5 +108,56 @@
  ],
  "excluded_lists": [
   "nightlife"
- ]
+ ],
+ "format_priority": [
+  "discussion",
+  "learning",
+  "lecture+Q&A",
+  "meditation",
+  "meal",
+  "volunteering",
+  "class",
+  "service",
+  "games"
+ ],
+ "_format_note": "Regulars sort: Fit desc, position in format_priority (formats not listed sit just before the last entry), chat_priority, cost_priority, then weekday starting Sunday.",
+ "chat_priority": [
+  "yes",
+  "likely",
+  "unlikely"
+ ],
+ "cost_priority": [
+  "free",
+  "unknown",
+  "paid"
+ ],
+ "low_fit": {
+  "fit": 1,
+  "reason": "game-store play night: low conversation fit",
+  "rule": "trading-card, miniatures and tournament-style game-store series are not conversation; Eric wants friendship through talk, not 'play Magic'",
+  "patterns": [
+   "\\bmagic\\b",
+   "\\bmtg\\b",
+   "commander",
+   "pauper",
+   "pok[eé]mon",
+   "yu-?gi-?oh",
+   "one piece",
+   "digimon",
+   "lorcana",
+   "warhammer",
+   "battletech",
+   "\\blegion\\b",
+   "shatterpoint",
+   "paint night",
+   "\\bdraft\\b",
+   "constructed",
+   "tournament"
+  ],
+  "unless": [
+   "board game knights",
+   "clocktower",
+   "social deduction"
+  ]
+ }
 }

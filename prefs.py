@@ -23,3 +23,18 @@ def match(text):
 def reason(text):
     m = match(text)
     return m[0] if m else ""
+
+
+_LF = P.get("low_fit")
+_LF_RX = re.compile("|".join(_LF["patterns"]), re.I) if _LF else None
+_LF_UN = re.compile("|".join(_LF["unless"]), re.I) if _LF and _LF.get("unless") else None
+
+
+def low_fit(text):
+    """(fit, reason, rule, matched words) when a series is a low-conversation game-store night, else None."""
+    if not _LF_RX:
+        return None
+    m = _LF_RX.search(text or "")
+    if m and not (_LF_UN and _LF_UN.search(text)):
+        return _LF["fit"], _LF["reason"], _LF["rule"], m.group(0)
+    return None
