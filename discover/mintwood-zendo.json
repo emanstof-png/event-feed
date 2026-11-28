@@ -1,0 +1,8 @@
+{
+ "row": "81",
+ "name": "Mintwood Zendo",
+ "page": "http://www.mintwoodzendo.org/",
+ "discovered": "2026-11-28 23:24Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.mintwoodzendo.org/\nCall log:\nnavigating to \"http://www.mintwoodzendo.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

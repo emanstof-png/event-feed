@@ -1,0 +1,8 @@
+{
+ "row": "76",
+ "name": "Mid-Atlantic Vipassana Association",
+ "page": "http://midatlantic.us.dhamma.org",
+ "discovered": "2026-11-28 23:23Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://midatlantic.us.dhamma.org/\nCall log:\nnavigating to \"http://midatlantic.us.dhamma.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

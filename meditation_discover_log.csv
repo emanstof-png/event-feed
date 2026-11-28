@@ -1,0 +1,181 @@
+row,name,page,candidates,replay_ok,seconds,error
+2,5AM Alexandria,https://5amalexandriava.com/events/evt_ujxnHqZs8h5q,1,1,12.2,
+3,Adelphi Friends Meeting,https://adelphifriends.org/calendar,0,0,15.7,
+4,Alexandria Friends Meeting at Woodlawn,https://woodlawnfriends.org/home/category/events/page/2,0,0,10.6,
+5,Alexandria Zen Center,https://alxzen.com/zen,1,1,11.0,
+6,All Beings Zen Sangha,https://allbeingszen.org/events,0,0,11.5,
+7,All Souls Church Unitarian Vespers,https://all-souls.org/events/vespers,2,2,11.3,
+8,Amata Meditation Center by US Zen Institute,https://montgomerycountymd.galaxydigital.com/agency/detail?agency_id=188126,0,0,11.4,
+9,Ananda Washington DC Meditation Group,https://anandadcmetroarea.org/calender,0,0,10.2,
+10,Arlington Meditation,https://virginiameditation.org/schedule,0,0,10.2,
+11,Avatamsaka Vihara (Dharma Realm Buddhist Association),http://avatamsakavihara.org/daily.html,1,1,19.2,
+12,Baha'is of Washington DC Devotional Gatherings,https://dcbahai.org/calendar,0,0,10.5,
+13,Bethany Circle Contemplative Service,https://ifcmw.org/event/bethany-circle-contemplative-service,1,1,11.3,
+14,Bethesda Friends Meeting,https://bethesdafriends.org/bulletin-events,0,0,10.8,
+15,Bethesda Meditation Center (Transcendental Meditation),https://meetup.com/Bethesda-Transcendental-Meditation-Center,3,3,19.1,
+16,Blessed Sacrament Catholic Church (Centering Prayer group),https://blessedsacramentdc.org/events/contemplative-prayer,0,0,10.2,
+17,Brahma Kumaris (Meditation Museum Silver Spring; Virginia and DC centers),https://meditationmuseum.org/meditationmuseumevents.html,0,0,10.7,
+18,Bubhwa Buddhist Temple,https://jokb.org/bbs/content.php?co_id=viewTemple&wr_id=8184,0,0,12.8,
+19,Buddha Meditation Center of Greater Washington DC (Mahamevnawa),https://buddhameditationdc.org/all-meditation-programs,1,0,10.4,
+20,Capital Region Satsang (Ram Dass),https://capitalregionsatsang.fellowship.ramdass.org,0,0,16.1,
+21,Catholic University Taizé Prayer Service,https://ministry.catholic.edu/believe/taize.html,0,0,10.2,
+22,Chantilly Meditation Center (Heartfulness Institute),https://heartfulness.us/calendar,0,0,10.3,
+23,Chùa Hoa Nghiêm (Vietnamese Temple),https://hoanghiem.org/home,0,0,1.1,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://hoanghiem.org/home
+Call log:
+navigating to ""https://hoanghiem.org/home"", waiting until ""domcontentloaded""
+"
+24,Clear Sky Mindfulness Community,https://dandelion-retreats.com/community-offerings,0,0,12.0,
+25,Community Mindfulness Project,https://communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb,2,2,11.3,
+26,Congregation Shomrei Torah,https://cstsr.org/hhd2026,0,0,10.4,
+27,Contemplative Outreach NOVA,https://contemplativeoutreachnova.com/-2nd-saturdays-in-person-sjn,0,0,10.2,
+28,Contemplative Outreach of Maryland and Washington,https://comw-cp.org/cp-groups,0,0,10.5,
+29,Crystal Ashram,https://crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333,1,1,11.0,
+30,Dae Do Sah Rockville (Kwan Um Zen),https://furnacemountainzen.org/in-person-retreats-2026.html,0,0,10.6,
+31,Dae Do Sah Zen Group,http://zenmind.org/daedosah.html,0,0,10.8,
+32,Dao Vien Meditation Center,http://daovientemple.com,0,0,1.1,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://daovientemple.com/
+Call log:
+navigating to ""http://daovientemple.com/"", waiting until ""domcontentloaded""
+"
+33,Dassanaya Buddhist Community,https://dassanaya.org/featured,1,1,11.0,
+34,DC Shambhala,https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala,0,0,10.2,
+35,Delrayzen,https://delrayzen.org,0,0,10.2,
+36,Dhamma Hadaya,https://dhammahadaya.net/sathara-pohoya-calendar-2026,0,0,10.3,
+37,"Diamond Way Buddhist Group Washington, DC",https://diamondway.org/washington,0,0,10.4,
+38,Downtown Dharma DC,https://devinmaroney.substack.com,0,0,10.2,
+39,Drikung Dharma Surya Center,https://drikungdharmasurya.org/event-calendar,1,1,12.3,
+40,Dupna Sufi Sema - DC Washington,https://dupna.org/events/month/2026-05,0,0,12.2,
+41,Eckankar in Washington DC,https://eckankar-dc.org/about-events,0,0,18.8,
+42,Ekoji Buddhist Temple,https://americanbuddhism.pages.wm.edu/ekoji-buddhist-temple-3,0,0,10.8,
+43,Friends Meeting of Washington,https://quakersdc.org/node/1341,1,1,11.3,
+44,Great River Tendai Sangha,https://greatrivertendai.org/calendar,0,0,1.3,"Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://greatrivertendai.org/calendar
+Call log:
+navigating to ""https://greatrivertendai.org/calendar"", waiting until ""domcontentloaded""
+"
+45,Guhyasamaja Buddhist Center,http://guhyasamaja.org/index.php/classes-events/calendar,1,1,11.4,
+46,Han Ma Um Korean Zen Center,https://hanmaumdc.org,0,0,10.4,
+47,Heart Refuge Mindfulness Community,https://heartwidth.com,1,1,11.4,
+48,Herndon Friends Meeting,https://herndonfriendsmeeting.org/calendar,1,1,18.7,
+49,Hoa Nghiem Pagoda,https://hoanghiem.org/home/weekly-activities,0,0,1.0,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://hoanghiem.org/home/weekly-activities
+Call log:
+navigating to ""https://hoanghiem.org/home/weekly-activities"", waiting until ""domcontentloaded""
+"
+50,IAAM BIPOC Sangha,https://iaam-dc.org/iaam-life-events,1,1,11.9,
+51,Inayatiyya Sufi Order Baraka Center DC,https://barakacenterdc.org,0,0,1.1,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://barakacenterdc.org/
+Call log:
+navigating to ""https://barakacenterdc.org/"", waiting until ""domcontentloaded""
+"
+52,InterFaith Council of Metropolitan Washington Monthly Interfaith Sufi Sema,https://ifcmw.org/event/monthly-interfaith-sufi-sema-at-cleveland-park-library-4,1,1,12.2,
+53,Isha Foundation (Isha Center Washington DC),https://innerengineering.com/ieo-new/city/WashingtonDC,2,2,11.0,
+54,ISKCON of Washington DC (Krishna Temple),https://iskconofdc.org,0,0,18.7,
+55,Jivanmukta,https://jivanmukta.life/january-10-2026,1,1,19.2,
+56,John Main Center for Meditation and Inter-religious Dialogue,http://johnmaincenter.org,0,0,10.4,
+57,Jonathan Foust Monday Meditation (Arlington UU Church),https://jonathanfoust.com/upcoming-events/equanimity,1,1,11.3,
+58,Joyful Mind Zen Meditation Community,https://joyfulmindzendo.org/schedule,1,1,11.3,
+59,Just Meditate,http://justmeditate.studio/schedule,0,0,1.1,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://justmeditate.studio/schedule
+Call log:
+navigating to ""http://justmeditate.studio/schedule"", waiting until ""domcontentloaded""
+"
+60,Keshavam DC Hindu Community Center (Heartfulness),https://keshavamdc.org/events/calendar,1,1,11.2,
+61,Kriya Yoga Center Falls Church,https://kriya.org/location-details/652/DE,0,0,10.4,
+62,Lamont Dharma House,https://lamontdharma.org,0,0,1.1,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://lamontdharma.org/
+Call log:
+navigating to ""https://lamontdharma.org/"", waiting until ""domcontentloaded""
+"
+63,Langley Hill Friends Meeting,http://www.langleyhillquakers.org/home.aspx,0,0,11.1,
+64,Light Upon Light Sufi Center,https://lulsuficenter.org/zikr,1,0,10.3,
+65,Linda Naini Monday Meditation & Community,https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/,0,0,18.5,
+66,M.A. Center Washington DC (Amma),https://ammadc.org/centers-groups/north-america/washington-dc/events/weekly-satsang,0,0,13.5,
+67,"Mahayana Sutra and Tantra Center of Washington, DC",https://mstcdharma.org/dharma-friends-meetings,0,0,11.8,
+68,Maryland Buddhist Vihara,https://marylandbuddhistvihara.org/practices-and-events,2,2,11.6,
+69,McLean Baptist Church Taizé Service,https://mcleanbaptist.org/content.cfm?dd=4&event_id=797&mm=11&page_content=calendar_include.cfm&yy=2026,0,0,11.9,
+70,McLean Meditation Institute,https://mcleanmeditation.com/schedule,0,0,12.9,
+71,Meditation Center of D.C. (Middle Way),https://meditationdc.org/calendar,0,0,19.1,
+72,Meditation Community of Herndon Reston,https://meditationcommunityofherndonreston.com,0,0,10.7,
+73,Meditation Events (Duncan Library group sits),https://meditationevents.org/offerings,0,0,10.2,
+74,Meditation Washington (Sri Chinmoy),https://meditationwashington.org/our-classes,0,0,12.4,
+75,Meg Reynolds Vedic Meditation,https://megreynolds.com/meditation-courses-upcoming-events,0,0,10.7,
+76,Mid-Atlantic Vipassana Association,http://midatlantic.us.dhamma.org,0,0,1.1,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://midatlantic.us.dhamma.org/
+Call log:
+navigating to ""http://midatlantic.us.dhamma.org/"", waiting until ""domcontentloaded""
+"
+77,Mindful Ripples (Young Adult Sangha),https://themindfulripples.com/offerings,1,1,11.6,
+78,Mindfulness & Meditation NoVa,https://www.meetup.com/novamindfulness/,2,2,11.1,
+79,Mindfulness Community (Washington Buddhist Vihara meetings),https://mindfulnessdc.org/news-events,1,1,11.2,
+80,Mindfulness Practice Center of Fairfax,https://mpcf.org/r_practice_groups.html,0,0,10.4,
+81,Mintwood Zendo,http://www.mintwoodzendo.org/,0,0,1.0,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.mintwoodzendo.org/
+Call log:
+navigating to ""http://www.mintwoodzendo.org/"", waiting until ""domcontentloaded""
+"
+82,MoCo Pride Center – Dharma Bums (Recovery Dharma),https://mocopridefamily.org/events/dharma-bums-recovery-dharma-meeting-group-znewc-4z3jg-63alz-d2rzy-wp7fb-w9gz5-flmmw-f7cca,2,2,11.9,
+83,Myosenji Buddhist Temple,https://nstmyosenji.org/calendar,2,2,22.2,
+84,Namgyal Ling (Mindrolling sangha),https://namgyal-ling.com,0,0,18.6,
+85,New Community Church Taizé Service,https://newcommunitychurchdc.org/events,1,1,11.3,
+86,Nimatullahi Sufi Order - Washington Center,https://nimatullahi.org/majlis-online-streaming,0,0,10.5,
+87,Nipponzan Myohoji Buddhist Temple,https://dmvbuddhism.org/mahayana_dc.html,0,0,10.3,
+88,Nova Prana,https://novaprana.org,0,0,1.0,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://novaprana.org/
+Call log:
+navigating to ""https://novaprana.org/"", waiting until ""domcontentloaded""
+"
+89,Nur Ashki Jerrahi Sufi Circle DC,https://nurashkijerrahi.org/contact/dervish-communities/washington-dc,0,0,10.3,
+90,Old Presbyterian Meeting House Taizé Service,https://opmh.org/events,1,1,12.1,
+91,ONE DC Community Mindfulness Session,https://onedconline.org/community_mindfulness_session,0,0,1.3,"Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://onedconline.org/community_mindfulness_session
+Call log:
+navigating to ""https://onedconline.org/community_mindfulness_session"", waiting un"
+92,Or HaLev Meditation at Adas Israel,https://myshavua.com/cities/washington-dc,0,0,10.9,
+93,Palpung DC Dharma Center,https://kagyudc.org,0,0,1.2,"Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://kagyudc.org/
+Call log:
+navigating to ""https://kagyudc.org/"", waiting until ""domcontentloaded""
+"
+94,Palyul Changchub Dargyeling DC,https://palyuldc.org,0,0,10.7,
+95,"Potomac Zen Sangha, World Zen Fellowship",http://www.worldzen.org/potomac.php,0,0,13.3,
+96,Raja Yoga Meditation Virginia (The Yoga Center Inc),https://theyogacenterinc.com/YogaVirginia/raja-yoga-meditation-virginia,0,0,21.0,
+97,Recovery Dharma Arlington,https://recoverydharma.org/meetings?search=m,2,2,12.6,
+98,Recovery Dharma at Recovery Unplugged,https://choicesihar.org,0,0,11.0,
+99,Recovery Dharma Falls Church,https://recoverydharma.org/meetings/rd-falls-church-christ-crossmen-church,1,1,12.3,
+100,Rigpa Washington,https://usa.rigpa.org/program,1,1,11.0,
+101,Riverside Meditation Community (Brookmont Church),https://brookmontchurch.org,0,0,10.8,
+102,Rock Creek Meditation Group,https://rockcreekzen.org,0,0,1.1,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://rockcreekzen.org/
+Call log:
+navigating to ""https://rockcreekzen.org/"", waiting until ""domcontentloaded""
+"
+103,RockvilleZendo,https://rockvillezendo.wordpress.com/saturday-morning-meditation-at-the-rockville-zendo,1,1,10.2,
+104,Rosslyn Zendo,https://buddhanet.info/wbd/country.php?country_id=2&offset=1775&offset=2425,0,0,16.1,
+105,Sahaja Yoga Meditation (DC-area centers),https://sycenters.org/centers/United_States/Maryland/Washington_DC/1581,0,0,12.3,
+106,Saint John Neumann Taizé Prayer,https://saintjn.org/taize,0,0,10.8,
+107,Sakya Phuntsok Ling,http://sakyaphuntsokling.org/calendar,0,0,10.2,
+108,Sandy Spring Friends Meeting,https://dcquakers.org/meetings/sandy-spring,0,0,12.0,
+109,Self-Realization Fellowship Washington D.C. Center,https://dccentersrf.org/services/weekly-services-schedule-2,0,0,10.3,
+110,Sinh Thuc Buddhist Center,https://sinhthuc.org/khoatu/e_ctth2026.html,0,0,10.5,
+111,"Sri Chinmoy Centre – Washington, DC",https://us.srichinmoycentre.org/meditation,0,0,10.2,
+112,St. George's Episcopal Church Taizé Service,https://stgeorgesepiscopal.net/wp-content/uploads/2026/03/Taize-Tuesday_03312026.pdf,1,1,10.3,
+113,St. Margaret's Episcopal Church (Centering Prayer),https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-11-25,0,0,10.7,
+114,St. Mark's Meditation Center,https://stmarksyogadc.org/offerings/free-yoga-and-meditation,0,0,10.5,
+115,St. Peter's Episcopal Church Taizé Prayer,https://saint-peters.org/taize,1,1,11.3,
+116,St. Raphaela Center Taizé Prayer,https://straphaelacenter.org/taize-prayer,0,0,10.2,
+117,St. Stephen's Episcopal Church Taizé Prayer,https://ststephens.com/event/taize,0,0,15.6,
+118,Still Water Mindfulness Practice Center,https://stillwatermpc.org/events/calendar,0,0,13.3,
+119,Sufi Meditation Center (Shaykh Nurjan Mirahmadi),https://sufimeditationcenter.com/zikr-registration,1,1,19.2,
+120,Takoma Park Friends Meeting,https://takomaparkfriends.org/schedule,2,2,12.3,
+121,Tara Brach Meditation Class (Arlington UU Church),https://ritanaomi.com/schedule,0,0,11.2,
+122,The John Main Center for Meditation and Interreligious Dialogue,http://johnmaincenter.org,0,0,10.3,
+123,The Meditation Center at THEARC (TMC),https://tmcthearc.com,0,0,10.8,
+124,Thistle Meditation,https://thistlemeditation.com,0,0,10.8,
+125,Transcendental Meditation for Women Center – Rockville,https://tm-women.org/special-events,0,0,11.7,
+126,Transcendental Meditation Northern Virginia Center,https://us.tm.org/en-us/centers/northern-virginia,5,5,14.9,
+127,Transformation and Courage Meditation Salon,https://transformationandcourage.org/registration-meditation-salon-fairfax,1,0,10.3,
+128,Unitarian Universalist Church in Reston – Mindfulness Meditation,https://uureston.org/new-events-1,1,1,12.0,
+129,Unity Center DC – Meditation Group,https://unitycenterdc.org/series/meditation-group,0,0,11.6,
+130,"Unity of Washington, DC (Mindfulness Meditation)",https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026,0,0,18.4,
+131,UUC Meditation Group (University Unitarian Church),https://sites.google.com/site/uucmeditationgroup,1,1,10.8,
+132,Van Hanh Meditation Center,https://van-hanh-meditation-center.com-place.com,0,0,10.2,
+133,Vedanta Center of Greater Washington,http://vedantadc.org/monthly-schedule,1,1,11.2,
+134,Vien An Buddhist Association,https://vienantemple.org/mc-locations/vien-an-temple,1,1,10.3,
+135,Virginia Bouddha Vihar,https://virginiabouddhavihar.org/events.html,0,0,10.2,
+136,Wake Up DC,https://wakeupdc.org/events,3,3,11.3,
+137,Washington Buddhist Vihara,http://www.buddhistvihara.com/,0,0,10.2,
+138,Washington Mindfulness Community,https://mindfulnessdc.org/news-events,1,1,11.0,
+139,Wat Rummaprateip,https://opensanghafoundation.org/newsite/user/wat-rummaprateip,0,0,13.4,
+140,"Wat Thai Washington, D.C.",https://watthaidc.org/in-the-community/meditation-session,0,0,14.7,
+141,Weeping Cherry Sangha,https://ibcdc.wordpress.com/templescenters/2,1,1,10.2,
+142,Won Buddhism Meditation Temple (Washington),https://washingtonwonbuddhism.org/calendar,0,0,10.9,
+143,Xa Loi Temple Meditation Center,https://xaloitemple.com/calendar.html,2,2,12.2,

@@ -1,0 +1,27 @@
+{
+ "row": "131",
+ "name": "UUC Meditation Group (University Unitarian Church)",
+ "page": "https://sites.google.com/site/uucmeditationgroup",
+ "discovered": "2026-11-28 23:33Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://clients6.google.com/calendar/v3/calendars/4e3su33akf946tjcfd670779rg%40group.calendar.google.com/events?calendarId=4e3su33akf946tjcfd670779rg%40group.calendar.google.com&singleEvents=true&eventTypes=default&eventTypes=focusTime&eventTypes=outOfOffice&timeZone=America%2FLos_Angeles&maxAttendees=1&maxResults=250&sanitizeHtml=true&timeMin=2026-11-01T00%3A00%3A00%2B18%3A00&timeMax=2026-12-06T00%3A00%3A00-18%3A00&key=AIzaSyDOtGM5jr8bNp1utVpG2_gSRH03RNGBkI8&%24unique=gc456",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "origin": "https://calendar.google.com",
+    "referer": "https://calendar.google.com/",
+    "x-requested-with": "XMLHttpRequest"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=UTF-8",
+   "bytes": 20563,
+   "date_count": 26,
+   "body": "{\n \"kind\": \"calendar#events\",\n \"etag\": \"\\\"p33vqttsgpnnpe0o\\\"\",\n \"summary\": \"UUC Meditation Group\",\n \"description\": \"Meditation schedule for the University Unitarian Church Wednesday meditatation group\",\n \"updated\": \"2026-11-05T00:46:06.018Z\",\n \"timeZone\": \"America/Los_Angeles\",\n \"accessRole\": \"reader\",\n \"defaultReminders\": [],\n \"nextSyncToken\": \"CP-u95DN75cDEAAYASDU5vHnAyjU5vHnAw==\",\n \"items\": [\n  {\n   \"kind\": \"calendar#event\",\n   \"etag\": \"\\\"3587678923058494\\\"\",\n   \"id\": \"p9kfblnshdfqtkqkmmvl2755dc_20261105T033000Z\",\n   \"status\": \"confirmed\",\n   \"htmlLink\": \"https://www.google.com/calendar/event?eid=cDlrZmJsbnNoZGZxdGtxa21tdmwyNzU1ZGNfMjAyNjExMDVUMDMzMDAwWiA0ZTNzdTMzYWtmOTQ2dGpjZmQ2NzA3NzlyZ0Bn&ctz=America/Los_Angeles\",\n   \"created\": \"2007-06-12T17:14:39.000Z\",\n   \"updated\": \"2026-11-05T00:44:21.529Z\",\n   \"summary\": \"Mindfulness\",\n   \"description\": \"\\u003cp\\u003eWe will meet virtually in this Zoom link \\u003ca href=\\\"https://www.google.com/url?q=https%3A%2F%2Fus02web.zoom.us%2Fj%2F82275219037&amp;sa=D&amp;source=calendar&amp;ust=1796340780000000&amp;usg=AOvVaw1AlJwx3SCuZmJt0JpuE-tD\\\" target=\\\"_blank\\\"\\u003ehttps://us02web.zoom.us/j/\\u003c/a\\u003e\\u003ca href=\\\"https://www.google.com/url?q=https%3A%2F%2Fus02web.zoom.us%2Fj%2F3360701603%3Fpwd%3D28zgOsYAodiDFbLs3fcuZqVm8SDUiR.1%26omn%3D87560051163&amp;sa=D&amp;source=calendar&amp;ust=1796340780000000&amp;usg=AOvVaw0EQDGZSKr8lclI_wvInbfY\\\" target=\\\"_blank\\\"\\u003e\\u003cu\\u003e3360701603\\u003c/u\\u003e\\u003c/a\\u003e. To\\ufeff account for any technical difficulties I will be on Zoom around 7:20 \\ufeffpm. With any luck, we will be able to get under way at 7:30 pm. Please \\ufeffhave patience with members who may be having technical problems. \\u003cbr\\u003e\\u003cbr\\u003eHere is a link with the meeting pass code embedded:\\u003cbr\\u003e\\u003ca href=\\\"https://www.google.com/url?q=https%3A%2F%2Fus02web.zoom.us%2Fj%2F3360701603%3Fpwd%3D28zgOsYAodiDFbLs3fcuZqVm8SDUiR.1%26omn%3D87560051163&amp;sa=D&amp;source=calendar&amp;ust=1796340780000000&amp;usg=AOvVaw0EQDGZSKr8lclI_wvInbfY\\\" target=\\\"_blank\\\"\\u003ehttps://us02web.zoom.us/j/3360701603?pwd=28zgOsYAodiDFbLs3fcuZqVm8SDUiR.1&amp;omn=87560051163\\u003c/a\\u003e\\u003cbr\\u003e\\u003c/p\\u003e\\u003cp\\u003eIf\\ufeff you will be connecting via your computer, just click the link above. If\\ufeff you will be connecting via your phone, call one of the phone numbers \\ufeffbelow, and then enter the meeting number, \\u003cb\\u003e3360701603\\u003c/b\\u003e\u00a0when prompted. The passcode is \\u003cstrong\\u003e6556\\u003c/strong\\u003e.\\u003c/p\\u003e\\u003cp\\u003e\\ufeffAny of the following Zoom phone numbers will work for all Zoom \\ufeffmeetings. If one number is busy or not accepting calls, use another.\\u003cbr\\u003e\\u003c/p\\u003e\\u003cp\\u003e+1 253 215 8782 US (Tacoma)\\u003cbr\\u003e     +1 669 900 6833 US (San Jose)\\u003cbr\\u003e\\u003c/p\\u003e\\u003cp\\u003eIf you need assistance with Zoom or links to UUC online meetings, please contact the church office at 206-525-8400.\\u003cbr\\u003e\\u003cbr\\u003eIf this is your first time using Zoom you may find it helpful to review \\u003ca href=\\\"https://www.google.com/url?q=https%3A%2F%2Fsupport.zoom.us%2Fhc%2Fen-us%2Farticles%2F201362193-Joining-a-Meeting&amp;sa=D&amp;source=calendar&amp;ust=1796340780000000&amp;usg=AOvVaw3dfNE6wKsOwjbReLcs8uAy\\\" target=\\\"_blank\\\"\\u003eJoining a Meeting\\u003c/a\\u003e in\\ufeff advance. On that page you will find links to download the Zoom app from\\ufeff the Zoom download center and join a test meeting to test your \\ufeffconnection.\\u003c/p\\u003e\",\n   \"location\": \"https://us02web.zoom.us/j/3360701603?pwd=28zgOsYAodiDFbLs3fcuZqVm8SDUiR.1&omn=87560051163\",\n   \"creator\": {\n    \"email\": \"leemrw@gmail.com\",\n    \"displayName\": \"Mark Lee\"\n   },\n   \"organizer\": {\n    \"email\": \"4e3su33akf946tjcfd670779rg@group.calendar.google.com\",\n    \"displayName\": \"UUC Meditation Group\",\n    \"self\": true\n   },\n   \"start\": {\n    \"dateTime\": \"2026-11-04T19:30:00-08:00\",\n    \"timeZone\": \"America/Los_Angeles\"\n   },\n   \"end\": {\n   ",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

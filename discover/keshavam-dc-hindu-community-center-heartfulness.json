@@ -1,0 +1,26 @@
+{
+ "row": "60",
+ "name": "Keshavam DC Hindu Community Center (Heartfulness)",
+ "page": "https://keshavamdc.org/events/calendar",
+ "discovered": "2026-11-28 23:20Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://formapi.hinduyuva.org/api/keshavam/events",
+   "method": "GET",
+   "headers": {
+    "accept": "application/json, text/plain, */*",
+    "origin": "https://www.keshavamdc.org",
+    "referer": "https://www.keshavamdc.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 409118,
+   "date_count": 624,
+   "body": "{\"status\":true,\"data\":[{\"id\":2,\"name\":\"Hindu New Year\",\"date\":\"2025-03-30T12:00:00.000Z\",\"start_time\":\"17:00\",\"end_time\":\"19:00\",\"description\":\"Come celebrate Hindu New Year at Keshavam, the young professional Hindu center in Washington D.C. RSVP at tinyurl.com/KeshavamHNY to receive the details. Looking forward to seeing you all on Sunday, March 30 at 5PM.\",\"short_description\":\"Come celebrate Hindu New Year at Keshavam, the young professional Hindu center in Washington D.C. RSVP at tinyurl.com/KeshavamHNY to receive the details. Looking forward to seeing you all on Sunday, March 30 at 5PM.\",\"long_description\":\"Come celebrate Hindu New Year at Keshavam, the young professional Hindu center in Washington D.C. RSVP at tinyurl.com/KeshavamHNY to receive the details. Looking forward to seeing you all on Sunday, March 30 at 5PM.\",\"organization_id\":1,\"host_organization\":\"Keshavam Team\",\"location\":\"Keshavam DC\",\"pillar\":\"Gather\",\"is_private\":false,\"rsvp_enabled\":true,\"has_rsvp_passcode\":false,\"allow_multiple_rsvp\":false,\"collect_age_gender\":false,\"published\":true,\"banner_url\":\"https://keshavam.s3.us-east-2.amazonaws.com/keshavam/events/2/banner?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAQMEY553ZI53WTUHI%2F20261128%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T232022Z&X-Amz-Expires=604800&X-Amz-Signature=5c414604bb290286c4efbf9e9446d2ecde527b4a5b71244cdd8995479ff01909&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject\",\"photos\":[{\"id\":2,\"url\":\"https://keshavam.s3.us-east-2.amazonaws.com/keshavam/events/2/banner?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAQMEY553ZI53WTUHI%2F20261128%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T232022Z&X-Amz-Expires=604800&X-Amz-Signature=5c414604bb290286c4efbf9e9446d2ecde527b4a5b71244cdd8995479ff01909&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject\",\"alternativeText\":\"Hindu New Year\"}],\"recurring_group_id\":null,\"form_schema\":null,\"is_paid_event\":false,\"capacity\":null,\"created_at\":\"2026-04-09T23:26:31.000Z\",\"updated_at\":\"2026-05-29T17:15:32.000Z\"},{\"id\":3,\"name\":\"Kirtan\",\"date\":\"2025-04-10T12:00:00.000Z\",\"start_time\":\"19:00\",\"end_time\":\"21:00\",\"description\":\"As a part of our biweekly activities on Thursdays, we will be having a beautiful Kirtan at Keshavam from 7 PM to 8 PM, led by the @iskconofdc Mandir, followed by prasad. All are welcome to join in this uplifting evening of devotion and music!\",\"short_description\":\"As a part of our biweekly activities on Thursdays, we will be having a beautiful Kirtan at Keshavam from 7 PM to 8 PM, led by the @iskconofdc Mandir, followed by prasad. All are welcome to join in this uplifting evening of devotion and music!\",\"long_description\":\"As a part of our biweekly activities on Thursdays, we will be having a beautiful Kirtan at Keshavam from 7 PM to 8 PM, led by the @iskconofdc Mandir, followed by prasad. All are welcome to join in this uplifting evening of devotion and music!\",\"organization_id\":1,\"host_organization\":\"Keshavam Team\",\"location\":\"Keshavam DC\",\"pillar\":\"Pray\",\"is_private\":false,\"rsvp_enabled\":true,\"has_rsvp_passcode\":false,\"allow_multiple_rsvp\":false,\"collect_age_gender\":false,\"published\":true,\"banner_url\":\"https://keshavam.s3.us-east-2.amazonaws.com/keshavam/events/3/banner?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAQMEY553ZI53WTUHI%2F20261128%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T232022Z&X-Amz-Expires=604800&X-Amz-Signature=d3bfcc0120ee13790ff2f7718ac9cdef49cbffc69badad177a125e10cdc6d256&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject\",\"photos\":[{\"id\":3,\"url\":\"https://keshavam.s3.us-east-2.amazonaws.com/keshavam/events/3/banner?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAQMEY553ZI53WTUHI%2F20261128%2Fus-east-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T232022Z&X-Amz-Expires=604800",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

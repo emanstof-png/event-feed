@@ -1,0 +1,8 @@
+{
+ "row": "91",
+ "name": "ONE DC Community Mindfulness Session",
+ "page": "https://onedconline.org/community_mindfulness_session",
+ "discovered": "2026-11-28 23:26Z",
+ "error": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://onedconline.org/community_mindfulness_session\nCall log:\nnavigating to \"https://onedconline.org/community_mindfulness_session\", waiting un",
+ "candidates": []
+}

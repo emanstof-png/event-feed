@@ -1,0 +1,8 @@
+{
+ "row": "88",
+ "name": "Nova Prana",
+ "page": "https://novaprana.org",
+ "discovered": "2026-11-28 23:25Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://novaprana.org/\nCall log:\nnavigating to \"https://novaprana.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

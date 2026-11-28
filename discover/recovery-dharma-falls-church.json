@@ -1,0 +1,27 @@
+{
+ "row": "99",
+ "name": "Recovery Dharma Falls Church",
+ "page": "https://recoverydharma.org/meetings/rd-falls-church-christ-crossmen-church",
+ "discovered": "2026-11-28 23:27Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://designer-api.hu-manity.co/api/designer/user-design-live?AppID=recoverydharmaorg-98724a1",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "content-type": "application/x-www-form-urlencoded",
+    "origin": "https://recoverydharma.org",
+    "referer": "https://recoverydharma.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 9865,
+   "date_count": 5,
+   "body": "{\"data\":{\"PublicBannerID\":\"115233\",\"AppID\":\"recoverydharmaorg-98724a1\",\"DefaultLanguage\":\"en\",\"UserDesignID\":476826,\"UserDesignVersion\":9,\"LastReIssueVersion\":1,\"UserDesignJSON\":{\"position\":\"bottom\",\"textSize\":\"13px\",\"animation\":\"fade\",\"delayTime\":1000,\"goldColor\":\"#d5b565\",\"textColor\":\"#434f58\",\"bannerColor\":\"#ffffff\",\"borderColor\":\"#5e6a74\",\"headingSize\":\"15px\",\"showToolbar\":false,\"silverColor\":\"#c4c4c4\",\"btnTextColor\":\"#ffffff\",\"delayDisplay\":false,\"headingColor\":\"#434f58\",\"primaryColor\":\"#20c19e\",\"showDuration\":false,\"bannerOpacity\":0.95,\"platinumColor\":\"#9891b1\",\"animationSpeed\":\"0.3s\",\"revokePosition\":\"bottom-left\"},\"BannerConfigJSON\":{\"ccpa\":true,\"gdpr\":true,\"onClick\":false,\"onClose\":false,\"onScroll\":false,\"reloading\":false,\"uiBlocking\":false,\"geolocation\":false,\"consentLevel\":1,\"dontSellLink\":true,\"privacyPaper\":false,\"revokeMethod\":\"automatic\",\"scrollOffset\":200,\"consentExpiry\":[30,182,365],\"revokeConsent\":true,\"doNotTrackMode\":true,\"privacyContact\":false,\"geolocationMethod\":\"automatic\",\"multilanguageMode\":\"site\",\"privacyLinkTarget\":\"_blank\",\"privacyPolicyLink\":true,\"dontSellLinkTarget\":\"_blank\",\"geolocationEUrevoke\":true,\"geolocationORrevoke\":false,\"geolocationUSrevoke\":false,\"geolocationEUdisplay\":true,\"geolocationEUprivacy\":true,\"geolocationORdisplay\":true,\"geolocationORprivacy\":true,\"geolocationUSdisplay\":true,\"geolocationUSprivacy\":false,\"geolocationEUblocking\":true,\"geolocationEUdontsell\":false,\"geolocationORblocking\":false,\"geolocationORdontsell\":false,\"geolocationUSblocking\":false,\"geolocationUSdontsell\":true,\"facebookConsentMode\":false,\"microsoftConsentMode\":false,\"microsoftConsentModePixie\":true,\"microsoftConsentModeClarity\":true,\"microsoftConsentMapAnalyticsStorage\":3,\"microsoftConsentMapAdStorage\":4},\"DefaultUserTextJSON\":{\"dayText\":\"day\",\"bodyText\":\"We use cookies to provide you with meetings that match your timezone.<br>\\nSelect a Data Access Level and Duration to choose how we use and share your data.\",\"daysText\":\"days\",\"monthText\":\"month\",\"monthsText\":\"months\",\"contactName\":\"Craft Paige, Lead WordPress Developer\",\"headingText\":\"We believe your data is your property and support your right to privacy and transparency.\",\"saveBtnText\":\"Save my preferences\",\"contactEmail\":\"info.interactive@firespring.com\",\"contactPhone\":\"\",\"paperBodyText\":\"Learn more about how we promote privacy and respect your right to control your data as your property. \",\"contactAddress\":\"1201 Infinity Ct\\nLincoln, NE United States 68512\",\"privacyBtnText\":\"Privacy policy\",\"unblockBtnText\":\"Unblock\",\"contactBodyText\":\"Reach out to us with any questions or concerns about your data privacy. Use the information below to get in touch.\u200b\",\"contactImageUrl\":\"\",\"dontSellBtnText\":\"Do Not Sell\",\"levelBodyText_1\":\"Highest level of privacy. Data accessed for necessary basic operations only. \",\"levelBodyText_2\":\"Balanced experience. Data accessed for content personalisation and site optimisation. \",\"levelBodyText_3\":\"Highest level of personalization.\",\"levelNameText_1\":\"Reject All\",\"levelNameText_2\":\"Accept Some\",\"levelNameText_3\":\"Accept All\",\"unblockBodyText\":\"Content blocked. Click Unblock to set your consent level for this website and view the content.\",\"customizeBtnText\":\"Customize\",\"metricsBlockDate\":\"Date of Consent\",\"paperHeadingText\":\"Privacy Paper\",\"accessBlockBody_1\":\"You choose the level of data access you want to give to this website, whether you want the highest level of privacy, or the highest level of personalisation.\",\"accessBlockBody_2\":\"Higher levels of access mean that you trust this website to use your data responsibly.\",\"accessBlockItem_1\":\"Rejects all access and gives you highest level of privacy.\",\"accessBlockItem_2\":\"Accepts some access and gives you a balanced experience.\",\"accessBlockItem_3\":\"Accepts all access and gives you the highest level of personalisation.\",\"consentExpiryText\":\"Duration\",\"rightsBlockBody_1\":\"To comply with the latest data protection laws, this site asks you for consent per purpose category, which give",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

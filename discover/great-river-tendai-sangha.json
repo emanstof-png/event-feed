@@ -1,0 +1,8 @@
+{
+ "row": "44",
+ "name": "Great River Tendai Sangha",
+ "page": "https://greatrivertendai.org/calendar",
+ "discovered": "2026-11-28 23:17Z",
+ "error": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://greatrivertendai.org/calendar\nCall log:\nnavigating to \"https://greatrivertendai.org/calendar\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

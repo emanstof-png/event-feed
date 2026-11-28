@@ -1,0 +1,8 @@
+{
+ "row": "51",
+ "name": "Inayatiyya Sufi Order Baraka Center DC",
+ "page": "https://barakacenterdc.org",
+ "discovered": "2026-11-28 23:18Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://barakacenterdc.org/\nCall log:\nnavigating to \"https://barakacenterdc.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

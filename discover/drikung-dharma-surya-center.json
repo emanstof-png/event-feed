@@ -1,0 +1,27 @@
+{
+ "row": "39",
+ "name": "Drikung Dharma Surya Center",
+ "page": "https://drikungdharmasurya.org/event-calendar",
+ "discovered": "2026-11-28 23:16Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://clients6.google.com/calendar/v3/calendars/drikungdharmasurya%40gmail.com/events?calendarId=drikungdharmasurya%40gmail.com&singleEvents=true&eventTypes=default&eventTypes=focusTime&eventTypes=outOfOffice&timeZone=America%2FNew_York&maxAttendees=1&maxResults=250&sanitizeHtml=true&timeMin=2026-11-01T00%3A00%3A00%2B18%3A00&timeMax=2026-12-06T00%3A00%3A00-18%3A00&key=AIzaSyDOtGM5jr8bNp1utVpG2_gSRH03RNGBkI8&%24unique=gc456",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "origin": "https://calendar.google.com",
+    "referer": "https://calendar.google.com/",
+    "x-requested-with": "XMLHttpRequest"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=UTF-8",
+   "bytes": 1513,
+   "date_count": 6,
+   "body": "{\n \"kind\": \"calendar#events\",\n \"etag\": \"\\\"p33fp9954u64pa0o\\\"\",\n \"summary\": \"drikungdharmasurya@gmail.com\",\n \"description\": \"\",\n \"updated\": \"2026-06-15T18:34:43.938Z\",\n \"timeZone\": \"America/New_York\",\n \"accessRole\": \"reader\",\n \"defaultReminders\": [],\n \"nextSyncToken\": \"CN-UpKTxiZUDEAAYASDU5vHnAyjU5vHnAw==\",\n \"items\": [\n  {\n   \"kind\": \"calendar#event\",\n   \"etag\": \"\\\"3515112136844638\\\"\",\n   \"id\": \"_84sj2dq66h0jaba588pjab9k84qj8b9p6gq3ab9k6oo3ce9p6h0kcd9n64_20261111T050000Z\",\n   \"status\": \"confirmed\",\n   \"htmlLink\": \"https://www.google.com/calendar/event?eid=Xzg0c2oyZHE2NmgwamFiYTU4OHBqYWI5azg0cWo4YjlwNmdxM2FiOWs2b28zY2U5cDZoMGtjZDluNjRfMjAyNjExMTFUMDUwMDAwWiBkcmlrdW5nZGhhcm1hc3VyeWFAbQ&ctz=America/New_York\",\n   \"created\": \"2025-09-11T02:01:07.000Z\",\n   \"updated\": \"2025-09-11T02:01:08.422Z\",\n   \"summary\": \"Social Security payment\",\n   \"creator\": {\n    \"email\": \"drikungdharmasurya@gmail.com\",\n    \"self\": true\n   },\n   \"organizer\": {\n    \"email\": \"drikungdharmasurya@gmail.com\",\n    \"self\": true\n   },\n   \"start\": {\n    \"dateTime\": \"2026-11-11T00:00:00-05:00\",\n    \"timeZone\": \"America/New_York\"\n   },\n   \"end\": {\n    \"dateTime\": \"2026-11-11T01:00:00-05:00\",\n    \"timeZone\": \"America/New_York\"\n   },\n   \"recurringEventId\": \"_84sj2dq66h0jaba588pjab9k84qj8b9p6gq3ab9k6oo3ce9p6h0kcd9n64\",\n   \"originalStartTime\": {\n    \"dateTime\": \"2026-11-11T00:00:00-05:00\",\n    \"timeZone\": \"America/New_York\"\n   },\n   \"iCalUID\": \"A917F4A5-EB35-4A54-9445-4606994AF571\",\n   \"sequence\": 0,\n   \"eventType\": \"default\"\n  }\n ]\n}\n",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "row": "23",
+ "name": "Ch\u00f9a Hoa Nghi\u00eam (Vietnamese Temple)",
+ "page": "https://hoanghiem.org/home",
+ "discovered": "2026-11-28 23:14Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://hoanghiem.org/home\nCall log:\nnavigating to \"https://hoanghiem.org/home\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

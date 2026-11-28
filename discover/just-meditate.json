@@ -1,0 +1,8 @@
+{
+ "row": "59",
+ "name": "Just Meditate",
+ "page": "http://justmeditate.studio/schedule",
+ "discovered": "2026-11-28 23:20Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://justmeditate.studio/schedule\nCall log:\nnavigating to \"http://justmeditate.studio/schedule\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

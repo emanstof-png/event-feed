@@ -1,0 +1,8 @@
+{
+ "row": "93",
+ "name": "Palpung DC Dharma Center",
+ "page": "https://kagyudc.org",
+ "discovered": "2026-11-28 23:26Z",
+ "error": "Error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://kagyudc.org/\nCall log:\nnavigating to \"https://kagyudc.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

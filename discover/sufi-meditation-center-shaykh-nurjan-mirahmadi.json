@@ -1,0 +1,25 @@
+{
+ "row": "119",
+ "name": "Sufi Meditation Center (Shaykh Nurjan Mirahmadi)",
+ "page": "https://sufimeditationcenter.com/zikr-registration",
+ "discovered": "2026-11-28 23:31Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://sufimeditationcenter.com/cdn/shop/t/23/assets/atlantic.js?v=150564257336328606861721156672",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "referer": "https://sufimeditationcenter.com/pages/contact"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "text/javascript",
+   "bytes": 557219,
+   "date_count": 3,
+   "body": "(()=>{var __webpack_modules__={646:((__unused_webpack_module,exports)=>{\"use strict\";var __webpack_unused_export__;__webpack_unused_export__={value:!0};function all(){return window.getComputedStyle(document.documentElement,\":before\").getPropertyValue(\"content\").replace(/\"/g,\"\").split(\",\")}__webpack_unused_export__=all;function current(){return window.getComputedStyle(document.documentElement,\":after\").getPropertyValue(\"content\").replace(/\"/g,\"\")}__webpack_unused_export__=current;var callbacks=[],breakpoints=all(),breakpointData={previous:current(),current:current()};function min(breakpoint){var current2=breakpointData.current,comparison=breakpoints.indexOf(current2)-breakpoints.indexOf(breakpoint);return comparison>=0}exports.VV=min;function max(breakpoint){var current2=breakpointData.current,comparison=breakpoints.indexOf(current2)-breakpoints.indexOf(breakpoint);return comparison<=0}exports.Fp=max;function range(breakpointStart,breakpointEnd){var current2=breakpointData.current,indexCurrent=breakpoints.indexOf(current2),indexStart=breakpoints.indexOf(breakpointStart),indexEnd=breakpoints.indexOf(breakpointEnd);return indexStart<=indexCurrent&&indexCurrent<=indexEnd}__webpack_unused_export__=range;function is(){for(var breakpoints2=[],_i=0;_i<arguments.length;_i++)breakpoints2[_i]=arguments[_i];var current2=breakpointData.current;return breakpoints2.some(function(breakpoint){return breakpoint===current2})}exports.is=is;function onChange(callback){callbacks.indexOf(callback)===-1&&callbacks.push(callback)}exports.z2=onChange;function offChange(callback){var index=callbacks.indexOf(callback);index!==-1&&callbacks.splice(index,1)}__webpack_unused_export__=offChange;var styleSheetList=document.styleSheets,mediaLists=Object.keys(styleSheetList).reduce(function(accumulator,key){var stylesheet=styleSheetList[key];if(!stylesheet.href||stylesheet.href.indexOf(\"theme\")===-1)return accumulator;try{for(var cssRules=stylesheet.cssRules,i=0;i<cssRules.length;i++){var cssRule=stylesheet.cssRules[i];if(cssRule instanceof CSSMediaRule)for(var j=0;j<cssRules.length;j++){var cssMediaCssRule=cssRule.cssRules[j];cssMediaCssRule instanceof CSSStyleRule&&cssMediaCssRule.selectorText&&cssMediaCssRule.selectorText.indexOf(\"html::after\")!==-1&&accumulator.push(cssRule.media)}}}catch{return accumulator}return accumulator},[]);mediaLists.length>0?mediaLists.forEach(function(mediaList){var mql=window.matchMedia(mediaList.mediaText);mql.addListener(function(){var currentBreakpoint=current();breakpointData.current!==currentBreakpoint&&(breakpointData.previous=breakpointData.current,breakpointData.current=currentBreakpoint,callbacks.forEach(function(callback){return callback(breakpointData)}))})}):window.addEventListener(\"resize\",function(){var currentBreakpoint=current();breakpointData.current!==currentBreakpoint&&(breakpointData.previous=breakpointData.current,breakpointData.current=currentBreakpoint,callbacks.forEach(function(callback){return callback(breakpointData)}))})}),766:((__unused_webpack_module,exports)=>{\"use strict\";var __webpack_unused_export__;__webpack_unused_export__=!0;var EventHandler=(function(){function EventHandler2(){this.events=[]}return EventHandler2.prototype.register=function(el,event,listener){return!el||!event||!listener?null:(this.events.push({el,event,listener}),el.addEventListener(event,listener),{el,event,listener})},EventHandler2.prototype.unregister=function(_a){var el=_a.el,event=_a.event,listener=_a.listener;return!el||!event||!listener?null:(this.events=this.events.filter(function(e){return el!==e.el||event!==e.event||listener!==e.listener}),el.removeEventListener(event,listener),{el,event,listener})},EventHandler2.prototype.unregisterAll=function(){this.events.forEach(function(_a){var el=_a.el,event=_a.event,listener=_a.listener;return el.removeEventListener(event,listener)}),this.events=[]},EventHandler2})();exports.Z=EventHandler}),263:(module=>{\"use strict\";function forEach(array,callback,scope){var index=0;for(ind",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}
