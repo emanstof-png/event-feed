@@ -8,6 +8,7 @@ Browser and stealth rows are rendered by render_test.py instead."""
 import csv, re, sys, time
 from pathlib import Path
 from lists import current as _list
+import lists
 _L = _list()   # FEED_LIST=elite reads elite_methods.csv, writes elite_<log>.csv; sample files are per source either way
 sys.path.insert(0, ".")
 import feedparser
@@ -19,8 +20,8 @@ METHODS = {"html", "jsonld", "rss"}
 
 def slug(n): return re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")[:60]
 
-rows = list(csv.DictReader(open(_L["csv"], newline="", encoding="utf-8")))
-targets = [r for r in rows if r["method"] in METHODS and not r.get("paused")]
+rows = lists.allowed(list(csv.DictReader(open(_L["csv"], newline="", encoding="utf-8"))))   # skips DO_NOT_SCRAPE.csv and paused
+targets = [r for r in rows if r["method"] in METHODS]
 print(f"{len(targets)} sources", flush=True)
 log = []
 for r in targets:

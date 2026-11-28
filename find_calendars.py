@@ -16,6 +16,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse, quote_plus, unquote, parse_qs
 sys.path.insert(0, ".")
 from lists import current as _list
+import lists
 from readers.common import get
 _L = _list()
 
@@ -153,7 +154,7 @@ def same_site(a, b):
 
 def main():
     names = set(sys.argv[1:])
-    rows = list(csv.DictReader(open(_L["csv"], newline="", encoding="utf-8")))
+    rows = lists.allowed(list(csv.DictReader(open(_L["csv"], newline="", encoding="utf-8"))))   # skips DO_NOT_SCRAPE.csv and paused
     targets = [r for r in rows if r["name"] in names] if names else [r for r in rows if r["method"] == "none"]
     print(f"{len(targets)} sources, cap {CAP}s each", flush=True)
     log = []

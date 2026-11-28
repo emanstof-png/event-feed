@@ -22,3 +22,19 @@ def name():
 
 def current():
     return LISTS[name()]
+
+
+def do_not_scrape(list_name=None):
+    """Names on DO_NOT_SCRAPE.csv for this list (Nov 28): no public calendar, or blocked from GitHub.
+    Every fetch, render, find and discover job skips them; searches treat them as already known."""
+    import csv
+    n = list_name or name()
+    try:
+        return {r["name"] for r in csv.DictReader(open("DO_NOT_SCRAPE.csv", newline="", encoding="utf-8")) if r["list"] == n}
+    except FileNotFoundError:
+        return set()
+
+def allowed(rows):
+    """Rows a job may touch: not on DO_NOT_SCRAPE.csv and not paused."""
+    dns = do_not_scrape()
+    return [r for r in rows if r["name"] not in dns and (r.get("paused") or "").strip().upper() != "TRUE"]

@@ -28,3 +28,5 @@ Name<TAB>Homepage<TAB>Category<TAB>Area<TAB>Why it fits<TAB>Confidence
 - Why it fits: one line, what the snippet said (e.g. "late show Fri/Sat 10pm", "DJ nights Thu-Sat till 2am").
 - Confidence: high (calendar or recurring late nights shown), med (late nights mentioned), low (inferred).
 Then reply with exactly: done <number of rows>
+
+DO NOT SCRAPE: any group named in DO_NOT_SCRAPE.csv (repo root) is off limits. Do not list it, search for it or look for another way to read it.

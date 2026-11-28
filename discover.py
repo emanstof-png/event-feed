@@ -12,6 +12,7 @@ Haiku scouts read those files with briefs/SCOUT_DISCOVER.md. Cap: 60s per source
 import asyncio, csv, json, re, sys, time
 from pathlib import Path
 from lists import current as _list
+import lists
 _L = _list()   # FEED_LIST=elite reads elite_methods.csv, writes elite_<log>.csv; sample files are per source either way
 
 OUT = Path("discover"); OUT.mkdir(exist_ok=True)
@@ -89,7 +90,7 @@ def replay(c):
 async def main():
     from playwright.async_api import async_playwright
     names = set(sys.argv[1:])
-    rows = list(csv.DictReader(open(_L["csv"], newline="", encoding="utf-8")))
+    rows = lists.allowed(list(csv.DictReader(open(_L["csv"], newline="", encoding="utf-8"))))   # skips DO_NOT_SCRAPE.csv and paused
     targets = [r for r in rows if (r["name"] in names) if names] or [r for r in rows if r["method"] in ("browser", "stealth") or (r["method"] == "none" and r["status"].startswith("UNTESTED"))]
     print(f"{len(targets)} sources, cap {CAP}s each", flush=True)
     log = []

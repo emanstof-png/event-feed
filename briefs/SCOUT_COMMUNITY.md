@@ -22,3 +22,5 @@ Name<TAB>Calendar URL<TAB>Category<TAB>Area<TAB>Sample event<TAB>Confidence
 - Sample event: one title with its date as shown in a snippet, or "?".
 - Confidence: high (own events page + dated event seen), med (events page or recurring program seen), low (inferred).
 Then reply exactly: done <rows>
+
+DO NOT SCRAPE: any group named in DO_NOT_SCRAPE.csv (repo root) is off limits. Do not list it, search for it or look for another way to read it.

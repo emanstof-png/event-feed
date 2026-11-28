@@ -6,6 +6,7 @@ Haiku scouts then read the text files to prove (or disprove) that events are vis
 import csv, re, sys, time, os
 from pathlib import Path
 from lists import current as _list
+import lists
 _L = _list()   # FEED_LIST=elite reads elite_methods.csv, writes elite_<log>.csv; sample files are per source either way
 sys.path.insert(0, ".")
 from readers.browser import render_text
@@ -15,7 +16,7 @@ EXTRA = set(sys.argv[1:]) or (set() if _L["prefix"] else {"Sixth & I", "2239 (Wa
 
 def slug(n): return re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")[:60]
 
-rows = list(csv.DictReader(open(_L["csv"], newline="", encoding="utf-8")))
+rows = lists.allowed(list(csv.DictReader(open(_L["csv"], newline="", encoding="utf-8"))))   # skips DO_NOT_SCRAPE.csv and paused
 targets = [r for r in rows if r["method"] in ("browser", "stealth") or r["name"] in EXTRA]
 print(f"{len(targets)} sources", flush=True)
 log = []

@@ -21,3 +21,5 @@ Org<TAB>URL<TAB>Category<TAB>Evidence<TAB>Found in
 - Found in: the file name (and row number if given).
 One row per group; if a group appears many times, keep one row and note "xN" at the end of Evidence.
 Then reply exactly: done <rows>
+
+DO NOT SCRAPE: any group named in DO_NOT_SCRAPE.csv (repo root) is off limits. Do not list it, search for it or look for another way to read it.

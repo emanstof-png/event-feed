@@ -36,3 +36,5 @@ ALT: <Eventbrite/Meetup/Luma organizer URL or blank>
 COUNT: <upcoming events you can see, or ?>
 SAMPLES: <date title> ; <date title> ; <date title>   (blank if none visible)
 NOTE: <one line: which file, what you saw, why this method; for none, why>
+
+DO NOT SCRAPE: any group named in DO_NOT_SCRAPE.csv (repo root) is off limits. Do not list it, search for it or look for another way to read it.

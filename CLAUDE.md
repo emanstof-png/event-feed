@@ -43,6 +43,17 @@ these wrong.
   Run it from the Actions tab ("Weekly fetch" > Run workflow); it needs the two repo secrets
   `GOOGLE_SERVICE_ACCOUNT_JSON` and `ANTHROPIC_API_KEY`.
 
+## Do not scrape (decided by Eric, Nov 28)
+
+`DO_NOT_SCRAPE.csv` lists groups that must not be fetched, rendered, searched for or re-added: (a) no public calendar of
+their own, (b) blocked, timing out, 404 or behind a login from GitHub even with the stealth browser. Rules:
+- Every job skips them (`lists.allowed()` in fetch, raw_fetch, render_test, find_calendars, discover); their row is paused=TRUE.
+- Any search or harvest for new groups treats these names as already known. Do not propose them again, do not look for
+  "another way in", do not spend scouts on them.
+- Add a group here the moment a scout confirms either condition; `check.py` fails if a listed group is not paused.
+- A blocked row has a recheck_after date. Before that date, leave it alone. A no-calendar row comes off only when Eric
+  supplies a calendar URL.
+
 ## The goal, in one sentence
 
 For each organization in the Sources tab, find WHERE THAT ORGANIZATION PUBLISHES ITS

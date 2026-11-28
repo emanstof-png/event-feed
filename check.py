@@ -60,6 +60,22 @@ def check_playbook(rows, pb="PLAYBOOK.md"):
         if f"| {r['method']} |" not in line:
             problems.append(f"{pb} row {r['row']} method differs from csv; run python sync_playbook.py"); break
 
+def check_do_not_scrape():
+    """Every DO_NOT_SCRAPE.csv row names a real source and that source is paused (Nov 28)."""
+    import lists as _lists
+    try:
+        dns = list(csv.DictReader(open("DO_NOT_SCRAPE.csv", newline="", encoding="utf-8")))
+    except FileNotFoundError:
+        return
+    for d in dns:
+        rows = {r["name"]: r for r in csv.DictReader(open(_lists.LISTS[d["list"]]["csv"], newline="", encoding="utf-8"))}
+        r = rows.get(d["name"])
+        if r is None:
+            problems.append(f"DO_NOT_SCRAPE: {d['name']!r} is not in the {d['list']} list")
+        elif (r.get("paused") or "").strip().upper() != "TRUE":
+            problems.append(f"DO_NOT_SCRAPE: {d['name']!r} must have paused=TRUE in {d['list']}")
+
+
 def check_feed():
     """The last committed feed: every row has a date, a title and an http link."""
     if not os.path.exists("feed_test.csv"):
@@ -110,7 +126,7 @@ def check_sheet(rows):
 
 if __name__ == "__main__":
     rows = load()
-    check_rows(rows); check_playbook(rows); check_code(); check_feed()
+    check_rows(rows); check_playbook(rows); check_code(); check_feed(); check_do_not_scrape()
     for key, L in LISTS.items():   # every other list: same rules (Elite Sources, Oct 24)
         if key != "main" and os.path.exists(L["csv"]):
             n0 = len(problems); other = load(L["csv"]); check_rows(other); check_playbook(other, L["playbook"])
