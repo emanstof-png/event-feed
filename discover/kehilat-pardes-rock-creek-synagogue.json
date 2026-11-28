@@ -1,0 +1,27 @@
+{
+ "row": "117",
+ "name": "Kehilat Pardes (Rock Creek Synagogue)",
+ "page": "http://kehilatpardes.org/calendar",
+ "discovered": "2026-11-28 23:30Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://clients6.google.com/calendar/v3/calendars/calendar%40kehilatpardes.org/events?calendarId=calendar%40kehilatpardes.org&singleEvents=true&eventTypes=default&eventTypes=focusTime&eventTypes=outOfOffice&timeZone=America%2FNew_York&maxAttendees=1&maxResults=250&sanitizeHtml=true&timeMin=2026-11-01T00%3A00%3A00%2B18%3A00&timeMax=2026-12-06T00%3A00%3A00-18%3A00&key=AIzaSyDOtGM5jr8bNp1utVpG2_gSRH03RNGBkI8&%24unique=gc456",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "origin": "https://calendar.google.com",
+    "referer": "https://calendar.google.com/",
+    "x-requested-with": "XMLHttpRequest"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=UTF-8",
+   "bytes": 79796,
+   "date_count": 335,
+   "body": "{\n \"kind\": \"calendar#events\",\n \"etag\": \"\\\"p33nstbdape8pg0o\\\"\",\n \"summary\": \"Kehilat Pardes Calendar\",\n \"description\": \"\",\n \"updated\": \"2026-11-18T13:08:33.569Z\",\n \"timeZone\": \"America/New_York\",\n \"accessRole\": \"reader\",\n \"defaultReminders\": [],\n \"nextSyncToken\": \"CO_OrarLkZgDEAAYASDU5vHnAyjU5vHnAw==\",\n \"items\": [\n  {\n   \"kind\": \"calendar#event\",\n   \"etag\": \"\\\"3467398252130000\\\"\",\n   \"id\": \"_d1im4or1dgmj4c1i6ooj0cph5krm4d3569h64og\",\n   \"status\": \"confirmed\",\n   \"htmlLink\": \"https://www.google.com/calendar/event?eid=X2QxaW00b3IxZGdtajRjMWk2b29qMGNwaDVrcm00ZDM1NjloNjRvZyBjYWxlbmRhckBrZWhpbGF0cGFyZGVzLm9yZw&ctz=America/New_York\",\n   \"created\": \"2024-12-08T23:05:10.000Z\",\n   \"updated\": \"2024-12-08T23:05:26.065Z\",\n   \"summary\": \"Parashat Vayera\",\n   \"description\": \"Vayera (\u201cHe Appeared\u201d) opens as guests inform Abraham that Sarah will give birth. Despite Abraham\u2019s attempts to convince God otherwise, God destroys the cities of Sodom and Gomorrah. Sarah gives birth to Isaac, and Abraham sends away Hagar and Ishmael. At God\u2019s command, Abraham prepares to sacrifice Isaac, but an angel of God tells Abraham to offer a ram instead.\\n\\nTorah: Genesis 18:1-22:24\\nHaftarah: II Kings 4:1-37\\nHaftarah for Sephardim: II Kings 4:1-23\\n\\nhttps://hebcal.com/s/5787/4?uc=ical-diaspora-2026\",\n   \"creator\": {\n    \"email\": \"calendar@kehilatpardes.org\",\n    \"self\": true\n   },\n   \"organizer\": {\n    \"email\": \"calendar@kehilatpardes.org\",\n    \"self\": true\n   },\n   \"start\": {\n    \"date\": \"2026-10-31\"\n   },\n   \"end\": {\n    \"date\": \"2026-11-01\"\n   },\n   \"transparency\": \"transparent\",\n   \"visibility\": \"public\",\n   \"iCalUID\": \"hebcal-20261031-7b4e2bbb\",\n   \"sequence\": 0,\n   \"eventType\": \"default\"\n  },\n  {\n   \"kind\": \"calendar#event\",\n   \"etag\": \"\\\"3467398252130000\\\"\",\n   \"id\": \"_d1im4or1dgmj4c1i6ooj0cph5lh30chmcoo6co8\",\n   \"status\": \"confirmed\",\n   \"htmlLink\": \"https://www.google.com/calendar/event?eid=X2QxaW00b3IxZGdtajRjMWk2b29qMGNwaDVsaDMwY2htY29vNmNvOCBjYWxlbmRhckBrZWhpbGF0cGFyZGVzLm9yZw&ctz=America/New_York\",\n   \"created\": \"2024-12-08T23:05:10.000Z\",\n   \"updated\": \"2024-12-08T23:05:26.065Z\",\n   \"summary\": \"20th of Cheshvan\",\n   \"creator\": {\n    \"email\": \"calendar@kehilatpardes.org\",\n    \"self\": true\n   },\n   \"organizer\": {\n    \"email\": \"calendar@kehilatpardes.org\",\n    \"self\": true\n   },\n   \"start\": {\n    \"date\": \"2026-10-31\"\n   },\n   \"end\": {\n    \"date\": \"2026-11-01\"\n   },\n   \"transparency\": \"transparent\",\n   \"visibility\": \"public\",\n   \"iCalUID\": \"hebcal-20261031-b026f0fa\",\n   \"sequence\": 0,\n   \"eventType\": \"default\"\n  },\n  {\n   \"kind\": \"calendar#event\",\n   \"etag\": \"\\\"3467398252130000\\\"\",\n   \"id\": \"_d1im4or1dgmj4c1i6ooj2c1h5lj38d9lckq6cog\",\n   \"status\": \"confirmed\",\n   \"htmlLink\": \"https://www.google.com/calendar/event?eid=X2QxaW00b3IxZGdtajRjMWk2b29qMmMxaDVsajM4ZDlsY2txNmNvZyBjYWxlbmRhckBrZWhpbGF0cGFyZGVzLm9yZw&ctz=America/New_York\",\n   \"created\": \"2024-12-08T23:05:10.000Z\",\n   \"updated\": \"2024-12-08T23:05:26.065Z\",\n   \"summary\": \"21st of Cheshvan\",\n   \"creator\": {\n    \"email\": \"calendar@kehilatpardes.org\",\n    \"self\": true\n   },\n   \"organizer\": {\n    \"email\": \"calendar@kehilatpardes.org\",\n    \"self\": true\n   },\n   \"start\": {\n    \"date\": \"2026-11-01\"\n   },\n   \"end\": {\n    \"date\": \"2026-11-02\"\n   },\n   \"transparency\": \"transparent\",\n   \"visibility\": \"public\",\n   \"iCalUID\": \"hebcal-20261101-f455e4fb\",\n   \"sequence\": 0,\n   \"eventType\": \"default\"\n  },\n  {\n   \"kind\": \"calendar#event\",\n   \"etag\": \"\\\"3467398252130000\\\"\",\n   \"id\": \"_d1im4or1dgmj4c1i6ooj2c1i5krjgdj6cph3aog\",\n   \"status\": \"confirmed\",\n   \"htmlLink\": \"https://www.google.com/calendar/event?eid=X2QxaW00b3IxZGdtajRjMWk2b29qMmMxaTVrcmpnZGo2Y3BoM2FvZyBjYWxlbmRhckBrZWhpbGF0cGFyZGVzLm9yZw&ctz=America/New_York\",\n   \"created\": \"2024-12-08T23:05:10.000Z\",\n   \"updated\": \"2024-12-08T23:05:26.065Z\",\n   \"summary\": \"22nd of Cheshvan\",\n   \"creator\": {\n    \"email\": \"calendar@kehilatpardes.org\",\n    \"self\": true\n   },\n   \"organizer\": {\n    \"email\": \"calendar@kehilatpardes.org\",\n    \"self\": true\n   },\n   \"start\": {\n   ",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

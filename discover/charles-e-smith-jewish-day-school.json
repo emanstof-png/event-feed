@@ -1,0 +1,26 @@
+{
+ "row": "155",
+ "name": "Charles E. Smith Jewish Day School",
+ "page": "https://cesjds.org",
+ "discovered": "2026-11-28 23:37Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://www.juicer.io/api/feeds/56602?filter=163416&per=4&page=1",
+   "method": "GET",
+   "headers": {
+    "accept": "application/json, text/javascript, */*; q=0.01",
+    "origin": "https://www.cesjds.org",
+    "referer": "https://www.cesjds.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 25989,
+   "date_count": 11,
+   "body": "{\"columns\":3,\"disallowed\":\"\",\"moderation_allowed?\":true,\"videos\":false,\"slider_autoplay_speed\":5000,\"cta_text_size\":null,\"css\":\"modern\",\"ai_moderation\":false,\"custom_css\":null,\"queue\":false,\"show_actions_bar\":false,\"font_size\":\"medium\",\"deduplication_strategy\":\"prioritize_top_source\",\"colors\":{\"text_color\":null,\"link_color\":null,\"data_color\":null,\"hover_color\":null,\"post_background_color\":null,\"feed_background_color\":null,\"cta_button_color\":null,\"cta_text_color\":null},\"order\":\"created_at\",\"show_date\":true,\"distance\":null,\"display_filter\":null,\"post_style\":\"style-1\",\"ai_sentiment_filter\":null,\"location\":\"\",\"manual_source_limit\":10,\"post_image_aspect_ratio\":\"16/9\",\"ai_moderation_allowed?\":true,\"truncate_chars\":null,\"lat\":null,\"max_sources\":10,\"poll\":false,\"infinite_scroll\":false,\"show_author_name\":true,\"allowed\":\"\",\"analytics_allowed?\":true,\"show_text\":true,\"last_synced\":\"2026-11-26T15:52:02.039-08:00\",\"lng\":null,\"cta_button_color\":null,\"color_mode\":\"light\",\"post_spacing\":20,\"id\":56602,\"height\":null,\"show_slider_dots\":true,\"plan\":\"enterprise\",\"profanity\":true,\"font_family\":\"system\",\"show_slider_arrows\":true,\"prevent_duplicates\":true,\"show_author_picture\":true,\"slug\":\"cesjds-starter\",\"ai_moderation_rules\":null,\"photos\":false,\"colored_icons\":false,\"video_overlay\":false,\"version\":\"backbone\",\"update_frequency\":240,\"layout\":\"grid\",\"width\":null,\"post_border_radius\":null,\"cta_text_color\":null,\"more_sources_allowed?\":false,\"cta_button_radius\":null,\"display_filter_type\":true,\"ai_harmful_content_filter\":false,\"hide_title_on_hub_page\":false,\"lazy_load\":false,\"auto_scroll_interval\":\"slow\",\"page_views_count\":226086,\"name\":\"cesjds - Starter\",\"interval\":5000,\"revalidating\":false,\"masonry\":false,\"embed_layout\":\"v1\",\"slider_autoplay\":true,\"show_source\":true,\"overlay\":true,\"allow_embed_layout_change?\":false,\"urm_message\":null,\"style\":\"modern\",\"trial?\":false,\"trial_ends_at\":\"Oct/13/23\",\"show_trial_notifications\":false,\"allowed_custom_themes\":[],\"view_limit_reached\":false,\"view_limit\":null,\"view_limit_reset_date\":\"2026-12-14T10:47:40.000-08:00\",\"autoscroll_theme_enabled?\":true,\"livecam_theme_enabled?\":false,\"installed?\":true,\"ad_target\":null,\"ad_text\":null,\"page_url\":157957,\"admin\":false,\"white_label\":false,\"requested_at\":\"2026-11-26T15:52:01.909-08:00\",\"posts\":{\"current_page\":1,\"limit_value\":4,\"items\":[{\"image\":\"https://www.juicer.io/api/media/38933949/video_thumbnail?s=0abd9d7a80a1b1ceba08a3813a7052dde0070950\",\"ai_sentiment\":null,\"cta_text_color\":null,\"share_count\":0,\"position\":null,\"cta_text\":null,\"height\":null,\"bookmark_count\":0,\"id\":512389476,\"tagged_users\":\"\",\"cta_button_color\":null,\"full_url\":\"https://www.facebook.com/CESJDSConnect/posts/1780478964083409\",\"ai_moderation_reasoning\":null,\"external\":\"https://www.facebook.com/reel/2177340279520915/\",\"additional_photos\":null,\"width\":null,\"external_location_id\":null,\"poster_url\":\"https://facebook.com/profile.php?id=126178690885131\",\"cta_added?\":false,\"deleted_by\":null,\"image_alt_text\":null,\"cta_url\":\"\",\"external_created_at\":\"2026-11-26T11:00:22.000-08:00\",\"external_id\":\"1780478964083409\",\"poster_id\":\"126178690885131\",\"view_count\":0,\"additional_photos_alt_text\":null,\"impression_count\":0,\"linkedin_external_id\":null,\"like_count\":2,\"comment_count\":1,\"edit\":null,\"quote_count\":0,\"deleted_at\":null,\"location\":null,\"cta_juicer_url\":\"https://www.juicer.io/cta/512389476\",\"formatted_external_created_at\":\"2026-11-26T11:00\",\"message\":\"\\u003cp\\u003eThis Thanksgiving, we are deeply grateful to be part of this special community that consistently shows up for one another and for the next generation of Jewish leaders. Our students remind us that what makes CESJDS extraordinary is the people who make up our K\u2019hillah every day.\\u003c/p\\u003e\",\"unformatted_message\":\"This Thanksgiving, we are deeply grateful to be part of this special community that consistently shows up for one another and for the next generation of Jewish leaders. Our students remind us that what makes CESJDS extraordinary is the people who make up ou",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

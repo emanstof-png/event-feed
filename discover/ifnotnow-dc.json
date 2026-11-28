@@ -1,0 +1,8 @@
+{
+ "row": "45",
+ "name": "IfNotNow DC",
+ "page": "https://ifnotnow.org",
+ "discovered": "2026-11-28 23:17Z",
+ "error": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://ifnotnow.org/\nCall log:\nnavigating to \"https://ifnotnow.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

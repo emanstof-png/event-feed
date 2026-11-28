@@ -1,0 +1,8 @@
+{
+ "row": "58",
+ "name": "Jinternship DC/Baltimore",
+ "page": "https://jinternship.org",
+ "discovered": "2026-11-28 23:19Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jinternship.org/\nCall log:\nnavigating to \"https://jinternship.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

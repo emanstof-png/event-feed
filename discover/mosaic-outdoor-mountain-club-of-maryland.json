@@ -1,0 +1,8 @@
+{
+ "row": "154",
+ "name": "Mosaic Outdoor Mountain Club of Maryland",
+ "page": "https://mosaicmd.org",
+ "discovered": "2026-11-28 23:37Z",
+ "error": "Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://mosaicmd.org/\nCall log:\nnavigating to \"https://mosaicmd.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

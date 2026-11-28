@@ -1,0 +1,8 @@
+{
+ "row": "113",
+ "name": "B'nai Shalom of Olney",
+ "page": "https://bnaishalomolney.org",
+ "discovered": "2026-11-28 23:30Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://bnaishalomolney.org/\nCall log:\nnavigating to \"https://bnaishalomolney.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

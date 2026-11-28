@@ -1,0 +1,8 @@
+{
+ "row": "136",
+ "name": "Torah Life Center",
+ "page": "https://torahlifecenter.org",
+ "discovered": "2026-11-28 23:34Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://torahlifecenter.org/\nCall log:\nnavigating to \"https://torahlifecenter.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

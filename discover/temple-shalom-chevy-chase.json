@@ -1,0 +1,8 @@
+{
+ "row": "105",
+ "name": "Temple Shalom (Chevy Chase)",
+ "page": "https://templeshalomcc.org",
+ "discovered": "2026-11-28 23:28Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://templeshalomcc.org/\nCall log:\nnavigating to \"https://templeshalomcc.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

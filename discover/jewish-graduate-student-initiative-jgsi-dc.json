@@ -1,0 +1,8 @@
+{
+ "row": "145",
+ "name": "Jewish Graduate Student Initiative (JGSI) DC",
+ "page": "https://thejgsi.org",
+ "discovered": "2026-11-28 23:35Z",
+ "error": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://thejgsi.org/\nCall log:\nnavigating to \"https://thejgsi.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

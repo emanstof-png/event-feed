@@ -1,0 +1,8 @@
+{
+ "row": "59",
+ "name": "Jewish Teen Leadership Institute",
+ "page": "https://jtli.org",
+ "discovered": "2026-11-28 23:19Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jtli.org/\nCall log:\nnavigating to \"https://jtli.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

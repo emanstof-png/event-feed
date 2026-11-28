@@ -1,0 +1,8 @@
+{
+ "row": "47",
+ "name": "Israel American Council Washington DC",
+ "page": "https://israelamericancouncil.org",
+ "discovered": "2026-11-28 23:17Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://israelamericancouncil.org/\nCall log:\nnavigating to \"https://israelamericancouncil.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

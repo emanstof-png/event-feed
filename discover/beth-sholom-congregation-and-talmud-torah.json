@@ -1,0 +1,8 @@
+{
+ "row": "114",
+ "name": "Beth Sholom Congregation and Talmud Torah",
+ "page": "https://bethsholom.org",
+ "discovered": "2026-11-28 23:30Z",
+ "error": "Error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://bethsholom.org/\nCall log:\nnavigating to \"https://bethsholom.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

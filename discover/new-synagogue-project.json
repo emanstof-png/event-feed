@@ -1,0 +1,27 @@
+{
+ "row": "16",
+ "name": "New Synagogue Project",
+ "page": "https://newsynagogueproject.org",
+ "discovered": "2026-11-28 23:11Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://clients6.google.com/calendar/v3/calendars/86shlmuc73jq0tb4i9g12bi8f4%40group.calendar.google.com/events?calendarId=86shlmuc73jq0tb4i9g12bi8f4%40group.calendar.google.com&singleEvents=true&eventTypes=default&eventTypes=focusTime&eventTypes=outOfOffice&timeZone=America%2FNew_York&maxAttendees=1&maxResults=250&sanitizeHtml=true&timeMin=2026-11-01T00%3A00%3A00%2B18%3A00&timeMax=2026-12-06T00%3A00%3A00-18%3A00&key=AIzaSyDOtGM5jr8bNp1utVpG2_gSRH03RNGBkI8&%24unique=gc456",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "origin": "https://calendar.google.com",
+    "referer": "https://calendar.google.com/",
+    "x-requested-with": "XMLHttpRequest"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=UTF-8",
+   "bytes": 43757,
+   "date_count": 113,
+   "body": "{\n \"kind\": \"calendar#events\",\n \"etag\": \"\\\"p32nqr36araapg0o\\\"\",\n \"summary\": \"New Synagogue Project - Events\",\n \"description\": \"Events for the New Synagogue Project in Washington, DC\",\n \"updated\": \"2026-11-20T04:27:25.618Z\",\n \"timeZone\": \"America/New_York\",\n \"accessRole\": \"reader\",\n \"defaultReminders\": [],\n \"nextSyncToken\": \"CK-tjMralZgDEAAYASDU5vHnAyjU5vHnAw==\",\n \"items\": [\n  {\n   \"kind\": \"calendar#event\",\n   \"etag\": \"\\\"3566034524494206\\\"\",\n   \"id\": \"2dbniftqm5a7nuqtlbbu7jgdgd_20261113T230000Z\",\n   \"status\": \"confirmed\",\n   \"htmlLink\": \"https://www.google.com/calendar/event?eid=MmRibmlmdHFtNWE3bnVxdGxiYnU3amdkZ2RfMjAyNjExMTNUMjMwMDAwWiA4NnNobG11YzczanEwdGI0aTlnMTJiaThmNEBn&ctz=America/New_York\",\n   \"created\": \"2026-07-02T18:32:55.000Z\",\n   \"updated\": \"2026-07-02T18:34:22.247Z\",\n   \"summary\": \"Shabbat Evening Services\",\n   \"description\": \"\\u003cp\\u003eWelcome Shabbat with NSP through uplifting song and prayer, and then stay for a potluck dinner!\u00a0\\u003c/p\\u003e\\u003cp\\u003e\\u003ca href=\\\"https://www.google.com/url?q=https%3A%2F%2Fnewsynagogueproject.org%2Fshabbat%2Fshabbatevening%2F&amp;sa=D&amp;source=calendar&amp;ust=1796339460000000&amp;usg=AOvVaw0YsA_MftvtvKGNtQf0LVDi\\\" target=\\\"_blank\\\"\\u003eRegister here.\\u003c/a\\u003e\\u003c/p\\u003e\",\n   \"creator\": {\n    \"email\": \"operations@newsynagogueproject.org\"\n   },\n   \"organizer\": {\n    \"email\": \"86shlmuc73jq0tb4i9g12bi8f4@group.calendar.google.com\",\n    \"displayName\": \"New Synagogue Project - Events\",\n    \"self\": true\n   },\n   \"start\": {\n    \"dateTime\": \"2026-11-13T18:00:00-05:00\",\n    \"timeZone\": \"America/New_York\"\n   },\n   \"end\": {\n    \"dateTime\": \"2026-11-13T19:30:00-05:00\",\n    \"timeZone\": \"America/New_York\"\n   },\n   \"recurringEventId\": \"2dbniftqm5a7nuqtlbbu7jgdgd\",\n   \"originalStartTime\": {\n    \"dateTime\": \"2026-11-13T18:00:00-05:00\",\n    \"timeZone\": \"America/New_York\"\n   },\n   \"iCalUID\": \"2dbniftqm5a7nuqtlbbu7jgdgd@google.com\",\n   \"sequence\": 0,\n   \"guestsCanModify\": true,\n   \"eventType\": \"default\"\n  },\n  {\n   \"kind\": \"calendar#event\",\n   \"etag\": \"\\\"3571032913115454\\\"\",\n   \"id\": \"1ut25299qmlbm7c2rv9mf3ica5_20261107T153000Z\",\n   \"status\": \"confirmed\",\n   \"htmlLink\": \"https://www.google.com/calendar/event?eid=MXV0MjUyOTlxbWxibTdjMnJ2OW1mM2ljYTVfMjAyNjExMDdUMTUzMDAwWiA4NnNobG11YzczanEwdGI0aTlnMTJiaThmNEBn&ctz=America/New_York\",\n   \"created\": \"2026-07-31T16:46:37.000Z\",\n   \"updated\": \"2026-07-31T16:47:36.557Z\",\n   \"summary\": \"Tot Shabbat\",\n   \"description\": \"Sing, dance, and make a blessing over grape juice with NSP! Geared toward ages 1-5 and fun for all. Invite your family and friends to come too!\u00a0\\u003cbr\\u003e\\u003cbr\\u003e\\u003ca href=\\\"https://www.google.com/url?q=https%3A%2F%2Fnewsynagogueproject.org%2Fshabbat%2Ftotshabbat%2F&amp;sa=D&amp;source=calendar&amp;ust=1796339460000000&amp;usg=AOvVaw2xCzAvX_81g2Fz-jIB-YFj\\\" target=\\\"_blank\\\"\\u003eRegister here.\\u003c/a\\u003e\",\n   \"creator\": {\n    \"email\": \"operations@newsynagogueproject.org\"\n   },\n   \"organizer\": {\n    \"email\": \"86shlmuc73jq0tb4i9g12bi8f4@group.calendar.google.com\",\n    \"displayName\": \"New Synagogue Project - Events\",\n    \"self\": true\n   },\n   \"start\": {\n    \"dateTime\": \"2026-11-07T10:30:00-05:00\",\n    \"timeZone\": \"America/New_York\"\n   },\n   \"end\": {\n    \"dateTime\": \"2026-11-07T11:30:00-05:00\",\n    \"timeZone\": \"America/New_York\"\n   },\n   \"recurringEventId\": \"1ut25299qmlbm7c2rv9mf3ica5\",\n   \"originalStartTime\": {\n    \"dateTime\": \"2026-11-07T10:30:00-05:00\",\n    \"timeZone\": \"America/New_York\"\n   },\n   \"iCalUID\": \"1ut25299qmlbm7c2rv9mf3ica5@google.com\",\n   \"sequence\": 0,\n   \"guestsCanModify\": true,\n   \"eventType\": \"default\"\n  },\n  {\n   \"kind\": \"calendar#event\",\n   \"etag\": \"\\\"3571032913115454\\\"\",\n   \"id\": \"1ut25299qmlbm7c2rv9mf3ica5_20261205T153000Z\",\n   \"status\": \"confirmed\",\n   \"htmlLink\": \"https://www.google.com/calendar/event?eid=MXV0MjUyOTlxbWxibTdjMnJ2OW1mM2ljYTVfMjAyNjEyMDVUMTUzMDAwWiA4NnNobG11YzczanEwdGI0aTlnMTJiaThmNEBn&ctz=America/New_York\",\n   \"created\": \"2026-07-31T16:46:37.000Z\",\n   \"updated\": \"2026-07-31",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

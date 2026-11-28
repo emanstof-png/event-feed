@@ -1,0 +1,8 @@
+{
+ "row": "127",
+ "name": "Bethesda Jewish Congregation",
+ "page": "https://bethesdajewish.org/events",
+ "discovered": "2026-11-28 23:32Z",
+ "error": "Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://bethesdajewish.org/events\nCall log:\nnavigating to \"https://bethesdajewish.org/events\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

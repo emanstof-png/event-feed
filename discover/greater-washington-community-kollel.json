@@ -1,0 +1,8 @@
+{
+ "row": "135",
+ "name": "Greater Washington Community Kollel",
+ "page": "https://gwck.org",
+ "discovered": "2026-11-28 23:34Z",
+ "error": "TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://gwck.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

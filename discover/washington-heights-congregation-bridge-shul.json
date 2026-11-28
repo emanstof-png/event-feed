@@ -1,0 +1,8 @@
+{
+ "row": "18",
+ "name": "Washington Heights Congregation (Bridge Shul)",
+ "page": "https://bridgeshul.com",
+ "discovered": "2026-11-28 23:12Z",
+ "error": "Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://bridgeshul.com/\nCall log:\nnavigating to \"https://bridgeshul.com/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

@@ -1,0 +1,8 @@
+{
+ "row": "122",
+ "name": "Magen David Sephardic Congregation",
+ "page": "https://magendavidsephardic.org/calendar",
+ "discovered": "2026-11-28 23:31Z",
+ "error": "Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://magendavidsephardic.org/calendar\nCall log:\nnavigating to \"https://magendavidsephardic.org/calendar\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

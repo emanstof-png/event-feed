@@ -1,0 +1,8 @@
+{
+ "row": "147",
+ "name": "American University Hillel",
+ "page": "https://au.hillel.org",
+ "discovered": "2026-11-28 23:36Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://au.hillel.org/\nCall log:\nnavigating to \"https://au.hillel.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

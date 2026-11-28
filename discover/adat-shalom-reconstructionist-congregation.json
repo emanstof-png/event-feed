@@ -1,0 +1,26 @@
+{
+ "row": "124",
+ "name": "Adat Shalom Reconstructionist Congregation",
+ "page": "https://adatshalom.net",
+ "discovered": "2026-11-28 23:32Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://rest.boxcast.com/channels/egcgmcksvluy1bvix7ua/broadcasts?q=timeframe%3Arelevant%20timeframe%3Anext&s=-starts_at&l=5&p=0",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "origin": "https://www.adatshalomdmv.org",
+    "referer": "https://www.adatshalomdmv.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 8426,
+   "date_count": 10,
+   "body": "[{\"id\":\"llyhpobgtvdftdz2k8ox\",\"name\":\"Adat Shalom Shabbat Services (9:30a-12:00p)\",\"starts_at\":\"2026-12-05T14:20:00Z\",\"stops_at\":\"2026-12-05T17:20:00Z\",\"timeframe\":\"future\",\"description\":\"\",\"description_html\":\"\",\"preview\":\"https://uploads.boxcast.com/onshbodrtemavybjndlk/2026-01/qm71lgftll56k1ba6pgb/Boxcast_pre_broadcast_thumbnail_revised_3.png\",\"poster\":\"https://uploads.boxcast.com/onshbodrtemavybjndlk/2026-01/qm71lgftll56k1ba6pgb/Boxcast_pre_broadcast_thumbnail_revised_3.png\",\"transcoder_profile\":\"\",\"account_id\":\"onshbodrtemavybjndlk\",\"channel_id\":\"adat-shalom-shabbat-services-930a-1200p-q0yfa1rbl7kdovkqgxul\",\"tags\":[]},{\"id\":\"arnzq6xnxg8pkelsh6he\",\"name\":\"Adat Shalom Shabbat Services (9:30a-12:00p)\",\"starts_at\":\"2026-11-28T14:20:00Z\",\"stops_at\":\"2026-11-28T16:34:00Z\",\"timeframe\":\"past\",\"description\":\"\",\"description_html\":\"\",\"preview\":\"https://recordings.boxcast.com/2026/11/28/141001-c7mdj7wfaustrd6pofjo/thumbs/00000337.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9yZWNvcmRpbmdzLmJveGNhc3QuY29tLzIwMjYvMTEvMjgvMTQxMDAxLWM3bWRqN3dmYXVzdHJkNnBvZmpvL3RodW1icy8qLmpwZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjczNDk3Nn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_\\u0026Signature=cXC--rRmtqYjRGRCQkDw8fzGegDgy3IyjHOxeDJIHTYphV6KgVT8fhADy3Lg-Fv9XxUiCjutVo6wes4D8RhabeoTB5adQrXPV-o~4rcRgcAygp6eaSnI3jd6I4LZqziPH2uSla4ar-~4tgS53XXV8vfNwtJ84ML9uk-2EPo2jjp8wZWPadBOcdADJp8m8gMd9gnSS-Z4K64EvixZMv6hB6QPaY0b0zzt9bI74eNlMsQyhNnzW-7VQtqN0wy5qS58hh6DbBl56sDlKhVqtTZ-Kr1Rva~XdClCptM9C1rJsxKoHs9xQ1DuUnv2d-ud2myOcbWzQ1TstZTLLGzBTVfdug__\\u0026Key-Pair-Id=APKAJ7GUCBQUK6NTWZCA\",\"poster\":\"https://recordings.boxcast.com/2026/11/28/141001-c7mdj7wfaustrd6pofjo/posters/00000337.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9yZWNvcmRpbmdzLmJveGNhc3QuY29tLzIwMjYvMTEvMjgvMTQxMDAxLWM3bWRqN3dmYXVzdHJkNnBvZmpvL3Bvc3RlcnMvKi5qcGciLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTY3MzQ5NzZ9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiMC4wLjAuMC8wIn19fV19\\u0026Signature=RdtTxoiHOPazC6re6Aa8yuHRD1qBroSvHVAV3o75CvXo10Jp0NR0bzIYTahrXY1YJ16fJ5Oz1NRphSWypV4FvNtQN0Pq29LndjZfv4mfJaYvTem8tND3XQxwZBdyrUulYEI22OsBamNdbSs-HJ7vRi6pD3lkU-YRR2gCNxLl62W~3gG2HnltU~57eb8QLCD7zY86HUHOX0FM4gFYMoSuQjSYFVQeHtoXpJQgxx7yR10T3vp8tzf5PN5NboNBxk~xGD7sSPqc1RHyYfwgtj92LeixCHOHhdDfFa3DU1pib4z0izqoTXqIxCQ3EBox3uXxUtwij92Ve5gClNAldRZz5Q__\\u0026Key-Pair-Id=APKAJ7GUCBQUK6NTWZCA\",\"transcoder_profile\":\"720p:hevc\",\"account_id\":\"onshbodrtemavybjndlk\",\"channel_id\":\"adat-shalom-shabbat-services-930a-1200p-rac556so2xlq03vuozfm\",\"tags\":[]},{\"id\":\"dcbt0z7ttfpziaiwntns\",\"name\":\"Adat Shalom Shabbat Services (9:30a-12:00p)\",\"starts_at\":\"2026-11-21T14:20:00Z\",\"stops_at\":\"2026-11-21T17:20:00Z\",\"timeframe\":\"past\",\"description\":\"\",\"description_html\":\"\",\"preview\":\"https://recordings.boxcast.com/2026/11/21/141002-m6bsexaxfxfhmsysqp5f/thumbs/00000437.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9yZWNvcmRpbmdzLmJveGNhc3QuY29tLzIwMjYvMTEvMjEvMTQxMDAyLW02YnNleGF4ZnhmaG1zeXNxcDVmL3RodW1icy8qLmpwZyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjczNDk3Nn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_\\u0026Signature=G0fXK57ClyxUt~~8U3JmeWlKjs8FOla2FHc49jvWDsBTY6B151wNlzy276tYz4cBDPkEtfmtXeCvfJzhwIbnaV8REQk2-WlMCXrgD-W-SunjQyq7NaoZOdyw~YLrt68SCVMTEFlc6~ijZgSKKyEN-KHCKar7DQ3mfJWJPzMh4bnMK6GgcxLANVWosjN5NjEgRwJyzMRnU2VSzaWkI~3~zEYgwMqeWb70WE~1bK1Q2FsNtAMcmXu6ITALDNXhaWjEJdbJegsGJhkzzrKasdtj0~b1LWsvCLEIOUx7U~KM6Xi82xcCEN~V75KIduwLus7jEQsRHAPLeRSMMkjeNBBqmw__\\u0026Key-Pair-Id=APKAJ7GUCBQUK6NTWZCA\",\"poster\":\"https://recordings.boxcast.com/2026/11/21/141002-m6bsexaxfxfhmsysqp5f/posters/00000437.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9yZWNvcmRpbmdzLmJveGNhc3QuY29tLzIwMjYvMTEvMjEvMTQxMDAyLW02YnNleGF4ZnhmaG1zeXNxcDVmL3Bvc3RlcnMvKi5qcGciLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTY3MzQ5NzZ9LCJJcEFkZHJlc3MiOnsiQVdTOlNvdXJjZUlwIjoiMC4wLjAuMC8wIn19fV19\\u0026Signature=k9wEj4tqdJQI",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

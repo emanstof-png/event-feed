@@ -1,0 +1,8 @@
+{
+ "row": "27",
+ "name": "Base DC",
+ "page": "https://basedc.org",
+ "discovered": "2026-11-28 23:13Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://basedc.org/\nCall log:\nnavigating to \"https://basedc.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

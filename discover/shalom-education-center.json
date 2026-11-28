@@ -1,0 +1,8 @@
+{
+ "row": "138",
+ "name": "Shalom Education Center",
+ "page": "https://shalomec.org",
+ "discovered": "2026-11-28 23:34Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://shalomec.org/\nCall log:\nnavigating to \"https://shalomec.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

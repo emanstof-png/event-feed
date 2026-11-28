@@ -1,0 +1,8 @@
+{
+ "row": "115",
+ "name": "Young Israel of Potomac (Ezras Israel)",
+ "page": "https://yieip.org",
+ "discovered": "2026-11-28 23:30Z",
+ "error": "Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://yieip.org/\nCall log:\nnavigating to \"https://yieip.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

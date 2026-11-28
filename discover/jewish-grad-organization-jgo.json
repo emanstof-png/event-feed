@@ -1,0 +1,8 @@
+{
+ "row": "144",
+ "name": "Jewish Grad Organization (JGO)",
+ "page": "https://jewishgrad.org",
+ "discovered": "2026-11-28 23:35Z",
+ "error": "Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jewishgrad.org/\nCall log:\nnavigating to \"https://jewishgrad.org/\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}
