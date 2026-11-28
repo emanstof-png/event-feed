@@ -1,0 +1,26 @@
+{
+ "row": "134",
+ "name": "Ralph J. Bunche International Affairs Center (Howard)",
+ "page": "https://global.howard.edu/events",
+ "discovered": "2026-11-28 23:34Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://a.mailmunch.co/forms-cache/534384/settings-1793914477.json",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "origin": "https://global.howard.edu",
+    "referer": "https://global.howard.edu/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 4414,
+   "date_count": 3,
+   "body": "{\"category\":\"IAB24\",\"premium\":false,\"autoTrackUrlChanges\":true,\"widgets\":[{\"id\":817301,\"widget_test_id\":null,\"type\":\"Embedded\",\"settings\":{\"display_rules\":\"(((window.location.href == 'http://global.howard.edu/ralph-j-bunche/fellowship/the-patricia-roberts-harris-public-affairs-fellowship/')))\",\"debug\":false,\"widgetHost\":\"//forms.mailmunch.co\",\"siteID\":534384,\"widgetID\":817301,\"widgetShortcode\":\"zv2M7f\",\"widgetShortUrl\":\"https://form.mlmn.ch/zv2M7f\",\"widgetName\":\"PROH embedded\",\"widgetUpdatedAt\":1789761252,\"widgetTestID\":null,\"listID\":863218,\"subscribeRedirect\":false,\"redirectURL\":null,\"redirectDelay\":0,\"desktopSupported\":true,\"mobileSupported\":true,\"tabletSupported\":true,\"desktopEnabled\":true,\"mobileEnabled\":true,\"tabletEnabled\":true,\"showEntry\":false,\"showScroll\":false,\"loadingDelay\":0,\"exitIntent\":false,\"cookieDuration\":7,\"secondPageview\":false,\"contentGate\":false,\"hideDuration\":1,\"scrollPercent\":null,\"autoHide\":false,\"stickTop\":false,\"showBottom\":false,\"allowClosing\":false,\"showAfterPost\":true,\"showMiddlePost\":false,\"showBeforePost\":false,\"alwaysShow\":true,\"animation\":null,\"maxWidth\":null,\"viewPixel\":\"\",\"subscribePixel\":\"\",\"boxPosition\":\"6\",\"recaptcha\":false,\"overlayColor\":\"rgba(0,0,0,0.7)\",\"floatingButton\":{\"font\":\"Arial\",\"text\":\"SIGN UP\",\"style\":\"Triangle\",\"enabled\":false,\"position\":\"Top Right\",\"textColor\":\"rgba(255,255,255)\",\"backgroundColor\":\"rgba(0,110,200,80)\",\"backgroundImage\":\"\"},\"spinwheelTool\":false,\"designFormat\":\"simple\",\"geoLocation\":\"\",\"pageViewCount\":1,\"iframeHeight\":0}},{\"id\":817252,\"widget_test_id\":null,\"type\":\"Scrollbox\",\"settings\":{\"display_rules\":\"(((window.location.href == 'http://global.howard.edu/ralph-j-bunche/fellowship/the-patricia-roberts-harris-public-affairs-fellowship/')))\",\"debug\":false,\"widgetHost\":\"//forms.mailmunch.co\",\"siteID\":534384,\"widgetID\":817252,\"widgetShortcode\":\"6WBNpK\",\"widgetShortUrl\":\"https://form.mlmn.ch/6WBNpK\",\"widgetName\":\"PRH Scrollover\",\"widgetUpdatedAt\":1789761251,\"widgetTestID\":null,\"listID\":863218,\"subscribeRedirect\":false,\"redirectURL\":null,\"redirectDelay\":0,\"desktopSupported\":true,\"mobileSupported\":true,\"tabletSupported\":true,\"desktopEnabled\":true,\"mobileEnabled\":true,\"tabletEnabled\":true,\"showEntry\":false,\"showScroll\":false,\"loadingDelay\":0,\"exitIntent\":false,\"cookieDuration\":7,\"secondPageview\":false,\"contentGate\":false,\"hideDuration\":1,\"scrollPercent\":\"15\",\"autoHide\":false,\"stickTop\":false,\"showBottom\":false,\"allowClosing\":false,\"showAfterPost\":false,\"showMiddlePost\":false,\"showBeforePost\":false,\"alwaysShow\":false,\"animation\":null,\"maxWidth\":\"500\",\"viewPixel\":\"\",\"subscribePixel\":\"\",\"boxPosition\":\"6\",\"recaptcha\":false,\"overlayColor\":\"rgba(0,0,0,0.7)\",\"floatingButton\":{\"font\":\"Arial\",\"text\":\"SIGN UP\",\"style\":\"Triangle\",\"enabled\":false,\"position\":\"Top Right\",\"textColor\":\"rgba(255,255,255)\",\"backgroundColor\":\"rgba(0,110,200,80)\",\"backgroundImage\":\"\"},\"spinwheelTool\":false,\"designFormat\":\"simple\",\"geoLocation\":\"\",\"pageViewCount\":1,\"iframeHeight\":0}},{\"id\":682874,\"widget_test_id\":null,\"type\":\"Scrollbox\",\"settings\":{\"display_rules\":\"((!(window.location.href.indexOf('global.howard.edu/ralph-j-bunche/fellowship/the-patricia-roberts-harris-public-affairs-fellowship/') !== -1)))\",\"debug\":false,\"widgetHost\":\"//forms.mailmunch.co\",\"siteID\":534384,\"widgetID\":682874,\"widgetShortcode\":\"3fu4rp\",\"widgetShortUrl\":\"https://form.mlmn.ch/3fu4rp\",\"widgetName\":\"Join Our Newsletter\",\"widgetUpdatedAt\":1791314412,\"widgetTestID\":null,\"listID\":655278,\"subscribeRedirect\":false,\"redirectURL\":\"\",\"redirectDelay\":0,\"desktopSupported\":true,\"mobileSupported\":true,\"tabletSupported\":true,\"desktopEnabled\":true,\"mobileEnabled\":true,\"tabletEnabled\":true,\"showEntry\":false,\"showScroll\":false,\"loadingDelay\":0,\"exitIntent\":false,\"cookieDuration\":7,\"secondPageview\":false,\"contentGate\":false,\"hideDuration\":1,\"scrollPercent\":\"25\",\"autoHide\":true,\"stickTop\":false,\"showBottom\":false,\"allowClosing\":false,\"showAfterPost\":false,\"showMiddlePost\":false,\"showBeforePost\":false,\"alwaysShow\":false,\"animation\":null,\"maxWidth",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

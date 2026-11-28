@@ -1,0 +1,24 @@
+{
+ "row": "83",
+ "name": "RAND Corporation (Washington DC)",
+ "page": "https://rand.org/events.xml",
+ "discovered": "2026-11-28 23:25Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://www.rand.org/events.xml",
+   "method": "GET",
+   "headers": {
+    "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/xml",
+   "bytes": 17034,
+   "date_count": 41,
+   "body": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n  <title>RAND: Events</title>\n  <link rel=\"self\" href=\"https://www.rand.org/events.xml\"/>\n  <updated>2026-11-27T12:00:54Z</updated>\n  <link rel=\"alternate\" type=\"text/html\" hreflang=\"en\" href=\"https://www.rand.org/events.html\" />\n  <rights>Copyright (c) 2026, The RAND Corporation</rights>\n  <author>\n    <name>RAND Corporation</name>\n  </author>\n  <id>https://www.rand.org/events.html</id>\n \n          <entry>\n            <id>https://www.rand.org/events/2026/12/veteran-homelessness-assistance.html</id>\n            <title type=\"html\">Supporting Aging Veterans After Homelessness: Lessons from California&#8217;s Pilot</title>\n            \n            <published>2026-12-16T15:00:00Z</published>\n            <updated>2026-12-16T15:00:00Z</updated>\n            <summary type=\"html\">California&#8217;s Veterans Support to Self-Reliance pilot provides enhanced services to veterans living in supportive housing. This webinar brings together  researchers and service providers to discuss RAND&#8217;s pilot evaluation findings and their experiences with this innovative pilot.\r\n</summary>\n            <link rel=\"alternate\" type=\"text/xhtml\" hreflang=\"en\" title=\"Read More\" href=\"https://www.rand.org/events/2026/12/veteran-homelessness-assistance.html\"/>\n            \n          </entry>\n          \n          <entry>\n            <id>https://www.rand.org/events/2026/11/healing-moral-injury.html</id>\n            <title type=\"html\">Healing Moral Injury Among Veterans</title>\n            \n            <published>2026-11-19T16:00:00Z</published>\n            <updated>2026-11-19T16:00:00Z</updated>\n            <summary type=\"html\">Community organizations are increasingly stepping in to offer faith-based care for veterans with moral injury&amp;mdash;yet relatively little is known about how this work is being done. This webinar brings together researchers and experts to discuss what organizations are doing and what their efforts mean for policy, practice, and the broader veteran-support landscape.</summary>\n            <link rel=\"alternate\" type=\"text/xhtml\" hreflang=\"en\" title=\"Read More\" href=\"https://www.rand.org/events/2026/11/healing-moral-injury.html\"/>\n            \n          </entry>\n          \n          <entry>\n            <id>https://www.rand.org/events/2026/11/ai-and-biosecurity.html</id>\n            <title type=\"html\">AI and Biosecurity: Managing Risks, Preserving Progress</title>\n            \n            <published>2026-11-19T12:00:00Z</published>\n            <updated>2026-11-19T12:00:00Z</updated>\n            <summary type=\"html\">RAND&#8217;s Steph Guerra discusses the rapidly evolving intersection of AI and biotechnology and outlines a layered defense strategy to prevent, detect, and deter AI-enabled biological threats.</summary>\n            <link rel=\"alternate\" type=\"text/xhtml\" hreflang=\"en\" title=\"Read More\" href=\"https://www.rand.org/events/2026/11/ai-and-biosecurity.html\"/>\n            \n          </entry>\n          \n          <entry>\n            <id>https://www.rand.org/events/2026/09/the-state-of-psychedelics-in-america.html</id>\n            <title type=\"html\">The State of Psychedelics in America</title>\n            \n            <published>2026-09-30T12:00:00Z</published>\n            <updated>2026-09-30T12:00:00Z</updated>\n            <summary type=\"html\">In this Policy Lab, RAND&#8217;s Beau Kilmer breaks down the latest evidence from his research on pscyhedelics, including how Americans view and use these substances.</summary>\n            <link rel=\"alternate\" type=\"text/xhtml\" hreflang=\"en\" title=\"Read More\" href=\"https://www.rand.org/events/2026/09/the-state-of-psychedelics-in-america.html\"/>\n            \n          </entry>\n          \n          <entry>\n            <id>https://www.rand.org/events/2026/09/directed-energy-readiness-framework.html</id>\n            <title type=\"html\">Toward a Future of Directed Energy: Directed Energy Readiness Framework Worksho",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

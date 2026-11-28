@@ -1,0 +1,25 @@
+{
+ "row": "125",
+ "name": "Learning Policy Institute",
+ "page": "https://learningpolicyinstitute.org",
+ "discovered": "2026-11-28 23:32Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://script.crazyegg.com/pages/versioned/common-scripts/fa28f09c95d78edf3907ccf807f31c79.js",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "referer": "https://learningpolicyinstitute.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "text/javascript",
+   "bytes": 205599,
+   "date_count": 12,
+   "body": "(()=>{\"use strict\";var e,r={},t={};function o(e){var n=t[e];if(void 0!==n)return n.exports;var i=t[e]={exports:{}};return r[e].call(i.exports,i,i.exports,o),i.exports}o.m=r,e=[],o.O=(r,t,n,i)=>{if(!t){var l=1/0;for(s=0;s<e.length;s++){t=e[s][0],n=e[s][1],i=e[s][2];for(var a=!0,u=0;u<t.length;u++)(!1&i||l>=i)&&Object.keys(o.O).every((e=>o.O[e](t[u])))?t.splice(u--,1):(a=!1,i<l&&(l=i));if(a){e.splice(s--,1);var f=n();void 0!==f&&(r=f)}}return r}i=i||0;for(var s=e.length;s>0&&e[s-1][2]>i;s--)e[s]=e[s-1];e[s]=[t,n,i]},o.n=e=>{var r=e&&e.__esModule?()=>e.default:()=>e;return o.d(r,{a:r}),r},o.d=(e,r)=>{for(var t in r)o.o(r,t)&&!o.o(e,t)&&Object.defineProperty(e,t,{enumerable:!0,get:r[t]})},o.g=function(){if(\"object\"==typeof globalThis)return globalThis;try{return this||new Function(\"return this\")()}catch(e){if(\"object\"==typeof window)return window}}(),o.o=(e,r)=>Object.prototype.hasOwnProperty.call(e,r),o.r=e=>{\"undefined\"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:\"Module\"}),Object.defineProperty(e,\"__esModule\",{value:!0})},(()=>{var e={121:0};o.O.j=r=>0===e[r];var r=(r,t)=>{var n,i,l=t[0],a=t[1],u=t[2],f=0;if(l.some((r=>0!==e[r]))){for(n in a)o.o(a,n)&&(o.m[n]=a[n]);if(u)var s=u(o)}for(r&&r(t);f<l.length;f++)i=l[f],o.o(e,i)&&e[i]&&e[i][0](),e[i]=0;return o.O(s)},t=self.webpackChunkCE2=self.webpackChunkCE2||[];t.forEach(r.bind(null,0)),t.push=r.bind(null,t.push.bind(t))})()})();/*! For license information please see common.min.js.LICENSE.txt */\n(self.webpackChunkCE2=self.webpackChunkCE2||[]).push([[198,76],{7200:(e,t,i)=>{\"use strict\";i.d(t,{Nr:()=>p,pw:()=>g});var n=i(390),s=i(4933),r=i(4765);const o=\"initiated\",a=\"dataLoaded\",c=\"scriptLoaded\",l=\"dataMissing\",d=e=>(0,r.FN)(\"addon_preview\",{status:e});let u=null;const h=new Set,p=e=>{const t=e&&e.token;t&&(u=t,h.forEach((e=>e.preview(t))),h.clear())};class g{constructor(e,t){this.type=e,this.key=`ce_${e}_preview`,this.isLoadedByHash=!1,this.currentAddon=null,this.onDisplay=t,this.previewToken=null}isPreview(){const e=!!this.getHash()||this.isLoadedByHash;return e&&(CE2.surveyPreviewMode=!0),e}isOpenedWindow(){return Boolean(CE2.state.portRequested)}isValidHash(e){if(!e||\"string\"!=typeof e)return!1;const t=e.split(\".\");if(!/^[a-zA-Z0-9_-]{43}$/.test(t[0]))return!1;if(!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(t[1]))return!1;const i=t.slice(2).join(\".\");return!(i&&i!==CE2.w.location.hostname&&!CE2.w.location.hostname.endsWith(`.${i}`))}getHash(){const e=CE2.w.location.hash.match(new RegExp(`#ce-${this.type}-(.+)`));if(e&&e[1]){const t=e[1];return this.isValidHash(t)?(CE2.Native.sessionStorage&&CE2.Native.sessionStorageWrapper.write(this.key,t),t):null}if(!CE2.Native.sessionStorage)return null;const t=CE2.Native.sessionStorageWrapper.read(this.key);return this.isValidHash(t)?t:null}load(){const e=this.getHash();d(o),e?this.loadData(e).catch(console.error).then((e=>{d(e?a:l),e&&((0,n.ch)(window,`${this.type}Loaded`,(()=>d(c))),this.currentAddon=e,this.onDisplay(e))})):u?this.preview(u):h.add(this),CE2.loaded=!0}preview(e){this.previewToken||(this.previewToken=e,this.isLoadedByHash=!0,this.loadData(e).catch(console.error).then((t=>{t&&t.type!==this.type||(CE2.Native.sessionStorage&&CE2.Native.sessionStorageWrapper.write(this.key,e),d(t?a:l),t&&((0,n.ch)(window,`${this.type}Loaded`,(()=>d(c))),this.currentAddon=t,this.onDisplay(t)))})))}loadData(e){return new Promise(((t,i)=>{const{data:n}=CE2,r=new CE2.Native.URL(n.survey_preview_dest||n.addon_preview_dest);r.searchParams.set(\"token\",e),r.searchParams.set(\"user\",n.uid),r.searchParams.set(\"host\",CE2.w.location.hostname),(0,s.get)(r.href,(e=>{e&&200===e.status&&e.responseText?t(CE2.Native.JSON.parse(e.responseText.trim())):i(new Error(\"Preview addon not found\"))}))}))}}},5101:(e,t,i)=>{\"use strict\";i.r(t),i.d(t,{ABTest:()=>se.Ay,ADDON_SCRIPT_VERSION:()=>le,CE_API:()=>$i.i,CommonEventHandlers:()=>wn,Emitter:()=>et.v,ExitIntent:()=>Di,FormData:()=>ht.f,Goal:()=>ne.A,Ind",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

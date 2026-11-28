@@ -1,0 +1,26 @@
+{
+ "row": "10",
+ "name": "American Foreign Policy Council",
+ "page": "https://afpc.org/news/events",
+ "discovered": "2026-11-28 23:11Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://afpc.org/autocomplete/site",
+   "method": "GET",
+   "headers": {
+    "accept": "application/json, text/javascript, */*; q=0.01",
+    "referer": "https://afpc.org/news/events",
+    "x-requested-with": "XMLHttpRequest"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json;",
+   "bytes": 853162,
+   "date_count": 17,
+   "body": "{\"results\":[{\"title\":\"Rebuilding the Arsenal: America&#x2019;s Defense Industrial Crisis\",\"url\":\"\\/publications\\/e-journals\\/rebuilding-the-arsenal-americas-defense-industrial-crisis\",\"search\":[\"Rebuilding the Arsenal: America&#x2019;s Defense Industrial Crisis\"]},{\"title\":\"Index About 1795799890\",\"url\":\"\\/publications\\/articles\\/index-about-1795799890\",\"search\":[\"Index About 1795799890\"]},{\"title\":\"Trump&#x2019;s Saudi Nuclear Deal Could Become A Strategic Danger\",\"url\":\"\\/publications\\/articles\\/trumps-saudi-nuclear-deal-could-become-a-strategic-danger\",\"search\":[\"Trump&#x2019;s Saudi Nuclear Deal Could Become A Strategic Danger\"]},{\"title\":\"Why Central Asia and the Caucasus Should Link Up and Why the World Should Stand Aside as They Do So\",\"url\":\"\\/publications\\/policy-papers\\/why-central-asia-and-the-caucasus-should-link-up-and-why-the-world-should-stand-aside-as-they-do-so\",\"search\":[\"Why Central Asia and the Caucasus Should Link Up and Why the World Should Stand Aside as They Do So\"]},{\"title\":\"Turning a Coalition into a Market\",\"url\":\"\\/publications\\/policy-papers\\/turning-a-coalition-into-a-market\",\"search\":[\"Turning a Coalition into a Market\"]},{\"title\":\"Trump Keeps Weighing His Iran Options. He Should Do Them All\",\"url\":\"\\/publications\\/articles\\/trump-keeps-weighing-his-iran-options-he-should-do-them-all\",\"search\":[\"Trump Keeps Weighing His Iran Options. He Should Do Them All\"]},{\"title\":\"America, China and the Competition for the Global South\",\"url\":\"\\/publications\\/policy-papers\\/america-china-and-the-competition-for-the-global-south\",\"search\":[\"America, China and the Competition for the Global South\"]},{\"title\":\"Syria&#x2019;s New Regional Role Is Taking Shape\",\"url\":\"\\/publications\\/articles\\/syrias-new-regional-role-is-taking-shape\",\"search\":[\"Syria&#x2019;s New Regional Role Is Taking Shape\"]},{\"title\":\"Why Cutting Off Iran War Funding Would Be a Mistake\",\"url\":\"\\/publications\\/articles\\/why-cutting-off-iran-war-funding-would-be-a-mistake\",\"search\":[\"Why Cutting Off Iran War Funding Would Be a Mistake\"]},{\"title\":\"Azerbaijan&#x2019;s Balancing Act Is About to Face Its Hardest Test: Iran\",\"url\":\"\\/publications\\/articles\\/azerbaijans-balancing-act-is-about-to-face-its-hardest-test-iran\",\"search\":[\"Azerbaijan&#x2019;s Balancing Act Is About to Face Its Hardest Test: Iran\"]},{\"title\":\"China Is Changing the Middle East\",\"url\":\"\\/publications\\/articles\\/china-is-changing-the-middle-east\",\"search\":[\"China Is Changing the Middle East\"]},{\"title\":\"The Outlook For Ukraine Is Still Murky After America&#x2019;s Midterms\",\"url\":\"\\/publications\\/articles\\/the-outlook-for-ukraine-is-still-murky-after-americas-midterms\",\"search\":[\"The Outlook For Ukraine Is Still Murky After America&#x2019;s Midterms\"]},{\"title\":\"Assessing the Chinese Informational Challenge\",\"url\":\"\\/publications\\/policy-papers\\/assessing-the-chinese-informational-challenge\",\"search\":[\"Assessing the Chinese Informational Challenge\"]},{\"title\":\"Israel&#x2019;s Economic Resilience Is Its Untold Story\",\"url\":\"\\/publications\\/articles\\/israels-economic-resilience-is-its-untold-story\",\"search\":[\"Israel&#x2019;s Economic Resilience Is Its Untold Story\"]},{\"title\":\"Why 2026 Is Turning into a Good Year for Democracy\",\"url\":\"\\/publications\\/articles\\/why-2026-is-turning-into-a-good-year-for-democracy\",\"search\":[\"Why 2026 Is Turning into a Good Year for Democracy\"]},{\"title\":\"How China&#039;s Unmanned Aerial Systems Threaten U.S. Forces\",\"url\":\"\\/publications\\/policy-papers\\/how-chinas-unmanned-aerial-systems-threaten-u.s-forces\",\"search\":[\"How China&#039;s Unmanned Aerial Systems Threaten U.S. Forces\"]},{\"title\":\"Will Benjamin Netanyahu Survive Israel&#x2019;s Elections Next Week?\",\"url\":\"\\/publications\\/articles\\/will-benjamin-netanyahu-survive-israels-elections-next-week\",\"search\":[\"Will Benjamin Netanyahu Survive Israel&#x2019;s Elections Next Week?\"]},{\"title\":\"Senior Fellow for Eurasia and Director of Programs, Central Asia-Caucasus Institute, Laura Linderman wa",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

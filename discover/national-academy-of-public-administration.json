@@ -1,0 +1,8 @@
+{
+ "row": "70",
+ "name": "National Academy of Public Administration",
+ "page": "https://napawash.org/events/hosted-event",
+ "discovered": "2026-11-28 23:22Z",
+ "error": "Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://napawash.org/events/hosted-event\nCall log:\nnavigating to \"https://napawash.org/events/hosted-event\", waiting until \"domcontentloaded\"\n",
+ "candidates": []
+}

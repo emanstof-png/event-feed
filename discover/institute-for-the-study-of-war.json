@@ -1,0 +1,25 @@
+{
+ "row": "119",
+ "name": "Institute for the Study of War",
+ "page": "https://understandingwar.org",
+ "discovered": "2026-11-28 23:31Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://understandingwar.org/cdn-cgi/challenge-platform/h/g/scripts/precursor/b9d4778be3d9/main.js?ray=a61d2aec4a0b1dfa",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "referer": "https://understandingwar.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/javascript; charset=UTF-8",
+   "bytes": 63674,
+   "date_count": 7,
+   "body": "(function(){var globalThis=window;(function(){var o=window._cf_chl_opt||{};window._cf_chl_opt=o.pi!==undefined?o:{};if(o.pi!==undefined){window._cf_chl_opt.pi=o.pi;}if(o.pp!==undefined){window._cf_chl_opt.pp=o.pp;}if(o._c293b5397a6ea07b4614e4fe!==undefined){window._cf_chl_opt._c293b5397a6ea07b4614e4fe=o._c293b5397a6ea07b4614e4fe;}if(o._a9dde24caab67ee35ad0c1cc!==undefined){window._cf_chl_opt._a9dde24caab67ee35ad0c1cc=o._a9dde24caab67ee35ad0c1cc;}window._cf_chl_opt._bd9aae305ddd0ea234d8e28e=\"g\";})();window._cf_chl_opt._f192438114f9487650d41e38=\"a61d2aec4a0b1dfa\";var a0=(function(j){var e={__proto__:null},K=j.String;return function(d){var x=e[d];if(x===void 0){var W=j.atob(d),s=3629,x=``,X=0,T=[];while(X<W.length){s=(s<<8|s>>>8)&65535;var M=W.charCodeAt(X++)^s>>>8;if(M===255){s=(s<<8|s>>>8)&65535;M=W.charCodeAt(X++)^s>>>8;s=(s<<8|s>>>8)&65535;M|=(W.charCodeAt(X++)^s>>>8)<<8}T.push(M);if(T.length===128){x+=K.fromCharCode.apply(K,T);T=[]}}x+=K.fromCharCode.apply(K,T);e[d]=x}return x}})(globalThis);window[a0(\"cm1LUU5mQVFCflk=\")]&&!window[a0(\"cm1LUU5mQVFCflk=\")]._fbbefddef4fd67d17f00034e&&(window[a0(\"cm1LUU5mQVFCflk=\")]._39c4674a8248aa199ff15bd6=performance[a0(\"Q2Fa\")]());var _1a15bc839cfe2e2729b8b180=(function(){var kT=window[a0(\"cm1LUU5mQVFCflk=\")]&&window[a0(\"cm1LUU5mQVFCflk=\")]._4ba4c9d0ff07ffef9e28f756||{};var kh={};var kN=a0(\"cm1LXl9rcnpBUQ==\");var kE=a0(\"cm1LXl9rcnpMbF4=\");var kn=a0(\"cm1LXl9rcnpMbGRq\");var kG=a0(\"clFOaH18SFFZ\");var kx=500;var km=500;var kI=-1;var kW=6e4;var kq=a0(\"clFOaHJhTzM=\");var kD=a0(\"Fi59b1lmECFOakMjTmlEIU5mTGJBa0NpSCNdYkx6S2FfYw==\");var kV=1536;var kd=16;var kH=16;var kO=false;var kX=null;var kt=null;try{localStorage[a0(\"XmtZR1lrQA==\")](kG,\"1\");localStorage[a0(\"X2tAYVtrZHpIYw==\")](kG);kX=localStorage}catch(kK){}try{kt=sessionStorage}catch(kj){}var kb=null,kQ,kL=!!kt;if(kt)try{kb=kt[a0(\"SmtZR1lrQA==\")](kn)}catch(kJ){kL=false}if(kb)kQ=a0(\"XnpCfEhq\");else{var ka=typeof crypto===a0(\"WGBJa0tnQ2tJ\")||!crypto[a0(\"X29DakJjeFtkSg==\")];kb=ka?\"t-\"+Math[a0(\"X29DakJj\")]()[a0(\"WWF+el9nQ2k=\")](36)[a0(\"XmJEbUg=\")](2)+Date[a0(\"Q2Fa\")]()[a0(\"WWF+el9nQ2k=\")](36):crypto[a0(\"X29DakJjeFtkSg==\")]();if(!kL)kQ=a0(\"WGBMeExnQW9PYkg=\");else if(ka){try{kt[a0(\"XmtZR1lrQA==\")](kn,kb)}catch(kp){}kQ=a0(\"WmtMZQB8Q2k=\")}else{var f0=false;try{kt[a0(\"XmtZR1lrQA==\")](kn,kb);f0=true}catch(f1){}kQ=f0?a0(\"Q2ta\"):a0(\"XnpCfEgjS29EYkhq\")}}var f2=kN+kb;var f3=null;function f4(){if(f3)return;var fY=null;try{fY=new BroadcastChannel(a0(\"cm1LXl9r\"));fY[a0(\"TGpJS1trQ3phZ156SGBIfA==\")](a0(\"QGtefUxpSA==\"),function(fo){fo[a0(\"SW9Zbw==\")]&&a0(\"XWdDaQ==\")===fo[a0(\"SW9Zbw==\")][a0(\"WXddaw==\")]&&fY[a0(\"XWFeemBrXn1MaUg=\")]({[a0(\"WXddaw==\")]:a0(\"XWFDaQ==\"),[a0(\"WW9PR0k=\")]:kb,[\"ts\"]:Date[a0(\"Q2Fa\")]()})});f3=fY}catch(fg){if(fY)try{fY[a0(\"TmJCfUg=\")]()}catch(fr){}}}function f5(fY){if(!f3)return;var fg=f3;f3=null;if(fY)try{fg[a0(\"XWFeemBrXn1MaUg=\")]({[a0(\"WXddaw==\")]:a0(\"WW9PTUFhXmtJ\"),[a0(\"WW9PR0k=\")]:kb})}catch(fr){}try{fg[a0(\"TmJCfUg=\")]()}catch(fo){}}f4();try{window[a0(\"TGpJS1trQ3phZ156SGBIfA==\")](a0(\"XW9Ka0VnSWs=\"),function(fY){f5(!fY[a0(\"XWtffUR9WWtJ\")])});window[a0(\"TGpJS1trQ3phZ156SGBIfA==\")](a0(\"XW9Ka15mQnk=\"),function(fY){f4();if(fY[a0(\"XWtffUR9WWtJ\")]){fk();fy(false)}})}catch(f6){}var f7=(function(){var fY;var fg;return function(fr){if(fr!==fY){var fo=_c61e354daa5396dbabe87c4e(fr)[a0(\"XmJEbUg=\")](0,32);fY=fr;fg=fo}return fg}})();function f8(){if(!kX)return[];try{var fY=kX[a0(\"SmtZR1lrQA==\")](f2);if(fY)return JSON[a0(\"XW9ffUg=\")](fY)}catch(fg){}return[]}var f9=1;function fk(){if(!kX)return;try{var fY={};var fg=kX[a0(\"SmtZR1lrQA==\")](kE);fg&&(fY=JSON[a0(\"XW9ffUg=\")](fg));fY[kb]={[\"ts\"]:Date[a0(\"Q2Fa\")](),[a0(\"WHxB\")]:location[a0(\"XW9ZZkNvQGs=\")],[a0(\"WWdZYkg=\")]:f7(document[a0(\"WWdZYkg=\")]||\"\")};kX[a0(\"XmtZR1lrQA==\")](kE,JSON[a0(\"XnpfZ0NpRGhU\")](fY))}catch(fr){}}function ff(fY){if(!kX)return;try{kX[a0(\"XmtZR1lrQA==\")](f2,JSON[a0(\"XnpfZ0NpRGhU\")](fY))}catch(fg){}fk();fy(false);if(f3)try{f3[a0(\"XWFeemBrXn1MaUg=\")]({[a0(\"WXddaw==\")]:a0(\"XmBMfl5mQno=\"),[a0(\"",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

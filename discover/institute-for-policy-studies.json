@@ -1,0 +1,43 @@
+{
+ "row": "53",
+ "name": "Institute for Policy Studies",
+ "page": "http://ips-dc.org/events",
+ "discovered": "2026-11-28 23:19Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://secure.everyaction.com/v1/Forms/cX9zd_-w3k6iPrVNNesEgg2",
+   "method": "GET",
+   "headers": {
+    "accept": "application/json, text/javascript, */*; q=0.01",
+    "origin": "https://ips-dc.org",
+    "referer": "https://ips-dc.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 1683,
+   "date_count": 3,
+   "body": "{\"tenantDisplayName\":\"ngpvan://van/EA/EA003/1/75210\",\"submissionUrl\":\"https://actions.everyaction.com/v2/Forms/cX9zd_-w3k6iPrVNNesEgg2\",\"autoFastAction\":false,\"created\":\"2024-07-23 21:49:23Z\",\"formVersion\":\"7/23/2024 9:51:57 PM|\",\"fastAction\":true,\"form_elements\":[{\"name\":\"submitForm\",\"type\":\"submit\",\"value\":\"Submit\"},{\"name\":\"ContactInformation\",\"type\":\"fieldset\",\"title\":\"Contact Information\",\"children\":[{\"name\":\"EmailAddress\",\"type\":\"textfield\",\"title\":\"Email\",\"queryString\":\"em\",\"required\":true,\"maxlength\":100,\"validation\":\"email\"},{\"name\":\"PersonalUrl\",\"type\":\"textfield\",\"queryString\":\"PersonalUrl\",\"required\":false},{\"name\":\"TrackingPixel\",\"type\":\"markup\",\"markup\":\"<img alt='' src='https://secure.everyaction.com/v1/Track/cX9zd_-w3k6iPrVNNesEgg2' style='display:none'/>\"}]}],\"formId\":1958122,\"googleAnalytics\":\"UA-1931595-1\",\"metadata\":{\"layoutStyle\":\"standard\",\"deactivationHtmlContent\":\"<img alt='' src='https://secure.everyaction.com/v1/Track/cX9zd_-w3k6iPrVNNesEgg2' style='display:none'/>\",\"columns\":1,\"payPalClientId\":\"\",\"payPalMerchantId\":\"\",\"isUsOnly\":\"False\",\"tenantUri\":\"ngpvan://van/EA/EA003/1/75210\",\"sourceCodeId\":1086806,\"activistCodes\":[\"4590018\"],\"clientAmountFormatting\":true,\"isStripeJsEnabled\":false},\"returnToWebsiteName\":\"Institute for Policy Studies\",\"returnToWebsiteUrl\":\"http://www.ips-dc.org\",\"status\":\"Published\",\"title\":\"Sign up for our weekly newsletter!\",\"name\":\"IPS Newsletter only - website embed\",\"type\":\"SignupForm\",\"updated\":\"2024-07-23 21:51:57Z\",\"url\":{\"full\":\"https://actions.everyaction.com/v1/Forms/cX9zd_-w3k6iPrVNNesEgg2\",\"base\":\"https://actions.everyaction.com/\",\"slug\":\"\"},\"hideTitle\":true,\"shortCode\":\"cX9zd_-w3k6iPrVNNesEgg2\"}",
+   "replay_status": 200,
+   "replay_ok": true
+  },
+  {
+   "url": "https://secure.everyaction.com/v1/Forms/0xNjDkMGgU2mIMq-1YCAUw2",
+   "method": "GET",
+   "headers": {
+    "accept": "application/json, text/javascript, */*; q=0.01",
+    "origin": "https://ips-dc.org",
+    "referer": "https://ips-dc.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 1775,
+   "date_count": 3,
+   "body": "{\"tenantDisplayName\":\"ngpvan://van/EA/EA003/1/75210\",\"submissionUrl\":\"https://secure.everyaction.com/v2/Forms/0xNjDkMGgU2mIMq-1YCAUw2\",\"autoFastAction\":false,\"created\":\"2024-07-23 21:09:40Z\",\"formVersion\":\"7/30/2024 4:20:17 PM|\",\"fastAction\":true,\"form_elements\":[{\"name\":\"submitForm\",\"type\":\"submit\",\"value\":\"Submit\"},{\"name\":\"ContactInformation\",\"type\":\"fieldset\",\"title\":\"Contact Information\",\"children\":[{\"name\":\"EmailAddress\",\"type\":\"textfield\",\"title\":\"Email\",\"queryString\":\"em\",\"required\":true,\"maxlength\":100,\"validation\":\"email\"},{\"name\":\"YesSignMeUpForUpdatesForBinder\",\"type\":\"hidden\",\"value\":true,\"default_value\":true,\"queryString\":\"ae\"},{\"name\":\"PersonalUrl\",\"type\":\"textfield\",\"queryString\":\"PersonalUrl\",\"required\":false},{\"name\":\"TrackingPixel\",\"type\":\"markup\",\"markup\":\"<img alt='' src='https://secure.everyaction.com/v1/Track/0xNjDkMGgU2mIMq-1YCAUw2' style='display:none'/>\"}]}],\"formId\":1958044,\"googleAnalytics\":\"UA-1931595-1\",\"metadata\":{\"layoutStyle\":\"standard\",\"deactivationHtmlContent\":\"<img alt='' src='https://secure.everyaction.com/v1/Track/0xNjDkMGgU2mIMq-1YCAUw2' style='display:none'/>\",\"columns\":1,\"payPalClientId\":\"\",\"payPalMerchantId\":\"\",\"isUsOnly\":\"False\",\"tenantUri\":\"ngpvan://van/EA/EA003/1/75210\",\"sourceCodeId\":1086806,\"activistCodes\":[\"4590010\"],\"clientAmountFormatting\":true,\"isStripeJsEnabled\":false},\"returnToWebsiteName\":\"Institute for Policy Studies\",\"returnToWebsiteUrl\":\"http://www.ips-dc.org\",\"status\":\"Published\",\"title\":\"Sign up for our IPS Events Newsletter\",\"name\":\"Website Embed - Events Newsletter\",\"type\":\"SignupForm\",\"updated\":\"2024-07-30 16:20:17Z\",\"url\":{\"full\":\"https://secure.everyaction.com/v1/Forms/0xNjDkMGgU2mIMq-1YCAUw2\",\"base\":\"https://secure.everyaction.com/\",\"slug\":\"\"},\"shortCode\":\"0xNjDkMGgU2mIMq-1YCAUw2\"}",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

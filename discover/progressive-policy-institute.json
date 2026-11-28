@@ -1,0 +1,27 @@
+{
+ "row": "80",
+ "name": "Progressive Policy Institute",
+ "page": "https://progressivepolicy.org",
+ "discovered": "2026-11-28 23:24Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://api.usercentrics.eu/settings/F0XLvbaMgL9ut3/latest/en.json",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "content-type": "application/json",
+    "origin": "https://www.progressivepolicy.org",
+    "referer": "https://www.progressivepolicy.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json",
+   "bytes": 32651,
+   "date_count": 3,
+   "body": "{\"settingsId\":\"F0XLvbaMgL9ut3\",\"version\":\"8.2.49\",\"isLatest\":true,\"buttonDisplayLocation\":\"bl\",\"moreInfoButtonUrl\":\"\",\"actionClickOnViewConsentInSearchApp\":\"\",\"layout\":1,\"privacyModal\":1,\"urlConsentInfo\":\"\",\"stylesCss\":\"/* VERSION 3 CSS */\\n\\n/* Position the container to the far left by disabling certain styles. */\\n/* Style and size the container */\\n.cmp-wrapper {\\n\\tmin-height: initial;\\n\\tflex-direction: initial;\\n\\tbox-shadow: initial;\\n}\\n\\n.cmp.bottom footer {\\n   margin-top: 0;\\n}\\n\\n#uc-main-dialog {\\n\\tmargin: 50px 24px 24px;\\n\\tmax-width: 500px;\\n\\tmax-height: 500px;\\n\\tborder-top-left-radius: 16px;\\n\\tborder-top-right-radius: 16px;\\n\\tborder-bottom-left-radius: 16px;\\n\\tborder-bottom-right-radius: 16px;\\n}\\n\\n#uc-main-dialog.mobile {\\n\\tmax-width: calc(100% - 48px);\\n}\\n\\n/* Disable the flex to allow the buttons to align right */\\n.buttons-row button {\\n\\tflex: initial;\\n\\twidth: auto;\\n\\tpadding: 10px 24px;\\n\\tfont-weight: normal;\\n}\\n\\nfooter.bottom {\\n\\trow-gap: 16px;\\n  flex-direction: column;\\n}\\n\\n/* Add back the underline for the powered by link */\\n.poweredBy a {\\n\\ttext-decoration: underline;\\n}\\n\\n/* Add support for underlined Privacy Policy and More Information links */\\na.uc-button-link {\\n\\ttext-decoration: underline;\\n}\\n\\n/* Styles for Mobile */\\n.mobile .buttons {\\n\\tdisplay: flex;\\n\\tflex-direction: column;\\n\\trow-gap: 4px;\\n\\twidth: 100%;\\n}\\n\\n/* Save Settings Button */\\n#save {\\n\\tborder: 1px solid #303030;\\n}\\n\\n\\n\\n\\n\\n\\n\\n/* VERSION 2 CSS */\\n\\n/* Position the container to the far left by disabling certain styles. */\\n/* [data-testid=\\\"uc-default-banner\\\"],*/\\n.uc-layer {\\n\\tmin-height: initial;\\n\\tflex-direction: initial; \\n\\tbox-shadow: initial;\\n}\\n\\n/* Style and size the container */\\n/* [data-testid=\\\"uc-banner-content\\\"],*/\\n.uc-banner-content {\\n    margin: 50px 24px 24px;\\n    max-width: 425px;\\n    max-height: 500px;\\n    border-top-left-radius: 16px;\\n    border-top-right-radius: 16px;\\n    border-bottom-left-radius: 16px;\\n    border-bottom-right-radius: 16px;\\n  }\\n\\n/* Disable the flex to allow the buttons to align right */\\n/* [data-testid=\\\"uc-buttons-container\\\"] button, */\\n.uc-action-button {\\n\\tflex: initial;\\n\\twidth: auto;\\n\\tpadding: 10px 24px;\\n\\tfont-weight: normal;\\n}\\n\\n/* Add back the underline for the powered by link */\\n/* [data-testid=\\\"uc-footer\\\"] a,*/\\n.uc-powered-by a {\\n\\ttext-decoration: underline; \\n}\\n\\n/* Add support for underlined Privacy Policy and More Information links */\\n/* [data-testid=\\\"uc-anchor-link\\\"] */\\n.uc-links {\\n  text-decoration: underline;\\n}\\n\\n/* Styles for Mobile */\\n/* UC Switches to the first-line-buttons on mobile. Add styling for that handler. */\\n\\n/* Disable the flex to allow the buttons to align right */\\n/* [data-testid=\\\"first-line-buttons\\\"], */\\n.uc-buttons-container__mobile {\\n\\tflex-direction: row;\\n\\tflex-wrap: wrap;\\n\\tcolumn-gap: 16px; /* UNABLE TO STYLE VIA CUSTOM CSS */\\n\\trow-gap: 8px; /* UNABLE TO STYLE VIA CUSTOM CSS */\\n}\\n\\n/* [data-testid=\\\"first-line-buttons\\\"] button, */\\n.uc-action-button__mobile {\\n\\tdisplay: inline-block;\\n\\tflex: initial;\\n\\twidth: auto;\\n\\tpadding: 10px 24px;\\n\\tfont-weight: normal;\\n\\tflex: 1;\\n}\\n\\n/* Save Settings Button */\\n.uc-save-button {\\nborder: 1px solid #303030;\\n}\\n/* [data-testid=\\\"first-line-buttons\\\"] button[data-testid=\\\"uc-save-button\\\"], */\\n.uc-save-button__mobile {\\n\\twidth: 100% !important;\\n\\tflex: initial;\\n} \\n\\n/* Safari Browser users only */\\n.uc-banner-content__mobileSmall {\\nwidth: auto;\\nmargin: 16px;\\n}\\n.uc-banner-content__mobileExtraSmall {\\nwidth: auto;\\nmargin: 16px;\\n}\\n* { --color-bg: #0045a5; }\",\"buttonPrivacyOpenIcon\":\"\",\"buttonPrivacyCloseIcon\":\"\",\"buttonPrivacyOpenIconUrl\":\"https://img.usercentrics.eu/misc/icon-fingerprint.svg\",\"bannerMobileDescription\":\"\",\"consentSharingIFrameUrl\":\"\",\"bannerMobileDescriptionIsActive\":false,\"controllerIdCookie\":\"\",\"chipDisplayLocation\":\"\",\"privacyButtonIsVisible\":false,\"chipIsVisible\":false,\"disableScriptIfBot\":f",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

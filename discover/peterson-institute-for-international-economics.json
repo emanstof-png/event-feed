@@ -1,0 +1,25 @@
+{
+ "row": "77",
+ "name": "Peterson Institute for International Economics",
+ "page": "https://piie.com",
+ "discovered": "2026-11-28 23:24Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://app.termly.io/resource-blocker/ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "referer": "https://www.piie.com/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "text/javascript;charset=UTF-8",
+   "bytes": 501065,
+   "date_count": 5,
+   "body": "(function() {\nconst __TERMLY_CLIENT_INFO__ = {\"continent_code\":\"NA\",\"country_code2\":\"US\",\"state\":\"Virginia\"};\n\n\nconst __TERMLY_WEBSITE_CONFIG__ = {\"enabled_frameworks\":[],\"website\":{\"consents_count\":363976,\"documents\":[{\"name\":\"Cookie Policy\",\"accepted_template_version\":8162,\"uuid\":\"9e56dc6f-8fae-43dd-b405-fce63922a2c1\",\"website_id\":4013959,\"document_version\":28,\"template_type\":\"Cookie\",\"total_published_count\":25,\"published_document_version_id\":111073135}],\"dsar_settings\":{\"needs_ccpa\":true,\"needs_cpa\":true,\"needs_ctdpa\":true,\"needs_gdpr\":true,\"needs_ucpa\":true,\"needs_vcdpa\":true,\"sells_personal_info\":true,\"uses_personal_info\":true},\"has_cookie_report\":true,\"id\":4013959,\"name\":\"PIIE\",\"over_consent_quota\":false,\"provisions\":[{\"id\":null,\"key\":\"allow_banner_extended_regional_consent_config\",\"type\":\"boolean\",\"config\":{\"value\":true},\"data\":{},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"allow_cookie_consent_download\",\"type\":\"boolean\",\"config\":{\"value\":true},\"data\":{},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"allow_hide_banner_logo\",\"type\":\"boolean\",\"config\":{\"value\":true},\"data\":{},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"allow_hide_logo\",\"type\":\"boolean\",\"config\":{\"value\":true},\"data\":{},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"allow_iab_tcf\",\"type\":\"boolean\",\"config\":{\"value\":true},\"data\":{},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"allow_policy_custom_styling\",\"type\":\"boolean\",\"config\":{\"value\":true},\"data\":{},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"allow_scan_optimizations\",\"type\":\"boolean\",\"config\":{\"value\":true},\"data\":{},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"allow_sub_domains\",\"type\":\"boolean\",\"config\":{\"value\":true},\"data\":{},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"allowed_policy_embed_options\",\"type\":\"list\",\"config\":{\"allowed_list\":[\"html\",\"embed\",\"url\"]},\"data\":{},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"allowed_scan_periods\",\"type\":\"list\",\"config\":{\"allowed_list\":[\"weekly\",\"monthly\",\"trimonthly\"]},\"data\":{},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"consent_quota\",\"type\":\"count\",\"config\":{\"operation_count\":-1,\"period\":\"P1M\"},\"data\":{\"current_period_end_time\":\"2026-12-22T21:43:22Z\",\"current_period_start_time\":\"2026-11-22T21:43:22Z\"},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\":\"website\"}},{\"id\":null,\"key\":\"document_edit_quota\",\"type\":\"count\",\"config\":{\"operation_count\":-1,\"period\":\"P1M\"},\"data\":{\"current_period_end_time\":\"2026-12-22T21:43:22Z\",\"current_period_start_time\":\"2026-11-22T21:43:22Z\"},\"create_time\":null,\"update_time\":null,\"delete_time\":null,\"provision_set\":{\"resource_id\":\"ce5cafcb-7cd6-42ac-b4d5-539b43bb36c7\",\"resource_type\"",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "row": "101",
+ "name": "Institute for Humane Studies",
+ "page": "https://theihs.org/events",
+ "discovered": "2026-11-28 23:28Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://pay.google.com/gp/p/js/pay.js",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "referer": "https://js.stripe.com/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/javascript; charset=utf-8",
+   "bytes": 250335,
+   "date_count": 7,
+   "body": "(function(){window['denylistedDomainsHashedValueListForGpayButtonWithCardInfo'] = [-718583466,-651407173,1501053020,1270931793,1878965203,1359979311,-1556396599,-929820290,-1993966558,969369487,813004726,545283320,1144403640];}).call(this);(function(){window['allowedPaymentMethodsForLoggingAllowlist'] = [1605359444];}).call(this);(function(){window['whitelistedDomainsHashedValueListForGpayButtonWithCardInfo'] = [1432838318];}).call(this);(function(){window['denylistedMerchantIdsHashedValueListForGpayButtonWithCardInfo'] = [1260893,211376492,-383338062,621213554,-1574521140,318272649,-1021013306];}).call(this);(function(){window['denylistedMerchentIdsHashedValueListForGpayButtonWithCardInfo'] = [1260893,211376492,-383338062,621213554,-1574521140,318272649,-1021013306];}).call(this);(function(){window['denylistedMerchantIdsHashedValueListForGpayButtonVariant'] = [];}).call(this);(function(){window['allowlistedMerchantDomainsForBnplDynamicButton'] = [1605359444,1058617217,-1952496552,1475577307,-266458566,-1100178842,82073654,1871160076,1512037837,-324377671,-1836633316,1257306572,-490810357,914948972,1312509109,1456172824,1359979311,2119319518,1000705814,-557041780,217951089,-733157279,545927057,-1637503934,587727802,439938499,-82521450,1010792251,-1600155240,501105821,1687733144,-594871460,-292702292,1047750569,1757603081,1277798904,140429097,830662232,-1591032177,409676547,388255805,14664163,-888714055,2024616735,-1854751591,969369487,-1671782663,-364941361,1459357773,1285145032,949802706,-965096850,-800621897,-705555514,-1274801837,-371468606,401692316,596576164];}).call(this);(function(){window['allowlistedMerchantDomainsForRlmiaDynamicButton'] = [];}).call(this);(function(){window['denylistedMerchantDomainsForPopupModeLoadingScreen'] = [482611911,-1650526683,324487745];}).call(this);(function(){window['dynamicGpayButtonVariant'] = \"GPAY_BUTTON_VARIANT_TYPE_PLAY_POINTS\";}).call(this);(function(){window['integratorExperimentIds'] = [106894904,106943269,107012411,107082944,106971063,106908372,106846844,106943274,107006731,106704029,97728583];}).call(this);(function(){this.google = this.google || {}; this.google.payments = this.google.payments || {}; this.google.payments.api = this.google.payments.api || {}; this.google.payments.api['IsAnonymousUser'] = true;}).call(this);(function(){/*\n\n Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar a=this||self;for(var b=[\"google\",\"payments\",\"api\",\"ReadyToPayAdditionalBrowsers\"],c=window||a,d;b.length&&(d=b.shift());)b.length?c=c[d]&&c[d]!==Object.prototype[d]?c[d]:c[d]={}:c[d]=!0;}).call(this);\n(function(){/*\n\n Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar a=this||self;for(var b=[\"google\",\"payments\",\"api\",\"PaymentHandlerLaunchPayjs\"],c=window||a,d;b.length&&(d=b.shift());)b.length?c=c[d]&&c[d]!==Object.prototype[d]?c[d]:c[d]={}:c[d]=!0;}).call(this);\n(function(){/*\n\n Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar a=this||self;for(var b=[\"google\",\"payments\",\"api\",\"PaymentHandlerDynamicUpdatesLaunchPayjs\"],c=window||a,d;b.length&&(d=b.shift());)b.length?c=c[d]&&c[d]!==Object.prototype[d]?c[d]:c[d]={}:c[d]=!0;}).call(this);\n(function(){/*\n\n Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar a=this||self;for(var b=[\"google\",\"payments\",\"api\",\"EnablePopupForChromeAndroid\"],c=window||a,d;b.length&&(d=b.shift());)b.length?c=c[d]&&c[d]!==Object.prototype[d]?c[d]:c[d]={}:c[d]=!0;}).call(this);\n(function(){/*\n\n Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar a=this||self;for(var b=[\"google\",\"payments\",\"api\",\"EnableDynamicGpayButton\"],c=window||a,d;b.length&&(d=b.shift());)b.length?c=c[d]&&c[d]!==Object.prototype[d]?c[d]:c[d]={}:c[d]=!0;}).call(this);\n(function(){/*\n\n Copyright The Closure Library Authors.\n SPDX-License-Identifier: Apache-2.0\n*/\nvar a=this||self;for(var b=[\"google\",\"payments\",\"api\",\"EnableDynamicUpdateForClank\"],",
+   "replay_status": 200,
+   "replay_ok": true
+  },
+  {
+   "url": "https://ihs-public-site.cdn.prismic.io/api/v2/documents/search?q=%5B%5Bat%28document.type%2C+%22site_popup%22%29%5D%5D&pageSize=100&ref=awSOqBIAAC0A5n9s&routes=%5B%7B%22type%22%3A%22home%22%2C%22path%22%3A%22%2F%22%7D%2C%7B%22type%22%3A%22page%22%2C%22path%22%3A%22%2F%3Auid%22%7D%2C%7B%22type%22%3A%22blog_post%22%2C%22path%22%3A%22%2Fblog%2F%3Auid%22%7D%2C%7B%22type%22%3A%22event_page%22%2C%22path%22%3A%22%2Fevents%2F%3Auid%22%7D%2C%7B%22type%22%3A%22scholar_page%22%2C%22path%22%3A%22%2Fscholars%2F%3Auid%22%7D%2C%7B%22type%22%3A%22funding_opportunity%22%2C%22path%22%3A%22%2Fscholars%2F%3Auid%22%7D%2C%7B%22type%22%3A%22case_study%22%2C%22path%22%3A%22%2Fcase-studies%2F%3Auid%22%7D%2C%7B%22type%22%3A%22annual_report%22%2C%22path%22%3A%22%2Fannual-reports%2F%3Auid%22%7D%2C%7B%22type%22%3A%22bio_profile%22%2C%22path%22%3A%22%2F%3Auid%22%7D%2C%7B%22type%22%3A%22job_posting%22%2C%22path%22%3A%22%2F%3Auid%22%7D%2C%7B%22type%22%3A%22funding_opportunity%22%2C%22path%22%3A%22%2F%3Auid%22%7D%5D&x-c=js-7.21.8",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*",
+    "origin": "https://theihs.org",
+    "referer": "https://theihs.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json",
+   "bytes": 742,
+   "date_count": 4,
+   "body": "{\"page\":1,\"results_per_page\":100,\"results_size\":1,\"total_results_size\":1,\"total_pages\":1,\"next_page\":null,\"prev_page\":null,\"results\":[{\"id\":\"av8aQxIAAC4AjPr8\",\"uid\":null,\"url\":null,\"type\":\"site_popup\",\"href\":\"https://ihs-public-site.cdn.prismic.io/api/v2/documents/search?ref=awSOqBIAAC0A5n9s&q=%5B%5B%3Ad+%3D+at%28document.id%2C+%22av8aQxIAAC4AjPr8%22%29+%5D%5D\",\"tags\":[],\"first_publication_date\":\"2026-11-19T15:53:55+0000\",\"last_publication_date\":\"2026-11-23T19:06:16+0000\",\"slugs\":[\"funzdyvxwgj\"],\"linked_documents\":[],\"lang\":\"en-us\",\"alternate_languages\":[],\"data\":{\"fundraise_up_campaign\":\"FUNZDYVXWGJ\",\"start_date\":\"2026-11-27T07:00:00+0000\",\"end_date\":\"2027-01-31T07:00:00+0000\"}}],\"version\":\"9eb0c14\",\"license\":\"All Rights Reserved\"}",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

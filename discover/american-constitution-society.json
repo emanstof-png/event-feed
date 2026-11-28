@@ -1,0 +1,26 @@
+{
+ "row": "9",
+ "name": "American Constitution Society",
+ "page": "https://acslaw.org",
+ "discovered": "2026-11-28 23:11Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://www.juicer.io/api/feeds/american-constitution-society?per=9&page=1",
+   "method": "GET",
+   "headers": {
+    "accept": "application/json, text/javascript, */*; q=0.01",
+    "origin": "https://www.acslaw.org",
+    "referer": "https://www.acslaw.org/"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "bytes": 32728,
+   "date_count": 21,
+   "body": "{\"version\":\"feed2\",\"show_text\":true,\"order\":\"created_at\",\"post_border_radius\":8,\"infinite_scroll\":false,\"colors\":{\"text_color\":\"#55565B\",\"link_color\":\"#001489\",\"data_color\":null,\"hover_color\":\"#a6192e\",\"post_background_color\":null,\"feed_background_color\":null,\"cta_button_color\":null,\"cta_text_color\":null},\"video_overlay\":false,\"slug\":\"american-constitution-society\",\"show_author_picture\":true,\"more_sources_allowed?\":false,\"width\":null,\"post_image_aspect_ratio\":\"16/9\",\"last_synced\":\"2026-11-27T15:33:08.202-08:00\",\"manual_source_limit\":null,\"layout\":\"grid\",\"cta_text_size\":null,\"post_spacing\":20,\"allowed\":null,\"truncate_chars\":null,\"lazy_load\":true,\"photos\":false,\"height\":null,\"page_views_count\":276211,\"lat\":null,\"profanity\":false,\"queue\":false,\"location\":null,\"masonry\":false,\"ai_moderation\":false,\"slider_autoplay_speed\":5000,\"revalidating\":false,\"hide_title_on_hub_page\":false,\"cta_button_radius\":null,\"allow_embed_layout_change?\":true,\"show_source\":true,\"slider_autoplay\":true,\"colored_icons\":false,\"show_slider_arrows\":true,\"distance\":null,\"embed_layout\":\"v1\",\"analytics_allowed?\":true,\"custom_css\":null,\"plan\":\"medium\",\"videos\":false,\"lng\":null,\"update_frequency\":60,\"ai_moderation_allowed?\":false,\"prevent_duplicates\":false,\"cta_text_color\":null,\"font_family\":\"system\",\"color_mode\":\"light\",\"max_sources\":5,\"disallowed\":null,\"poll\":false,\"font_size\":\"medium\",\"columns\":3,\"display_filter_type\":true,\"id\":347085,\"deduplication_strategy\":\"prioritize_top_source\",\"overlay\":true,\"show_author_name\":true,\"ai_harmful_content_filter\":false,\"css\":\"modern\",\"display_filter\":\"Social Type\",\"auto_scroll_interval\":\"slow\",\"show_date\":true,\"show_actions_bar\":false,\"post_style\":\"style-1\",\"ai_moderation_rules\":null,\"interval\":5000,\"moderation_allowed?\":true,\"show_slider_dots\":true,\"ai_sentiment_filter\":null,\"cta_button_color\":null,\"name\":\"American Constitution Society\",\"urm_message\":null,\"style\":\"modern\",\"trial?\":false,\"trial_ends_at\":\"Feb/1/22\",\"show_trial_notifications\":false,\"allowed_custom_themes\":[],\"view_limit_reached\":false,\"view_limit\":20000,\"view_limit_reset_date\":\"2026-12-02T09:28:40.311-08:00\",\"autoscroll_theme_enabled?\":false,\"livecam_theme_enabled?\":false,\"installed?\":true,\"ad_target\":\"https://www.juicer.io\",\"ad_text\":\"Powered by\",\"page_url\":159227,\"admin\":false,\"white_label\":false,\"requested_at\":\"2026-11-27T15:12:43.807-08:00\",\"posts\":{\"current_page\":1,\"limit_value\":9,\"items\":[{\"image\":\"https://i.ytimg.com/vi/en7dx-zJx18/maxresdefault.jpg\",\"additional_photos_alt_text\":null,\"cta_text_color\":null,\"width\":null,\"ai_moderation_reasoning\":null,\"bookmark_count\":0,\"quote_count\":0,\"like_count\":2,\"deleted_at\":null,\"additional_photos\":null,\"deleted_by\":null,\"cta_added?\":false,\"full_url\":\"https://www.youtube.com/watch?v=en7dx-zJx18\",\"ai_sentiment\":null,\"external_created_at\":\"2026-11-24T14:29:27.000-08:00\",\"cta_url\":\"\",\"external_location_id\":null,\"height\":null,\"share_count\":0,\"external_id\":\"en7dx-zJx18\",\"location\":null,\"id\":512341495,\"image_alt_text\":null,\"poster_id\":null,\"cta_text\":null,\"impression_count\":0,\"tagged_users\":\"\",\"position\":null,\"comment_count\":0,\"linkedin_external_id\":null,\"cta_button_color\":null,\"edit\":null,\"poster_url\":\"https://www.youtube.com/channel/UC2Q0BU-oK0Q11mOfMVlJrCw\",\"external\":\"https://www.youtube.com/watch?v=en7dx-zJx18\",\"view_count\":340,\"cta_juicer_url\":\"https://www.juicer.io/cta/512341495\",\"formatted_external_created_at\":\"2026-11-24T14:29\",\"message\":\"\\u003cp\\u003eThink Title IX is just about sports?\\u003c/p\\u003e\",\"unformatted_message\":\"Think Title IX is just about sports?\",\"description\":\"What rights do students have when faced with sexual assault or harassment on campus? What responsibilities do colleges and universities have to protect their students?\\n\\nThese questions have come to the forefront as the story of Jane Doe and her experiences at Cornell University reverberates throughout the country.\\n\\nOn Broken Law, Fatima Goss Graves joins Lindsay Langholz to discuss the legal processes and protections available to students, ",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}

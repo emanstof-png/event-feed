@@ -1,0 +1,24 @@
+{
+ "row": "24",
+ "name": "Center for International Private Enterprise",
+ "page": "https://cipe.org",
+ "discovered": "2026-11-28 23:14Z",
+ "error": "",
+ "candidates": [
+  {
+   "url": "https://www.google.com/cse/static/element/dc6f600a0d4404e5/cse_element__en.js?usqp=CAM%3D",
+   "method": "GET",
+   "headers": {
+    "accept": "*/*"
+   },
+   "post_data": null,
+   "status": 200,
+   "content_type": "text/javascript",
+   "bytes": 405852,
+   "date_count": 9,
+   "body": "(function(){var g,ba=typeof Object.create==\"function\"?Object.create:function(a){var b=function(){};b.prototype=a;return new b},ia=typeof Object.defineProperties==\"function\"?Object.defineProperty:function(a,b,c){if(a==Array.prototype||a==Object.prototype)return a;a[b]=c.value;return a},ja=function(a){a=[\"object\"==typeof globalThis&&globalThis,a,\"object\"==typeof window&&window,\"object\"==typeof self&&self,\"object\"==typeof global&&global];for(var b=0;b<a.length;++b){var c=a[b];if(c&&c.Math==Math)return c}throw Error(\"Cannot find global object\");\n},ka=ja(this),ma=function(a,b){if(b)a:{var c=ka;a=a.split(\".\");for(var d=0;d<a.length-1;d++){var e=a[d];if(!(e in c))break a;c=c[e]}a=a[a.length-1];d=c[a];b=b(d);b!=d&&b!=null&&ia(c,a,{configurable:!0,writable:!0,value:b})}},qa;if(typeof Object.setPrototypeOf==\"function\")qa=Object.setPrototypeOf;else{var ta;a:{var ua={a:!0},va={};try{va.__proto__=ua;ta=va.a;break a}catch(a){}ta=!1}qa=ta?function(a,b){a.__proto__=b;if(a.__proto__!==b)throw new TypeError(a+\" is not extensible\");return a}:null}\nvar ya=qa,q=function(a,b){a.prototype=ba(b.prototype);a.prototype.constructor=a;if(ya)ya(a,b);else for(var c in b)if(c!=\"prototype\")if(Object.defineProperties){var d=Object.getOwnPropertyDescriptor(b,c);d&&Object.defineProperty(a,c,d)}else a[c]=b[c];a.ze=b.prototype},za=function(a){var b=0;return function(){return b<a.length?{done:!1,value:a[b++]}:{done:!0}}},z=function(a){var b=typeof Symbol!=\"undefined\"&&Symbol.iterator&&a[Symbol.iterator];if(b)return b.call(a);if(typeof a.length==\"number\")return{next:za(a)};\nthrow Error(String(a)+\" is not an iterable or ArrayLike\");},Ca=function(a){for(var b,c=[];!(b=a.next()).done;)c.push(b.value);return c},Ea=function(a){return a instanceof Array?a:Ca(z(a))},Ja=function(a){return Fa(a,a)},Fa=function(a,b){a.raw=b;Object.freeze&&(Object.freeze(a),Object.freeze(b));return a},Ka=function(a,b){return Object.prototype.hasOwnProperty.call(a,b)},La=typeof Object.assign==\"function\"?Object.assign:function(a,b){if(a==null)throw new TypeError(\"No nullish arg\");a=Object(a);for(var c=\n1;c<arguments.length;c++){var d=arguments[c];if(d)for(var e in d)Ka(d,e)&&(a[e]=d[e])}return a};ma(\"Object.assign\",function(a){return a||La},\"es6\",\"es3\");var Na=function(a){if(!(a instanceof Object))throw new TypeError(\"Iterator result \"+a+\" is not an object\");},Oa=function(){this.Fm=!1;this.Rb=null;this.Ee=void 0;this.Ja=1;this.Cc=this.Ie=0;this.Kl=this.Oa=null};g=Oa.prototype;g.Oc=function(){if(this.Fm)throw new TypeError(\"Generator is already running\");this.Fm=!0};g.ko=function(){this.Fm=!1};\ng.Os=function(){this.Ja=this.Ie||this.Cc};g.Qg=function(a){this.Ee=a};g.Ae=function(a){this.Oa={zq:a,zs:!0};this.Os()};Oa.prototype.getNextAddressJsc=function(){return this.Ja};Oa.prototype.getYieldResultJsc=function(){return this.Ee};Oa.prototype.return=function(a){this.Oa={return:a};this.Ja=this.Cc};Oa.prototype[\"return\"]=Oa.prototype.return;Oa.prototype.wD=function(a){this.Oa={hd:a};this.Cc<a?(this.Ja=a,this.Oa=null):this.Ja=this.Cc};Oa.prototype.jumpThroughFinallyBlocks=Oa.prototype.wD;\nOa.prototype.yield=function(a,b){this.Ja=b;return{value:a}};Oa.prototype.yield=Oa.prototype.yield;Oa.prototype.FJ=function(a,b){a=z(a);var c=a.next();Na(c);if(c.done)this.Ee=c.value,this.Ja=b;else return this.Rb=a,this.yield(c.value,b)};Oa.prototype.yieldAll=Oa.prototype.FJ;Oa.prototype.hd=function(a){this.Ja=a};Oa.prototype.jumpTo=Oa.prototype.hd;Oa.prototype.xD=function(){this.Ja=0};Oa.prototype.jumpToEnd=Oa.prototype.xD;Oa.prototype.Vu=function(a,b){this.Ie=a;b!=void 0&&(this.Cc=b)};\nOa.prototype.setCatchFinallyBlocks=Oa.prototype.Vu;Oa.prototype.KG=function(a){this.Ie=0;this.Cc=a||0};Oa.prototype.setFinallyBlock=Oa.prototype.KG;Oa.prototype.BD=function(a,b){this.Ja=a;this.Ie=b||0};Oa.prototype.leaveTryBlock=Oa.prototype.BD;Oa.prototype.tq=function(a){this.Ie=a||0;a=this.Oa.zq;this.Oa=null;return a};Oa.prototype.enterCatchBlock=Oa.prototype.tq;Oa.prototype.uq=function(a,b,c){c?this.Kl[c]=this.Oa:this.Kl=[this.Oa];th",
+   "replay_status": 200,
+   "replay_ok": true
+  }
+ ]
+}
