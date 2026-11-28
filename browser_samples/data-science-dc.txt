@@ -1,6 +1,6 @@
 Data Science DC
 https://www.meetup.com/data-science-dc/
-rendered 2026-11-28 00:59Z  status=200 chars=6592 iframes=3 srcdoc=0 next=False error=
+rendered 2026-11-28 22:47Z  status=200 chars=6622 iframes=3 srcdoc=0 next=False error=
 
 Data Science DC | Meetup
 
@@ -264,12 +264,6 @@ AI Wrote the Code. Should You Ship It? .: AWS Crystal City, VA :.
 Wed, Dec 9 · 6:00 PM EST
 by AI Innovators Network  ~ Northern Virginia .: DC, VA, MD :.
 AWS Skills Center Arlington, 1550-G Crystal Dr, Arlington, VA 22202, USA, Arlington, VA, US
-QuantumGS: Quantum Encoding Framework for Gaussian Splatting
-Sat, Nov 28 · 12:00 PM EST
-·
-Online
-by Washington Quantum Computing Meetup
-Online
 AI Agents at Work | Editing Media and Learning from Feedback
 Tue, Dec 1 · 6:00 PM EST
 by Generative AI DC
@@ -278,6 +272,10 @@ Quantum Deep Learning: A Comprehensive Review
 Sat, Dec 5 · 10:00 AM EST
 by Washington Quantum Computing Meetup
 Location not specified yet
+What We Talk to When We Talk to LLMs: Digital Minds Reading Group
+Thu, Dec 3 · 7:00 PM EST
+by The DC Digital Minds Meetup
+Martin Luther King Library, 901 G Street Northwest, Washington, DC, US
 meetupLogoHorizontal icon
 
 .
@@ -316,7 +314,6 @@ Download on
 App Store
 Terms of service
 Privacy policy
-Your Privacy Rights
 Your privacy choices
 Cookie policy
 License attribution

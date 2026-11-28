@@ -1,6 +1,6 @@
 Labyrinth Games & Puzzles
 https://www.labyrinthdc.com/events/calendar/
-rendered 2026-11-28 01:00Z  status=200 chars=13601 iframes=4 srcdoc=0 next=False error=
+rendered 2026-11-28 22:48Z  status=200 chars=14008 iframes=4 srcdoc=0 next=False error=
 
 
 
@@ -580,30 +580,6 @@ Monthly
 
 Subscribe
 
-Canceled: Friday Night Magic: Modern Tournament
-
-            Fri Nov 27th 6:30pm - 10:00pm
-
-This is an event for the trading card game Magic: The Gathering, suggested age for this event is 14+. If you do not yet have a Wizards Account, please sign up for one before registering for this…
-
-Magic
-Adult
-In Store
-
-Register | $10
-
-Friday Night Magic - Star Trek Booster Draft
-
-            Fri Nov 27th 6:30pm - 10:00pm
-
-This is an event for the trading card game Magic: The Gathering. Suggested age for Friday Night Magic is 14+. If you do not yet have a Wizards Account, please sign up for one before registering for…
-
-Magic
-Adult
-In Store
-
-Register | $30
-
 Annual Staff Cookie Battle
 
             Sat Nov 28th
@@ -709,15 +685,56 @@ Board Games
 Adult
 In Store
 
+Friday Night Magic - Reality Fracture Booster Draft
+
+            Fri Dec 4th 6:30pm - 10:00pm
+
+This is an event for the trading card game Magic: The Gathering. Suggested age for Friday Night Magic is 14+. If you do not yet have a Wizards Account, please sign up for one before registering for…
+
+Magic
+Adult
+In Store
+
+Register | $22
+
+Friday Night Magic: Modern Tournament
+
+            Fri Dec 4th 6:30pm - 10:00pm
+
+This is an event for the trading card game Magic: The Gathering, suggested age for this event is 14+. If you do not yet have a Wizards Account, please sign up for one before registering for this…
+
+Magic
+Adult
+In Store
+
+Register | $10
+
 load more events
 
 calendar by Tockify
 
 ----
 
+Labyrinth Games & Puzzles loyalty
 Customer Rewards Portal
 
-Loading profile...
+Sign in
+Join Labyrinth Loyalty
+Become a member
+Our members enjoy exclusive access to rewards, offers and more. It’s fast and free to join.
+Join now
+Labyrinth Games & Puzzles benefits
+Earn Victory Points for shopping and completing actions
+Enjoy members-only rewards and gifts
+Get early access to online and in-store sales
+Already have an account?
+Sign in
+We reward with 
+Marsello
+Home
+Earn
+Redeem
+More
 
 ----
 
@@ -758,26 +775,6 @@ Pinboard
 Agenda
 Monthly
 Subscribe
-Canceled: Friday Night Magic: Modern Tournament
-
-            Fri Nov 27th 6:30pm - 10:00pm
-
-This is an event for the trading card game Magic: The Gathering, suggested age for this event is 14+. If you do not yet have a Wizards Account, please sign up for one before registering for this…
-Magic
-Adult
-In Store
-Register | $10
-
-Friday Night Magic - Star Trek Booster Draft
-
-            Fri Nov 27th 6:30pm - 10:00pm
-
-This is an event for the trading card game Magic: The Gathering. Suggested age for Friday Night Magic is 14+. If you do not yet have a Wizards Account, please sign up for one before registering for…
-Magic
-Adult
-In Store
-Register | $30
-
 Annual Staff Cookie Battle
 
             Sat Nov 28th
@@ -864,6 +861,26 @@ Join us for a free board game night every Thursday at Labyrinth! Access our game
 Board Games
 Adult
 In Store
+Friday Night Magic - Reality Fracture Booster Draft
+
+            Fri Dec 4th 6:30pm - 10:00pm
+
+This is an event for the trading card game Magic: The Gathering. Suggested age for Friday Night Magic is 14+. If you do not yet have a Wizards Account, please sign up for one before registering for…
+Magic
+Adult
+In Store
+Register | $22
+
+Friday Night Magic: Modern Tournament
+
+            Fri Dec 4th 6:30pm - 10:00pm
+
+This is an event for the trading card game Magic: The Gathering, suggested age for this event is 14+. If you do not yet have a Wizards Account, please sign up for one before registering for this…
+Magic
+Adult
+In Store
+Register | $10
+
 load more events
 calendar by Tockify
 

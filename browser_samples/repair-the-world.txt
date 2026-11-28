@@ -1,6 +1,6 @@
 Repair the World
 https://werepair.org/get-involved/volunteer/
-rendered 2026-11-28 00:49Z  status=200 chars=51084 iframes=4 srcdoc=0 next=False error=
+rendered 2026-11-28 22:37Z  status=200 chars=56653 iframes=5 srcdoc=0 next=False error=
 
 
 
@@ -394,7 +394,7 @@ Support Our Work
 
 General Contact Form
 
-Email
+X/Twitter
 This field is for validation purposes and should be left unchanged.
 Email
 
@@ -2614,6 +2614,272 @@ Sa
 10
 11
 12
+
+----
+
+Donate to Repair the World
+
+Close
+
+One time
+
+          Monthly
+
+    Choose a
+
+one-time
+ amount
+
+$360
+
+$180
+
+$98
+
+$36
+
+AED | United Arab Emirates Dirham
+AFN | Afghan Afghani
+ALL | Albanian Lek
+AMD | Armenian Dram
+ANG | Netherlands Antillean Guilder
+AOA | Angolan Kwanza
+ARS | Argentine Peso
+AUD | Australian Dollar
+AWG | Aruban Florin
+AZN | Azerbaijani Manat
+BAM | Bosnia And Herzegovina Convertible Mark
+BBD | Barbados Dollar
+BDT | Bangladeshi Taka
+BGN | Bulgarian Lev
+BHD | Bahraini Dinar
+BIF | Burundian Franc
+BMD | Bermudian Dollar (customarily Known As Bermuda Dollar)
+BND | Brunei Dollar
+BOB | Boliviano
+BRL | Brazilian Real
+BSD | Bahamian Dollar
+BTN | Bhutanese Ngultrum
+BWP | Botswana Pula
+BZD | Belize Dollar
+CAD | Canadian Dollar
+CDF | Congolese Franc
+CHF | Swiss Franc
+CLP | Chilean Peso
+CNY | Chinese Yuan
+COP | Colombian Peso
+CRC | Costa Rican Colon
+CVE | Cape Verde Escudo
+CZK | Czech Koruna
+DJF | Djiboutian Franc
+DKK | Danish Krone
+DOP | Dominican Peso
+DZD | Algerian Dinar
+EGP | Egyptian Pound
+ERN | Eritrean Nakfa
+ETB | Ethiopian Birr
+EUR | Euro
+FJD | Fiji Dollar
+FKP | Falkland Islands Pound
+GBP | Pound Sterling
+GEL | Georgian Lari
+GHS | Ghanaian Cedi
+GIP | Gibraltar Pound
+GMD | Gambian Dalasi
+GNF | Guinean Franc
+GTQ | Guatemalan Quetzal
+GYD | Guyanese Dollar
+HKD | Hong Kong Dollar
+HNL | Honduran Lempira
+HTG | Haitian Gourde
+HUF | Hungarian Forint
+IDR | Indonesian Rupiah
+ILS | Israeli New Shekel
+INR | Indian Rupee
+IQD | Iraqi Dinar
+ISK | Icelandic Króna
+JMD | Jamaican Dollar
+JOD | Jordanian Dinar
+JPY | Japanese Yen
+KES | Kenyan Shilling
+KGS | Kyrgyzstani Som
+KHR | Cambodian Riel
+KMF | Comoro Franc
+KRW | South Korean Won
+KWD | Kuwaiti Dinar
+KYD | Cayman Islands Dollar
+KZT | Kazakhstani Tenge
+LAK | Lao Kip
+LBP | Lebanese Pound
+LKR | Sri Lankan Rupee
+LRD | Liberian Dollar
+LSL | Lesotho Loti
+LYD | Libyan Dinar
+MAD | Moroccan Dirham
+MDL | Moldovan Leu
+MGA | Malagasy Ariary
+MKD | Macedonian Denar
+MMK | Myanma Kyat
+MNT | Mongolian Tugrik
+MOP | Macanese Pataca
+MUR | Mauritian Rupee
+MVR | Maldivian Rufiyaa
+MWK | Malawian Kwacha
+MXN | Mexican Peso
+MYR | Malaysian Ringgit
+MZN | Mozambican Metical
+NAD | Namibian Dollar
+NGN | Nigerian Naira
+NIO | Nicaraguan Córdoba
+NOK | Norwegian Krone
+NPR | Nepalese Rupee
+NZD | New Zealand Dollar
+OMR | Omani Rial
+PAB | Panamanian Balboa
+PEN | Peruvian Nuevo Sol
+PGK | Papua New Guinean Kina
+PHP | Philippine Peso
+PKR | Pakistani Rupee
+PLN | Polish Złoty
+PYG | Paraguayan Guaraní
+QAR | Qatari Riyal
+RON | Romanian New Leu
+RSD | Serbian Dinar
+RWF | Rwandan Franc
+SAR | Saudi Riyal
+SBD | Solomon Islands Dollar
+SCR | Seychelles Rupee
+SDG | Sudanese Pound
+SEK | Swedish Krona/kronor
+SGD | Singapore Dollar
+SHP | Saint Helena Pound
+SLL | Sierra Leonean Leone
+SOS | Somali Shilling
+SRD | Surinamese Dollar
+SSP | South Sudanese Pound
+STD | São Tomé And Príncipe Dobra
+SZL | Swazi Lilangeni
+THB | Thai Baht
+TJS | Tajikistani Somoni
+TMT | Turkmenistani Manat
+TND | Tunisian Dinar
+TOP | Tongan Paʻanga
+TRY | Turkish Lira
+TTD | Trinidad And Tobago Dollar
+TWD | New Taiwan Dollar
+TZS | Tanzanian Shilling
+UAH | Ukrainian Hryvnia
+UGX | Ugandan Shilling
+USD | United States Dollar
+UYU | Uruguayan Peso
+UZS | Uzbekistan Som
+VND | Vietnamese Dong
+VUV | Vanuatu Vatu
+WST | Samoan Tala
+XAF | CFA Franc BEAC
+XCD | East Caribbean Dollar
+XDR | Special Drawing Rights
+XOF | CFA Franc BCEAO
+XPF | CFP Franc
+YER | Yemeni Rial
+ZAR | South African Rand
+
+USD 
+
+    Continue
+
+            Choose Payment
+
+          One-time donation
+
+            $180.00 
+
+            Cover transaction fees
+
+            Transactions are secure and encrypted
+
+Debit or Credit
+
+Bank Transfer
+
+      Zip code 
+*
+
+Confirm your donation
+
+                One-time donation
+
+                    $180.00 
+
+USD
+
+Email
+
+                We partner with GoFundMe to power this page. By donating, you agree to our 
+Privacy Policy
+, along with the 
+GoFundMe Terms
+ and 
+GoFundMe Privacy Notice.
+
+            Donate Now
+
+Donor Information
+
+        One-time donation
+
+          $180.00 
+
+USD
+
+          First Name 
+*
+
+          Last Name 
+*
+
+        Email 
+*
+
+          It's okay to contact me in the future.
+
+        Phone Number 
+
+          Please enter a valid phone number.
+
+      Continue
+
+FAQs
+
+What impact does my donation make?
+
+Your gift powers meaningful Jewish service learning and vibrant Jewish communities across the country. See what donors like you make possible: https://report.werepair.org/
+
+Is this donation tax deductible?
+
+Yes. Repair the World is a 501(c)(3) tax-exempt organization. Your donation is tax-deductible within U.S. law. You’ll receive an email receipt to keep for your records.
+
+What is Repair the World's Tax ID (EIN)?
+
+Repair the World's Employer Identification Number (EIN) is 36-4524686.
+
+How can I donate?
+
+You can give online, by check (payable to Repair the World, 25 Broadway, 17th Fl, NY, NY 10004), or via stock (email us to learn more), real estate (through Investing in Communities), or platforms like Goodnation, My Tzedakah, Facebook, and Instagram. Many donors create Facebook fundraisers: https://rpr.world/fundraise. We're exploring crypto gifts—email development@weRepair.org to learn more.
+
+Can my employer match my donation?
+
+Possibly! Check your company’s matching gift policy and double your impact: werepair.org/employer-donation-matching
+
+Who can I contact with questions or special requests?
+
+Email development@weRepair.org for donation support, to request a physical acknowledgment, or to learn more about how your giving fuels thriving Jewish life.
+
+ Hey there! 
+
+ Sign in 
+
+ Share this page 
 
 ----
 

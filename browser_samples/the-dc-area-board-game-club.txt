@@ -1,6 +1,6 @@
 The DC Area Board Game Club
 https://www.meetup.com/dc-area-board-games/
-rendered 2026-11-28 01:00Z  status=200 chars=5423 iframes=4 srcdoc=0 next=False error=
+rendered 2026-11-28 22:48Z  status=200 chars=5353 iframes=3 srcdoc=0 next=False error=
 
 The DC Area Board Game Club | Meetup
 
@@ -200,26 +200,27 @@ B
 B
 J
 S
-Report Ad
 Remove ads
 Similar events nearby
 See all
-Creative Crafters Club- Chevy Chase
-Sat, Dec 5 · 4:00 PM EST
-by Golden Girls 2
-Chevy Chase Library - Montgomery County Libraries, 8005 Connecticut Ave, Chevy Chase, MD 20815, USA, Chevy Chase, MD, US
-Saturday Professionals Networking HourS [PLEASE READ]
-Sat, Dec 19 · 4:00 PM EST
-by DC Professionals: New In Town or Not!
-Lucky bar, 1221 Connecticut ave NW, Washington, DC, US
-Champagne & Sparkling Wine Tasting
-Fri, Dec 11 · 7:00 PM EST
-by DMV Wine Explorers
-Embassy of France, 4101 Reservoir Road North, Washington, DC, US
-🎁 Holiday Meet & Mingle at The VUE-**New Date 12-19-26**
-Sat, Dec 19 · 7:00 PM EST
-by Singles in the DMV
-VUE Rooftop, 515 15th St NW, Washington, DC 20004, USA, Washington, DC, US
+Swissmas & Christkindl Market at The Swiss Bakery
+Sun, Dec 13 · 11:30 AM EST
+by College Alumni Social
+The Swiss Bakery and Pastry Shop, 5224 Port Royal Road, Springfield, VA, US
+Zoo Lights.  A Million Lights, Great Friends & Holiday Magic!
+Tue, Dec 22 · 6:00 PM EST
+by Social Sips & Bites (SSB)
+National zoo, 3001 Connecticut Avenue Northwest, Washington, DC, US
+The Awesomely Awkward Social Club: Connect, Chat & Be You
+Wed, Dec 16 · 6:30 PM EST
+·
+Online
+by Awkward to Awesome: Confidence for the Socially Awkward
+Online
+🌲 Social Sips & Bites: Hike at Burke Lake - Free Entry!
+Sun, Nov 29 · 11:00 AM EST
+by Social Sips & Bites (SSB)
+Burke Lake Marina, 7315 Ox Road, Fairfax Station, VA, US
 meetupLogoHorizontal icon
 
 .
@@ -317,16 +318,8 @@ Confirm My Choices
 
 ----
 
-Rokt - Session Transfer
-
-----
-
 ns
 
 ----
 
-Rokt - Controller
-
-----
-
-Rokt Offer
+SafeFrame Container

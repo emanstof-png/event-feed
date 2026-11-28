@@ -1,6 +1,6 @@
 Interintellect
 https://interintellect.com/salons
-rendered 2026-11-28 00:52Z  status=200 chars=4713 iframes=0 srcdoc=0 next=False error=
+rendered 2026-11-28 22:40Z  status=200 chars=4716 iframes=0 srcdoc=0 next=False error=
 
 Salons | Interintellect
 Events
@@ -42,7 +42,7 @@ Wed, Dec 2
 Online
 Members Only
 Episode
-¿Qué significa vivir una buena vida?
+¿Qué hace que una vida merezca la pena?
 Hosted by:
 Zahira López Cámara
 Thu, Dec 3

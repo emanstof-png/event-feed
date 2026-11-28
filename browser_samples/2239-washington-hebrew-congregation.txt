@@ -1,6 +1,6 @@
 2239 (Washington Hebrew Congregation)
 https://www.whctemple.org/events/
-rendered 2026-11-28 00:49Z  status=200 chars=49796 iframes=0 srcdoc=0 next=False error=
+rendered 2026-11-28 22:36Z  status=200 chars=49329 iframes=0 srcdoc=0 next=False error=
 
 
 
@@ -487,7 +487,7 @@ If you would like to inquire about ASL interpretation or closed captioning pleas
 Rich Gordon
  at least one week in advance of the service, program, or event.
 
-				11/27/2026			
+				11/28/2026			
 
 				November 2026			
 
@@ -571,7 +571,7 @@ November 2 @ 6:45 pm
 
 		Washington Hebrew: The Place My Heart Loves	
 
-Washington Hebrew Congregation has grown alongside Washington, D.C., building a vibrant home for Jewish life through moments of profound change — in our world and in the Jewish community. As ...
+Washington Hebrew Congregation has grown alongside Washington, D.C., building a vibrant home for Jewish life through moments of profound change — in our world and in the Jewish community. As we approach our 175th anniversary, Washington Hebrew: The Place My Heart Loves will dive into our remarkable history, from our founding by an Act of ...
 
 Learn More
 
@@ -589,7 +589,7 @@ November 2 @ 6:45 pm
 
 		Adult B’nei Mitzvah Class	
 
-Become B’nei Mitzvah — At Any Age A nine-month journey of Torah, community, and personal transformation — designed for WHC adults ready to reach this milestone. REGISTER About the Program ...
+Become B’nei Mitzvah — At Any Age A nine-month journey of Torah, community, and personal transformation — designed for WHC adults ready to reach this milestone. REGISTER About the Program Whether you never had the opportunity growing up, are exploring Judaism later in life, or simply feel the time is finally right, Washington Hebrew Congregation’s ...
 
 Learn More
 
@@ -915,7 +915,7 @@ November 9 @ 9:30 am
 
 		WWHC Holiday Boutique	
 
-Come for the shopping, stay for the schmoozing Jewelry! Judaica! Clothing! Housewares! Home décor! Stationary! Sweet treats! And so much more! The Women of Washington Hebrew's Holiday Boutique is back for its 40th year! Get a head start on your holiday shopping or treat yourself (We won't tell). Browse 35+ vendors from across the country, ...
+Come for the shopping, stay for the schmoozing Jewelry! Judaica! Clothing! Housewares! Home décor! Stationary! Sweet treats! And so much more! The Women of Washington Hebrew's Holiday Boutique is back ...
 
 Learn More
 
@@ -1021,7 +1021,7 @@ November 11 @ 9:00 am
 
 		Day Off Camp Day	
 
-Washington Hebrew Congregation is thrilled to partner with Roly Poly Studio! When there’s no school, Roly Poly is the place to be from 9:00 am- 3:00 pm. Enjoy earth-friendly engagement for children ages 5-12, where children will play, explore nature, engage in art, and so much more. Each day includes pizza lunch. Children should bring snacks and ...
+Washington Hebrew Congregation is thrilled to partner with Roly Poly Studio! When there’s no school, Roly Poly is the place to be from 9:00 am- 3:00 pm. Enjoy earth-friendly engagement for children ...
 
 Learn More
 
@@ -1093,7 +1093,7 @@ November 11 @ 7:00 pm
 
 		Community Issues/Social Action (CISA) Meeting	
 
-Whether you are looking for stimulating discussion or direct involvement in projects and activities, we hope you will join us. Members of the committee are the Temple’s liaisons with community religious and social service organizations. We plan and run several major annual congregational events, including Martin Luther King Jr. Shabbat and Day of Service and ...
+Whether you are looking for stimulating discussion or direct involvement in projects and activities, we hope you will join us. Members of the committee are the Temple’s liaisons with community ...
 
 Learn More
 
@@ -1129,7 +1129,7 @@ November 13 @ 11:00 am
 
 		Mah Jongg with WWHC	
 
-Join the Women of WHC for a weekly game of Mah Jongg on Fridays at the Julia Bindeman Suburban Center. Everyone is welcome to try it out! You must become a WWHC member to play on an ongoing basis. For any questions or to confirm the time of this week’s game, please contact Hillary Blackton at hillary@divinelifeyoga.com $5 ...
+Join the Women of WHC for a weekly game of Mah Jongg on Fridays at the Julia Bindeman Suburban Center. Everyone is welcome to try it out! You must become a WWHC ...
 
 Learn More
 
@@ -2143,7 +2143,7 @@ December 4 @ 5:00 pm
 
 		Hanukkah Tot Shabbat & Family Dinner – Temple	
 
-It's time for latkes, candles, dreidels, and all the joy of the Festival of Lights! Friday night services are a fun, fulfilling event for families with young children (or grandchildren). Held twice each month (once at each of our locations), these evenings begin with an engaging, interactive Tot Shabbat service, which lasts about a half-hour ...
+It's time for latkes, candles, dreidels, and all the joy of the Festival of Lights! Friday night services are a fun, fulfilling event for families with young children (or grandchildren). ...
 
 Learn More
 

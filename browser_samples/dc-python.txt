@@ -1,6 +1,6 @@
 DC Python
 https://www.meetup.com/dcpython/
-rendered 2026-11-28 00:59Z  status=200 chars=4883 iframes=0 srcdoc=0 next=False error=
+rendered 2026-11-28 22:47Z  status=200 chars=4952 iframes=3 srcdoc=0 next=False error=
 
 DC Python Meetup | Meetup
 
@@ -219,26 +219,24 @@ J
 M
 Similar events nearby
 See all
+MoCo Code & Coffee/Cocoa December (@ Bethesda Green)
+Sun, Dec 13 · 2:00 PM EST
+by MoCo Code and Coffee
+Bethesda Green, 4825 Cordell Ave. Suite 200, Bethesda, MD, US
 Claude Cowork: What AI Agent Skills Are + How to Customize Them
 Tue, Dec 1 · 7:00 PM EST
 ·
 Online
 by Above the Model
 Online
-MoCo Code & Coffee/Cocoa December (@ Bethesda Green)
-Sun, Dec 13 · 2:00 PM EST
-by MoCo Code and Coffee
-Bethesda Green, 4825 Cordell Ave. Suite 200, Bethesda, MD, US
 AI Agents at Work | Editing Media and Learning from Feedback
 Tue, Dec 1 · 6:00 PM EST
 by Generative AI DC
 2112 Pennsylvania Ave NW, 2112 Pennsylvania Ave NW, Washington, DC 20037, USA, Washington, DC, US
-QuantumGS: Quantum Encoding Framework for Gaussian Splatting
-Sat, Nov 28 · 12:00 PM EST
-·
-Online
+Quantum Deep Learning: A Comprehensive Review
+Sat, Dec 5 · 10:00 AM EST
 by Washington Quantum Computing Meetup
-Online
+Location not specified yet
 meetupLogoHorizontal icon
 
 .
@@ -331,3 +329,15 @@ checkbox label
 label
 
 Confirm My Choices
+
+----
+
+Rokt - Session Transfer
+
+----
+
+Rokt - Controller
+
+----
+
+Rokt Offer

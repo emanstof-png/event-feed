@@ -1,6 +1,6 @@
 Yoga District
 https://clients.mindbodyonline.com/classic/ws?studioid=2070&stype=-7&sView=week&sLoc=0
-rendered 2026-11-28 00:49Z  status=200 chars=31287 iframes=0 srcdoc=0 next=False error=
+rendered 2026-11-28 22:37Z  status=200 chars=31244 iframes=0 srcdoc=0 next=False error=
 
 
 
@@ -181,8 +181,6 @@ Jackie P.
 Jamie W.
 
 Jannie K.
-
-Jasmine C
 
 Jason H.
 
@@ -1371,8 +1369,7 @@ Denesia
 1 hour
 11:15 am  EST
 (Glover) Core and Restore @ 2319 Wisconsin Ave NW
-Carla C.
-2319 Wisconsin Ave NW 
+Cancelled Today
 50 minutes
 11:15 am  EST
 (Online) Prenatal Yoga
@@ -1468,7 +1465,7 @@ Zoom 1
 1 hour &15 minutes
 9:00 am  EST
 (Dupont) Gentle Yoga 1-1.5 @ 1605 Connecticut Ave NW
-Sabrina V.
+AJ C.
 1605 Connecticut Ave NW 2nd Fl
 1 hour
 9:00 am  EST
@@ -1707,7 +1704,7 @@ To finish connecting with Facebook, please enter the email and password you use 
 
 Create an Account
 
-11/27/2026 7:49:35 PM in District of Columbia
+11/28/2026 5:37:17 PM in District of Columbia
 
 Privacy Policy
 
@@ -1856,8 +1853,6 @@ Jackie P.
 Jamie W.
 
 Jannie K.
-
-Jasmine C
 
 Jason H.
 

@@ -1,6 +1,6 @@
 Rock Creek Conservancy
 https://www.rockcreekconservancy.org/calendar
-rendered 2026-11-28 00:59Z  status=200 chars=19806 iframes=3 srcdoc=0 next=False error=
+rendered 2026-11-28 22:47Z  status=200 chars=18688 iframes=3 srcdoc=0 next=False error=
 
 
 
@@ -267,10 +267,10 @@ Venues
  Free-A-Tree Pledge 
  Thu, Jan 1 
  — Fri, Jan 1  
- Day 331 of 365 
+ Day 332 of 365 
  Nov 
- 27 
- Fri 
+ 28 
+ Sat 
  Dec 
  31 
  Fri 
@@ -280,34 +280,15 @@ English ivy, and other invasive plants, are a major threat to the health of the 
  Individual Cleanup Registration Form 
  Thu, Jan 1 
  — Fri, Jan 1  
- Day 331 of 365 
+ Day 332 of 365 
  Nov 
- 27 
- Fri 
+ 28 
+ Sat 
  Dec 
  31 
  Fri 
 
 Trash is a visible form of stormwater pollution, a major threat to water quality and park health. Litter removal makes the parklands cleaner, safer, and more beautiful for all. Make a difference for R…
- Litter Cleanup at Picnic Grove #1 
- Fri, Nov 27 @ 10:00am 
- Nov 
- 27 
- Fri 
-
-Litter Cleanup at Picnic Grove #1
-Friday, November 27,  10:00 AM -  12:00 PM
-Join Rock Creek Conservancy, the National Park Service, and Blue Planet Scuba for a litter removal restoration event in Roc…
- Roosevelt Hike at Rock Creek Park 
- Fri, Nov 27 @ 2:00pm 
- Nov 
- 27 
- Fri 
-
-Roosevelt Hike at Rock Creek Park
-Friday, November 27,  2:00 PM - 3:00 PM
-Join the National Park Service for this community event:
-Lace up your hiking boots and follow in the footsteps of Theodore Roo…
  Invasive Removal at Piney Branch 
  Sat, Nov 28 @ 10:00am 
  Nov 
@@ -538,10 +519,10 @@ Venues
  Free-A-Tree Pledge 
  Thu, Jan 1 
  — Fri, Jan 1  
- Day 331 of 365 
+ Day 332 of 365 
  Nov 
- 27 
- Fri 
+ 28 
+ Sat 
  Dec 
  31 
  Fri 
@@ -551,34 +532,15 @@ English ivy, and other invasive plants, are a major threat to the health of the 
  Individual Cleanup Registration Form 
  Thu, Jan 1 
  — Fri, Jan 1  
- Day 331 of 365 
+ Day 332 of 365 
  Nov 
- 27 
- Fri 
+ 28 
+ Sat 
  Dec 
  31 
  Fri 
 
 Trash is a visible form of stormwater pollution, a major threat to water quality and park health. Litter removal makes the parklands cleaner, safer, and more beautiful for all. Make a difference for R…
- Litter Cleanup at Picnic Grove #1 
- Fri, Nov 27 @ 10:00am 
- Nov 
- 27 
- Fri 
-
-Litter Cleanup at Picnic Grove #1
-Friday, November 27,  10:00 AM -  12:00 PM
-Join Rock Creek Conservancy, the National Park Service, and Blue Planet Scuba for a litter removal restoration event in Roc…
- Roosevelt Hike at Rock Creek Park 
- Fri, Nov 27 @ 2:00pm 
- Nov 
- 27 
- Fri 
-
-Roosevelt Hike at Rock Creek Park
-Friday, November 27,  2:00 PM - 3:00 PM
-Join the National Park Service for this community event:
-Lace up your hiking boots and follow in the footsteps of Theodore Roo…
  Invasive Removal at Piney Branch 
  Sat, Nov 28 @ 10:00am 
  Nov 

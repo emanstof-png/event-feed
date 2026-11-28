@@ -1,6 +1,6 @@
 Carnegie Science
 https://carnegiescience.edu/events
-rendered 2026-11-28 01:00Z  status=200 chars=17174 iframes=4 srcdoc=0 next=False error=
+rendered 2026-11-28 22:48Z  status=200 chars=17174 iframes=4 srcdoc=0 next=False error=
 
 
 

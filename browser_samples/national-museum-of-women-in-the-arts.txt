@@ -1,6 +1,6 @@
 National Museum of Women in the Arts
 https://secure.nmwa.org/events
-rendered 2026-11-28 00:49Z  status=200 chars=3864 iframes=1 srcdoc=0 next=False error=
+rendered 2026-11-28 22:37Z  status=200 chars=3803 iframes=1 srcdoc=0 next=False error=
 
 
 
@@ -70,7 +70,7 @@ Month
 
 Select Day
 
-November 27, 2026
+November 28, 2026
 
 Previous day
 
@@ -224,10 +224,6 @@ Friday 27 November 2026
 
 Saturday 28 November 2026
 
-Daily Admission
-
-, 
-
           29
 
 Sunday 29 November 2026
@@ -282,12 +278,6 @@ Daily Admission
 
 November 2026
 
-November 28, 2026
-
-Daily Admission
-
-, 
-
 November 29, 2026
 
 Daily Admission
@@ -304,17 +294,17 @@ List View
 
 Select start date
 
-November 27, 2026
+November 28, 2026
 
                     to
 
 Select end date
 
-May 27, 2027
+May 28, 2027
 
                     Reset Date Range
 
-Nov 27, 2026 – May 27, 2027
+Nov 28, 2026 – May 28, 2027
 
 Footer
 

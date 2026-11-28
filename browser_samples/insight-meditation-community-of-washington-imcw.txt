@@ -1,6 +1,6 @@
 Insight Meditation Community of Washington (IMCW)
 https://imcw.org/events/
-rendered 2026-11-28 00:50Z  status=200 chars=9204 iframes=1 srcdoc=0 next=False error=
+rendered 2026-11-28 22:38Z  status=200 chars=9174 iframes=1 srcdoc=0 next=False error=
 
 
 
@@ -134,7 +134,6 @@ Morning
 Afternoon
 Evening
 
-DC >  Washington > Tenleytown
 DC > Washington > Cardoza
 DC > Washington > Takoma/Takoma Park
 DC > Washington > Takoma/Takoma Park
@@ -493,7 +492,7 @@ We'll send you practice opportunities with our community of teachers. Unsubscrib
 
 Payment options
 
-1 + 7 = 
+6 + 9 = 
 
 TAKE ME TO THE SERIES!
 

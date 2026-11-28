@@ -1,6 +1,6 @@
 Martha's Table
 https://volunteer.marthastable.org/calendar/
-rendered 2026-11-28 00:59Z  status=200 chars=33663 iframes=0 srcdoc=0 next=False error=
+rendered 2026-11-28 22:46Z  status=200 chars=33663 iframes=0 srcdoc=0 next=False error=
 
 
 
@@ -1393,9 +1393,9 @@ Martha's Outfitters Assistant AM
 
                     26
 
-27
+                    27
 
-                    28
+28
 
                     29
 
