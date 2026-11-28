@@ -1,6 +1,6 @@
 Salsa Vida (DMV aggregator)
 https://www.salsavida.com/guides/dc-maryland-virginia-dmv/washington-dc/
-fetched 2026-11-28 00:48Z  status=200 chars=14356 error=
+fetched 2026-11-28 22:36Z  status=200 chars=14044 error=
 
 Salsa Dancing & Bachata Events in Washington DC – 2026–2027 Calendar
                   English                
@@ -53,7 +53,7 @@ DC, Maryland & Virginia
 Washington DC
 Salsa & Bachata Dancing in Washington DC
 					Browse our calendar of salsa and bachata classes, socials, and dance events in Washington DC. Find beginner lessons, workshops, local dance studios, dance parties, and upcoming festivals, all in one place.											
-83 upcoming dance events in the next 30 days.
+78 upcoming dance events in the next 30 days.
 Add Event
 Salsa + Bachata
 Both
@@ -82,8 +82,6 @@ Explore Washington DC dance events
 List View
 Calendar View
 View Map
-Fri
-Nov 27
 Sat
 Nov 28
 Sun
@@ -110,63 +108,12 @@ Wed
 Dec 9
 Thu
 Dec 10
+Fri
+Dec 11
 Select Date
     Show nearby dance events  
 Loading events...
-Friday, November 27, 2026 (Today)
-Salsa, Class
-Class
-Salsa
-6:00 PM - 7:45 PM
-Salsa Classes at DanceSport Dupont
-                                Washington DC            
-Friday, Nov 27, 2026
-Share Event
-Bachata, Class
-Class
-Bachata
-6:30 PM - 9:50 PM
-Salsa With Silvia DC Bachata Group Classes
-                                Washington DC            
-Friday, Nov 27, 2026
-Share Event
-Bachata, Class
-Class
-Bachata
-7:00 PM - 7:50 PM
-Beginner Bachata Fundamentals at DanceSport Dupont
-                                Washington DC            
-Friday, Nov 27, 2026
-Share Event
-Salsa, Class & Social
-Class & Social
-Salsa
-7:00 PM - 3:00 AM
-Perreo Friday at Café Citron
-                                Washington DC            
-Friday, Nov 27, 2026
-Share Event
-Salsa + Bachata, Class & Social
-Class & Social
-Salsa + Bachata
-8:00 PM - 11:00 PM
-Salsa/Bachata Dance Class & Party w/ Yoii Moore
-                                                        Live Music                        
-                                Washington DC            
-Friday, Nov 27, 2026
-Share Event
-Salsa, Social
-Social
-Salsa
-11:00 PM - 3:00 AM
-Cuba Libre Nights DJ Dance Party
-                                Washington DC            
-Friday, Nov 27, 2026
-Share Event
-Events near you
-Loading Map
-Open full map
-Saturday, November 28, 2026
+Saturday, November 28, 2026 (Today)
 Bachata, Class
 Class
 Bachata
@@ -216,6 +163,9 @@ Mr. Mambo’s Salsa Bachata Social
                                 Silver Spring            
 Saturday, Nov 28, 2026
 Share Event
+Events near you
+Loading Map
+Open full map
 Sunday, November 29, 2026
 Bachata, Class & Social
 Class & Social
@@ -281,17 +231,17 @@ Share Event
 Salsa, Class & Social
 Class & Social
 Salsa
-7:00 PM
-Wednesday Salsa Nights at Casta’s
-                                                        Free                        
+7:00 PM - 2:00 AM
+Salsa con Candela Wednesday
                                 Washington DC            
 Wednesday, Dec 2, 2026
 Share Event
 Salsa, Class & Social
 Class & Social
 Salsa
-7:00 PM - 2:00 AM
-Salsa con Candela Wednesday
+7:00 PM
+Wednesday Salsa Nights at Casta’s
+                                                        Free                        
                                 Washington DC            
 Wednesday, Dec 2, 2026
 Share Event
@@ -460,17 +410,17 @@ Share Event
 Salsa, Class & Social
 Class & Social
 Salsa
-7:00 PM
-Wednesday Salsa Nights at Casta’s
-                                                        Free                        
+7:00 PM - 2:00 AM
+Salsa con Candela Wednesday
                                 Washington DC            
 Wednesday, Dec 9, 2026
 Share Event
 Salsa, Class & Social
 Class & Social
 Salsa
-7:00 PM - 2:00 AM
-Salsa con Candela Wednesday
+7:00 PM
+Wednesday Salsa Nights at Casta’s
+                                                        Free                        
                                 Washington DC            
 Wednesday, Dec 9, 2026
 Share Event
@@ -492,6 +442,47 @@ Salsa With Silvia DC Bachata Group Classes
                                 Washington DC            
 Thursday, Dec 10, 2026
 Share Event
+Friday, December 11, 2026
+Salsa, Class
+Class
+Salsa
+6:00 PM - 7:45 PM
+Salsa Classes at DanceSport Dupont
+                                Washington DC            
+Friday, Dec 11, 2026
+Share Event
+Bachata, Class
+Class
+Bachata
+6:30 PM - 9:50 PM
+Salsa With Silvia DC Bachata Group Classes
+                                Washington DC            
+Friday, Dec 11, 2026
+Share Event
+Bachata, Class
+Class
+Bachata
+7:00 PM - 7:50 PM
+Beginner Bachata Fundamentals at DanceSport Dupont
+                                Washington DC            
+Friday, Dec 11, 2026
+Share Event
+Salsa, Class & Social
+Class & Social
+Salsa
+7:00 PM - 3:00 AM
+Perreo Friday at Café Citron
+                                Washington DC            
+Friday, Dec 11, 2026
+Share Event
+Salsa, Social
+Social
+Salsa
+11:00 PM - 3:00 AM
+Cuba Libre Nights DJ Dance Party
+                                Washington DC            
+Friday, Dec 11, 2026
+Share Event
 Load More Events
 Loading calendar...
 From Salsa Vida
@@ -510,7 +501,7 @@ Baila DC serves the Washington, DC metro area with five levels of On2 salsa clas
 ›
 Learn More About Salsa & Bachata in Washington DC
 How many salsa and bachata events are coming up in Washington DC?
-Washington DC has 83 upcoming salsa and bachata events in the next 30 days.
+Washington DC has 78 upcoming salsa and bachata events in the next 30 days.
 Is there salsa or bachata dancing today in Washington DC?
 Yes. Check the “Today” tab for today’s Latin dance events.
 Are there any free Latin dance socials in Washington DC?

@@ -1,10 +1,9 @@
 Hill Center DC
 https://www.hillcenterdc.org/calendar/
-fetched 2026-11-28 00:48Z  status=200 chars=76269 error=
+fetched 2026-11-28 22:36Z  status=200 chars=100617 error=
 
 Program Calendar – Hill Center DC
 Skip to content
-Hill Center will be closed Thursday, November 26 and Friday, November 27 for Thanksgiving. We reopen for regularly scheduled classes and activities Saturday, November 28 at 9:00 a.m.
 Facebook
 Instagram
 Bluesky
@@ -104,7 +103,7 @@ Events
 			Month		
 			Day		
 	This Month
-				2026-11-27			
+				2026-11-28			
 				November 2026			
 		Select date.	
 Browse by category
@@ -147,7 +146,7 @@ Sunday, November 1 @ 11:00 am
  - 
 2:00 pm
 		Master Chef Featuring Celebrated Pastry Chef Padua Player: Sweet & Savory Pie Perfection SOLD OUT! 	
-Join Pie Perfection with SugaChef—The Sweet & Savory Edition, where you’ll learn to craft the ultimate sweet and savory pies from scratch. In class, you’ll make your own flaky, golden…
+Join Pie Perfection with SugaChef—The Sweet & Savory Edition, where you’ll learn to craft the ultimate sweet and savory pies from scratch. In class, you’ll make your own flaky, golden crust and assemble flavorful fillings—one indulgent and sweet, and another satisfying and savory—so you leave with confidence, a delicious new skill, and a homemade pie…
 		$100.00	
 			4 events		
 			2		
@@ -161,7 +160,7 @@ Monday, November 2 @ 5:00 pm
  - 
 6:30 pm
 		Knitting for Beginners with Paula Lytle	
-This class will introduce you to the basic techniques you need to make a wide variety of item (stitches, cast-ons & off, decreases & increases) as well as how to…
+This class will introduce you to the basic techniques you need to make a wide variety of item (stitches, cast-ons & off, decreases & increases) as well as how to choose and read a pattern, and all about yarn!  The instructor can provide an initial pair of needles and yarn to start, but you can…
 		$325.00	
 		6:00 pm	
  - 
@@ -171,7 +170,7 @@ Monday, November 2 @ 6:00 pm
  - 
 8:00 pm
 		Kitchen Basics: Intermediate Techniques with Chef Wendi James	
-This series is intended for students who have completed the Kitchen Basics: Beginner's Series - Essential Techniques or have comparable skills.   Class #1 - Monday, November 2nd, 6-8pm Salmon…
+This series is intended for students who have completed the Kitchen Basics: Beginner's Series - Essential Techniques or have comparable skills.   Class #1 - Monday, November 2nd, 6-8pm Salmon en Papillote Asparagus with Lemon Butter Parmesan Sauce Roasted Golden Potatoes Fruit Crostata Class #2 - Monday, November 9th, 6-8pm Red Wine Braised Short Ribs…
 		$185.00	
 		6:00 pm	
  - 
@@ -181,7 +180,7 @@ Monday, November 2 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Advanced – Fall 2026	
-Embark on an enriching linguistic adventure with our Advanced French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate…
+Embark on an enriching linguistic adventure with our Advanced French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate advanced grammar structures, explore nuanced verb tenses, and expand your vocabulary to articulate complex ideas. Engage in spirited discussions, analyze challenging texts, and refine your…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -191,7 +190,7 @@ Monday, November 2 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Intermediate Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop…
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your language skills so that you can communicate successfully in the language. For that reason, the course includes a variety of components designed to allow…
 			Get Tickets		
 		$210.00 – $349.00	
 			4 events		
@@ -206,7 +205,7 @@ Tuesday, November 3 @ 3:30 pm
  - 
 8:00 pm
 		Piano and Voice Lessons with Ms. Alice	
-Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often…
+Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often landed leading roles in musical theater productions at school and in community theaters. Alice studied music at the University of Maryland, College Park where she…
 		6:00 pm	
  - 
 			7:30 pm		
@@ -215,7 +214,7 @@ Tuesday, November 3 @ 6:00 pm
  - 
 7:30 pm
 		Kitchen 101: Knife Skills w/ Chef Wendi James	
-Learning how to properly yield a knife is key to cooking great meals safely. Do you want to learn how to chop vegetables like a pro or learn the proper…
+Learning how to properly yield a knife is key to cooking great meals safely. Do you want to learn how to chop vegetables like a pro or learn the proper uses for certain knives? Join Chef Wendi James in Hill Center’s kitchen as she teaches the essentials of knife skills for beginners! Learn the techniques…
 		$49.00	
 		6:00 pm	
  - 
@@ -225,7 +224,7 @@ Tuesday, November 3 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Beginner – Fall 2026	
-While fluency is developed over years, confidence is built in the classroom. In this blended Beginner level class, the instructor will introduce the alphabet and the basic tenets of the…
+While fluency is developed over years, confidence is built in the classroom. In this blended Beginner level class, the instructor will introduce the alphabet and the basic tenets of the French language. You will learn numbers, days of the week, and months of the year and dive into a crossword puzzle to learn basic vocabulary.…
 		$199.00 – $349.00	
 		6:15 pm	
  - 
@@ -235,7 +234,7 @@ Tuesday, November 3 @ 6:15 pm
  - 
 8:15 pm
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 			8 events		
 			4		
 		8 events,
@@ -248,7 +247,7 @@ Wednesday, November 4 @ 10:10 am
  - 
 10:50 am
 		Tippi Toes: Toddler & Me	
-Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun,…
+Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. This type of class includes mom or dad, another loved one or a caretaker participating in the class along with the…
 		3:30 pm	
  - 
 			8:00 pm		
@@ -257,7 +256,7 @@ Wednesday, November 4 @ 3:30 pm
  - 
 8:00 pm
 		Piano and Voice Lessons with Ms. Alice	
-Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often…
+Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often landed leading roles in musical theater productions at school and in community theaters. Alice studied music at the University of Maryland, College Park where she…
 		4:45 pm	
  - 
 			5:30 pm		
@@ -266,7 +265,7 @@ Wednesday, November 4 @ 4:45 pm
  - 
 5:30 pm
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		5:00 pm	
  - 
 			6:30 pm		
@@ -275,7 +274,7 @@ Wednesday, November 4 @ 5:00 pm
  - 
 6:30 pm
 		The Knitting Club: Intermediate Class with Wine & Community with Paula Lytle	
-Would you like to hone your knitting skills with a manageable project?  Are you interested in trying a new technique in knitting: colorwork, lace, cables, etc. Or do you have…
+Would you like to hone your knitting skills with a manageable project?  Are you interested in trying a new technique in knitting: colorwork, lace, cables, etc. Or do you have a knitting problem or an unfinished project that you would like to solve and/or finish? This is your class!  Join The Knitting Club at Hill…
 		$325.00	
 		5:40 pm	
  - 
@@ -285,7 +284,7 @@ Wednesday, November 4 @ 5:40 pm
  - 
 6:25 pm
 		Tippi Toes: Tippi Pro	
-Tippi Pro takes our Ballet Tap Jazz combo class to a whole new level - introducing more complex dance steps, combos, and steps across the floor in the same upbeat,…
+Tippi Pro takes our Ballet Tap Jazz combo class to a whole new level - introducing more complex dance steps, combos, and steps across the floor in the same upbeat, FUN Tippi Toes way! This class is designed for 6-9 year olds and builds on concepts learned in prior Tippi Toes classes. No prior dance…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -294,7 +293,7 @@ Wednesday, November 4 @ 6:00 pm
  - 
 8:00 pm
 		American Mahjong with DC Mahj Collective	
-Join us for American Mahjong - every other Wednesday! Beginners and old hands are welcome. Beginner Mahjong @ The Hill Center ($75) Learn to play American Mahjong in just one…
+Join us for American Mahjong - every other Wednesday! Beginners and old hands are welcome. Beginner Mahjong @ The Hill Center ($75) Learn to play American Mahjong in just one lesson! We'll teach you the tiles, the setup, the game and you'll leave knowing how to play. Each participant will get one of our instructional…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -303,7 +302,7 @@ Wednesday, November 4 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Intermediate II – Fall 2026	
-Embark on an enriching linguistic adventure with our Intermediate French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate…
+Embark on an enriching linguistic adventure with our Intermediate French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate advanced grammar structures, explore nuanced verb tenses, and expand your vocabulary to articulate complex ideas. Engage in spirited discussions, analyze challenging texts, and refine your…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -313,7 +312,7 @@ Wednesday, November 4 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Advanced Intermediate Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. This course is designed for students who already have a strong foundation in Spanish and want to…
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. This course is designed for students who already have a strong foundation in Spanish and want to continue developing their fluency and confidence. With a greater emphasis on conversation, students will have frequent opportunities to discuss different topics, express opinions, and communicate…
 		$210.00 – $349.00	
 			3 events		
 			5		
@@ -327,7 +326,7 @@ Thursday, November 5 @ 5:00 pm
  - 
 6:30 pm
 		Make a Sweater with Paula Lytle	
-If you have a grasp of basic knitting techniques and always wanted to make the jump to knitting a sweater, this is your class. We will be knitting a sweater…
+If you have a grasp of basic knitting techniques and always wanted to make the jump to knitting a sweater, this is your class. We will be knitting a sweater in the round with raglan shoulders, either in worsted or bulky weight. The pattern will be provided by the instructor, but you will need to…
 		$325.00	
 		6:00 pm	
  - 
@@ -337,8 +336,7 @@ Thursday, November 5 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Beginner Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your…
-			Get Tickets		
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your language skills so that you can communicate successfully in the language. For that reason, the course includes a variety of components designed to allow you…
 		$210.00 – $349.00	
 		6:15 pm	
  - 
@@ -348,7 +346,7 @@ Thursday, November 5 @ 6:15 pm
  - 
 8:15 pm
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 			1 event		
 			6		
 		1 event,
@@ -375,7 +373,7 @@ Saturday, November 7 @ 9:00 am
  - 
 11:00 am
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 		9:00 am	
  - 
 			11:00 pm		
@@ -384,7 +382,7 @@ Saturday, November 7 @ 9:00 am
  - 
 11:00 pm
 		Immersive Saturday Spanish for Kids by Go Spanish Now – Confident Communicators (Ages 9–14)	
-Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence,…
+Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence, and help children start speaking Spanish naturally. Through engaging games, music, and interactive activities led by experienced native Spanish-speaking instructors, our small-group classes provide the…
 		$306.00	
 		9:00 am	
  - 
@@ -394,7 +392,7 @@ Saturday, November 7 @ 9:00 am
  - 
 11:00 am
 		Immersive Saturday Spanish for Kids by Go Spanish Now – Young Explorers (Ages 4–8)	
-Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence,…
+Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence, and help children start speaking Spanish naturally. Through engaging games, music, and interactive activities led by experienced native Spanish-speaking instructors, our small-group classes provide the…
 		$306.00	
 		9:30 am	
  - 
@@ -404,7 +402,7 @@ Saturday, November 7 @ 9:30 am
  - 
 10:00 am
 		Tippi Toes: Baby Ballet	
-This class is a wonderful transition between Toddler & Me and Ballet, Tap & Jazz class. Music, movement, balance and the basic dance steps are introduced in a fun, friendly…
+This class is a wonderful transition between Toddler & Me and Ballet, Tap & Jazz class. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. The dancers do not have mom, dad or another loved one by their side during the class, so this class is great…
 		10:00 am	
  - 
 			11:00 am		
@@ -413,7 +411,7 @@ Saturday, November 7 @ 10:00 am
  - 
 11:00 am
 		Woolfolk Academy Dance – Jr. Ballet (Ages 5-8)	
-Jr. Ballet is designed for movers ages 5-8 who enjoy ballet dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun.This class introduces foundational…
+Jr. Ballet is designed for movers ages 5-8 who enjoy ballet dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun.This class introduces foundational ballet skills, technique and vocabulary that will transfer well in ballet classes as they progress. Students will also learn the history of ballet throughout the…
 		10:10 am	
  - 
 			10:50 am		
@@ -422,7 +420,7 @@ Saturday, November 7 @ 10:10 am
  - 
 10:50 am
 		Tippi Toes: Toddler & Me	
-Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun,…
+Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. This type of class includes mom or dad, another loved one or a caretaker participating in the class along with the…
 		10:10 am	
  - 
 			10:45 am		
@@ -431,7 +429,7 @@ Saturday, November 7 @ 10:10 am
  - 
 10:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		11:00 am	
  - 
 			11:45 am		
@@ -440,7 +438,7 @@ Saturday, November 7 @ 11:00 am
  - 
 11:45 am
 		Woolfolk Academy Dance – Creative Movement (Ages 3-4)	
-This class is designed for movers ages 3-4 who enjoy dancing. It focuses on creativity, coordination, musicality, and confidence in a fun and nurturing environment. This class introduces foundational dance…
+This class is designed for movers ages 3-4 who enjoy dancing. It focuses on creativity, coordination, musicality, and confidence in a fun and nurturing environment. This class introduces foundational dance skills that will transfer well in any dance class. TUITION & FEES: $420 for the full fall term. $360 for classes and a $20 registration…
 		11:00 am	
  - 
 			1:00 pm		
@@ -449,7 +447,7 @@ Saturday, November 7 @ 11:00 am
  - 
 1:00 pm
 		Pad See Ew + Thai Spring Rolls with Chef Wilma	
-As the holidays are near, it’s time to up your kitchen game. Add some flare to the table with some Asian flavors. In the last of the three-part Noodles &…
+As the holidays are near, it’s time to up your kitchen game. Add some flare to the table with some Asian flavors. In the last of the three-part Noodles & App series, you’ll make the dish that should be more famous than Pad Thai because it’s so much better — Pad See Ew — and…
 		$79.00	
 		11:00 am	
  - 
@@ -459,7 +457,7 @@ Saturday, November 7 @ 11:00 am
  - 
 11:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-4 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-4 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		11:00 am	
  - 
 			11:45 am		
@@ -468,7 +466,7 @@ Saturday, November 7 @ 11:00 am
  - 
 11:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 5-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 5-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		12:00 pm	
  - 
 			1:00 pm		
@@ -477,7 +475,7 @@ Saturday, November 7 @ 12:00 pm
  - 
 1:00 pm
 		Woolfolk Academy Dance – Jr. Hip Hop (Ages 5-8)	
-Jr. Hip Hop is designed for movers ages 5-8 who enjoy hip hop dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun. This…
+Jr. Hip Hop is designed for movers ages 5-8 who enjoy hip hop dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun. This class introduces foundational hip hop skills, technique and vocabulary that will transfer well in hip hop classes as they progress. Students will also learn the…
 		12:00 pm	
  - 
 			12:45 pm		
@@ -486,7 +484,7 @@ Saturday, November 7 @ 12:00 pm
  - 
 12:45 pm
 		Tippi Toes:  Hip Hop	
-Do you love to dance around the house listening to great music? Have you ever wanted to play freeze dance or do a line dance? Tippi Toes teachers will have…
+Do you love to dance around the house listening to great music? Have you ever wanted to play freeze dance or do a line dance? Tippi Toes teachers will have you dancin' to the beat in no time! Our Hip Hop class starts with warm-ups and stretching and quickly moves into learning hip hop choreography…
 			2 events		
 			8		
 		2 events,
@@ -499,7 +497,7 @@ Sunday, November 8 @ 11:00 am
  - 
 2:00 pm
 		Master Chef Featuring 3-time James Beard Award Winner Joe Yonan: A Plant-based Holiday Feast SOLD OUT! 	
-Join Joe Yonan — best-selling cookbook author (“Cool Beans,” “Mastering the Art of Plant-Based Cooking”), three-time James Beard Award winner, and former longtime Food editor at The Washington Post —…
+Join Joe Yonan — best-selling cookbook author (“Cool Beans,” “Mastering the Art of Plant-Based Cooking”), three-time James Beard Award winner, and former longtime Food editor at The Washington Post — for a class on building a glorious plant-based menu for the holidays. You’ll learn to make: Harissa-roasted carrot and white bean dip Persian-style stuffed delicata…
 		$125.00	
 		1:30 pm	
  - 
@@ -509,7 +507,7 @@ Sunday, November 8 @ 1:30 pm
  - 
 3:30 pm
 		EAST WORKSHOP: Poetry with Taru Thompson	
-Words come alive in this inspiring EAST Kids Arts Workshop led by poet and educator Taru Thompson. Young writers will explore poetry as a creative tool for self-expression, storytelling, and…
+Words come alive in this inspiring EAST Kids Arts Workshop led by poet and educator Taru Thompson. Young writers will explore poetry as a creative tool for self-expression, storytelling, and reflection. Through fun prompts, group activities, and gentlediscussion, kids will learn how to turn their thoughts, feelings, and observations into poems. Drawing inspiration from nature,…
 			4 events		
 			9		
 		4 events,
@@ -522,7 +520,7 @@ Monday, November 9 @ 6:00 pm
  - 
 8:00 pm
 		Kitchen Basics: Intermediate Techniques with Chef Wendi James	
-This series is intended for students who have completed the Kitchen Basics: Beginner's Series - Essential Techniques or have comparable skills.   Class #1 - Monday, November 2nd, 6-8pm Salmon…
+This series is intended for students who have completed the Kitchen Basics: Beginner's Series - Essential Techniques or have comparable skills.   Class #1 - Monday, November 2nd, 6-8pm Salmon en Papillote Asparagus with Lemon Butter Parmesan Sauce Roasted Golden Potatoes Fruit Crostata Class #2 - Monday, November 9th, 6-8pm Red Wine Braised Short Ribs…
 		$185.00	
 		6:00 pm	
  - 
@@ -532,7 +530,7 @@ Monday, November 9 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Advanced – Fall 2026	
-Embark on an enriching linguistic adventure with our Advanced French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate…
+Embark on an enriching linguistic adventure with our Advanced French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate advanced grammar structures, explore nuanced verb tenses, and expand your vocabulary to articulate complex ideas. Engage in spirited discussions, analyze challenging texts, and refine your…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -542,7 +540,7 @@ Monday, November 9 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Intermediate Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop…
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your language skills so that you can communicate successfully in the language. For that reason, the course includes a variety of components designed to allow…
 			Get Tickets		
 		$210.00 – $349.00	
 		6:30 pm	
@@ -553,7 +551,7 @@ Monday, November 9 @ 6:30 pm
  - 
 8:00 pm
 		Contemporary Watercolors Course with Christine Vineyard	
-Join us for a contemporary approach to painting with watercolors with Christine Vineyard. Students will learn how to use several different types of watercolor paints (tube, liquid and pencils) and…
+Join us for a contemporary approach to painting with watercolors with Christine Vineyard. Students will learn how to use several different types of watercolor paints (tube, liquid and pencils) and approach them in a contemporary way. This class will give students the skills to create paintings on their own with a variety of materials, many…
 		$131.00	
 			6 events		
 			10		
@@ -567,7 +565,7 @@ Tuesday, November 10 @ 3:30 pm
  - 
 8:00 pm
 		Piano and Voice Lessons with Ms. Alice	
-Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often…
+Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often landed leading roles in musical theater productions at school and in community theaters. Alice studied music at the University of Maryland, College Park where she…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -576,7 +574,7 @@ Tuesday, November 10 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Beginner – Fall 2026	
-While fluency is developed over years, confidence is built in the classroom. In this blended Beginner level class, the instructor will introduce the alphabet and the basic tenets of the…
+While fluency is developed over years, confidence is built in the classroom. In this blended Beginner level class, the instructor will introduce the alphabet and the basic tenets of the French language. You will learn numbers, days of the week, and months of the year and dive into a crossword puzzle to learn basic vocabulary.…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -586,7 +584,9 @@ Tuesday, November 10 @ 6:00 pm
  - 
 7:30 pm
 		Chinese/Hong Kong Mahjong 101	
-Whether you're a casual player looking for a relaxed game or an experienced player ready to sharpen your skills, everyone is welcome to join us for community mahjong night on…
+Whether you're a casual player looking for a relaxed game or an experienced player ready to sharpen your skills, everyone is welcome to join us for community mahjong night on the hill on Nov. 10. All skill levels welcome. Register now to save your spot!   Any questions? Contact 
+[email protected]
+ or find us on Instagram @MahjongOnTheHill. …
 		6:15 pm	
  - 
 			8:15 pm		
@@ -595,7 +595,7 @@ Tuesday, November 10 @ 6:15 pm
  - 
 8:15 pm
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 		6:30 pm	
  - 
 			8:00 pm		
@@ -604,7 +604,7 @@ Tuesday, November 10 @ 6:30 pm
  - 
 8:00 pm
 		Basic Drawing Techniques: Drawing From an Image with Christine Vineyard	
-This course is designed for adults who wish to start drawing, but aren’t sure where to begin! We will be working on basic drawing skills and techniques over the course…
+This course is designed for adults who wish to start drawing, but aren’t sure where to begin! We will be working on basic drawing skills and techniques over the course of four classes. Our first class will serve as an introduction – trying out techniques and becoming familiar with materials. In the second class, students…
 		$69.00	
 		6:30 pm	
  - 
@@ -614,7 +614,7 @@ Tuesday, November 10 @ 6:30 pm
  - 
 8:30 pm
 		Talk of the Hill with Bill Press: Award-winning Journalist Duncan Spencer discusses his new book My Boats: A Life by Sail and Oar	
-Duncan Spencer fell  in love with boats at the age of six. Eight decades later, that  passion still carries him across open water—and through the  remarkable stories of a life shaped by adventure,…
+Duncan Spencer fell  in love with boats at the age of six. Eight decades later, that  passion still carries him across open water—and through the  remarkable stories of a life shaped by adventure, endurance, and reflection. In My Boats: A Life by Sail and  Oar, Spencer recounts sailing  across the Atlantic five times, including a  record-setting crossing in…
 		$12.00	
 			6 events		
 			11		
@@ -628,7 +628,7 @@ Wednesday, November 11 @ 10:10 am
  - 
 10:50 am
 		Tippi Toes: Toddler & Me	
-Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun,…
+Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. This type of class includes mom or dad, another loved one or a caretaker participating in the class along with the…
 		3:30 pm	
  - 
 			8:00 pm		
@@ -637,7 +637,7 @@ Wednesday, November 11 @ 3:30 pm
  - 
 8:00 pm
 		Piano and Voice Lessons with Ms. Alice	
-Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often…
+Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often landed leading roles in musical theater productions at school and in community theaters. Alice studied music at the University of Maryland, College Park where she…
 		4:45 pm	
  - 
 			5:30 pm		
@@ -646,7 +646,7 @@ Wednesday, November 11 @ 4:45 pm
  - 
 5:30 pm
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		5:40 pm	
  - 
 			6:25 pm		
@@ -655,7 +655,7 @@ Wednesday, November 11 @ 5:40 pm
  - 
 6:25 pm
 		Tippi Toes: Tippi Pro	
-Tippi Pro takes our Ballet Tap Jazz combo class to a whole new level - introducing more complex dance steps, combos, and steps across the floor in the same upbeat,…
+Tippi Pro takes our Ballet Tap Jazz combo class to a whole new level - introducing more complex dance steps, combos, and steps across the floor in the same upbeat, FUN Tippi Toes way! This class is designed for 6-9 year olds and builds on concepts learned in prior Tippi Toes classes. No prior dance…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -664,7 +664,7 @@ Wednesday, November 11 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Intermediate II – Fall 2026	
-Embark on an enriching linguistic adventure with our Intermediate French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate…
+Embark on an enriching linguistic adventure with our Intermediate French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate advanced grammar structures, explore nuanced verb tenses, and expand your vocabulary to articulate complex ideas. Engage in spirited discussions, analyze challenging texts, and refine your…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -674,7 +674,7 @@ Wednesday, November 11 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Advanced Intermediate Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. This course is designed for students who already have a strong foundation in Spanish and want to…
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. This course is designed for students who already have a strong foundation in Spanish and want to continue developing their fluency and confidence. With a greater emphasis on conversation, students will have frequent opportunities to discuss different topics, express opinions, and communicate…
 		$210.00 – $349.00	
 			5 events		
 			12		
@@ -688,7 +688,7 @@ Thursday, November 12 @ 6:00 pm
  - 
 8:00 pm
 		Pottery Jam! 2026	
-Event details: When: Thursday November 12th 6pm-8pm Where: Eastern market North Hall, 225 7th st SE What: Pottery Jam Description The Pottery Jam is back! Co-hosted by Eastern Market Pottery…
+Event details: When: Thursday November 12th 6pm-8pm Where: Eastern market North Hall, 225 7th st SE What: Pottery Jam Description The Pottery Jam is back! Co-hosted by Eastern Market Pottery and District Clay Center, this lively celebration brings together the DMV’s vibrant ceramic community, featuring guest artists from Pottery on the Hill. It is a…
 		Free	
 		6:00 pm	
  - 
@@ -698,7 +698,7 @@ Thursday, November 12 @ 6:00 pm
  - 
 8:00 pm
 		Marianne Tshihamba’s Silk Road Cooking Series: Easy Indian Samosas	
-Let’s time-travel with our taste buds! With Marianne Tshihamba, we'll map a culinary journey from Beijing's bustling markets to the coastal kitchens of Zanzibar, exploring how Silk Road traders fused ingredients…
+Let’s time-travel with our taste buds! With Marianne Tshihamba, we'll map a culinary journey from Beijing's bustling markets to the coastal kitchens of Zanzibar, exploring how Silk Road traders fused ingredients into the world's first global cuisines. Making Samosas from scratch can take two entire days. In this class you’ll learn a delicious shortcut to make…
 		$69.00	
 		6:00 pm	
  - 
@@ -708,8 +708,7 @@ Thursday, November 12 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Beginner Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your…
-			Get Tickets		
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your language skills so that you can communicate successfully in the language. For that reason, the course includes a variety of components designed to allow you…
 		$210.00 – $349.00	
 		6:15 pm	
  - 
@@ -719,7 +718,7 @@ Thursday, November 12 @ 6:15 pm
  - 
 8:15 pm
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 		7:00 pm	
  - 
 			9:00 pm		
@@ -728,7 +727,7 @@ Thursday, November 12 @ 7:00 pm
  - 
 9:00 pm
 		At Issue: The Dismantling of the Federal Government: Pulitzer Prize-winning Washington Post Reporter Hannah Natanson in Conversation with The New Yorker’s Susan Glasser SOLD OUT! 	
-Hill Center launched its new public affairs discussion series At Issue in April, 2025. The series examines the many critical issues we are faced with today. Hannah Natanson spearheaded a…
+Hill Center launched its new public affairs discussion series At Issue in April, 2025. The series examines the many critical issues we are faced with today. Hannah Natanson spearheaded a major series of investigative reports for The Washington Post documenting the Trump administration's effort, at the outset of his second term, to dismantle much of…
 		$12.00	
 			1 event		
 			13		
@@ -741,7 +740,7 @@ Friday, November 13 @ 6:30 pm
  - 
 Sunday, November 15 @ 4:00 pm
 		Pottery on the Hill 2026: Calendar + Tickets	
-Pottery on the Hill SHOW AND SALE – NOVEMBER 13-15, 2026 Pottery on the Hill returns again for another great year of ceramics! Pottery on the Hill is a weekend celebrating…
+Pottery on the Hill SHOW AND SALE – NOVEMBER 13-15, 2026 Pottery on the Hill returns again for another great year of ceramics! Pottery on the Hill is a weekend celebrating functional pottery (that which can be regularly used, such as dinnerware, drink ware, vases, platters, and more) featuring top ceramic artists from across the country.…
 		Free – $50.00	
 			10 events		
 			14		
@@ -757,7 +756,7 @@ Saturday, November 14 @ 9:00 am
  - 
 11:00 am
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 		9:00 am	
  - 
 			11:00 pm		
@@ -766,7 +765,7 @@ Saturday, November 14 @ 9:00 am
  - 
 11:00 pm
 		Immersive Saturday Spanish for Kids by Go Spanish Now – Confident Communicators (Ages 9–14)	
-Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence,…
+Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence, and help children start speaking Spanish naturally. Through engaging games, music, and interactive activities led by experienced native Spanish-speaking instructors, our small-group classes provide the…
 		$306.00	
 		9:00 am	
  - 
@@ -776,7 +775,7 @@ Saturday, November 14 @ 9:00 am
  - 
 11:00 am
 		Immersive Saturday Spanish for Kids by Go Spanish Now – Young Explorers (Ages 4–8)	
-Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence,…
+Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence, and help children start speaking Spanish naturally. Through engaging games, music, and interactive activities led by experienced native Spanish-speaking instructors, our small-group classes provide the…
 		$306.00	
 		9:30 am	
  - 
@@ -786,7 +785,7 @@ Saturday, November 14 @ 9:30 am
  - 
 10:00 am
 		Tippi Toes: Baby Ballet	
-This class is a wonderful transition between Toddler & Me and Ballet, Tap & Jazz class. Music, movement, balance and the basic dance steps are introduced in a fun, friendly…
+This class is a wonderful transition between Toddler & Me and Ballet, Tap & Jazz class. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. The dancers do not have mom, dad or another loved one by their side during the class, so this class is great…
 		10:10 am	
  - 
 			10:50 am		
@@ -795,7 +794,7 @@ Saturday, November 14 @ 10:10 am
  - 
 10:50 am
 		Tippi Toes: Toddler & Me	
-Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun,…
+Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. This type of class includes mom or dad, another loved one or a caretaker participating in the class along with the…
 		10:10 am	
  - 
 			10:45 am		
@@ -804,7 +803,7 @@ Saturday, November 14 @ 10:10 am
  - 
 10:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		12:00 pm	
  - 
 			12:45 pm		
@@ -813,7 +812,7 @@ Saturday, November 14 @ 12:00 pm
  - 
 12:45 pm
 		Tippi Toes:  Hip Hop	
-Do you love to dance around the house listening to great music? Have you ever wanted to play freeze dance or do a line dance? Tippi Toes teachers will have…
+Do you love to dance around the house listening to great music? Have you ever wanted to play freeze dance or do a line dance? Tippi Toes teachers will have you dancin' to the beat in no time! Our Hip Hop class starts with warm-ups and stretching and quickly moves into learning hip hop choreography…
 		12:30 pm	
  - 
 			2:30 pm		
@@ -822,7 +821,7 @@ Saturday, November 14 @ 12:30 pm
  - 
 2:30 pm
 		Contemporary Watercolors Workshop with Christine Vineyard	
-Join us for a contemporary approach to painting with watercolors with Christine Vineyard. Students will learn how to use several different types of watercolor paints (tube, liquid and pencils) and…
+Join us for a contemporary approach to painting with watercolors with Christine Vineyard. Students will learn how to use several different types of watercolor paints (tube, liquid and pencils) and approach them in a contemporary way. This class will give students the skills to create paintings on their own with a variety of materials, many…
 		$54.00	
 		3:00 pm	
  - 
@@ -832,7 +831,7 @@ Saturday, November 14 @ 3:00 pm
  - 
 5:30 pm
 		Introduction to Linocut Printmaking Workshop with Christine Vineyard	
-Learn a new technique and create your very own print in this workshop with Christine Vineyard! Students will walk away with basic knowledge and instructions for how to create a…
+Learn a new technique and create your very own print in this workshop with Christine Vineyard! Students will walk away with basic knowledge and instructions for how to create a linoleum block print from start to finish. By the end of class, students will have a carved block and at least one final print to…
 		$62.00	
 			1 event		
 			15		
@@ -853,7 +852,7 @@ Monday, November 16 @ 6:00 pm
  - 
 8:00 pm
 		Kitchen Basics: Intermediate Techniques with Chef Wendi James	
-This series is intended for students who have completed the Kitchen Basics: Beginner's Series - Essential Techniques or have comparable skills.   Class #1 - Monday, November 2nd, 6-8pm Salmon…
+This series is intended for students who have completed the Kitchen Basics: Beginner's Series - Essential Techniques or have comparable skills.   Class #1 - Monday, November 2nd, 6-8pm Salmon en Papillote Asparagus with Lemon Butter Parmesan Sauce Roasted Golden Potatoes Fruit Crostata Class #2 - Monday, November 9th, 6-8pm Red Wine Braised Short Ribs…
 		$185.00	
 		6:00 pm	
  - 
@@ -863,7 +862,7 @@ Monday, November 16 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Advanced – Fall 2026	
-Embark on an enriching linguistic adventure with our Advanced French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate…
+Embark on an enriching linguistic adventure with our Advanced French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate advanced grammar structures, explore nuanced verb tenses, and expand your vocabulary to articulate complex ideas. Engage in spirited discussions, analyze challenging texts, and refine your…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -873,7 +872,7 @@ Monday, November 16 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Intermediate Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop…
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your language skills so that you can communicate successfully in the language. For that reason, the course includes a variety of components designed to allow…
 			Get Tickets		
 		$210.00 – $349.00	
 		6:30 pm	
@@ -884,7 +883,7 @@ Monday, November 16 @ 6:30 pm
  - 
 8:00 pm
 		Contemporary Watercolors Course with Christine Vineyard	
-Join us for a contemporary approach to painting with watercolors with Christine Vineyard. Students will learn how to use several different types of watercolor paints (tube, liquid and pencils) and…
+Join us for a contemporary approach to painting with watercolors with Christine Vineyard. Students will learn how to use several different types of watercolor paints (tube, liquid and pencils) and approach them in a contemporary way. This class will give students the skills to create paintings on their own with a variety of materials, many…
 		$131.00	
 		7:00 pm	
  - 
@@ -894,7 +893,7 @@ Monday, November 16 @ 7:00 pm
  - 
 9:00 pm
 		Overbeck Lecture: Bridges of Washington, D.C.: A History	
-The history of DC is also the history of its bridges. In the late 1790s, the first bridges, now completely gone, connected the new Federal City to the outside world.…
+The history of DC is also the history of its bridges. In the late 1790s, the first bridges, now completely gone, connected the new Federal City to the outside world. Throughout the nineteenth and twentieth centuries, more and bigger crossings arose to support industry, allow the expansion of suburbs, commemorate cultural and civic leaders, and…
 		Free	
 			5 events		
 			17		
@@ -908,7 +907,7 @@ Tuesday, November 17 @ 3:30 pm
  - 
 8:00 pm
 		Piano and Voice Lessons with Ms. Alice	
-Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often…
+Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often landed leading roles in musical theater productions at school and in community theaters. Alice studied music at the University of Maryland, College Park where she…
 		6:00 pm	
  - 
 			7:30 pm		
@@ -917,7 +916,7 @@ Tuesday, November 17 @ 6:00 pm
  - 
 7:30 pm
 		Kitchen 101: Knife Skills w/ Chef Wendi James	
-Learning how to properly yield a knife is key to cooking great meals safely. Do you want to learn how to chop vegetables like a pro or learn the proper…
+Learning how to properly yield a knife is key to cooking great meals safely. Do you want to learn how to chop vegetables like a pro or learn the proper uses for certain knives? Join Chef Wendi James in Hill Center’s kitchen as she teaches the essentials of knife skills for beginners! Learn the techniques…
 		$49.00	
 		6:00 pm	
  - 
@@ -927,7 +926,7 @@ Tuesday, November 17 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Beginner – Fall 2026	
-While fluency is developed over years, confidence is built in the classroom. In this blended Beginner level class, the instructor will introduce the alphabet and the basic tenets of the…
+While fluency is developed over years, confidence is built in the classroom. In this blended Beginner level class, the instructor will introduce the alphabet and the basic tenets of the French language. You will learn numbers, days of the week, and months of the year and dive into a crossword puzzle to learn basic vocabulary.…
 		$199.00 – $349.00	
 		6:15 pm	
  - 
@@ -937,7 +936,7 @@ Tuesday, November 17 @ 6:15 pm
  - 
 8:15 pm
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 		6:30 pm	
  - 
 			8:00 pm		
@@ -946,7 +945,7 @@ Tuesday, November 17 @ 6:30 pm
  - 
 8:00 pm
 		Basic Drawing Techniques: Drawing From an Image with Christine Vineyard	
-This course is designed for adults who wish to start drawing, but aren’t sure where to begin! We will be working on basic drawing skills and techniques over the course…
+This course is designed for adults who wish to start drawing, but aren’t sure where to begin! We will be working on basic drawing skills and techniques over the course of four classes. Our first class will serve as an introduction – trying out techniques and becoming familiar with materials. In the second class, students…
 		$69.00	
 			7 events		
 			18		
@@ -960,7 +959,7 @@ Wednesday, November 18 @ 10:10 am
  - 
 10:50 am
 		Tippi Toes: Toddler & Me	
-Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun,…
+Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. This type of class includes mom or dad, another loved one or a caretaker participating in the class along with the…
 		3:30 pm	
  - 
 			8:00 pm		
@@ -969,7 +968,7 @@ Wednesday, November 18 @ 3:30 pm
  - 
 8:00 pm
 		Piano and Voice Lessons with Ms. Alice	
-Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often…
+Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often landed leading roles in musical theater productions at school and in community theaters. Alice studied music at the University of Maryland, College Park where she…
 		4:45 pm	
  - 
 			5:30 pm		
@@ -978,7 +977,7 @@ Wednesday, November 18 @ 4:45 pm
  - 
 5:30 pm
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		5:40 pm	
  - 
 			6:25 pm		
@@ -987,7 +986,7 @@ Wednesday, November 18 @ 5:40 pm
  - 
 6:25 pm
 		Tippi Toes: Tippi Pro	
-Tippi Pro takes our Ballet Tap Jazz combo class to a whole new level - introducing more complex dance steps, combos, and steps across the floor in the same upbeat,…
+Tippi Pro takes our Ballet Tap Jazz combo class to a whole new level - introducing more complex dance steps, combos, and steps across the floor in the same upbeat, FUN Tippi Toes way! This class is designed for 6-9 year olds and builds on concepts learned in prior Tippi Toes classes. No prior dance…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -996,7 +995,7 @@ Wednesday, November 18 @ 6:00 pm
  - 
 8:00 pm
 		American Mahjong with DC Mahj Collective	
-Join us for American Mahjong - every other Wednesday! Beginners and old hands are welcome. Beginner Mahjong @ The Hill Center ($75) Learn to play American Mahjong in just one…
+Join us for American Mahjong - every other Wednesday! Beginners and old hands are welcome. Beginner Mahjong @ The Hill Center ($75) Learn to play American Mahjong in just one lesson! We'll teach you the tiles, the setup, the game and you'll leave knowing how to play. Each participant will get one of our instructional…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -1005,7 +1004,7 @@ Wednesday, November 18 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Intermediate II – Fall 2026	
-Embark on an enriching linguistic adventure with our Intermediate French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate…
+Embark on an enriching linguistic adventure with our Intermediate French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate advanced grammar structures, explore nuanced verb tenses, and expand your vocabulary to articulate complex ideas. Engage in spirited discussions, analyze challenging texts, and refine your…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -1015,7 +1014,7 @@ Wednesday, November 18 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Advanced Intermediate Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. This course is designed for students who already have a strong foundation in Spanish and want to…
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. This course is designed for students who already have a strong foundation in Spanish and want to continue developing their fluency and confidence. With a greater emphasis on conversation, students will have frequent opportunities to discuss different topics, express opinions, and communicate…
 		$210.00 – $349.00	
 			2 events		
 			19		
@@ -1029,8 +1028,7 @@ Thursday, November 19 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Beginner Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your…
-			Get Tickets		
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your language skills so that you can communicate successfully in the language. For that reason, the course includes a variety of components designed to allow you…
 		$210.00 – $349.00	
 		6:15 pm	
  - 
@@ -1040,7 +1038,7 @@ Thursday, November 19 @ 6:15 pm
  - 
 8:15 pm
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 			2 events		
 			20		
 		2 events,
@@ -1053,7 +1051,7 @@ Friday, November 20 @ 6:00 pm
  - 
 8:00 pm
 		Japanese Bento Box with Chef Wilma SOLD OUT! 	
-Tired of sandwiches for lunch? Here’s a class that can jazz up your lunch bags and dining table. The Japanese Bento Box has remained the quintessential meal of convenience and…
+Tired of sandwiches for lunch? Here’s a class that can jazz up your lunch bags and dining table. The Japanese Bento Box has remained the quintessential meal of convenience and creativity. Learn how to prepare a complete meal that’s simple, colorful and delicious.  Chicken Katsu with Sauce Spinach Goma-ae Salad with Carrot Ginger Dressing Wilma…
 		$79.00	
 		6:00 pm	
  - 
@@ -1063,7 +1061,7 @@ Friday, November 20 @ 6:00 pm
  - 
 8:00 pm
 		Date Night: Fall Flavors – A Squash Celebration SOLD OUT! 	
-Get ready for a fun-filled culinary adventure! Grab your favorite person and dive into three vibrant, squash-centric recipes. After you've cooked up a storm, you'll enjoy your spectacular feast with…
+Get ready for a fun-filled culinary adventure! Grab your favorite person and dive into three vibrant, squash-centric recipes. After you've cooked up a storm, you'll enjoy your spectacular feast with wine and beer in hand.   Menu: Butternut Squash, Apple, Sage, and Goat Cheese Tart Pumpkin & Manchego Risotto with Sautéed Shrimp Pumpkin Spice &…
 		$160.00	
 			12 events		
 			21		
@@ -1077,7 +1075,7 @@ Saturday, November 21 @ 9:00 am
  - 
 11:00 am
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 		9:00 am	
  - 
 			11:00 pm		
@@ -1086,7 +1084,7 @@ Saturday, November 21 @ 9:00 am
  - 
 11:00 pm
 		Immersive Saturday Spanish for Kids by Go Spanish Now – Confident Communicators (Ages 9–14)	
-Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence,…
+Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence, and help children start speaking Spanish naturally. Through engaging games, music, and interactive activities led by experienced native Spanish-speaking instructors, our small-group classes provide the…
 		$306.00	
 		9:00 am	
  - 
@@ -1096,7 +1094,7 @@ Saturday, November 21 @ 9:00 am
  - 
 11:00 am
 		Immersive Saturday Spanish for Kids by Go Spanish Now – Young Explorers (Ages 4–8)	
-Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence,…
+Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence, and help children start speaking Spanish naturally. Through engaging games, music, and interactive activities led by experienced native Spanish-speaking instructors, our small-group classes provide the…
 		$306.00	
 		9:30 am	
  - 
@@ -1106,7 +1104,7 @@ Saturday, November 21 @ 9:30 am
  - 
 10:00 am
 		Tippi Toes: Baby Ballet	
-This class is a wonderful transition between Toddler & Me and Ballet, Tap & Jazz class. Music, movement, balance and the basic dance steps are introduced in a fun, friendly…
+This class is a wonderful transition between Toddler & Me and Ballet, Tap & Jazz class. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. The dancers do not have mom, dad or another loved one by their side during the class, so this class is great…
 		10:00 am	
  - 
 			11:00 am		
@@ -1115,7 +1113,7 @@ Saturday, November 21 @ 10:00 am
  - 
 11:00 am
 		Woolfolk Academy Dance – Jr. Ballet (Ages 5-8)	
-Jr. Ballet is designed for movers ages 5-8 who enjoy ballet dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun.This class introduces foundational…
+Jr. Ballet is designed for movers ages 5-8 who enjoy ballet dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun.This class introduces foundational ballet skills, technique and vocabulary that will transfer well in ballet classes as they progress. Students will also learn the history of ballet throughout the…
 		10:10 am	
  - 
 			10:50 am		
@@ -1124,7 +1122,7 @@ Saturday, November 21 @ 10:10 am
  - 
 10:50 am
 		Tippi Toes: Toddler & Me	
-Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun,…
+Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. This type of class includes mom or dad, another loved one or a caretaker participating in the class along with the…
 		10:10 am	
  - 
 			10:45 am		
@@ -1133,7 +1131,7 @@ Saturday, November 21 @ 10:10 am
  - 
 10:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		11:00 am	
  - 
 			11:45 am		
@@ -1142,7 +1140,7 @@ Saturday, November 21 @ 11:00 am
  - 
 11:45 am
 		Woolfolk Academy Dance – Creative Movement (Ages 3-4)	
-This class is designed for movers ages 3-4 who enjoy dancing. It focuses on creativity, coordination, musicality, and confidence in a fun and nurturing environment. This class introduces foundational dance…
+This class is designed for movers ages 3-4 who enjoy dancing. It focuses on creativity, coordination, musicality, and confidence in a fun and nurturing environment. This class introduces foundational dance skills that will transfer well in any dance class. TUITION & FEES: $420 for the full fall term. $360 for classes and a $20 registration…
 		11:00 am	
  - 
 			11:45 am		
@@ -1151,7 +1149,7 @@ Saturday, November 21 @ 11:00 am
  - 
 11:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-4 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-4 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		11:00 am	
  - 
 			11:45 am		
@@ -1160,7 +1158,7 @@ Saturday, November 21 @ 11:00 am
  - 
 11:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 5-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 5-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		12:00 pm	
  - 
 			1:00 pm		
@@ -1169,7 +1167,7 @@ Saturday, November 21 @ 12:00 pm
  - 
 1:00 pm
 		Woolfolk Academy Dance – Jr. Hip Hop (Ages 5-8)	
-Jr. Hip Hop is designed for movers ages 5-8 who enjoy hip hop dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun. This…
+Jr. Hip Hop is designed for movers ages 5-8 who enjoy hip hop dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun. This class introduces foundational hip hop skills, technique and vocabulary that will transfer well in hip hop classes as they progress. Students will also learn the…
 		12:00 pm	
  - 
 			12:45 pm		
@@ -1178,7 +1176,7 @@ Saturday, November 21 @ 12:00 pm
  - 
 12:45 pm
 		Tippi Toes:  Hip Hop	
-Do you love to dance around the house listening to great music? Have you ever wanted to play freeze dance or do a line dance? Tippi Toes teachers will have…
+Do you love to dance around the house listening to great music? Have you ever wanted to play freeze dance or do a line dance? Tippi Toes teachers will have you dancin' to the beat in no time! Our Hip Hop class starts with warm-ups and stretching and quickly moves into learning hip hop choreography…
 			0 events		
 			22		
 		0 events,
@@ -1195,7 +1193,7 @@ Monday, November 23 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Advanced – Fall 2026	
-Embark on an enriching linguistic adventure with our Advanced French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate…
+Embark on an enriching linguistic adventure with our Advanced French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate advanced grammar structures, explore nuanced verb tenses, and expand your vocabulary to articulate complex ideas. Engage in spirited discussions, analyze challenging texts, and refine your…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -1205,7 +1203,7 @@ Monday, November 23 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Intermediate Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop…
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your language skills so that you can communicate successfully in the language. For that reason, the course includes a variety of components designed to allow…
 			Get Tickets		
 		$210.00 – $349.00	
 			3 events		
@@ -1220,7 +1218,7 @@ Tuesday, November 24 @ 3:30 pm
  - 
 8:00 pm
 		Piano and Voice Lessons with Ms. Alice	
-Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often…
+Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often landed leading roles in musical theater productions at school and in community theaters. Alice studied music at the University of Maryland, College Park where she…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -1229,7 +1227,7 @@ Tuesday, November 24 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Beginner – Fall 2026	
-While fluency is developed over years, confidence is built in the classroom. In this blended Beginner level class, the instructor will introduce the alphabet and the basic tenets of the…
+While fluency is developed over years, confidence is built in the classroom. In this blended Beginner level class, the instructor will introduce the alphabet and the basic tenets of the French language. You will learn numbers, days of the week, and months of the year and dive into a crossword puzzle to learn basic vocabulary.…
 		$199.00 – $349.00	
 		6:15 pm	
  - 
@@ -1239,7 +1237,7 @@ Tuesday, November 24 @ 6:15 pm
  - 
 8:15 pm
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 			6 events		
 			25		
 		6 events,
@@ -1252,7 +1250,7 @@ Wednesday, November 25 @ 10:10 am
  - 
 10:50 am
 		Tippi Toes: Toddler & Me	
-Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun,…
+Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. This type of class includes mom or dad, another loved one or a caretaker participating in the class along with the…
 		3:30 pm	
  - 
 			8:00 pm		
@@ -1261,7 +1259,7 @@ Wednesday, November 25 @ 3:30 pm
  - 
 8:00 pm
 		Piano and Voice Lessons with Ms. Alice	
-Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often…
+Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often landed leading roles in musical theater productions at school and in community theaters. Alice studied music at the University of Maryland, College Park where she…
 		4:45 pm	
  - 
 			5:30 pm		
@@ -1270,7 +1268,7 @@ Wednesday, November 25 @ 4:45 pm
  - 
 5:30 pm
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		5:40 pm	
  - 
 			6:25 pm		
@@ -1279,7 +1277,7 @@ Wednesday, November 25 @ 5:40 pm
  - 
 6:25 pm
 		Tippi Toes: Tippi Pro	
-Tippi Pro takes our Ballet Tap Jazz combo class to a whole new level - introducing more complex dance steps, combos, and steps across the floor in the same upbeat,…
+Tippi Pro takes our Ballet Tap Jazz combo class to a whole new level - introducing more complex dance steps, combos, and steps across the floor in the same upbeat, FUN Tippi Toes way! This class is designed for 6-9 year olds and builds on concepts learned in prior Tippi Toes classes. No prior dance…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -1288,7 +1286,7 @@ Wednesday, November 25 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Intermediate II – Fall 2026	
-Embark on an enriching linguistic adventure with our Intermediate French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate…
+Embark on an enriching linguistic adventure with our Intermediate French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate advanced grammar structures, explore nuanced verb tenses, and expand your vocabulary to articulate complex ideas. Engage in spirited discussions, analyze challenging texts, and refine your…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -1298,7 +1296,7 @@ Wednesday, November 25 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Advanced Intermediate Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. This course is designed for students who already have a strong foundation in Spanish and want to…
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. This course is designed for students who already have a strong foundation in Spanish and want to continue developing their fluency and confidence. With a greater emphasis on conversation, students will have frequent opportunities to discuss different topics, express opinions, and communicate…
 		$210.00 – $349.00	
 			1 event		
 			26		
@@ -1312,7 +1310,7 @@ Thursday, November 26 @ 6:15 pm
  - 
 8:15 pm
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 			0 events		
 			27		
 		0 events,
@@ -1329,7 +1327,7 @@ Saturday, November 28 @ 9:00 am
  - 
 11:00 am
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 		9:30 am	
  - 
 			10:00 am		
@@ -1338,7 +1336,7 @@ Saturday, November 28 @ 9:30 am
  - 
 10:00 am
 		Tippi Toes: Baby Ballet	
-This class is a wonderful transition between Toddler & Me and Ballet, Tap & Jazz class. Music, movement, balance and the basic dance steps are introduced in a fun, friendly…
+This class is a wonderful transition between Toddler & Me and Ballet, Tap & Jazz class. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. The dancers do not have mom, dad or another loved one by their side during the class, so this class is great…
 		10:00 am	
  - 
 			11:00 am		
@@ -1347,7 +1345,7 @@ Saturday, November 28 @ 10:00 am
  - 
 11:00 am
 		Woolfolk Academy Dance – Jr. Ballet (Ages 5-8)	
-Jr. Ballet is designed for movers ages 5-8 who enjoy ballet dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun.This class introduces foundational…
+Jr. Ballet is designed for movers ages 5-8 who enjoy ballet dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun.This class introduces foundational ballet skills, technique and vocabulary that will transfer well in ballet classes as they progress. Students will also learn the history of ballet throughout the…
 		10:10 am	
  - 
 			10:50 am		
@@ -1356,7 +1354,7 @@ Saturday, November 28 @ 10:10 am
  - 
 10:50 am
 		Tippi Toes: Toddler & Me	
-Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun,…
+Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. This type of class includes mom or dad, another loved one or a caretaker participating in the class along with the…
 		10:10 am	
  - 
 			10:45 am		
@@ -1365,7 +1363,7 @@ Saturday, November 28 @ 10:10 am
  - 
 10:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		11:00 am	
  - 
 			11:45 am		
@@ -1374,7 +1372,7 @@ Saturday, November 28 @ 11:00 am
  - 
 11:45 am
 		Woolfolk Academy Dance – Creative Movement (Ages 3-4)	
-This class is designed for movers ages 3-4 who enjoy dancing. It focuses on creativity, coordination, musicality, and confidence in a fun and nurturing environment. This class introduces foundational dance…
+This class is designed for movers ages 3-4 who enjoy dancing. It focuses on creativity, coordination, musicality, and confidence in a fun and nurturing environment. This class introduces foundational dance skills that will transfer well in any dance class. TUITION & FEES: $420 for the full fall term. $360 for classes and a $20 registration…
 		12:00 pm	
  - 
 			1:00 pm		
@@ -1383,7 +1381,7 @@ Saturday, November 28 @ 12:00 pm
  - 
 1:00 pm
 		Woolfolk Academy Dance – Jr. Hip Hop (Ages 5-8)	
-Jr. Hip Hop is designed for movers ages 5-8 who enjoy hip hop dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun. This…
+Jr. Hip Hop is designed for movers ages 5-8 who enjoy hip hop dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun. This class introduces foundational hip hop skills, technique and vocabulary that will transfer well in hip hop classes as they progress. Students will also learn the…
 		12:00 pm	
  - 
 			12:45 pm		
@@ -1392,7 +1390,7 @@ Saturday, November 28 @ 12:00 pm
  - 
 12:45 pm
 		Tippi Toes:  Hip Hop	
-Do you love to dance around the house listening to great music? Have you ever wanted to play freeze dance or do a line dance? Tippi Toes teachers will have…
+Do you love to dance around the house listening to great music? Have you ever wanted to play freeze dance or do a line dance? Tippi Toes teachers will have you dancin' to the beat in no time! Our Hip Hop class starts with warm-ups and stretching and quickly moves into learning hip hop choreography…
 			0 events		
 			29		
 		0 events,
@@ -1409,7 +1407,7 @@ Monday, November 30 @ 6:00 pm
  - 
 8:00 pm
 		French Cuisine Basics: Getting Saucy! The Foundational Sauces with Chef Wendi James	
-In this three part cooking class series, learn the building blocks of classic French sauces to elevate your cooking to the next level. Through demonstration and hands on training, create…
+In this three part cooking class series, learn the building blocks of classic French sauces to elevate your cooking to the next level. Through demonstration and hands on training, create dishes in every class using a variety of sauces. Classes take place once a week for three weeks. Week 1: Stocks, Roux, Veloute, Fruit Coulis…
 			Sold Out		
 		$180.00	
 		6:00 pm	
@@ -1420,7 +1418,7 @@ Monday, November 30 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Advanced – Fall 2026	
-Embark on an enriching linguistic adventure with our Advanced French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate…
+Embark on an enriching linguistic adventure with our Advanced French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate advanced grammar structures, explore nuanced verb tenses, and expand your vocabulary to articulate complex ideas. Engage in spirited discussions, analyze challenging texts, and refine your…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -1430,7 +1428,7 @@ Monday, November 30 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Intermediate Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop…
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your language skills so that you can communicate successfully in the language. For that reason, the course includes a variety of components designed to allow…
 			Get Tickets		
 		$210.00 – $349.00	
 		6:30 pm	
@@ -1441,7 +1439,7 @@ Monday, November 30 @ 6:30 pm
  - 
 8:00 pm
 		Contemporary Watercolors Course with Christine Vineyard	
-Join us for a contemporary approach to painting with watercolors with Christine Vineyard. Students will learn how to use several different types of watercolor paints (tube, liquid and pencils) and…
+Join us for a contemporary approach to painting with watercolors with Christine Vineyard. Students will learn how to use several different types of watercolor paints (tube, liquid and pencils) and approach them in a contemporary way. This class will give students the skills to create paintings on their own with a variety of materials, many…
 		$131.00	
 			5 events		
 			1		
@@ -1455,7 +1453,7 @@ Tuesday, December 1 @ 3:30 pm
  - 
 8:00 pm
 		Piano and Voice Lessons with Ms. Alice	
-Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often…
+Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often landed leading roles in musical theater productions at school and in community theaters. Alice studied music at the University of Maryland, College Park where she…
 		6:00 pm	
  - 
 			7:30 pm		
@@ -1464,7 +1462,7 @@ Tuesday, December 1 @ 6:00 pm
  - 
 7:30 pm
 		Kitchen 101: Knife Skills w/ Chef Wendi James	
-Learning how to properly yield a knife is key to cooking great meals safely. Do you want to learn how to chop vegetables like a pro or learn the proper…
+Learning how to properly yield a knife is key to cooking great meals safely. Do you want to learn how to chop vegetables like a pro or learn the proper uses for certain knives? Join Chef Wendi James in Hill Center’s kitchen as she teaches the essentials of knife skills for beginners! Learn the techniques…
 			Get Tickets		
 		$49.00	
 		6:00 pm	
@@ -1475,7 +1473,7 @@ Tuesday, December 1 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Beginner – Fall 2026	
-While fluency is developed over years, confidence is built in the classroom. In this blended Beginner level class, the instructor will introduce the alphabet and the basic tenets of the…
+While fluency is developed over years, confidence is built in the classroom. In this blended Beginner level class, the instructor will introduce the alphabet and the basic tenets of the French language. You will learn numbers, days of the week, and months of the year and dive into a crossword puzzle to learn basic vocabulary.…
 		$199.00 – $349.00	
 		6:15 pm	
  - 
@@ -1485,7 +1483,7 @@ Tuesday, December 1 @ 6:15 pm
  - 
 8:15 pm
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 		6:30 pm	
  - 
 			8:00 pm		
@@ -1494,7 +1492,7 @@ Tuesday, December 1 @ 6:30 pm
  - 
 8:00 pm
 		Basic Drawing Techniques: Drawing From an Image with Christine Vineyard	
-This course is designed for adults who wish to start drawing, but aren’t sure where to begin! We will be working on basic drawing skills and techniques over the course…
+This course is designed for adults who wish to start drawing, but aren’t sure where to begin! We will be working on basic drawing skills and techniques over the course of four classes. Our first class will serve as an introduction – trying out techniques and becoming familiar with materials. In the second class, students…
 			Get Tickets		
 		$103.00	
 			7 events		
@@ -1509,7 +1507,7 @@ Wednesday, December 2 @ 10:10 am
  - 
 10:50 am
 		Tippi Toes: Toddler & Me	
-Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun,…
+Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. This type of class includes mom or dad, another loved one or a caretaker participating in the class along with the…
 		3:30 pm	
  - 
 			8:00 pm		
@@ -1518,7 +1516,7 @@ Wednesday, December 2 @ 3:30 pm
  - 
 8:00 pm
 		Piano and Voice Lessons with Ms. Alice	
-Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often…
+Alice was raised by a family of professional singers and began taking Suzuki piano lessons at age 4. In school, she joined concert bands playing the French horn and often landed leading roles in musical theater productions at school and in community theaters. Alice studied music at the University of Maryland, College Park where she…
 		4:45 pm	
  - 
 			5:30 pm		
@@ -1527,7 +1525,7 @@ Wednesday, December 2 @ 4:45 pm
  - 
 5:30 pm
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		5:40 pm	
  - 
 			6:25 pm		
@@ -1536,7 +1534,7 @@ Wednesday, December 2 @ 5:40 pm
  - 
 6:25 pm
 		Tippi Toes: Tippi Pro	
-Tippi Pro takes our Ballet Tap Jazz combo class to a whole new level - introducing more complex dance steps, combos, and steps across the floor in the same upbeat,…
+Tippi Pro takes our Ballet Tap Jazz combo class to a whole new level - introducing more complex dance steps, combos, and steps across the floor in the same upbeat, FUN Tippi Toes way! This class is designed for 6-9 year olds and builds on concepts learned in prior Tippi Toes classes. No prior dance…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -1545,7 +1543,7 @@ Wednesday, December 2 @ 6:00 pm
  - 
 8:00 pm
 		American Mahjong with DC Mahj Collective	
-Join us for American Mahjong - every other Wednesday! Beginners and old hands are welcome. Beginner Mahjong @ The Hill Center ($75) Learn to play American Mahjong in just one…
+Join us for American Mahjong - every other Wednesday! Beginners and old hands are welcome. Beginner Mahjong @ The Hill Center ($75) Learn to play American Mahjong in just one lesson! We'll teach you the tiles, the setup, the game and you'll leave knowing how to play. Each participant will get one of our instructional…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -1554,7 +1552,7 @@ Wednesday, December 2 @ 6:00 pm
  - 
 8:00 pm
 		French Language Course: Intermediate II – Fall 2026	
-Embark on an enriching linguistic adventure with our Intermediate French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate…
+Embark on an enriching linguistic adventure with our Intermediate French Language Course. This class is crafted for confident learners that are eager to ascend to fluency. Delve into the intricate advanced grammar structures, explore nuanced verb tenses, and expand your vocabulary to articulate complex ideas. Engage in spirited discussions, analyze challenging texts, and refine your…
 		$199.00 – $349.00	
 		6:00 pm	
  - 
@@ -1564,7 +1562,7 @@ Wednesday, December 2 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Advanced Intermediate Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. This course is designed for students who already have a strong foundation in Spanish and want to…
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. This course is designed for students who already have a strong foundation in Spanish and want to continue developing their fluency and confidence. With a greater emphasis on conversation, students will have frequent opportunities to discuss different topics, express opinions, and communicate…
 		$210.00 – $349.00	
 			4 events		
 			3		
@@ -1578,7 +1576,7 @@ Thursday, December 3 @ 6:00 pm
  - 
 8:00 pm
 		A Trip to Belgium with Marianne Tshihamba – Moules Frites	
-Moules Frites (mussels with fries) - You can't get any more Belgian than this food combination! Mussels steamed in a fragrant white wine sauce are the star, but the fries…
+Moules Frites (mussels with fries) - You can't get any more Belgian than this food combination! Mussels steamed in a fragrant white wine sauce are the star, but the fries are just as essential — crisp, golden, and twice-fried the traditional Belgian way. Learn the secret to getting that perfect fry alongside a pot of…
 			Get Tickets		
 		$69.00	
 		6:00 pm	
@@ -1589,7 +1587,7 @@ Thursday, December 3 @ 6:00 pm
  - 
 7:30 pm
 		Chinese/Hong Kong Mahjong 101	
-Ready to test your skills and have a blast? Mahjong on the Hill is the perfect in-person event for all the tile-shufflers out there! Whether you’re a casual player or just starting,…
+Ready to test your skills and have a blast? Mahjong on the Hill is the perfect in-person event for all the tile-shufflers out there! Whether you’re a casual player or just starting, come join us to learn what mahjong is all about! This program is designed for those who are curious about Hong Kong Mahjong, enjoy social games, or are…
 		6:00 pm	
  - 
 			8:00 pm		
@@ -1598,8 +1596,7 @@ Thursday, December 3 @ 6:00 pm
  - 
 8:00 pm
 		Spanish Language Course: Beginner Class – November 2026	
-Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your…
-			Get Tickets		
+Hill Center has partnered with Go Spanish Now to provide this Spanish course. The purpose of this course is not simply to teach you about Spanish, but rather to develop your language skills so that you can communicate successfully in the language. For that reason, the course includes a variety of components designed to allow you…
 		$210.00 – $349.00	
 		6:15 pm	
  - 
@@ -1609,7 +1606,7 @@ Thursday, December 3 @ 6:15 pm
  - 
 8:15 pm
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 			2 events		
 			4		
 		2 events,
@@ -1622,7 +1619,7 @@ Friday, December 4 @ 11:00 am
  - 
 1:00 pm
 		Mark Haskell Presents…Worldwide ‘Creperie’ Lunch Class: Asian Crispy Rice, Mediterranean Socca, and Classic French Varieties, Savory & Sweet	
-Join Chef Mark Haskell for a global spin on the beloved crêpe! In this hands-on lunch class, you’ll explore how cultures around the world interpret thin, pan-cooked batters — from…
+Join Chef Mark Haskell for a global spin on the beloved crêpe! In this hands-on lunch class, you’ll explore how cultures around the world interpret thin, pan-cooked batters — from the delicate crisp of Asian rice crêpes to the rustic charm of Mediterranean chickpea socca and the timeless elegance of classic French crêpes, both savory…
 			Get Tickets		
 		$69.00	
 		6:30 pm	
@@ -1633,7 +1630,7 @@ Friday, December 4 @ 6:30 pm
  - 
 8:30 pm
 		2026 Solo Artist Exhibitions Panel Discussion and Holiday Reception	
-Please join the artists from our inaugural solo exhibitions for a lively discussion about their creative process and the artwork currently hanging in their solo exhibitions, followed by a reception…
+Please join the artists from our inaugural solo exhibitions for a lively discussion about their creative process and the artwork currently hanging in their solo exhibitions, followed by a reception and holiday market in our galleries. There will be refreshments and new work by the artists that would make the perfect holiday gift for the…
 			Get Tickets		
 		Free	
 			13 events		
@@ -1648,7 +1645,7 @@ Saturday, December 5 @ 9:00 am
  - 
 11:00 am
 		Tai Chi Chuan	
-Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial…
+Tai Chi Chuan is a formulated set of movements designed for body and mind. This discipline for health and serenity is also a complete system of self-defense and a martial art that emphasizes sensitivity, serenity and flexibility. Our classes are conducted in a relaxed, go-at-your-own-pace, collegial spirit infused with the seriousness that the study of…
 		9:00 am	
  - 
 			11:00 pm		
@@ -1657,7 +1654,7 @@ Saturday, December 5 @ 9:00 am
  - 
 11:00 pm
 		Immersive Saturday Spanish for Kids by Go Spanish Now – Confident Communicators (Ages 9–14)	
-Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence,…
+Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence, and help children start speaking Spanish naturally. Through engaging games, music, and interactive activities led by experienced native Spanish-speaking instructors, our small-group classes provide the…
 		$306.00	
 		9:00 am	
  - 
@@ -1667,7 +1664,7 @@ Saturday, December 5 @ 9:00 am
  - 
 11:00 am
 		Immersive Saturday Spanish for Kids by Go Spanish Now – Young Explorers (Ages 4–8)	
-Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence,…
+Make learning Spanish an exciting 8-week adventure for your child! Brought to you by Go Spanish Now, our fully immersive program is designed to spark joy in learning, build confidence, and help children start speaking Spanish naturally. Through engaging games, music, and interactive activities led by experienced native Spanish-speaking instructors, our small-group classes provide the…
 		$306.00	
 		9:30 am	
  - 
@@ -1677,7 +1674,7 @@ Saturday, December 5 @ 9:30 am
  - 
 10:00 am
 		Tippi Toes: Baby Ballet	
-This class is a wonderful transition between Toddler & Me and Ballet, Tap & Jazz class. Music, movement, balance and the basic dance steps are introduced in a fun, friendly…
+This class is a wonderful transition between Toddler & Me and Ballet, Tap & Jazz class. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. The dancers do not have mom, dad or another loved one by their side during the class, so this class is great…
 		10:00 am	
  - 
 			11:00 am		
@@ -1686,7 +1683,7 @@ Saturday, December 5 @ 10:00 am
  - 
 11:00 am
 		Woolfolk Academy Dance – Jr. Ballet (Ages 5-8)	
-Jr. Ballet is designed for movers ages 5-8 who enjoy ballet dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun.This class introduces foundational…
+Jr. Ballet is designed for movers ages 5-8 who enjoy ballet dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun.This class introduces foundational ballet skills, technique and vocabulary that will transfer well in ballet classes as they progress. Students will also learn the history of ballet throughout the…
 		10:10 am	
  - 
 			10:50 am		
@@ -1695,7 +1692,7 @@ Saturday, December 5 @ 10:10 am
  - 
 10:50 am
 		Tippi Toes: Toddler & Me	
-Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun,…
+Toddler & Me dance classes are for children 18 months up to the age of 3 years. Music, movement, balance and the basic dance steps are introduced in a fun, friendly and positive manner. This type of class includes mom or dad, another loved one or a caretaker participating in the class along with the…
 		10:10 am	
  - 
 			10:45 am		
@@ -1704,7 +1701,7 @@ Saturday, December 5 @ 10:10 am
  - 
 10:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		11:00 am	
  - 
 			11:45 am		
@@ -1713,7 +1710,7 @@ Saturday, December 5 @ 11:00 am
  - 
 11:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 5-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 3-4 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		11:00 am	
  - 
 			2:00 pm		
@@ -1722,7 +1719,7 @@ Saturday, December 5 @ 11:00 am
  - 
 2:00 pm
 		Bonnie Benwick’s Annual Holiday Cookie Baking Class SOLD OUT! 	
-Join Bonnie and Jane Touzalin as they share another batch of intriguing, artful recipes and helpful baking tips that make this session perennially popular (and always sold out). Bring an apron…
+Join Bonnie and Jane Touzalin as they share another batch of intriguing, artful recipes and helpful baking tips that make this session perennially popular (and always sold out). Bring an apron and a cookie tin; some take-home boxes will be provided. Bonnie Benwick (@bbenwick) worked as a journalist for four decades, much of which was spent at The…
 			Sold Out		
 		$89.00	
 		11:00 am	
@@ -1733,7 +1730,7 @@ Saturday, December 5 @ 11:00 am
  - 
 11:45 am
 		Woolfolk Academy Dance – Creative Movement (Ages 3-4)	
-This class is designed for movers ages 3-4 who enjoy dancing. It focuses on creativity, coordination, musicality, and confidence in a fun and nurturing environment. This class introduces foundational dance…
+This class is designed for movers ages 3-4 who enjoy dancing. It focuses on creativity, coordination, musicality, and confidence in a fun and nurturing environment. This class introduces foundational dance skills that will transfer well in any dance class. TUITION & FEES: $420 for the full fall term. $360 for classes and a $20 registration…
 		11:00 am	
  - 
 			11:45 am		
@@ -1742,7 +1739,7 @@ Saturday, December 5 @ 11:00 am
  - 
 11:45 am
 		Tippi Toes: Ballet Tap Jazz Combo	
-Ballet, Tap & Jazz combo classes are offered for children 3-4 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while…
+Ballet, Tap & Jazz combo classes are offered for children 5-6 years old. This high energy dance class is designed to keep boys and girls engaged in continual motion while they learn the basic elements of dance including positions and terminology. We incorporate an even mix of the three types of dance over the 45…
 		12:00 pm	
  - 
 			1:00 pm		
@@ -1751,7 +1748,7 @@ Saturday, December 5 @ 12:00 pm
  - 
 1:00 pm
 		Woolfolk Academy Dance – Jr. Hip Hop (Ages 5-8)	
-Jr. Hip Hop is designed for movers ages 5-8 who enjoy hip hop dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun. This…
+Jr. Hip Hop is designed for movers ages 5-8 who enjoy hip hop dancing. In this class, students build coordination, confidence, creativity, and teamwork skills; all while having fun. This class introduces foundational hip hop skills, technique and vocabulary that will transfer well in hip hop classes as they progress. Students will also learn the…
 		12:00 pm	
  - 
 			12:45 pm		
@@ -1760,7 +1757,7 @@ Saturday, December 5 @ 12:00 pm
  - 
 12:45 pm
 		Tippi Toes:  Hip Hop	
-Do you love to dance around the house listening to great music? Have you ever wanted to play freeze dance or do a line dance? Tippi Toes teachers will have…
+Do you love to dance around the house listening to great music? Have you ever wanted to play freeze dance or do a line dance? Tippi Toes teachers will have you dancin' to the beat in no time! Our Hip Hop class starts with warm-ups and stretching and quickly moves into learning hip hop choreography…
 		Sunday, November 1	
 Sunday, November 1 @ 11:00 am
  - 

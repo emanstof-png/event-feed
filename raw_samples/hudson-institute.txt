@@ -1,6 +1,6 @@
 Hudson Institute
 https://www.hudson.org/events
-fetched 2026-11-28 00:48Z  status=200 chars=18790 error=
+fetched 2026-11-28 22:36Z  status=200 chars=18893 error=
 
 Events | Hudson Institute
       Skip to main content
@@ -655,6 +655,12 @@ December 2026
 Strengthening Japanese and Allied Critical Minerals Supply Chains: A Conversation with JOGMEC Chairman Ichiro Takahara
 Join Hudson Institute for remarks from JOGMEC Chairman and CEO Ichiro Takahara on critical mineral resilience and allied cooperation. Japan Chair Kenneth R. Weinstein will introduce Chairman Takahara. After the chairman’s remarks, Senior Fellow William Chou will engage in a fireside discussion with him.
     TUESDAY 11:00 a.m. - 12:00 p.m.
+Add to calendar
+Apple Calendar
+Google Calendar
+Microsoft 365 Calendar
+Outlook Calendar
+Yahoo! Calendar
 Featured Speakers:
 William Chou
 Ichiro Takahara

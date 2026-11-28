@@ -1,6 +1,6 @@
 The Writer's Center (Bethesda)
 https://writer.org/free-events-calendar/
-fetched 2026-11-28 00:48Z  status=200 chars=15113 error=
+fetched 2026-11-28 22:36Z  status=200 chars=15764 error=
 
 Events Calendar - The Writer's Center
 Skip to main content
@@ -215,7 +215,7 @@ November 11 @ 7:00 PM EST
 8:00 PM EST
 Venue :
                             Zoom                        
-Poet Lore, America’s oldest poetry journal and The Writer’s Center welcomes poet Melanie McCabe to our monthly Virtual Poetry Book Club for a discussion of her collection, All The Signs Were […]
+Poet Lore, America’s oldest poetry journal and The Writer’s Center welcomes poet Melanie McCabe to our monthly Virtual Poetry Book Club for a discussion of her collection, All The Signs Were There. Melanie is joined by Book Club Host, Hannah Grieco. We encourage you to order a copy of the book from your local, independent bookseller […]
 Register
         Free    
 			1 event		
@@ -230,7 +230,7 @@ November 12 @ 7:00 PM EST
 8:00 PM EST
 Venue :
                             Zoom                        
-The Inner Loop and The Writer’s Center present a FREE virtual chat about the craft of fiction! We’re joined by Shelagh Powers Johnson to discuss her short story collection, A […]
+The Inner Loop and The Writer’s Center present a FREE virtual chat about the craft of fiction! We’re joined by Shelagh Powers Johnson to discuss her short story collection, A History of Existing Life. Shelagh is in conversation with author Michael Don. A History of Existing Life is The Inner Loop’s Author’s Corner spotlight. The Inner Loop cultivates and […]
 Register
         Free    
 			0 events		
@@ -264,7 +264,7 @@ November 15 @ 2:00 PM EST
 3:00 PM EST
 Venue :
                             Zoom                        
-The Writer’s Center welcomes author Caroline Bock to our monthly Fiction Book Club for a discussion of her most recent collection, The Other Beautiful People, at The Writer's Center! Caroline […]
+The Writer’s Center welcomes author Caroline Bock to our monthly Fiction Book Club for a discussion of her most recent collection, The Other Beautiful People, at The Writer's Center! Caroline is joined by Book Club Host, Hannah Grieco. We encourage you to order a copy of the book from your local, independent bookseller or online […]
 Register
         Free    
 			0 events		
@@ -302,7 +302,7 @@ November 19 @ 7:00 PM EST
 8:00 PM EST
 Venue :
                             Zoom                        
-The Writer’s Center presents a FREE virtual chat about the craft of nonfiction! We’re joined by author Mathangi Subramanian for a discussion of her new publication, Our Periods, Ourselves: An […]
+The Writer’s Center presents a FREE virtual chat about the craft of nonfiction! We’re joined by author Mathangi Subramanian for a discussion of her new publication, Our Periods, Ourselves: An Empowered Teen's Guide. Mathangi is in conversation with Amy Freeman, author and Development Director at The Writer’s Center. RSVP below to receive login information (our virtual events […]
 Register
         Free    
 			0 events		

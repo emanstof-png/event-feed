@@ -1,6 +1,6 @@
 Folger Shakespeare Library
 https://www.folger.edu/whats-on/
-fetched 2026-11-28 00:48Z  status=200 chars=22379 error=
+fetched 2026-11-28 22:36Z  status=200 chars=22379 error=
 
 What's on | Folger Shakespeare Library
 Skip to main content
@@ -167,12 +167,6 @@ An English Christmas for the Ages
                 Fri, Dec 11 – Sun, Dec 20, 2026            
                             Dates & Tickets 
 Folger Theatre
-Printing Press Demonstrations
-Printing Press Demonstrations
-                To learn more about our replica 17th-century printing press and to see it in action, join us for demonstrations during Frost Fair.            
-                Sat, Nov 28, 2026 — Sat, Jan 02, 2027            
-                            Learn More 
-Shakespeare Exhibition Hall
 Intro to Junk Journaling
 Intro to Junk Journaling
                 Jump into junk journaling with this workshop from Penny Post, a specialty stationery store in Alexandria, Virginia.            
@@ -217,6 +211,12 @@ To Hear Her Speak: Black Women and Shakespeare
                 Sat, Dec 5, 2026 at 12pm & 4pm            
                             Learn More 
 Rose Exhibition Hall
+Printing Press Demonstrations
+Printing Press Demonstrations
+                To learn more about our replica 17th-century printing press and to see it in action, join us for demonstrations during Frost Fair.            
+                Sat, Dec 05, 2026 — Sat, Jan 02, 2027            
+                            Learn More 
+Shakespeare Exhibition Hall
 Shakespeare in the Kitchen: Renaissance Cookie Baking with Marissa Nicosia
 Shakespeare in the Kitchen: Renaissance Cookie Baking with Marissa Nicosia
                 Learn about recipes and cooking in the Tudor era with Marissa Nicosia, who will guide participants in making cookie dough based on historical recipes to take home and bake. Pre-baked cookies will also be available for sampling.            
