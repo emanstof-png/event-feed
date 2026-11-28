@@ -2,13 +2,14 @@ name: Find calendars (no secrets)
 
 # CLAUDE.md waterfall steps 0-3 for every method=none row of the chosen list: web search,
 # homepage, one-click events links, feed probes. Commits find/ + <prefix>find_log.csv.
+# Up to 75 s per source, one at a time: a 200-row census list needs up to ~250 min (timeout 300).
 on:
   workflow_dispatch:
     inputs:
       list:
-        description: "Which source list: main (Sources tab) or elite (Elite Sources tab)"
+        description: "Which source list (lists.py): main = Sources tab, elite, nightlife, or the Nov 28 census lists jewish / meditation / thinktanks"
         type: choice
-        options: [main, elite, nightlife]
+        options: [main, elite, nightlife, jewish, meditation, thinktanks]
         default: elite
       names:
         description: "Optional: source names, separated by |"
@@ -28,7 +29,7 @@ concurrency:
 jobs:
   find:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

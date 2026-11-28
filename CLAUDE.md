@@ -22,6 +22,7 @@ these wrong.
   raw.githubusercontent.com, proxy_execute downloads it, GOOGLESHEETS_BATCH_UPDATE writes the tab, a
   setDataValidation BOOLEAN makes column A tick boxes, then trash the temp Drive file. (IMPORTDATA needs a
   browser click Eric never saw; do not use it.) First done Oct 25: 673 events.
+- Census lists (Nov 28): `briefs/CENSUS.md` is the census brief (find every DC-area org of one type and its own calendar). Three censuses (Jewish, meditation, think tanks) became lists `jewish`, `meditation`, `thinktanks` in `lists.py`: `<name>_methods.csv`, Sheet tabs "Jewish Sources" / "Meditation Sources" / "Think Tank Sources", `<NAME>_PLAYBOOK.md`. Every NEW census org is a method none / UNTESTED row (duplicates of other lists dropped by name or domain); orgs with no URL wait in `census_needs_address.csv`. Next: run "Find calendars" and "Discover data calls" with that list (up to ~250 min of GitHub time each for 200 rows, no tokens), scouts read with `briefs/SCOUT_FIND.md`, prove feeds via `prove_sources.csv`.
 - `RULES.md`: twelve operating rules. Read it second. `python check.py` enforces the mechanical ones
   and CI runs it on every push; run it before every commit.
 - `sources_methods.csv`: snapshot of the Sources tab (B, I, J, K, L, M, N). `PLAYBOOK.md` is

@@ -32,6 +32,7 @@ Sources → saved pages → scouts → merge and dedupe → Feed → you tick �
 - Census: finding every group of one type.
 - Scout: a small AI model that reads saved pages.
 - Lists: main (most groups), elite (higher-end institutions) and nightlife (late-night venues, kept in the background).
+  Since Nov 28 also jewish, meditation and thinktanks: every new group the three censuses found, one tab each on the Sheet.
 
 ## What to say
 

@@ -12,6 +12,16 @@ LISTS = {
     "nightlife": dict(csv="nightlife_methods.csv", sources="Nightlife Sources", feed="Nightlife Feed",
                   feed_test="Nightlife Feed_test", run_log="Nightlife Run_log", playbook="NIGHTLIFE_PLAYBOOK.md",
                   prefix="nightlife_", out="_nightlife"),
+    # Nov 28: census lists (briefs/CENSUS.md): every NEW org from the Jewish, meditation and think-tank censuses
+    "jewish": dict(csv="jewish_methods.csv", sources="Jewish Sources", feed="Jewish Feed",
+                  feed_test="Jewish Feed_test", run_log="Jewish Run_log", playbook="JEWISH_PLAYBOOK.md",
+                  prefix="jewish_", out="_jewish"),
+    "meditation": dict(csv="meditation_methods.csv", sources="Meditation Sources", feed="Meditation Feed",
+                  feed_test="Meditation Feed_test", run_log="Meditation Run_log", playbook="MEDITATION_PLAYBOOK.md",
+                  prefix="meditation_", out="_meditation"),
+    "thinktanks": dict(csv="thinktanks_methods.csv", sources="Think Tank Sources", feed="Think Tank Feed",
+                  feed_test="Think Tank Feed_test", run_log="Think Tank Run_log", playbook="THINKTANKS_PLAYBOOK.md",
+                  prefix="thinktanks_", out="_thinktanks"),
 }
 
 def name():

@@ -9,9 +9,9 @@ on:
   workflow_dispatch:
     inputs:
       list:
-        description: "Which source list: main (Sources tab) or elite (Elite Sources tab)"
+        description: "Which source list (lists.py): main = Sources tab, elite, nightlife, or the Nov 28 census lists jewish / meditation / thinktanks"
         type: choice
-        options: [main, elite, nightlife]
+        options: [main, elite, nightlife, jewish, meditation, thinktanks]
         default: main
       dry_run:
         description: "Dry run: write Feed_test and Run_log, leave Feed alone"

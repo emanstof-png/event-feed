@@ -2,14 +2,14 @@ name: Discover data calls (no secrets)
 
 # SPEC_SPEED Phase 1: renders every browser/stealth row once, records the JSON/ics/XML calls
 # its widget makes, replays each one without cookies, commits discover/ + discover_log.csv.
-# About 30 sources x up to 60s = 15 to 30 min of GitHub time (no tokens).
+# About 30 sources x up to 60s = 15 to 30 min of GitHub time (no tokens); a 200-row census list up to ~210 min (timeout 300).
 on:
   workflow_dispatch:
     inputs:
       list:
-        description: "Which source list: main (Sources tab) or elite (Elite Sources tab)"
+        description: "Which source list (lists.py): main = Sources tab, elite, nightlife, or the Nov 28 census lists jewish / meditation / thinktanks"
         type: choice
-        options: [main, elite, nightlife]
+        options: [main, elite, nightlife, jewish, meditation, thinktanks]
         default: main
       names:
         description: "Optional: source names, separated by |"
@@ -29,7 +29,7 @@ concurrency:
 jobs:
   discover:
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
