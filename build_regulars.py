@@ -34,7 +34,7 @@ SCOUT_RULES = [
     (156, "Kesher Israel", "Beginner Hebrew", "weekly", "sun", 0, "17:30", "Kesher Israel, Georgetown", "https://www.kesher.org/cal.php"),
     (156, "Kesher Israel", "Iyun from the Parsha Chabura", "weekly", "wed", 0, "19:10", "Kesher Israel, Georgetown", "https://www.kesher.org/cal.php"),
     (164, "Opening Heart Mindfulness Community", "Monday in-person meditation and topic", "biweekly", "mon", 0, "19:00", "", "https://www.openingheartmindfulness.org/calendar"),
-    (169, "Black Studies Book Club (MLK Library)", "Black Studies Book Club", "monthly", "sat", 1, "14:00", "MLK Library 401-C", "https://dclibrary.libnet.info/events?t=Book+Club"),
+    (169, "Black Studies Book Club (MLK Library)", "Black Studies Book Club", "monthly", "sat", 1, "14:00", "MLK Library", "https://dclibrary.libnet.info/event/15624110"),   # feed_test.csv: 2026-12-05 14:00, MLK Library (a first Saturday)
     (170, "Hadar DC", "Women's Parashah", "biweekly", "fri", 0, "09:30", "", "https://www.hadar.org/learn/classes-events"),
     (174, "Washington Studio School", "First Friday ArtWalk", "monthly", "fri", 1, "18:00", "Washington Studio School", "https://www.washingtonstudioschool.org/pubilc-programming-events"),
     (174, "Washington Studio School", "Third Thursday Artist Talk", "monthly", "thu", 3, "", "Washington Studio School", "https://www.washingtonstudioschool.org/pubilc-programming-events"),
@@ -190,14 +190,14 @@ def candidates():
     seen, allc, pre = set(), [], []
     slot = {(c["group"], min(c["wds"]), c["time"]): c for c in rules}
     for c in rules + feeds:   # a rule and a detected series for the same group+title (or same day+time): keep the rule, add the dates
-        k = (c["group"], norm(c["series"])[:30])
+        k = (c["group"], norm(c["series"])[:30]) + (() if c in rules else (min(c["wds"]), c["time"]))   # same title on another day = own series
         r = slot.get((c["group"], min(c["wds"]), c["time"]))
         if "feed_test" in c["sources"] and r is not None and r is not c:
             r["sources"] += " | " + c["sources"]; r["desc"] = r["desc"] or c["desc"]
             continue
         if k in seen:
             for a in allc:
-                if (a["group"], norm(a["series"])[:30]) == k and "feed_test" in c["sources"]:
+                if (a["group"], norm(a["series"])[:30]) == k[:2] and "feed_test" in c["sources"]:
                     a["sources"] += " | " + c["sources"]; a["desc"] = a["desc"] or c["desc"]
             continue
         seen.add(k)
@@ -224,10 +224,12 @@ BAD_AUD = re.compile(r"kid|child|teen|famil|tot|parent|members only|online|virtu
 
 
 def final():
-    tags = {str(k): v for k, v in json.load(open("regulars_tags.json")).items()}
+    tags = {str(k): v for k, v in json.load(open("regulars_tags.json"))["tags"].items()}
     keep, drop = [], []
     for c in csv.DictReader(open("regulars_candidates.csv", encoding="utf-8")):
         t = tags.get(c["id"], {})
+        if t and t.get("series") != c["series"]:
+            sys.exit(f"regulars_tags.json is for another candidates file (id {c['id']}: {t.get('series')!r} vs {c['series']!r}); re-tag")
         fit = int(t.get("fit", 0) or 0)
         why = ""
         m = prefs.match(" | ".join([c["series"], c["group"], t.get("format", "")]))
