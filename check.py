@@ -94,7 +94,7 @@ def check_preferences():
         import prefs
     except Exception as e:
         problems.append(f"prefs.py / preferences.json do not load: {e}"); return
-    for f, cols in (("weekend_feed.csv", ("Title", "Source")), ("weekend_feed_elite.csv", ("Title", "Source")),
+    for f, cols in (("weekend_feed.csv", ("Title", "Source")), ("weekend_feed_elite.csv", ("Title", "Source")), ("census_feed.csv", ("Title", "Source")),
                     ("regulars.csv", ("Series", "Group", "Format"))):
         if not os.path.exists(f):
             continue
@@ -103,7 +103,13 @@ def check_preferences():
             m = prefs.match(" | ".join(r.get(c, "") for c in cols))
             if m: hits.append(f"row {i} {r.get(cols[0], '')[:40]!r}: {m[0]} (matched {m[2]!r})")
         if hits: problems.append(f"PREFERENCES: {len(hits)} banned row(s) in {f}; run python build_weekend.py --refilter: " + "; ".join(hits[:5]))
-    for f in ("build_weekend.py", "build_regulars.py"):
+    if os.path.exists("census_feed.csv"):   # Nov 29: census rows also need Date, Title, Source, http Link and no census_drop hit
+        for i, r in enumerate(csv.DictReader(open("census_feed.csv", newline="", encoding="utf-8")), start=2):
+            if not (r.get("Date") and r.get("Title") and r.get("Source") and r.get("Link", "").startswith("http")):
+                problems.append(f"census_feed.csv row {i}: needs Date, Title, Source and http Link"); break
+            m = prefs.census_match(r)
+            if m: problems.append(f"PREFERENCES: census_feed.csv row {i} {r['Title'][:40]!r} hits census_drop {m[0]}; run python build_census.py"); break
+    for f in ("build_weekend.py", "build_regulars.py", "build_census.py"):
         if not os.path.exists(f):
             continue
         src = open(f, encoding="utf-8").read()

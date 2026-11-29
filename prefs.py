@@ -38,3 +38,19 @@ def low_fit(text):
     if m and not (_LF_UN and _LF_UN.search(text)):
         return _LF["fit"], _LF["reason"], _LF["rule"], m.group(0)
     return None
+
+
+# Nov 29: census volume rules (preferences.json "census_drop"); separate from the hard "banned" list.
+_CD = [(c["reason"], c["rule"], c["fields"], re.compile("|".join(c["patterns"]), re.I),
+        re.compile("|".join(c["unless"]), re.I) if c.get("unless") else None)
+       for c in P.get("census_drop", {}).get("rules", [])]
+
+
+def census_match(row):
+    """(reason, rule, matched words) for a feed row dict (Title, Venue, ...) hitting a census_drop rule, else None."""
+    for why, rule, fields, rx, unless in _CD:
+        text = " | ".join(row.get(f, "") or "" for f in fields)
+        m = rx.search(text)
+        if m and not (unless and unless.search(text)):
+            return why, rule, m.group(0)
+    return None

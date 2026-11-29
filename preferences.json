@@ -159,5 +159,208 @@
    "clocktower",
    "social deduction"
   ]
+ },
+ "census_drop": {
+  "_about": "Nov 29 census volume rules (build_census.py). Patterns are case-insensitive regexes matched against the listed fields; 'unless' skips the rule. Dropped rows go to census_filtered_out.csv. When unsure keep. NOT a relaxation of 'banned'.",
+  "rules": [
+   {
+    "reason": "online only",
+    "rule": "Eric wants in-person gatherings: Zoom/virtual/livestream-only items out; hybrid or in-person kept",
+    "fields": [
+     "Title",
+     "Venue"
+    ],
+    "patterns": [
+     "zoom\\.us",
+     "meet\\.google",
+     "teams\\.microsoft",
+     "\\bzoom\\b",
+     "\\bvirtual",
+     "\\bonline\\b",
+     "webinar",
+     "live-?stream",
+     "\\bwebcast",
+     "\\bvia phone\\b"
+    ],
+    "unless": [
+     "in[- ]person",
+     "hybrid",
+     "\\bor zoom\\b",
+     "\\band zoom\\b",
+     "via zoom",
+     "zoom or",
+     "online and",
+     "and online",
+     "\\band live-?stream",
+     "\\bat\\b.*zoom",
+     "live and",
+     "in the room"
+    ]
+   },
+   {
+    "reason": "children/teen/youth",
+    "rule": "Eric is an adult looking for friends: children's, teen, youth, school items out",
+    "fields": [
+     "Title"
+    ],
+    "patterns": [
+     "\\bchild",
+     "\\bkids?\\b",
+     "\\bteens?\\b",
+     "\\byouth",
+     "\\btots?\\b",
+     "toddler",
+     "preschool",
+     "pre-?k\\b",
+     "\\bnursery",
+     "hebrew school",
+     "religious school",
+     "sunday school",
+     "\\bb[ae]r mitzvah",
+     "bat mitzvah",
+     "b'nai mitzvah",
+     "bnai mitzvah",
+     "\\bfamily (service|program|story)",
+     "\\bbaby\\b",
+     "\\bparent (and|&) (me|child)",
+     "\\bgan\\b",
+     "\\bgrade",
+     "\\bjunior",
+     "\\bpre-?teen",
+     "\\bstory ?time",
+     "\\bplay ?group",
+     "b[’']?not mitzvah",
+     "\\bpk-?\\d",
+     "\\bk-\\d",
+     "family (game|night|fun|friendly)",
+     "\\bfamilies\\b",
+     "limmud classes"
+    ],
+    "unless": [
+     "adults?",
+     "young adults?"
+    ]
+   },
+   {
+    "reason": "routine worship/minyan",
+    "rule": "routine services and daily minyans are not conversation; Shabbat dinners, kiddush lunches, learning, discussion, sits, lectures stay",
+    "fields": [
+     "Title"
+    ],
+    "patterns": [
+     "shacharit",
+     "shachrit",
+     "shacharis",
+     "\\bmincha",
+     "\\bminchah",
+     "maariv",
+     "ma'ariv",
+     "arvit",
+     "\\bminyan",
+     "\\bmass\\b",
+     "eucharist",
+     "sunday service",
+     "sunday worship",
+     "morning service",
+     "evening service",
+     "worship service",
+     "kabbalat shabbat",
+     "shabbat (morning )?services?",
+     "\\bservices?$",
+     "evensong",
+     "morning prayer",
+     "evening prayer",
+     "\\bvespers",
+     "compline",
+     "\\bmatins",
+     "\\bpsalms?\\b",
+     "\\bselichot",
+     "musaf",
+     "\\bdavening",
+     "\\bliturgy",
+     "holy communion",
+     "\\brosary",
+     "\\blauds\\b",
+     "\\bangelus"
+    ],
+    "unless": [
+     "dinner",
+     "lunch",
+     "kiddush",
+     "learn",
+     "class",
+     "discussion",
+     "study",
+     "lecture",
+     "meditat",
+     "\\bsit\\b",
+     "\\bsits\\b",
+     "talk",
+     "brunch",
+     "breakfast",
+     "potluck",
+     "tea\\b",
+     "forum",
+     "conversation",
+     "\\bq&a",
+     "reception",
+     "circle",
+     "book"
+    ]
+   },
+   {
+    "reason": "admin/closure",
+    "rule": "office closures, board/committee meetings, building-closed notices are not events",
+    "fields": [
+     "Title"
+    ],
+    "patterns": [
+     "office (is )?closed",
+     "\\bclosed\\b",
+     "board meeting",
+     "board of (directors|trustees)",
+     "committee meeting",
+     "\\bcommittee\\b",
+     "annual meeting",
+     "building (is )?closed",
+     "no (classes|services|minyan|programs?)",
+     "\\bcancel+ed",
+     "holiday hours",
+     "office hours",
+     "\\bcouncil meeting",
+     "\\bvestry",
+     "\\bhours$",
+     "facility (rental|closed)",
+     "temple closes",
+     "\\bcloses?\\b"
+    ],
+    "unless": []
+   },
+   {
+    "reason": "concert/show/not a gathering",
+    "rule": "concerts, fairs and calendar notes (holiday dates) are not small talking gatherings",
+    "fields": [
+     "Title"
+    ],
+    "patterns": [
+     "\\bconcert",
+     "camp fair",
+     "\\bparade",
+     "^\\d+(st|nd|rd|th) of ",
+     "festival of lights",
+     "\\bperformance",
+     "\\brecital",
+     "\\bfilm screening",
+     "\\bgala\\b",
+     "mevarchim",
+     "\\brosh chodesh$"
+    ],
+    "unless": [
+     "discussion",
+     "talk",
+     "q&a"
+    ]
+   }
+  ]
  }
 }
