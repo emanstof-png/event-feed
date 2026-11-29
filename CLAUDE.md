@@ -66,6 +66,7 @@ their own, (b) blocked, timing out, 404 or behind a login from GitHub even with 
 - Add a group here the moment a scout confirms either condition; `check.py` fails if a listed group is not paused.
 - A blocked row has a recheck_after date. Before that date, leave it alone. A no-calendar row comes off only when Eric
   supplies a calendar URL.
+- Nov 29 (Eric approved): a first-pass 'no public calendar' call is provisional until a second scout check; 46 census groups listed by a coarse first pass came off after that check (wrong address, browser-readable events page, or a posted recurring rule).
 
 ## The goal, in one sentence
 
