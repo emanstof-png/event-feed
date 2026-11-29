@@ -1,0 +1,48 @@
+Source,Method,Status,Events,Seconds,Error,Sample,Run at
+Alexandria Friends Meeting at Woodlawn,ical,LIVE,18,1.4,,2026-12-15 Trust Circle (virtual); 2026-12-06 Business; 2026-12-01 Centering Prayer via Zoom,2026-11-28 20:00
+All Beings Zen Sangha,recurring,RECURRING,3,0.0,,2026-12-04 Morning Zazen; 2026-12-11 Morning Zazen; 2026-12-18 Morning Zazen,2026-11-28 20:00
+Ananda Washington DC Meditation Group,ical,ERROR,0,1.4,ValueError: Found no components where exactly one is required: b'',,2026-11-28 20:00
+Bethany Circle Contemplative Service,ical,LIVE,4,1.6,,"2026-12-01 Leader Refresh; 2026-12-03 A Table Prepared Live with Ashley Judd &; 2026-12-09 United in Faith, Health, and Humanity",2026-11-28 20:00
+Blessed Sacrament Catholic Church (Centering Prayer group),ical,EMPTY,0,0.6,,,2026-11-28 20:00
+Clear Sky Mindfulness Community,recurring,RECURRING,3,0.0,,2026-11-29 Restorative Sunday Mindfulness Practice; 2026-12-06 Restorative Sunday Mindfulness Practice; 2026-12-13 Restorative Sunday Mindfulness Practice,2026-11-28 20:00
+Contemplative Outreach of Maryland and Washington,recurring,RECURRING,3,0.0,,2026-12-01 Centering Prayer group; 2026-12-08 Centering Prayer group; 2026-12-15 Centering Prayer group,2026-11-28 20:00
+Dae Do Sah Zen Group,recurring,RECURRING,3,0.0,,2026-12-01 Just Chanting; 2026-12-08 Just Chanting; 2026-12-15 Just Chanting,2026-11-28 20:00
+DC Shambhala,recurring,RECURRING,1,0.0,,2026-12-06 First Sunday Gathering,2026-11-28 20:00
+Drikung Dharma Surya Center,ical,LIVE but thin,1,1.4,,2026-12-09 Social Security payment,2026-11-28 20:00
+Dupna Sufi Sema - DC Washington,ical,LIVE but thin,2,0.7,,2026-11-28 Fall Retreat of Kekionga Convergence; 2026-12-17 Dancing in Gratitude with Sheikh Gayan G,2026-11-28 20:00
+Friends Meeting of Washington,ical,LIVE,41,10.5,,2026-12-06 Walking in the World as a Friend - QHLR; 2026-12-13 Meeting for Business; 2026-12-02 Al-Anon Meeting,2026-11-28 20:00
+Han Ma Um Korean Zen Center,recurring,RECURRING,2,0.0,,2026-12-03 Online One-Mind Practice; 2026-12-17 Online One-Mind Practice,2026-11-28 20:00
+Heart Refuge Mindfulness Community,ical,LIVE,6,0.7,,"2026-12-13 We Art Jammin’; 2026-12-12 LGBTQIA+ Sangha; 2026-11-28 Black, Indigenous, and People of Color (",2026-11-28 20:00
+Herndon Friends Meeting,ical,LIVE,17,0.9,,2026-11-29 Meeting for Worship; 2026-12-06 Meeting for Worship; 2026-12-13 Meeting for Worship,2026-11-28 20:00
+InterFaith Council of Metropolitan Washington Monthly Interfaith Sufi Sema,ical,LIVE,4,0.1,,"2026-12-01 Leader Refresh; 2026-12-03 A Table Prepared Live with Ashley Judd &; 2026-12-09 United in Faith, Health, and Humanity",2026-11-28 20:00
+ISKCON of Washington DC (Krishna Temple),recurring,RECURRING,3,0.0,,2026-11-29 Sunday Kirtan; 2026-12-06 Sunday Kirtan; 2026-12-13 Sunday Kirtan,2026-11-28 20:00
+Keshavam DC Hindu Community Center (Heartfulness),xhr,EMPTY,0,1.1,,,2026-11-28 20:00
+Kriya Yoga Center Falls Church,recurring,RECURRING,3,0.0,,2026-11-29 Sunday Meditation; 2026-12-06 Sunday Meditation; 2026-12-13 Sunday Meditation,2026-11-28 20:00
+Langley Hill Friends Meeting,ical,LIVE,14,1.8,,2026-12-01 Finance Committee Meeting; 2026-12-06 WORSHIP 1; 2026-12-13 Worship Contact Frank for web address ft,2026-11-28 20:00
+Light Upon Light Sufi Center,ical,ERROR,0,0.4,ValueError: Found no components where exactly one is required: b'',,2026-11-28 20:00
+Linda Naini Monday Meditation & Community,ical,LIVE,4,0.1,,2026-11-30 Monday Meditation & Community – In Perso; 2026-12-02 Comfortable With Uncertainty; 2026-12-09 Comfortable With Uncertainty,2026-11-28 20:00
+Maryland Buddhist Vihara,recurring,RECURRING,4,0.0,,2026-11-28 Saturday Practice; 2026-12-05 Saturday Practice; 2026-12-12 Saturday Practice,2026-11-28 20:00
+McLean Baptist Church Taizé Service,ical,ERROR,0,0.8,"BrokenCalendarProperty: Cannot access 'dt' on broken property 'RECURRENCE-ID' (expected 'vDDDTypes'): Expected datetime, date, or time. Got: '20260202T'",,2026-11-28 20:00
+Mindfulness Practice Center of Fairfax,recurring,RECURRING,12,0.0,,2026-12-01 Regular Meditation Session; 2026-12-08 Regular Meditation Session; 2026-12-15 Regular Meditation Session,2026-11-28 20:00
+Myosenji Buddhist Temple,ical,LIVE,84,2.7,,2026-11-29 Evening Gongyo (sutra recitation); 2026-12-06 Evening Gongyo (sutra recitation); 2026-12-13 Evening Gongyo (sutra recitation),2026-11-28 20:00
+Nur Ashki Jerrahi Sufi Circle DC,ical,LIVE,5,2.3,,2026-12-10 Rajab 1; 2026-12-17 Dhikr (PUBLIC); 2026-12-17 Urs Mevlana Jalaluddin Rumi,2026-11-28 20:00
+Old Presbyterian Meeting House Taizé Service,ical,LIVE,13,1.8,,2026-11-29 Advent Celebration for All Ages; 2026-12-02 Noonday Noëls: A Holiday Tradition; 2026-12-03 Sunday's Coming Virtual Bible Study,2026-11-28 20:00
+Recovery Dharma at Recovery Unplugged,ical,LIVE,12,1.5,,2026-12-02 WOMEN'S Peer Support Group: In-Person! C; 2026-12-09 WOMEN'S Peer Support Group: In-Person! C; 2026-12-16 WOMEN'S Peer Support Group: In-Person! C,2026-11-28 20:00
+Recovery Dharma Falls Church,recurring,RECURRING,3,0.0,,2026-12-02 Recovery Dharma meeting; 2026-12-09 Recovery Dharma meeting; 2026-12-16 Recovery Dharma meeting,2026-11-28 20:00
+Riverside Meditation Community (Brookmont Church),recurring,RECURRING,3,0.0,,2026-11-29 Sunday Morning Meditation; 2026-12-06 Sunday Morning Meditation; 2026-12-13 Sunday Morning Meditation,2026-11-28 20:00
+RockvilleZendo,recurring,RECURRING,4,0.0,,2026-11-28 Saturday Morning Meditation; 2026-12-05 Saturday Morning Meditation; 2026-12-12 Saturday Morning Meditation,2026-11-28 20:00
+Sahaja Yoga Meditation (DC-area centers),recurring,RECURRING,4,0.0,,2026-11-28 Free Sahaja Yoga Meditation; 2026-12-05 Free Sahaja Yoga Meditation; 2026-12-12 Free Sahaja Yoga Meditation,2026-11-28 20:00
+Sandy Spring Friends Meeting,recurring,RECURRING,3,0.0,,2026-11-29 Meeting for Worship; 2026-12-06 Meeting for Worship; 2026-12-13 Meeting for Worship,2026-11-28 20:00
+Self-Realization Fellowship Washington D.C. Center,ical,LIVE,15,0.7,,2026-11-29 Bookroom Open; 2026-12-06 Bookroom Open; 2026-12-13 Bookroom Open,2026-11-28 20:00
+St. Margaret's Episcopal Church (Centering Prayer),ical,LIVE,26,1.0,,"2026-11-29 Holy Eucharist; 2026-11-30 ""On the Way"" Bible Study & Book Club; 2026-12-01 Charlie's Place",2026-11-28 20:00
+St. Raphaela Center Taizé Prayer,ical,LIVE,5,0.5,,2026-12-01 Advent Day of Prayer: Prepare Him Room; 2026-12-04 Advent Directed Retreat Weekend 2026; 2026-12-04 Advent Abundance in Enough-ness: A Guide,2026-11-28 20:00
+St. Stephen's Episcopal Church Taizé Prayer,ical,LIVE,68,9.7,,2026-12-15 Vestry; 2026-12-02 Morning Prayer; 2026-12-09 Morning Prayer,2026-11-28 20:00
+Takoma Park Friends Meeting,ical,LIVE,3,0.7,,2026-11-29 Meeting for worship; 2026-12-06 Meeting for worship; 2026-12-13 Meeting for worship,2026-11-28 20:00
+Thistle Meditation,recurring,RECURRING,3,0.0,,2026-12-02 Thistle Meditation Class; 2026-12-09 Thistle Meditation Class; 2026-12-16 Thistle Meditation Class,2026-11-28 20:00
+Transcendental Meditation Northern Virginia Center,xhr,EMPTY,0,0.7,,,2026-11-28 20:00
+Unity Center DC – Meditation Group,ical,LIVE but thin,2,0.9,,2026-11-28 Peace Prayer Circle; 2026-11-29 Sunday Service on Zoom,2026-11-28 20:00
+"Unity of Washington, DC (Mindfulness Meditation)",ical,LIVE,11,6.3,,2026-12-02 Wednesday Morning Prayer 12.2; 2026-12-02 Divine Connections 12.2; 2026-12-02 Silent Unity Service - DEC 2026,2026-11-28 20:00
+UUC Meditation Group (University Unitarian Church),ical,LIVE,3,1.7,,2026-12-02 Meditation; 2026-12-09 Meditation; 2026-12-16 Meditation,2026-11-28 20:00
+Virginia Bouddha Vihar,ical,EMPTY,0,0.4,,,2026-11-28 20:00
+Wake Up DC,xhr,EMPTY,0,0.4,,,2026-11-28 20:00
+Xa Loi Temple Meditation Center,xhr,EMPTY,0,1.2,,,2026-11-28 20:00
