@@ -1,0 +1,7 @@
+Washington Heights Congregation (Bridge Shul)
+https://bridgeshul.com
+rendered 2026-11-29 01:00Z  status=None chars=0 iframes=0 srcdoc=0 next=False error=TimeoutError: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://bridgeshul.com/", waiting until "load"
+
+
