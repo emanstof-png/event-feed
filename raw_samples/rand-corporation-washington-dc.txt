@@ -1,0 +1,103 @@
+RAND Corporation (Washington DC)
+https://www.rand.org/events.xml
+fetched 2026-11-29 00:58Z  status=20 items chars=7876 error=
+
+Supporting Aging Veterans After Homelessness: Lessons from California’s Pilot
+2026-12-16T15:00:00Z
+California’s Veterans Support to Self-Reliance pilot provides enhanced services to veterans living in supportive housing. This webinar brings together  researchers and service providers to discuss RAND’s pilot evaluation findings and their experiences with this innovative pilot.
+https://www.rand.org/events/2026/12/veteran-homelessness-assistance.html
+
+Healing Moral Injury Among Veterans
+2026-11-19T16:00:00Z
+Community organizations are increasingly stepping in to offer faith-based care for veterans with moral injury&mdash;yet relatively little is known about how this work is being done. This webinar brings together researchers and experts to discuss what organizations are doing and what their efforts mean for policy, practice, and the broader veteran-support landscape.
+https://www.rand.org/events/2026/11/healing-moral-injury.html
+
+AI and Biosecurity: Managing Risks, Preserving Progress
+2026-11-19T12:00:00Z
+RAND’s Steph Guerra discusses the rapidly evolving intersection of AI and biotechnology and outlines a layered defense strategy to prevent, detect, and deter AI-enabled biological threats.
+https://www.rand.org/events/2026/11/ai-and-biosecurity.html
+
+The State of Psychedelics in America
+2026-09-30T12:00:00Z
+In this Policy Lab, RAND’s Beau Kilmer breaks down the latest evidence from his research on pscyhedelics, including how Americans view and use these substances.
+https://www.rand.org/events/2026/09/the-state-of-psychedelics-in-america.html
+
+Toward a Future of Directed Energy: Directed Energy Readiness Framework Workshop
+2026-09-26T21:30:00Z
+This workshop will bring together experts from the directed energy, acquisition, engineering, operational, and technology-transition communities to explore the challenges of directed energy systems readiness. Participants will examine how readiness is assessed across the development and acquisition lifecycle.
+https://www.rand.org/events/2026/09/directed-energy-readiness-framework.html
+
+Veterans’ Earnings in the Civilian Labor Market
+2026-09-17T16:00:00Z
+During this online event, RAND researchers will present findings from the report <em>Examining the Evolution of Veteran Labor Market Outcomes</em>, which examines the earnings trajectories of veterans and nonveterans.
+https://www.rand.org/events/2026/09/veterans-earnings.html
+
+Veterans and Psychedelics
+2026-07-23T16:00:00Z
+Join the RAND Epstein Family Veterans Policy Research Institute for a discussion on U.S. veterans’ use of psychedelic substances, their psychedelic policy preferences, and how they compare with nonveterans. An expert panel will discuss what these findings could mean for psychedelics policies affecting veterans.
+https://www.rand.org/events/2026/07/veterans-psychedelics.html
+
+AI and Adolescent Mental Health: Promise, Peril, and What Comes Next
+2026-05-27T12:00:00Z
+Young people are increasingly using chatbots for mental health support. In this Policy Lab webinar, RAND’s Ryan McBain examines this trend&mdash;and what it might take to ensure AI tools are safe for adolescents.
+https://www.rand.org/events/2026/05/ai-and-adolescent-mental-health.html
+
+The Changing Landscape of Veteran Health Care
+2026-05-07T16:00:00Z
+During this discussion about veteran health care and the effects of expanding Community Care options, RAND researchers will present findings from a new study that examines access to care, wait times, and quality of care for veterans in New York.
+https://www.rand.org/events/2026/05/veterans-care-new-york.html
+
+America’s Housing Crunch: What the Evidence Says
+2026-03-18T12:00:00Z
+In this Policy Lab webinar, RAND economist Jason Ward unpacks what’s driving the housing crunch and shares evidence‑based insights on how to move toward practical solutions.
+https://www.rand.org/events/2026/03/americas-housing-crunch.html
+
+Translating Military Skills into Careers for Veterans
+2026-02-26T16:00:00Z
+During this webinar, researchers will share what they discovered when examining duties and skill requirements across the Army, Navy, Marine Corps, and Air Force, and highlight how these skills align with workforce demands in the civilian sector.
+https://www.rand.org/events/2026/02/military-skills-careers.html
+
+A New Age of Nations: Power and Advantage in the AI Era
+2026-02-18T12:00:00Z
+In this Policy Lab, RAND's Michael Mazarr explores the societal strengths that will define leadership in the AI era—showing why success depends as much on people, governance, and opportunity as on the technology itself.
+https://www.rand.org/events/2026/02/a-new-age-of-nations.html
+
+The U.S.-Japan Alliance: Today and Beyond
+2026-02-17T10:00:00Z
+For more than seven decades, the partnership between the United States and Japan has served as the cornerstone of peace, security, and prosperity in the Indo-Pacific. Join us for the Twelfth Year of RAND’s U.S.-Japan Alliance Series event as we examine the current state of this vital partnership.
+https://www.rand.org/events/2026/02/the-us-japan-alliance.html
+
+The Learning Health Care System: How Can Statisticians Contribute?
+2026-01-14T15:00:00Z
+John Adams, professor of health systems science in the Kaiser Permanente Bernard J. Tyson School of Medicine, will  will discuss three high-leverage areas where greater statistical contributions are most needed.
+https://www.rand.org/events/2026/03/the-learning-health-care-system-how-can-statisticians-contribute.html
+
+Statistics and its Application in Forensic Science and the Criminal Justice System
+2026-01-14T15:00:00Z
+The RAND Statistics Group invites Alicia Carriquiry, Distinguished Professor and President’s Chair in Statistics and Director of the Center for Statistics and Applications in Forensic Evidence, Iowa State University, to discuss how forensic applications present unique challenges for statisticians.
+https://www.rand.org/events/2026/01/statistics-and-its-application.html
+
+Reading the Trump Administration's National Security Strategy
+2025-12-19T12:00:00Z
+Please join RAND Global and Emerging Risks for an off-the-record discussion of the Trump Administration's new National Security Strategy.
+https://www.rand.org/events/2025/12/reading-the-national-security-strategy.html
+
+Military Exposures and Mental, Behavioral, and Neurologic Health Outcomes Among Post-9/11 Veterans
+2025-11-20T16:00:00Z
+In this RAND Epstein Family Veterans Policy Research Institute webinar, researchers and expert panelists will discuss potential connections between service-related exposures and a range of mental, behavioral, and neurologic conditions including depression, anxiety, and dementia.
+https://www.rand.org/events/2025/11/military-exposure-outocomes-veterans.html
+
+The Geopolitics of AGI
+2025-11-20T12:00:00Z
+In this Policy Lab webinar, RAND's Jim Mitre and Joel Predd discuss how advanced AI, including artificial general intelligence, might reshape global politics and security.
+https://www.rand.org/events/2025/11/the-geopolitics-of-agi.html
+
+Using Transfer Learning to Detect Populist Rhetoric Across 25 Languages Without Translation
+2025-11-19T00:00:00Z
+The RAND Statistics Group invites Christopher Lucas, associate professor in the Department of Political Science at Washington University in St. Louis, to discuss his research on multilingual language models for cross-lingual text analysis without translation.
+https://www.rand.org/events/2025/11/transfer-learning-rhetoric.html
+
+An Examination of Migration in Afghanistan
+2025-10-22T00:00:00Z
+The RAND Statistics Group invites Xiao Hui Tai, an assistant professor in the Department of Statistics at the University of California, Davis, to discuss her research on satellite and mobile phone data. Her findings reveal the impact of violence on seasonal migration patterns in Afghanistan.
+https://www.rand.org/events/2025/10/afghanistan-migration-data.html

@@ -1,0 +1,4 @@
+FREOPP
+https://freopp.org/events/?feed=rss2
+fetched 2026-11-29 00:58Z  status=0 items chars=0 error=
+
