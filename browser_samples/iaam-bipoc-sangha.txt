@@ -1,6 +1,6 @@
 IAAM BIPOC Sangha
 https://iaam-dc.org/iaam-life-events
-rendered 2026-11-29 01:06Z  status=200 chars=22664 iframes=4 srcdoc=0 next=False error=
+rendered 2026-11-29 05:45Z  status=200 chars=22664 iframes=4 srcdoc=0 next=False error=
 
 
 
@@ -1226,14 +1226,14 @@ Watch on
 
 Morning METTA: [Breath and Body] [11/25/26] - YouTube
 Tap to unmute
-An error occurred.
-Try watching this video on www.youtube.com
-, or enable JavaScript if it is disabled in your browser.
 Morning METTA: [Breath and Body] [11/25/26]
 IAAM Life
 IAAM Life
 183 subscribers
 Watch on
+An error occurred.
+Try watching this video on www.youtube.com
+, or enable JavaScript if it is disabled in your browser.
 
 ----
 

@@ -1,6 +1,6 @@
 Lamont Dharma House
 https://lamontdharma.org
-rendered 2026-11-29 01:06Z  status=None chars=0 iframes=0 srcdoc=0 next=False error=Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://lamontdharma.org/
+rendered 2026-11-29 05:45Z  status=None chars=0 iframes=0 srcdoc=0 next=False error=Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://lamontdharma.org/
 Call log:
   - navigating to "https://lamontdharma.org/", waiting until "load"
 

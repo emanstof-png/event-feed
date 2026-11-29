@@ -1,34 +1,35 @@
 row,name,url,status,chars,iframes,srcdoc,clicked_next,date_strings,seconds,error
-3,Adelphi Friends Meeting,https://adelphifriends.org/calendar,200,917,0,0,False,0,23.3,
-7,All Souls Church Unitarian Vespers,https://www.all-souls.org/church-events,200,7355,0,0,False,0,5.9,
-12,Baha'is of Washington DC Devotional Gatherings,https://dcbahai.org/calendar,200,396,1,0,False,0,8.5,
-17,Brahma Kumaris (Meditation Museum Silver Spring; Virginia and DC centers),https://meditationmuseum.org/meditationmuseumevents.html,200,3901,1,0,False,0,7.6,
-22,Chantilly Meditation Center (Heartfulness Institute),https://heartfulness.us/calendar,200,234,0,0,False,0,4.8,
-23,Chùa Hoa Nghiêm (Vietnamese Temple),https://hoanghiem.org/home,,0,0,0,False,0,0.4,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://hoanghiem.org/home
+3,Adelphi Friends Meeting,https://adelphifriends.org/calendar,200,917,0,0,False,0,18.3,
+7,All Souls Church Unitarian Vespers,https://www.all-souls.org/church-events,200,7355,0,0,False,0,6.6,
+12,Baha'is of Washington DC Devotional Gatherings,https://dcbahai.org/calendar,200,396,1,0,False,0,7.9,
+17,Brahma Kumaris (Meditation Museum Silver Spring; Virginia and DC centers),https://meditationmuseum.org/meditationmuseumevents.html,200,3901,1,0,False,0,7.3,
+21,Catholic University Taizé Prayer Service,https://ministry.catholic.edu/lead/get-involved-in-cm/index.html,200,10236,2,0,True,0,13.4,
+22,Chantilly Meditation Center (Heartfulness Institute),https://heartfulness.us/calendar,200,234,0,0,False,0,6.8,
+23,Chùa Hoa Nghiêm (Vietnamese Temple),https://hoanghiem.org/home,,0,0,0,False,0,0.2,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://hoanghiem.org/home
 Call log:
   - navigating to ""https://hoanghiem.org/home"", waiting until ""load""
 "
-32,Dao Vien Meditation Center,http://daovientemple.com,,0,0,0,False,0,0.4,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://daovientemple.com/
+26,Congregation Shomrei Torah,https://www.cstsr.org/calendar,200,18021,1,0,False,8,8.8,
+32,Dao Vien Meditation Center,http://daovientemple.com,,0,0,0,False,0,0.2,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://daovientemple.com/
 Call log:
   - navigating to ""http://daovientemple.com/"", waiting until ""load""
 "
-35,Delrayzen,https://delrayzen.org,,0,0,0,False,0,90.2,cap 45s
-38,Downtown Dharma DC,https://devinmaroney.substack.com,200,2275,1,0,False,8,82.3,
-44,Great River Tendai Sangha,https://greatrivertendai.org/calendar,,0,0,0,False,0,0.4,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://greatrivertendai.org/calendar
-Call log:
-  - navigating to ""https://greatrivertendai.org/calendar"", waiting until ""load""
-"
-49,Hoa Nghiem Pagoda,https://hoanghiem.org/home/weekly-activities,,0,0,0,False,0,0.4,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://hoanghiem.org/home/weekly-activities
+33,Dassanaya Buddhist Community,https://dassanaya.org/calendar,200,8543,0,0,True,0,8.6,
+35,Delrayzen,https://delrayzen.org,200,2015,0,0,False,0,5.3,
+36,Dhamma Hadaya,https://dhammahadaya.net/sathara-pohoya-calendar-2026,200,1837,0,0,False,0,4.2,
+38,Downtown Dharma DC,https://devinmaroney.substack.com,200,2275,1,0,False,8,7.5,
+44,Great River Tendai Sangha,https://greatrivertendai.org/calendar,200,4081,3,0,False,45,7.4,
+49,Hoa Nghiem Pagoda,https://hoanghiem.org/home/weekly-activities,,0,0,0,False,0,0.2,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://hoanghiem.org/home/weekly-activities
 Call log:
   - navigating to ""https://hoanghiem.org/home/weekly-activities"", waiting until ""load""
 "
-50,IAAM BIPOC Sangha,https://iaam-dc.org/iaam-life-events,200,22664,4,0,False,52,22.9,
-51,Inayatiyya Sufi Order Baraka Center DC,https://barakacenterdc.org,,0,0,0,False,0,0.3,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://barakacenterdc.org/
+50,IAAM BIPOC Sangha,https://iaam-dc.org/iaam-life-events,200,22664,4,0,False,52,21.2,
+51,Inayatiyya Sufi Order Baraka Center DC,https://barakacenterdc.org,,0,0,0,False,0,0.2,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://barakacenterdc.org/
 Call log:
   - navigating to ""https://barakacenterdc.org/"", waiting until ""load""
 "
-56,John Main Center for Meditation and Inter-religious Dialogue,http://johnmaincenter.org,404,1054,0,0,False,0,4.4,
-59,Just Meditate,http://justmeditate.studio/schedule,,0,0,0,False,0,0.6,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://justmeditate.studio/schedule
+56,John Main Center for Meditation and Inter-religious Dialogue,http://johnmaincenter.org,404,1054,0,0,False,0,8.9,
+59,Just Meditate,http://justmeditate.studio/schedule,,0,0,0,False,0,0.2,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://justmeditate.studio/schedule
 Call log:
   - navigating to ""http://justmeditate.studio/schedule"", waiting until ""load""
 "
@@ -36,13 +37,14 @@ Call log:
 Call log:
   - navigating to ""https://lamontdharma.org/"", waiting until ""load""
 "
-71,Meditation Center of D.C. (Middle Way),https://meditationdc.org/calendar,200,8928,2,0,False,0,12.9,
-73,Meditation Events (Duncan Library group sits),https://meditationevents.org/offerings,200,0,0,0,False,0,4.3,
-76,Mid-Atlantic Vipassana Association,http://midatlantic.us.dhamma.org,,0,0,0,False,0,0.4,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://midatlantic.us.dhamma.org/
+71,Meditation Center of D.C. (Middle Way),https://meditationdc.org/calendar,200,8928,2,0,False,0,11.2,
+73,Meditation Events (Duncan Library group sits),https://meditationevents.org/offerings,200,0,0,0,False,0,4.4,
+76,Mid-Atlantic Vipassana Association,http://midatlantic.us.dhamma.org,,0,0,0,False,0,0.2,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://midatlantic.us.dhamma.org/
 Call log:
   - navigating to ""http://midatlantic.us.dhamma.org/"", waiting until ""load""
 "
-81,Mintwood Zendo,http://www.mintwoodzendo.org/,,0,0,0,False,0,0.3,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.mintwoodzendo.org/
+78,Mindfulness & Meditation NoVa,https://www.meetup.com/novamindfulness/events/,200,3461,3,0,False,4,12.5,
+81,Mintwood Zendo,http://www.mintwoodzendo.org/,,0,0,0,False,0,0.2,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.mintwoodzendo.org/
 Call log:
   - navigating to ""http://www.mintwoodzendo.org/"", waiting until ""load""
 "
@@ -50,16 +52,14 @@ Call log:
 Call log:
   - navigating to ""https://novaprana.org/"", waiting until ""load""
 "
-91,ONE DC Community Mindfulness Session,https://onedconline.org/community_mindfulness_session,,0,0,0,False,0,0.6,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://onedconline.org/community_mindfulness_session
-Call log:
-  - navigating to ""https://onedconline.org/community_mindfulness_session"", waiting until ""load""
-"
-93,Palpung DC Dharma Center,https://kagyudc.org,200,6327,0,0,False,6,5.0,
+91,ONE DC Community Mindfulness Session,https://onedconline.org/community_mindfulness_session,200,2132,1,0,False,0,5.1,
+93,Palpung DC Dharma Center,https://kagyudc.org,200,6327,0,0,False,6,5.1,
 102,Rock Creek Meditation Group,https://rockcreekzen.org,,0,0,0,False,0,0.2,"Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://rockcreekzen.org/
 Call log:
   - navigating to ""https://rockcreekzen.org/"", waiting until ""load""
 "
-106,Saint John Neumann Taizé Prayer,https://saintjn.org/,200,45682,3,2,True,6,12.8,
+106,Saint John Neumann Taizé Prayer,https://saintjn.org/,200,59267,3,2,True,6,12.0,
 122,The John Main Center for Meditation and Interreligious Dialogue,http://johnmaincenter.org,404,1054,0,0,False,0,4.1,
-140,"Wat Thai Washington, D.C.",https://watthaidc.org/in-the-community/meditation-session,200,3009,0,0,False,1,15.9,
-142,Won Buddhism Meditation Temple (Washington),https://washingtonwonbuddhism.org/calendar,200,377,1,0,False,0,8.2,
+128,Unitarian Universalist Church in Reston – Mindfulness Meditation,https://www.uureston.org/calendar,200,10396,2,0,False,0,7.6,
+140,"Wat Thai Washington, D.C.",https://watthaidc.org/in-the-community/meditation-session,200,3009,0,0,False,1,14.7,
+142,Won Buddhism Meditation Temple (Washington),https://washingtonwonbuddhism.org/calendar,200,377,1,0,False,0,7.4,
