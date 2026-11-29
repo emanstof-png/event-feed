@@ -1,6 +1,6 @@
 Center for International Private Enterprise
 https://cipe.org
-rendered 2026-11-29 05:48Z  status=200 chars=9968 iframes=1 srcdoc=0 next=False error=
+rendered 2026-11-29 17:20Z  status=200 chars=9968 iframes=1 srcdoc=0 next=False error=
 
 
 

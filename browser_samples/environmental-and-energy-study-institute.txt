@@ -1,6 +1,6 @@
 Environmental and Energy Study Institute
 https://eesi.org
-rendered 2026-11-29 05:51Z  status=200 chars=5551 iframes=0 srcdoc=0 next=False error=
+rendered 2026-11-29 17:23Z  status=200 chars=5550 iframes=0 srcdoc=0 next=False error=
 
 
 
@@ -194,8 +194,8 @@ Advanced Search
 
 Advanced Search
 
-                                    Briefing | What’s on the Table for the Negotiations?
-What Congress Needs to Know About COP31
+                                    Briefing | From Ambition to Action:
+State Capacity and the Next Era of Environmental Policy
 
 •
 •
