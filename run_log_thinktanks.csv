@@ -1,0 +1,16 @@
+Source,Method,Status,Events,Seconds,Error,Sample,Run at
+D.C. Policy Center,ical,EMPTY,0,0.8,,,2026-11-28 19:58
+Institute for Policy Studies,ical,ERROR,0,1.5,ValueError: Found no components where exactly one is required: b'',,2026-11-28 19:58
+Middle East Policy Forum (GWU),ical,LIVE,11,1.8,,"2026-11-30 Overcoming the Unexpected: How NATO and ; 2026-12-01 Roundtable: Diasporas as Strategic Actor; 2026-12-01 Fireside Chat with Hon. John Jovanovic, ",2026-11-28 19:58
+Partnership for Public Service,ical,ERROR,0,2.0,ValueError: Found no components where exactly one is required: b'',,2026-11-28 19:58
+Quincy Institute for Responsible Statecraft,ical,EMPTY,0,1.3,,,2026-11-28 19:58
+The Asia Foundation,ical,ERROR,0,0.8,ValueError: Found no components where exactly one is required: b'',,2026-11-28 19:58
+Michael V. Hayden Center (GMU),ical,LIVE but thin,1,0.4,,"2026-12-03 Good Morning, Mr. President! A Peek Insi",2026-11-28 19:58
+Open Markets Institute,api,EMPTY,0,0.6,,,2026-11-28 19:58
+American Security Project,ical,ERROR,0,0.7,ValueError: Found no components where exactly one is required: b'',,2026-11-28 19:58
+Ralph J. Bunche International Affairs Center (Howard),ical,ERROR,0,0.1,ValueError: Found no components where exactly one is required: b'',,2026-11-28 19:58
+SAIS Foreign Policy Institute,api,EMPTY,0,1.3,,,2026-11-28 19:58
+Institute for Policy Research (Catholic University),api,EMPTY,0,0.7,,,2026-11-28 19:58
+US-Asia Institute,api,EMPTY,0,1.1,,,2026-11-28 19:58
+Project 2049 Institute,ical,ERROR,0,0.3,ValueError: Found no components where exactly one is required: b'',,2026-11-28 19:58
+Observer Research Foundation America,api,LIVE but thin,1,1.3,,2026-12-01 The Post-COP31 Agenda: Takeaways from An,2026-11-28 19:58
