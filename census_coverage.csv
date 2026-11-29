@@ -1,0 +1,474 @@
+list,name,method,state,events_kept
+jewish,Kehila Chadasha,html,EXTRACTED,1
+jewish,Ohev Sholom - The National Synagogue,browser,PAGE_NO_EVENTS,0
+jewish,Temple Micah,ical,FEED_EMPTY,0
+jewish,Temple Sinai,api,FEED_EVENTS,14
+jewish,Bet Mishpachah,ical,FEED_EVENTS,10
+jewish,Machar (Secular Humanistic Judaism),ical,FEED_EMPTY,0
+jewish,Fabrangen Havurah,browser,EXTRACTED,0
+jewish,DC Minyan,ical,FEED_EVENTS,3
+jewish,Minyan Segulah,stealth,PAGE_BLANK,0
+jewish,Rosh Pina,none,NO_CALENDAR,0
+jewish,MOSh DC (Movement of Shalom),ical,FEED_EVENTS,18
+jewish,Tikkun Leil Shabbat DC,browser,PAGE_NO_EVENTS,0
+jewish,The Havurah,ical,FEED_EVENTS,3
+jewish,Or HaLev,browser,PAGE_NO_EVENTS,0
+jewish,New Synagogue Project,ical,FEED_EVENTS,5
+jewish,Beth Am Israel,ical,FEED_EVENTS,0
+jewish,Washington Heights Congregation (Bridge Shul),stealth,PAGE_BLANK,0
+jewish,Washington Jewish Film Festival,browser,PAGE_NO_EVENTS,0
+jewish,Washington Jewish Music Festival,none,NEEDS_ADDRESS,0
+jewish,Theater J,ical,FEED_EVENTS,14
+jewish,Jewish Historical Society of Greater Washington,none,NEEDS_ADDRESS,0
+jewish,Jewish Genealogical Society of Greater Washington,browser,EXTRACTED,0
+jewish,National Museum of American Jewish Military History,html,EXTRACTED,1
+jewish,Jewish Study Center,ical,FEED_EMPTY,0
+jewish,Contemplative Torah (Jewish mindfulness),browser,PAGE_NO_EVENTS,0
+jewish,Base DC,stealth,PAGE_BLANK,0
+jewish,Ammud Yesod DC,html,PAGE_NO_EVENTS,0
+jewish,Aish Center of Greater Washington,browser,EXTRACTED,1
+jewish,Foundation for Jewish Studies,none,NEEDS_ADDRESS,0
+jewish,Miller Introduction to Judaism Program (Haberman Institute),browser,PAGE_NO_EVENTS,0
+jewish,Torah MiTzion Kollel of Greater Washington,none,NEEDS_ADDRESS,0
+jewish,Friedman Kollel of Metropolitan Washington,ical,FEED_EVENTS,8
+jewish,Kollel Derech Chaim (Kollel DC),none,NO_CALENDAR,0
+jewish,NCSEJ Young Russian-speaking Jewish Professionals,none,NEEDS_ADDRESS,0
+jewish,Nice Jewish Runners DC,none,NEEDS_ADDRESS,0
+jewish,Gen X Jewish Singles of the DMV,none,NEEDS_ADDRESS,0
+jewish,SHIN DC (Sephardic Heritage International),html,PAGE_NO_EVENTS,0
+jewish,Aura Jewish Women,none,NO_CALENDAR,0
+jewish,Jewish Women International,html,EXTRACTED,2
+jewish,Hadassah Greater Washington,browser,PAGE_NO_EVENTS,0
+jewish,Avodah DC,browser,PAGE_NO_EVENTS,0
+jewish,Jews United for Justice,none,NEEDS_ADDRESS,0
+jewish,JVP DC Metro,browser,PAGE_NO_EVENTS,0
+jewish,IfNotNow DC,stealth,PAGE_BLANK,0
+jewish,J Street DC Metro,browser,PAGE_NO_EVENTS,0
+jewish,Israel American Council Washington DC,stealth,PAGE_BLANK,0
+jewish,ADL Washington DC,browser,PAGE_NO_EVENTS,0
+jewish,Louis D. Brandeis Center,browser,PAGE_BLANK,0
+jewish,Bikur Cholim of Greater Washington,browser,PAGE_BLANK,0
+jewish,Davis Center MLK Mitzvah Day,ical,FEED_EVENTS,1
+jewish,The Generations After,ical,FEED_EMPTY,0
+jewish,Washington Society of the Jewish Deaf,browser,PAGE_BLANK,0
+jewish,Tzelem DC (Moving Traditions and Keshet),api,FEED_EVENTS,2
+jewish,JCrafts,browser,PAGE_BLANK,0
+jewish,Jewish Fertility Foundation Greater DC,ical,FEED_EVENTS,6
+jewish,Jewish Foundation for Group Homes,none,NO_CALENDAR,0
+jewish,Jinternship DC/Baltimore,stealth,PAGE_BLANK,0
+jewish,Jewish Teen Leadership Institute,stealth,PAGE_BLANK,0
+jewish,Moishe House Georgetown,none,NEEDS_ADDRESS,0
+jewish,Moishe House NoMa,none,NEEDS_ADDRESS,0
+jewish,Moishe House Bethesda,none,NEEDS_ADDRESS,0
+jewish,Moishe House Mosaic-Fairfax,none,NEEDS_ADDRESS,0
+jewish,Moishe House Northern Virginia,none,NEEDS_ADDRESS,0
+jewish,Chabad Washington DC (Chabad of DC),browser,PAGE_BLANK,0
+jewish,TheSHUL of the Nation's Capital (Chabad),browser,PAGE_BLANK,0
+jewish,Chabad East DC,browser,PAGE_BLANK,0
+jewish,Chabad Georgetown,ical,FEED_EMPTY,0
+jewish,Rohr Chabad at GW,browser,PAGE_BLANK,0
+jewish,Chabad of the AU Community,browser,PAGE_BLANK,0
+jewish,Chabad of Alexandria-Arlington,browser,PAGE_BLANK,0
+jewish,Chabad of Bethesda,browser,PAGE_BLANK,0
+jewish,Mercaz Menachem Chabad (Chevy Chase),browser,PAGE_BLANK,0
+jewish,Chabad of Silver Spring,browser,PAGE_BLANK,0
+jewish,Chabad of Aspen Hill,browser,PAGE_BLANK,0
+jewish,Chabad of Rockville,browser,PAGE_BLANK,0
+jewish,Chabad Israeli Center of Rockville,browser,PAGE_BLANK,0
+jewish,Chabad of Cabin-Glen-Brook,browser,PAGE_BLANK,0
+jewish,Chabad of Potomac,browser,PAGE_BLANK,0
+jewish,Chabad of Potomac Village,browser,PAGE_BLANK,0
+jewish,Chabad of Reston-Herndon,browser,PAGE_BLANK,0
+jewish,Chabad of Northern Virginia (Fairfax),browser,PAGE_BLANK,0
+jewish,Ahavat Israel Chabad,browser,PAGE_BLANK,0
+jewish,Chabad Tysons Jewish Center,browser,PAGE_BLANK,0
+jewish,UMD Chabad,browser,PAGE_BLANK,0
+jewish,Friendship Circle of Greater Washington,browser,PAGE_BLANK,0
+jewish,Zlata's Garden,browser,PAGE_BLANK,0
+jewish,Torah Studies Chevy Chase (Chabad),browser,PAGE_BLANK,0
+jewish,Nova YJP (Young Jewish Professionals),browser,PAGE_BLANK,0
+jewish,Beth El Hebrew Congregation,ical,FEED_EMPTY,0
+jewish,Agudas Achim Congregation,ical,FEED_EMPTY,0
+jewish,Congregation Etz Hayim,html,EXTRACTED,4
+jewish,Kol Ami (Northern Virginia Reconstructionist),ical,FEED_EVENTS,4
+jewish,Northern Virginia Hebrew Congregation,browser,PAGE_BLANK,0
+jewish,Reston Shoreshim,html,EXTRACTED,1
+jewish,Congregation Beth Emeth,browser,NO_PAGE,0
+jewish,Beth Chaverim Reform Congregation,none,NEEDS_ADDRESS,0
+jewish,Temple B'nai Shalom (Fairfax Station),browser,NO_PAGE,0
+jewish,Congregation Olam Tikvah,stealth,NO_PAGE,0
+jewish,Temple Beth Torah,browser,NO_PAGE,0
+jewish,George Mason Hillel,browser,NO_PAGE,0
+jewish,Jewish Activity Center of Friendship Heights,browser,NO_PAGE,0
+jewish,Temple Beth Ami,browser,NO_PAGE,0
+jewish,Temple Emanuel of Kensington,ical,FEED_EMPTY,0
+jewish,Temple Shalom (Chevy Chase),stealth,NO_PAGE,0
+jewish,Temple Chai,html,PAGE_NO_EVENTS,0
+jewish,Congregation Beth El of Montgomery County,ical,FEED_EVENTS,16
+jewish,Congregation Har Shalom,html,EXTRACTED,20
+jewish,Congregation B'nai Tzedek,browser,NO_PAGE,0
+jewish,B'nai Israel Congregation,browser,NO_PAGE,0
+jewish,Kol Shalom,ical,FEED_EMPTY,0
+jewish,Ohr Kodesh Congregation,browser,NO_PAGE,0
+jewish,B'nai Shalom of Olney,stealth,NO_PAGE,0
+jewish,Beth Sholom Congregation and Talmud Torah,stealth,NO_PAGE,0
+jewish,Young Israel of Potomac (Ezras Israel),stealth,NO_PAGE,0
+jewish,Ezras Israel Congregation,browser,NO_PAGE,0
+jewish,Kehilat Pardes (Rock Creek Synagogue),ical,FEED_EVENTS,4
+jewish,Young Israel Shomrai Emunah,browser,NO_PAGE,0
+jewish,Kemp Mill Synagogue,html,EXTRACTED,9
+jewish,Silver Spring Jewish Center,recurring,FEED_EVENTS,2
+jewish,Woodside Synagogue Ahavat Torah,none,NO_CALENDAR,0
+jewish,Magen David Sephardic Congregation,stealth,NO_PAGE,0
+jewish,Beth Sholom Sephardic Minyan,ical,FEED_EVENTS,0
+jewish,Adat Shalom Reconstructionist Congregation,api,FEED_EVENTS,19
+jewish,Am Kolel Jewish Renewal Community,ical,FEED_EVENTS,4
+jewish,Kolot HaLev,html,PAGE_NO_EVENTS,0
+jewish,Bethesda Jewish Congregation,stealth,NO_PAGE,0
+jewish,Bethesda-Chevy Chase Jewish Community Group,html,EXTRACTED,1
+jewish,Beth Chai Jewish Secular Community,ical,FEED_EVENTS,2
+jewish,Havurah Shalom (Silver Spring),browser,NO_PAGE,0
+jewish,Hevreh of Southern Maryland (Takoma Park),ical,FEED_EVENTS,11
+jewish,Cheder Jewish Community (Takoma Park),browser,NO_PAGE,0
+jewish,Shaare Tefila Congregation,ical,FEED_EMPTY,0
+jewish,JewishROC (Jewish Rockville Outreach Center),html,EXTRACTED,20
+jewish,Greater Washington Community Kollel,stealth,NO_PAGE,0
+jewish,Torah Life Center,stealth,NO_PAGE,0
+jewish,Silver Spring Learning Center,stealth,NO_PAGE,0
+jewish,Shalom Education Center,stealth,NO_PAGE,0
+jewish,Moadon Kol Chadash (Kesher),none,NO_CALENDAR,0
+jewish,MoEd Chevy Chase,browser,NO_PAGE,0
+jewish,Jewish Council for the Aging (Heyman Interages),none,NO_CALENDAR,0
+jewish,Jewish Social Service Agency (JSSA),none,NO_CALENDAR,0
+jewish,Nismach Maryland,none,NO_CALENDAR,0
+jewish,Jewish Grad Organization (JGO),stealth,NO_PAGE,0
+jewish,Jewish Graduate Student Initiative (JGSI) DC,stealth,NO_PAGE,0
+jewish,GW Hillel,browser,NO_PAGE,0
+jewish,American University Hillel,stealth,NO_PAGE,0
+jewish,Georgetown Jewish Life / Hillel,ical,FEED_EVENTS,0
+jewish,Hillel at Gallaudet University,html,EXTRACTED,1
+jewish,Maryland Hillel,api,FEED_EVENTS,22
+jewish,BBYO DC Council,none,NEEDS_ADDRESS,0
+jewish,USY Seaboard Region,stealth,NO_PAGE,0
+jewish,PJ Library Greater Washington,none,NEEDS_ADDRESS,0
+jewish,Mosaic Outdoor Mountain Club of Maryland,stealth,NO_PAGE,0
+jewish,Charles E. Smith Jewish Day School,html,EXTRACTED,3
+meditation,5AM Alexandria,none,NEEDS_ADDRESS,0
+meditation,Adelphi Friends Meeting,browser,PAGE_NO_EVENTS,0
+meditation,Alexandria Friends Meeting at Woodlawn,ical,FEED_EVENTS,6
+meditation,Alexandria Zen Center,none,NO_CALENDAR,0
+meditation,All Beings Zen Sangha,recurring,FEED_EVENTS,2
+meditation,All Souls Church Unitarian Vespers,browser,PAGE_NO_EVENTS,0
+meditation,Amata Meditation Center by US Zen Institute,none,NEEDS_ADDRESS,0
+meditation,Ananda Washington DC Meditation Group,ical,FEED_EMPTY,0
+meditation,Arlington Meditation,recurring,FEED_EVENTS,10
+meditation,Avatamsaka Vihara (Dharma Realm Buddhist Association),none,NO_CALENDAR,0
+meditation,Baha'is of Washington DC Devotional Gatherings,browser,PAGE_NO_EVENTS,0
+meditation,Bethany Circle Contemplative Service,ical,FEED_EVENTS,4
+meditation,Bethesda Friends Meeting,rss,OTHER,0
+meditation,Bethesda Meditation Center (Transcendental Meditation),jsonld,EXTRACTED,0
+meditation,Blessed Sacrament Catholic Church (Centering Prayer group),ical,FEED_EMPTY,0
+meditation,Brahma Kumaris (Meditation Museum Silver Spring; Virginia and DC centers),browser,PAGE_NO_EVENTS,0
+meditation,Bubhwa Buddhist Temple,none,NEEDS_ADDRESS,0
+meditation,Buddha Meditation Center of Greater Washington DC (Mahamevnawa),html,EXTRACTED,7
+meditation,Capital Region Satsang (Ram Dass),none,NO_CALENDAR,0
+meditation,Catholic University Taizé Prayer Service,stealth,EXTRACTED,0
+meditation,Chantilly Meditation Center (Heartfulness Institute),browser,PAGE_NO_EVENTS,0
+meditation,Chùa Hoa Nghiêm (Vietnamese Temple),stealth,PAGE_BLANK,0
+meditation,Clear Sky Mindfulness Community,recurring,FEED_EVENTS,2
+meditation,Community Mindfulness Project,html,EXTRACTED,5
+meditation,Congregation Shomrei Torah,stealth,EXTRACTED,7
+meditation,Contemplative Outreach NOVA,html,EXTRACTED,1
+meditation,Contemplative Outreach of Maryland and Washington,recurring,FEED_EVENTS,2
+meditation,Crystal Ashram,html,EXTRACTED,2
+meditation,Dae Do Sah Rockville (Kwan Um Zen),none,NEEDS_ADDRESS,0
+meditation,Dae Do Sah Zen Group,recurring,FEED_EVENTS,0
+meditation,Dao Vien Meditation Center,stealth,PAGE_BLANK,0
+meditation,Dassanaya Buddhist Community,stealth,EXTRACTED,14
+meditation,DC Shambhala,recurring,FEED_EVENTS,1
+meditation,Delrayzen,stealth,PAGE_NO_EVENTS,0
+meditation,Dhamma Hadaya,stealth,PAGE_NO_EVENTS,0
+meditation,"Diamond Way Buddhist Group Washington, DC",none,NEEDS_ADDRESS,0
+meditation,Downtown Dharma DC,stealth,PAGE_NO_EVENTS,0
+meditation,Drikung Dharma Surya Center,ical,FEED_EVENTS,0
+meditation,Dupna Sufi Sema - DC Washington,ical,FEED_EVENTS,0
+meditation,Eckankar in Washington DC,none,NO_CALENDAR,0
+meditation,Ekoji Buddhist Temple,none,NEEDS_ADDRESS,0
+meditation,Friends Meeting of Washington,ical,FEED_EVENTS,23
+meditation,Great River Tendai Sangha,stealth,EXTRACTED,0
+meditation,Guhyasamaja Buddhist Center,html,EXTRACTED,7
+meditation,Han Ma Um Korean Zen Center,recurring,FEED_EVENTS,0
+meditation,Heart Refuge Mindfulness Community,ical,FEED_EVENTS,4
+meditation,Herndon Friends Meeting,ical,FEED_EVENTS,9
+meditation,Hoa Nghiem Pagoda,stealth,PAGE_BLANK,0
+meditation,IAAM BIPOC Sangha,browser,PAGE_NO_EVENTS,0
+meditation,Inayatiyya Sufi Order Baraka Center DC,stealth,PAGE_BLANK,0
+meditation,InterFaith Council of Metropolitan Washington Monthly Interfaith Sufi Sema,ical,FEED_EVENTS,4
+meditation,Isha Foundation (Isha Center Washington DC),html,EXTRACTED,4
+meditation,ISKCON of Washington DC (Krishna Temple),recurring,FEED_EVENTS,2
+meditation,Jivanmukta,none,NO_CALENDAR,0
+meditation,John Main Center for Meditation and Inter-religious Dialogue,stealth,PAGE_NO_EVENTS,0
+meditation,Jonathan Foust Monday Meditation (Arlington UU Church),none,NO_CALENDAR,0
+meditation,Joyful Mind Zen Meditation Community,html,EXTRACTED,7
+meditation,Just Meditate,stealth,PAGE_BLANK,0
+meditation,Keshavam DC Hindu Community Center (Heartfulness),xhr,FEED_EMPTY,0
+meditation,Kriya Yoga Center Falls Church,recurring,FEED_EVENTS,2
+meditation,Lamont Dharma House,stealth,PAGE_BLANK,0
+meditation,Langley Hill Friends Meeting,ical,FEED_EVENTS,6
+meditation,Light Upon Light Sufi Center,ical,FEED_EMPTY,0
+meditation,Linda Naini Monday Meditation & Community,ical,FEED_EVENTS,3
+meditation,M.A. Center Washington DC (Amma),none,NEEDS_ADDRESS,0
+meditation,"Mahayana Sutra and Tantra Center of Washington, DC",none,NO_CALENDAR,0
+meditation,Maryland Buddhist Vihara,recurring,FEED_EVENTS,2
+meditation,McLean Baptist Church Taizé Service,ical,FEED_EMPTY,0
+meditation,McLean Meditation Institute,none,NO_CALENDAR,0
+meditation,Meditation Center of D.C. (Middle Way),stealth,PAGE_NO_EVENTS,0
+meditation,Meditation Community of Herndon Reston,none,NO_CALENDAR,0
+meditation,Meditation Events (Duncan Library group sits),browser,PAGE_BLANK,0
+meditation,Meditation Washington (Sri Chinmoy),none,NO_CALENDAR,0
+meditation,Meg Reynolds Vedic Meditation,html,EXTRACTED,1
+meditation,Mid-Atlantic Vipassana Association,stealth,PAGE_BLANK,0
+meditation,Mindful Ripples (Young Adult Sangha),none,NO_CALENDAR,0
+meditation,Mindfulness & Meditation NoVa,stealth,PAGE_NO_EVENTS,0
+meditation,Mindfulness Community (Washington Buddhist Vihara meetings),recurring,FEED_EVENTS,3
+meditation,Mindfulness Practice Center of Fairfax,recurring,FEED_EVENTS,0
+meditation,Mintwood Zendo,stealth,PAGE_BLANK,0
+meditation,MoCo Pride Center – Dharma Bums (Recovery Dharma),html,EXTRACTED,16
+meditation,Myosenji Buddhist Temple,ical,FEED_EVENTS,25
+meditation,Namgyal Ling (Mindrolling sangha),none,NO_CALENDAR,0
+meditation,New Community Church Taizé Service,none,NO_CALENDAR,0
+meditation,Nimatullahi Sufi Order - Washington Center,none,NO_CALENDAR,0
+meditation,Nipponzan Myohoji Buddhist Temple,none,NEEDS_ADDRESS,0
+meditation,Nova Prana,stealth,PAGE_BLANK,0
+meditation,Nur Ashki Jerrahi Sufi Circle DC,ical,FEED_EVENTS,1
+meditation,Old Presbyterian Meeting House Taizé Service,ical,FEED_EVENTS,6
+meditation,ONE DC Community Mindfulness Session,stealth,PAGE_NO_EVENTS,0
+meditation,Or HaLev Meditation at Adas Israel,none,NEEDS_ADDRESS,0
+meditation,Palpung DC Dharma Center,stealth,EXTRACTED,0
+meditation,Palyul Changchub Dargyeling DC,none,NO_CALENDAR,0
+meditation,"Potomac Zen Sangha, World Zen Fellowship",none,NO_CALENDAR,0
+meditation,Raja Yoga Meditation Virginia (The Yoga Center Inc),none,NEEDS_ADDRESS,0
+meditation,Recovery Dharma Arlington,none,NEEDS_ADDRESS,0
+meditation,Recovery Dharma at Recovery Unplugged,ical,FEED_EVENTS,2
+meditation,Recovery Dharma Falls Church,recurring,FEED_EVENTS,2
+meditation,Rigpa Washington,html,EXTRACTED,2
+meditation,Riverside Meditation Community (Brookmont Church),recurring,FEED_EVENTS,2
+meditation,Rock Creek Meditation Group,stealth,PAGE_BLANK,0
+meditation,RockvilleZendo,recurring,FEED_EVENTS,2
+meditation,Rosslyn Zendo,none,NEEDS_ADDRESS,0
+meditation,Sahaja Yoga Meditation (DC-area centers),recurring,FEED_EVENTS,2
+meditation,Saint John Neumann Taizé Prayer,browser,EXTRACTED,30
+meditation,Sakya Phuntsok Ling,none,NO_CALENDAR,0
+meditation,Sandy Spring Friends Meeting,recurring,FEED_EVENTS,2
+meditation,Self-Realization Fellowship Washington D.C. Center,ical,FEED_EVENTS,6
+meditation,Sinh Thuc Buddhist Center,none,NO_CALENDAR,0
+meditation,"Sri Chinmoy Centre – Washington, DC",none,NEEDS_ADDRESS,0
+meditation,St. George's Episcopal Church Taizé Service,none,NEEDS_ADDRESS,0
+meditation,St. Margaret's Episcopal Church (Centering Prayer),ical,FEED_EVENTS,14
+meditation,St. Mark's Meditation Center,jsonld,EXTRACTED,1
+meditation,St. Peter's Episcopal Church Taizé Prayer,none,NO_CALENDAR,0
+meditation,St. Raphaela Center Taizé Prayer,ical,FEED_EMPTY,0
+meditation,St. Stephen's Episcopal Church Taizé Prayer,ical,FEED_EVENTS,27
+meditation,Still Water Mindfulness Practice Center,jsonld,EXTRACTED,11
+meditation,Sufi Meditation Center (Shaykh Nurjan Mirahmadi),none,NEEDS_ADDRESS,0
+meditation,Takoma Park Friends Meeting,ical,FEED_EVENTS,2
+meditation,Tara Brach Meditation Class (Arlington UU Church),none,NEEDS_ADDRESS,0
+meditation,The John Main Center for Meditation and Interreligious Dialogue,stealth,PAGE_NO_EVENTS,0
+meditation,The Meditation Center at THEARC (TMC),none,NEEDS_ADDRESS,0
+meditation,Thistle Meditation,recurring,FEED_EVENTS,2
+meditation,Transcendental Meditation for Women Center – Rockville,none,NO_CALENDAR,0
+meditation,Transcendental Meditation Northern Virginia Center,xhr,FEED_EMPTY,0
+meditation,Transformation and Courage Meditation Salon,none,NO_CALENDAR,0
+meditation,Unitarian Universalist Church in Reston – Mindfulness Meditation,stealth,EXTRACTED,0
+meditation,Unity Center DC – Meditation Group,ical,FEED_EVENTS,0
+meditation,"Unity of Washington, DC (Mindfulness Meditation)",ical,FEED_EVENTS,6
+meditation,UUC Meditation Group (University Unitarian Church),ical,FEED_EVENTS,0
+meditation,Van Hanh Meditation Center,none,NEEDS_ADDRESS,0
+meditation,Vedanta Center of Greater Washington,none,NO_CALENDAR,0
+meditation,Vien An Buddhist Association,html,EXTRACTED,2
+meditation,Virginia Bouddha Vihar,ical,FEED_EMPTY,0
+meditation,Wake Up DC,xhr,FEED_EMPTY,0
+meditation,Washington Buddhist Vihara,none,NO_CALENDAR,0
+meditation,Washington Mindfulness Community,none,NO_CALENDAR,0
+meditation,Wat Rummaprateip,none,NEEDS_ADDRESS,0
+meditation,"Wat Thai Washington, D.C.",stealth,PAGE_NO_EVENTS,0
+meditation,Weeping Cherry Sangha,none,NEEDS_ADDRESS,0
+meditation,Won Buddhism Meditation Temple (Washington),browser,PAGE_NO_EVENTS,0
+meditation,Xa Loi Temple Meditation Center,xhr,FEED_EMPTY,0
+thinktanks,AcademyHealth,browser,EXTRACTED,1
+thinktanks,Advancing American Freedom,none,NO_CALENDAR,0
+thinktanks,Alliance for Health Policy,html,EXTRACTED,0
+thinktanks,Alliance to Save Energy,browser,PAGE_NO_EVENTS,0
+thinktanks,America First Policy Institute,browser,PAGE_NO_EVENTS,0
+thinktanks,American Action Forum,browser,PAGE_NO_EVENTS,0
+thinktanks,American Compass,browser,PAGE_NO_EVENTS,0
+thinktanks,American Constitution Society,html,EXTRACTED,0
+thinktanks,American Foreign Policy Council,browser,PAGE_NO_EVENTS,0
+thinktanks,American-German Institute,html,EXTRACTED,1
+thinktanks,Arab Gulf States Institute in Washington,html,EXTRACTED,2
+thinktanks,Asia Society Policy Institute,html,EXTRACTED,9
+thinktanks,Aspen Institute,browser,EXTRACTED,5
+thinktanks,Benton Institute for Broadband & Society,html,EXTRACTED,4
+thinktanks,Bipartisan Policy Center,browser,EXTRACTED,1
+thinktanks,Brennan Center for Justice,browser,PAGE_NO_EVENTS,0
+thinktanks,Center for American Progress,browser,PAGE_NO_EVENTS,0
+thinktanks,Center for Climate and Security,rss,OTHER,0
+thinktanks,Center for Democracy and Technology,browser,PAGE_NO_EVENTS,0
+thinktanks,Center for European Policy Analysis (CEPA),browser,PAGE_NO_EVENTS,0
+thinktanks,Center for Global Development,browser,EXTRACTED,0
+thinktanks,Center for International Policy,browser,PAGE_NO_EVENTS,0
+thinktanks,Center for International Private Enterprise,browser,PAGE_NO_EVENTS,0
+thinktanks,Center for Strategic and Budgetary Assessments,browser,PAGE_NO_EVENTS,0
+thinktanks,Center for the National Interest,browser,PAGE_NO_EVENTS,0
+thinktanks,Center on Budget and Policy Priorities,browser,PAGE_NO_EVENTS,0
+thinktanks,Committee for a Responsible Federal Budget,browser,PAGE_NO_EVENTS,0
+thinktanks,Convergence Center for Policy Resolution,browser,PAGE_NO_EVENTS,0
+thinktanks,Council on Foreign Relations (Washington DC),browser,PAGE_NO_EVENTS,0
+thinktanks,DC Fiscal Policy Institute,browser,PAGE_NO_EVENTS,0
+thinktanks,D.C. Policy Center,ical,FEED_EMPTY,0
+thinktanks,Economic Policy Institute,browser,PAGE_NO_EVENTS,0
+thinktanks,Elliott School of International Affairs (GWU),browser,PAGE_NO_EVENTS,0
+thinktanks,Environmental Law Institute,html,EXTRACTED,0
+thinktanks,Environmental and Energy Study Institute,browser,EXTRACTED,0
+thinktanks,Ethics and Public Policy Center,browser,PAGE_BLANK,0
+thinktanks,FREOPP,rss,PAGE_BLANK,0
+thinktanks,Future of Privacy Forum,browser,PAGE_BLANK,0
+thinktanks,GLOBSEC US Foundation,browser,PAGE_BLANK,0
+thinktanks,GW Institute for International Economic Policy,browser,PAGE_BLANK,0
+thinktanks,GW Regulatory Studies Center,browser,PAGE_BLANK,0
+thinktanks,GW Sigur Center for Asian Studies,browser,PAGE_BLANK,0
+thinktanks,Georgetown Americas Institute,browser,PAGE_BLANK,0
+thinktanks,Georgetown Public Policy Institute,browser,PAGE_BLANK,0
+thinktanks,German Marshall Fund of the United States,browser,PAGE_BLANK,0
+thinktanks,Global Americans,browser,PAGE_BLANK,0
+thinktanks,Global Taiwan Institute,rss,OTHER,0
+thinktanks,Heritage Foundation,browser,PAGE_BLANK,0
+thinktanks,Homeland Security & Defense Forum,browser,PAGE_BLANK,0
+thinktanks,Hoover Institution Washington DC office,html,PAGE_NO_EVENTS,0
+thinktanks,Information Technology and Innovation Foundation,browser,PAGE_BLANK,0
+thinktanks,Institute for Policy Studies,ical,FEED_EMPTY,0
+thinktanks,Institute for Public Diplomacy and Global Communication (GWU),browser,PAGE_BLANK,0
+thinktanks,Institute for Security and Conflict Studies (GWU),browser,PAGE_BLANK,0
+thinktanks,Institute for Women's Policy Research,browser,PAGE_BLANK,0
+thinktanks,Institute of International Finance,browser,PAGE_BLANK,0
+thinktanks,Institute of World Politics,browser,PAGE_BLANK,0
+thinktanks,Inter-American Dialogue,browser,PAGE_BLANK,0
+thinktanks,International Republican Institute,stealth,PAGE_BLANK,0
+thinktanks,Johns Hopkins SAIS,browser,PAGE_BLANK,0
+thinktanks,Joint Center for Political and Economic Studies,browser,PAGE_BLANK,0
+thinktanks,Knight-Georgetown Institute,browser,PAGE_BLANK,0
+thinktanks,Lugar Center,none,NO_CALENDAR,0
+thinktanks,McCain Institute,rss,OTHER,0
+thinktanks,Middle East Forum,browser,PAGE_BLANK,0
+thinktanks,Middle East Policy Forum (GWU),ical,FEED_EVENTS,10
+thinktanks,Migration Policy Institute,browser,PAGE_BLANK,0
+thinktanks,Milken Institute,browser,PAGE_BLANK,0
+thinktanks,National Academy of Public Administration,browser,PAGE_BLANK,0
+thinktanks,National Bureau of Asian Research,browser,PAGE_BLANK,0
+thinktanks,National Committee on North Korea,browser,PAGE_BLANK,0
+thinktanks,New Lines Institute for Strategy and Policy,browser,PAGE_BLANK,0
+thinktanks,Niskanen Center,browser,NO_PAGE,0
+thinktanks,O'Neill Institute for National and Global Health Law (Georgetown),browser,NO_PAGE,0
+thinktanks,Partnership for Public Service,ical,FEED_EMPTY,0
+thinktanks,Peterson Institute for International Economics,html,EXTRACTED,2
+thinktanks,Pew Charitable Trusts,browser,NO_PAGE,0
+thinktanks,Phoenix Center for Advanced Legal & Economic Public Policy Studies,stealth,NO_PAGE,0
+thinktanks,Progressive Policy Institute,browser,NO_PAGE,0
+thinktanks,Quincy Institute for Responsible Statecraft,ical,FEED_EMPTY,0
+thinktanks,R Street Institute,browser,NO_PAGE,0
+thinktanks,RAND Corporation (Washington DC),rss,OTHER,0
+thinktanks,Resources for the Future,browser,NO_PAGE,0
+thinktanks,Roosevelt Institute,browser,NO_PAGE,0
+thinktanks,Special Competitive Studies Project,browser,NO_PAGE,0
+thinktanks,Tax Foundation,browser,NO_PAGE,0
+thinktanks,Tax Policy Center (Urban-Brookings),browser,NO_PAGE,0
+thinktanks,The Asia Foundation,ical,FEED_EMPTY,0
+thinktanks,Urban Institute,browser,NO_PAGE,0
+thinktanks,Victims of Communism Memorial Foundation,browser,NO_PAGE,0
+thinktanks,Washington Center for Equitable Growth,browser,NO_PAGE,0
+thinktanks,Washington Institute for Near East Policy,browser,NO_PAGE,0
+thinktanks,Washington Office on Latin America,browser,NO_PAGE,0
+thinktanks,Wilson Center,browser,NO_PAGE,0
+thinktanks,World Resources Institute,browser,NO_PAGE,0
+thinktanks,Michael V. Hayden Center (GMU),ical,FEED_EVENTS,1
+thinktanks,Potomac Institute for Policy Studies,browser,NO_PAGE,0
+thinktanks,Center for Public Policy Innovation,browser,NO_PAGE,0
+thinktanks,Chamber of Progress,none,NO_CALENDAR,0
+thinktanks,Institute for Humane Studies,html,EXTRACTED,0
+thinktanks,Harvey L. Neiman Health Policy Institute,rss,OTHER,0
+thinktanks,National Institute for Public Policy,none,NO_CALENDAR,0
+thinktanks,Third Way,browser,NO_PAGE,0
+thinktanks,Mercatus Center (GMU),browser,NO_PAGE,0
+thinktanks,Foundation for Defense of Democracies,browser,NO_PAGE,0
+thinktanks,Korea Economic Institute of America,browser,NO_PAGE,0
+thinktanks,Secure World Foundation,browser,NO_PAGE,0
+thinktanks,James Wilson Institute,browser,NO_PAGE,0
+thinktanks,Center for Immigration Studies,none,NO_CALENDAR,0
+thinktanks,Fund for American Studies,browser,NO_PAGE,0
+thinktanks,U.S.-Japan Council,browser,NO_PAGE,0
+thinktanks,Gupta-Klinsky India Institute (JHU),browser,NO_PAGE,0
+thinktanks,Center for Security and Emerging Technology (Georgetown),browser,NO_PAGE,0
+thinktanks,Institute for Progress,none,NO_CALENDAR,0
+thinktanks,United States Institute of Peace,browser,NO_PAGE,0
+thinktanks,Competitive Enterprise Institute,browser,NO_PAGE,0
+thinktanks,Open Markets Institute,api,FEED_EMPTY,0
+thinktanks,Institute for the Study of War,browser,NO_PAGE,0
+thinktanks,Jamestown Foundation,browser,NO_PAGE,0
+thinktanks,American Security Project,ical,FEED_EMPTY,0
+thinktanks,Truman National Security Project,browser,NO_PAGE,0
+thinktanks,Defense Priorities,browser,NO_PAGE,0
+thinktanks,Center for Economic and Policy Research,browser,NO_PAGE,0
+thinktanks,Learning Policy Institute,html,PAGE_NO_EVENTS,0
+thinktanks,Council on Strategic Risks,rss,OTHER,0
+thinktanks,Foreign Policy for America,browser,NO_PAGE,0
+thinktanks,Population Reference Bureau,browser,NO_PAGE,0
+thinktanks,Hamilton Project (Brookings),html,EXTRACTED,0
+thinktanks,National Endowment for Democracy,browser,NO_PAGE,0
+thinktanks,Simon-Skjodt Center for the Prevention of Genocide (USHMM),browser,NO_PAGE,0
+thinktanks,Center for Climate and Energy Solutions (C2ES),browser,NO_PAGE,0
+thinktanks,Washington Institute for Business Government and Society (GWU),browser,NO_PAGE,0
+thinktanks,Ralph J. Bunche International Affairs Center (Howard),ical,FEED_EMPTY,0
+thinktanks,National Association for Business Economics,html,EXTRACTED,0
+thinktanks,Tax Council Policy Institute,none,NO_CALENDAR,0
+thinktanks,Alexis de Tocqueville Institution,none,NEEDS_ADDRESS,0
+thinktanks,American Council for Capital Formation,browser,NO_PAGE,0
+thinktanks,Washington Center for Technology Policy Inclusion,browser,NO_PAGE,0
+thinktanks,Africa Center for Strategic Studies (NDU),stealth,NO_PAGE,0
+thinktanks,SAIS Foreign Policy Institute,api,FEED_EMPTY,0
+thinktanks,Henry A. Kissinger Center for Global Affairs (SAIS),browser,NO_PAGE,0
+thinktanks,"GW Institute for European, Russian and Eurasian Studies (IERES)",jsonld,EXTRACTED,4
+thinktanks,GW Space Policy Institute,rss,OTHER,0
+thinktanks,BMW Center for German and European Studies (Georgetown),html,PAGE_NO_EVENTS,0
+thinktanks,Institute for the Study of Diplomacy (Georgetown),browser,NO_PAGE,0
+thinktanks,"Berkley Center for Religion, Peace and World Affairs (Georgetown)",browser,NO_PAGE,0
+thinktanks,"Georgetown Institute for Women, Peace and Security",browser,NO_PAGE,0
+thinktanks,Schar School of Policy and Government (GMU),browser,NO_PAGE,0
+thinktanks,Institute for Policy Research (Catholic University),api,FEED_EMPTY,0
+thinktanks,Sasakawa Peace Foundation USA,browser,NO_PAGE,0
+thinktanks,Japan-America Society of Washington DC,browser,NO_PAGE,0
+thinktanks,US-Asia Institute,api,FEED_EMPTY,0
+thinktanks,Hungary Foundation,none,NO_CALENDAR,0
+thinktanks,Kosciuszko Foundation (Washington DC),rss,OTHER,0
+thinktanks,National Italian American Foundation,browser,NO_PAGE,0
+thinktanks,Arab Center Washington DC,browser,NO_PAGE,0
+thinktanks,SETA Foundation at Washington DC,browser,NO_PAGE,0
+thinktanks,Jewish Institute for National Security of America (JINSA),browser,NO_PAGE,0
+thinktanks,Project 2049 Institute,ical,FEED_EMPTY,0
+thinktanks,East-West Center in Washington,browser,NO_PAGE,0
+thinktanks,Americas Society / Council of the Americas (Washington),browser,NO_PAGE,0
+thinktanks,KFF (Kaiser Family Foundation),browser,NO_PAGE,0
+thinktanks,National Academy for State Health Policy,none,NO_CALENDAR,0
+thinktanks,Lexington Institute,stealth,NO_PAGE,0
+thinktanks,CNA,none,NO_CALENDAR,0
+thinktanks,Center for Security Policy,browser,NO_PAGE,0
+thinktanks,Maryland Public Policy Institute,browser,NO_PAGE,0
+thinktanks,Mitchell Institute for Aerospace Studies,rss,OTHER,0
+thinktanks,Nuclear Threat Initiative,browser,NO_PAGE,0
+thinktanks,Arms Control Association,browser,NO_PAGE,0
+thinktanks,The Century Foundation,browser,NO_PAGE,0
+thinktanks,Foundation for American Innovation,browser,NO_PAGE,0
+thinktanks,Observer Research Foundation America,api,FEED_EVENTS,1
+thinktanks,Middle East Policy Council,browser,NO_PAGE,0
+thinktanks,Women's Foreign Policy Group,rss,PAGE_BLANK,0
+thinktanks,National Council on US-Arab Relations,browser,NO_PAGE,0
+thinktanks,Israel Policy Forum,browser,NO_PAGE,0

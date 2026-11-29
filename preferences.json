@@ -234,7 +234,11 @@
      "\\bk-\\d",
      "family (game|night|fun|friendly)",
      "\\bfamilies\\b",
-     "limmud classes"
+     "limmud classes",
+     "girls group",
+     "boys group",
+     "middle school",
+     "high school"
     ],
     "unless": [
      "adults?",
@@ -332,7 +336,8 @@
      "\\bhours$",
      "facility (rental|closed)",
      "temple closes",
-     "\\bcloses?\\b"
+     "\\bcloses?\\b",
+     "^\\s*(meeting for )?business\\s*$"
     ],
     "unless": []
    },
@@ -352,15 +357,144 @@
      "\\brecital",
      "\\bfilm screening",
      "\\bgala\\b",
-     "mevarchim",
-     "\\brosh chodesh$"
+     "lessons (and|&) carols",
+     "^songs of "
     ],
     "unless": [
      "discussion",
      "talk",
      "q&a"
     ]
+   },
+   {
+    "reason": "birthday/yahrzeit/anniversary",
+    "rule": "personal birthdays, yahrzeits and anniversaries are member notices, not gatherings",
+    "fields": [
+     "Title"
+    ],
+    "patterns": [
+     "\\bbirthdays?\\b",
+     "\\by[ao]h?rr?zeits?\\b",
+     "\\byartzeit",
+     "\\banniversar"
+    ],
+    "unless": [
+     "celebration",
+     "dinner",
+     "reception",
+     "lunch",
+     "brunch",
+     "party",
+     "gala",
+     "lecture",
+     "discussion",
+     "talk"
+    ]
+   },
+   {
+    "reason": "liturgical calendar note",
+    "rule": "calendar notes with no gathering: seasons, Rosh Chodesh/Mevarchim, candle-lighting, parsha names alone, fast days",
+    "fields": [
+     "Title"
+    ],
+    "patterns": [
+     "^\\s*(the )?(season of )?advent( season)?\\s*$",
+     "^advent season",
+     "^season of ",
+     "mevarchim",
+     "^\\s*(erev )?rosh chodesh( \\w+)?\\s*$",
+     "^\\s*(shabbat )?(candles?|havdal+ah)( time)?s?\\s*:?\\s*\\d",
+     "^\\s*(parsha|parashat)? ?(bereishit|bereshit|noach|lech[- ]lecha|vayera|chayei sarah|toldot|vayetzei|vayishlach|vayeshev|miketz|mikeitz|vayigash|vayechi|shemot|vaera|bo|beshalach|yitro)\\s*$",
+     "^\\s*(fast of|tzom|ta'?anit|fast day|asara b'?tevet|tenth of tevet)",
+     "\\bfast (begins|ends)\\b",
+     "^\\s*(shabbat )?(begins|ends)\\b",
+     "^\\s*(shabbat )?(hanukkah|chanukah) (day|night) \\w+\\s*$",
+     "^\\s*(first|second|third|fourth) (sunday|week) (of|in) advent\\s*$",
+     "^\\s*(first|second|third|fourth) sunday of advent\\s*$",
+     "^\\s*sunset\\b",
+     "^\\s*(parsha|parashat|parashah|parasha)\\s+(?!of the week)[A-Za-z'’-]+(\\s[A-Za-z'’-]+)?\\s*$",
+     "candle[- ]?lighting (times?|at \\d|:)",
+     "^\\s*(shabbat )?candle[- ]?lighting\\s*:?\\s*\\d"
+    ],
+    "unless": [
+     "dinner",
+     "lunch",
+     "discussion",
+     "study",
+     "class",
+     "learn",
+     "gathering",
+     "service and",
+     "chabura",
+     "shiur",
+     "rabbi"
+    ]
+   },
+   {
+    "reason": "outside DC/MD/VA",
+    "rule": "venue or title places the event outside the DC area (other state abbreviation, state or city elsewhere)",
+    "fields": [
+     "Title",
+     "Venue"
+    ],
+    "patterns": [
+     ",\\s*(?-i:AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|WV|WI|WY)\\b(?!\\w)\\s*\\d{0,5}",
+     "\\b(pennsylvania|new jersey|new york|connecticut|massachusetts|minnesota|colorado|california|texas|florida|georgia|illinois|ohio|michigan)\\b(?!\\s+(ave|avenue|av\\b|street|st\\b))",
+     "\\b(philadelphia|philly|new york city|nyc|brooklyn|manhattan|boston|minneapolis|chicago|denver|los angeles|san francisco|miami|atlanta|cleveland|pittsburgh|harrisburg|seattle|portland|detroit|houston|dallas)\\b"
+    ],
+    "unless": []
    }
-  ]
+  ],
+  "all_day_no_venue": {
+   "reason": "all-day, no time and no venue",
+   "rule": "a row with no time and no venue is a calendar note unless its title clearly names a gathering",
+   "unless": [
+    "dinner",
+    "lunch",
+    "brunch",
+    "breakfast",
+    "potluck",
+    "kiddush",
+    "oneg",
+    "discussion",
+    "class\\b",
+    "classes",
+    "study",
+    "learn",
+    "lecture",
+    "talk\\b",
+    "meditat",
+    "\\bsits?\\b",
+    "circle",
+    "book (club|group)",
+    "seminar",
+    "workshop",
+    "forum",
+    "conversation",
+    "q&a",
+    "reception",
+    "\\btea\\b",
+    "shabbat",
+    "havdalah",
+    "retreat",
+    "coffee",
+    "salon",
+    "meetup",
+    "party",
+    "celebration",
+    "gathering",
+    "mah ?jong",
+    "luncheon",
+    "seder",
+    "panel",
+    "symposium",
+    "briefing",
+    "roundtable",
+    "festival",
+    "lighting",
+    "\\bgroup\\b",
+    "mindful"
+   ]
+  }
  }
 }

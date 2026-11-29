@@ -53,4 +53,9 @@ def census_match(row):
         m = rx.search(text)
         if m and not (unless and unless.search(text)):
             return why, rule, m.group(0)
+    ad = P.get("census_drop", {}).get("all_day_no_venue")
+    if ad and not (row.get("Time") or "").strip() and not (row.get("Venue") or "").strip():
+        t = row.get("Title", "") or ""
+        if not re.search("|".join(ad["unless"]), t, re.I):
+            return ad["reason"], ad["rule"], "no time, no venue"
     return None
