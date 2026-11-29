@@ -22,3 +22,67 @@ main,Arlington Chess Club,blocked,"blocked, timing out, 404 or behind a login fr
 main,ONIMA Breathwork,blocked,"blocked, timing out, 404 or behind a login from GitHub even with the stealth browser (Nov 27-28)",2026-11-28,2027-02-01
 elite,Goethe-Institut Washington,blocked,"blocked, timing out, 404 or behind a login from GitHub even with the stealth browser (Nov 27-28)",2026-11-28,2027-02-01
 elite,Pozez JCC of Northern Virginia,blocked,"blocked, timing out, 404 or behind a login from GitHub even with the stealth browser (Nov 27-28)",2026-11-28,2027-02-01
+jewish,Minyan Segulah,blocked,"plain fetch from GitHub failed (SSLError: Failed to perform, curl: (35) BoringSSL SSL_connec); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Rosh Pina,no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,Washington Heights Congregation (Bridge Shul),blocked,"plain fetch from GitHub failed (CertificateVerifyError: Failed to perform, curl: (60) SSL ce); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Washington Jewish Music Festival,no public calendar,"no own public calendar found (find+discover, 2026-11-28); wjmf.org serves spam content",2026-11-28,
+jewish,Jewish Historical Society of Greater Washington,no public calendar,"no own public calendar found (find+discover, 2026-11-28); domain for sale",2026-11-28,
+jewish,Base DC,blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Foundation for Jewish Studies,no public calendar,"no own public calendar found (find+discover, 2026-11-28); foundjs.org serves unrelated gaming site",2026-11-28,
+jewish,Torah MiTzion Kollel of Greater Washington,no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,Kollel Derech Chaim (Kollel DC),no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,NCSEJ Young Russian-speaking Jewish Professionals,no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,Nice Jewish Runners DC,no public calendar,"no own public calendar found (find+discover, 2026-11-28); heylo page read is Midnight Runners SF, a different group",2026-11-28,
+jewish,Gen X Jewish Singles of the DMV,no public calendar,"no own public calendar found (find+discover, 2026-11-28); seed is meetup.com homepage; no group page in files",2026-11-28,
+jewish,Aura Jewish Women,no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,Jews United for Justice,no public calendar,"no own public calendar found (find+discover, 2026-11-28); site says Coming Soon",2026-11-28,
+jewish,IfNotNow DC,blocked,"plain fetch from GitHub failed (CertificateVerifyError: Failed to perform, curl: (60) SSL: n); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Israel American Council Washington DC,blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Jewish Foundation for Group Homes,no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,Jinternship DC/Baltimore,blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Jewish Teen Leadership Institute,blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Moishe House Georgetown,no public calendar,"no own public calendar found (find+discover, 2026-11-28); moishehouse.org is national; no per-house calendar in files",2026-11-28,
+jewish,Moishe House NoMa,no public calendar,"no own public calendar found (find+discover, 2026-11-28); only a listing site (tribester.com) showed events; not Moishe House own calendar",2026-11-28,
+jewish,Moishe House Bethesda,no public calendar,"no own public calendar found (find+discover, 2026-11-28); moishehouse.org is national; no per-house calendar in files",2026-11-28,
+jewish,Moishe House Mosaic-Fairfax,no public calendar,"no own public calendar found (find+discover, 2026-11-28); moishehouse.org is national; no per-house calendar in files",2026-11-28,
+jewish,Moishe House Northern Virginia,no public calendar,"no own public calendar found (find+discover, 2026-11-28); only a listing site (tribester.com) showed events; not Moishe House own calendar",2026-11-28,
+jewish,Beth Chaverim Reform Congregation,no public calendar,"no own public calendar found (find+discover, 2026-11-28); bethchaverim.org serves unrelated content",2026-11-28,
+jewish,Congregation Olam Tikvah,blocked,"plain fetch from GitHub failed (CertificateVerifyError: Failed to perform, curl: (60) SSL: n); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Temple Shalom (Chevy Chase),blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,B'nai Shalom of Olney,blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Beth Sholom Congregation and Talmud Torah,blocked,"plain fetch from GitHub failed (CertificateVerifyError: Failed to perform, curl: (60) SSL: n); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Young Israel of Potomac (Ezras Israel),blocked,"plain fetch from GitHub failed (CertificateVerifyError: Failed to perform, curl: (60) SSL ce); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Silver Spring Jewish Center,no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,Woodside Synagogue Ahavat Torah,no public calendar,"no own public calendar found (find+discover, 2026-11-28); only a PDF monthly calendar linked (wsat.org/monthly-calendar)",2026-11-28,
+jewish,Magen David Sephardic Congregation,blocked,"plain fetch from GitHub failed (CertificateVerifyError: Failed to perform, curl: (60) SSL ce); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Bethesda Jewish Congregation,blocked,"plain fetch from GitHub failed (CertificateVerifyError: Failed to perform, curl: (60) SSL ce); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Greater Washington Community Kollel,blocked,"plain fetch from GitHub failed (Timeout: Failed to perform, curl: (28) Connection timed out ); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Torah Life Center,blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Silver Spring Learning Center,blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Shalom Education Center,blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Moadon Kol Chadash (Kesher),no public calendar,"no own public calendar found (find+discover, 2026-11-28); site is a Chicago school, not DC",2026-11-28,
+jewish,Jewish Council for the Aging (Heyman Interages),no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,Jewish Social Service Agency (JSSA),no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,Nismach Maryland,no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,Jewish Grad Organization (JGO),blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,Jewish Graduate Student Initiative (JGSI) DC,blocked,"plain fetch from GitHub failed (CertificateVerifyError: Failed to perform, curl: (60) SSL: n); find 2026-11-28",2026-11-28,2027-01-27
+jewish,American University Hillel,blocked,"plain fetch from GitHub failed (DNSError: Failed to perform, curl: (6) Could not resolve hos); find 2026-11-28",2026-11-28,2027-01-27
+jewish,BBYO DC Council,no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,USY Seaboard Region,blocked,"plain fetch from GitHub failed (CertificateVerifyError: Failed to perform, curl: (60) SSL: n); find 2026-11-28",2026-11-28,2027-01-27
+jewish,PJ Library Greater Washington,no public calendar,"no own public calendar found (find+discover, 2026-11-28)",2026-11-28,
+jewish,Mosaic Outdoor Mountain Club of Maryland,blocked,"plain fetch from GitHub failed (SSLError: Failed to perform, curl: (35) BoringSSL SSL_connec); find 2026-11-28",2026-11-28,2027-01-27
+thinktanks,Advancing American Freedom,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,International Republican Institute,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,Lugar Center,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,Phoenix Center for Advanced Legal & Economic Public Policy Studies,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,Chamber of Progress,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,National Institute for Public Policy,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,Center for Immigration Studies,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,Institute for Progress,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,Tax Council Policy Institute,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,Alexis de Tocqueville Institution,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,Africa Center for Strategic Studies (NDU),no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,Hungary Foundation,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,National Academy for State Health Policy,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,Lexington Institute,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
+thinktanks,CNA,no public calendar,"no own public calendar found (find+discover+scout, Nov 28); reachable only through listing sites or by contacting the host",2026-11-28,
