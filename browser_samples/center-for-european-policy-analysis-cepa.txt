@@ -1,0 +1,811 @@
+Center for European Policy Analysis (CEPA)
+https://cepa.org
+rendered 2026-11-29 01:02Z  status=200 chars=17971 iframes=2 srcdoc=0 next=False error=
+
+
+
+Center for European Policy Analysis (CEPA) - CEPA
+
+Consent
+Details
+[#IABV2SETTINGS#]
+About
+This website uses cookies
+We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. 
+Show more
+[#GPC_BANNER_ICON#]
+[#GPC_TOAST_TEXT#]
+Consent Selection
+Necessary 
+
+Preferences 
+
+Statistics 
+
+Marketing 
+
+Show details
+Details
+Necessary  
+
+15
+
+Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies.
+Cloudflare
+1
+Learn more about this provider
+cf.turnstile.u
+This cookie is used to distinguish between humans and bots. 
+Maximum Storage Duration
+: Persistent
+Type
+: HTML Local Storage
+Cookiebot
+1
+Learn more about this provider
+CookieConsent
+Stores the user's cookie consent state for the current domain
+Maximum Storage Duration
+: 1 year
+Type
+: HTTP Cookie
+Instagram
+1
+Learn more about this provider
+csrftoken
+Helps prevent Cross-Site Request Forgery (CSRF) attacks.
+Maximum Storage Duration
+: 400 days
+Type
+: HTTP Cookie
+Pardot
+2
+Learn more about this provider
+visitor_id#-hash [x2]
+Used to encrypt and contain visitor data. This is necessary for the security of the user data. 
+Maximum Storage Duration
+: 10 years
+Type
+: HTTP Cookie
+Stripe
+3
+Learn more about this provider
+__stripe_mid
+This cookie is necessary for making credit card transactions on the website. The service is provided by Stripe.com which allows online transactions without storing any credit card information.
+Maximum Storage Duration
+: 1 year
+Type
+: HTTP Cookie
+__stripe_sid
+This cookie is necessary for making credit card transactions on the website. The service is provided by Stripe.com which allows online transactions without storing any credit card information.
+Maximum Storage Duration
+: 1 day
+Type
+: HTTP Cookie
+m
+Determines the device used to access the website. This allows the website to be formatted accordingly. 
+Maximum Storage Duration
+: 400 days
+Type
+: HTTP Cookie
+Vimeo
+1
+Learn more about this provider
+cf_clearance
+This cookie is used to distinguish between humans and bots. 
+Maximum Storage Duration
+: 1 year
+Type
+: HTTP Cookie
+m.stripe.com
+3
+Learn more about this provider
+_ab
+This cookie is necessary for making credit card transactions on the website. The service is provided by Stripe.com which allows online transactions without storing any credit card information.
+Maximum Storage Duration
+: Session
+Type
+: HTML Local Storage
+_mf
+This cookie is necessary for making credit card transactions on the website. The service is provided by Stripe.com which allows online transactions without storing any credit card information.
+Maximum Storage Duration
+: Session
+Type
+: HTML Local Storage
+id
+Pending
+Maximum Storage Duration
+: Session
+Type
+: HTML Local Storage
+twitter.com
+vimeo.com
+x.com
+3
+__cf_bm [x3]
+This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website.
+Maximum Storage Duration
+: 1 day
+Type
+: HTTP Cookie
+Preferences  
+
+5
+
+Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in.
+Instagram
+1
+Learn more about this provider
+mid
+This cookie is used to identify the visitor through an application. This allows the visitor to login to a website through their Instagram application for example.
+Maximum Storage Duration
+: 400 days
+Type
+: HTTP Cookie
+Telegram
+1
+Learn more about this provider
+stel_ssid
+Enables the visitor to share content from the website onto social media platforms or websites. 
+Maximum Storage Duration
+: 1 day
+Type
+: HTTP Cookie
+m.stripe.com
+1
+Learn more about this provider
+1
+This cookie is used in conjunction with the payment window - The cookie is necessary for making secure transactions on the website. 
+Maximum Storage Duration
+: Session
+Type
+: HTML Local Storage
+pt.dwcdn.net
+stats.datawrapper.de
+2
+#/datawrapper.gif [x2]
+Counts the total number of views for embedded visualizations.
+Maximum Storage Duration
+: Session
+Type
+: Pixel Tracker
+Statistics  
+
+5
+
+Statistic cookies help website owners to understand how visitors interact with websites by collecting and reporting information anonymously.
+Apple
+1
+Learn more about this provider
+geo
+Saves the user's current geographical location based on the user's IP address.
+Maximum Storage Duration
+: Session
+Type
+: HTTP Cookie
+Telegram
+2
+Learn more about this provider
+stel_dt
+Registers statistical data on users' behaviour on the website. Used for internal analytics by the website operator. 
+Maximum Storage Duration
+: Session
+Type
+: HTTP Cookie
+stel_on
+Registers statistical data on users' behaviour on the website. Used for internal analytics by the website operator. 
+Maximum Storage Duration
+: 1 year
+Type
+: HTTP Cookie
+WordPress.com
+1
+Learn more about this provider
+g.gif
+Registers statistical data on users' behaviour on the website. Used for internal analytics by the website operator. 
+Maximum Storage Duration
+: Session
+Type
+: Pixel Tracker
+embed-cdn.spotifycdn.com
+1
+sentryReplaySession
+Registers data on visitors' website-behaviour. This is used for internal analysis and website optimization. 
+Maximum Storage Duration
+: Session
+Type
+: HTML Local Storage
+Marketing  
+
+31
+
+Marketing cookies are used to track visitors across websites. The intention is to display ads that are relevant and engaging for the individual user and thereby more valuable for publishers and third party advertisers.
+Google
+12
+Learn more about this provider
+Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization.
+_ga [x3]
+Used to send data to Google Analytics about the visitor's device and behavior. Tracks the visitor across devices and marketing channels.
+Maximum Storage Duration
+: 2 years
+Type
+: HTTP Cookie
+_ga_# [x3]
+Used to send data to Google Analytics about the visitor's device and behavior. Tracks the visitor across devices and marketing channels.
+Maximum Storage Duration
+: 2 years
+Type
+: HTTP Cookie
+_gat
+Used to send data to Google Analytics about the visitor's device and behavior. Tracks the visitor across devices and marketing channels.
+Maximum Storage Duration
+: 1 day
+Type
+: HTTP Cookie
+_gcl_au
+Used to measure the efficiency of the website’s advertisement efforts, by collecting data on the conversion rate of the website’s ads across multiple websites.
+Maximum Storage Duration
+: 3 months
+Type
+: HTTP Cookie
+_gid
+Used to send data to Google Analytics about the visitor's device and behavior. Tracks the visitor across devices and marketing channels.
+Maximum Storage Duration
+: 1 day
+Type
+: HTTP Cookie
+COMPASS
+Pending
+Maximum Storage Duration
+: 1 day
+Type
+: HTTP Cookie
+NID
+Registers a unique ID that identifies a returning user's device. The ID is used for targeted ads.
+Maximum Storage Duration
+: 6 months
+Type
+: HTTP Cookie
+_gcl_ls
+Tracks the conversion rate between the user and the advertisement banners on the website - This serves to optimise the relevance of the advertisements on the website. 
+Maximum Storage Duration
+: Persistent
+Type
+: HTML Local Storage
+Pardot
+4
+Learn more about this provider
+visitor_id# [x2]
+Used in context with Account-Based-Marketing (ABM). The cookie registers data such as IP-addresses, time spent on the website and page requests for the visit. This is used for retargeting of multiple users rooting from the same IP-addresses. ABM usually facilitates B2B marketing purposes.
+Maximum Storage Duration
+: 10 years
+Type
+: HTTP Cookie
+lpv#
+Used in context with behavioral tracking by the website. The cookie registers the user’s behavior and navigation across multiple websites and ensures that no tracking errors occur when the user has multiple browser-tabs open.  
+Maximum Storage Duration
+: 1 day
+Type
+: HTTP Cookie
+pardot
+Used in context with Account-Based-Marketing (ABM). The cookie registers data such as IP-addresses, time spent on the website and page requests for the visit. This is used for retargeting of multiple users rooting from the same IP-addresses. ABM usually facilitates B2B marketing purposes.
+Maximum Storage Duration
+: Session
+Type
+: HTTP Cookie
+Spotify
+2
+Learn more about this provider
+sp_landing
+Used to implement audio-content from Spotify on the website. Can also be used to register user interaction and preferences in context with audio-content - This can serve statistics and marketing purposes.  
+Maximum Storage Duration
+: 1 day
+Type
+: HTTP Cookie
+sp_t
+Used to implement audio-content from Spotify on the website. Can also be used to register user interaction and preferences in context with audio-content - This can serve statistics and marketing purposes.  
+Maximum Storage Duration
+: 1 year
+Type
+: HTTP Cookie
+Vimeo
+2
+Learn more about this provider
+__cf_ob
+Pending
+Maximum Storage Duration
+: Session
+Type
+: HTTP Cookie
+_cfPre_tabId
+Pending
+Maximum Storage Duration
+: Session
+Type
+: HTML Local Storage
+YouTube
+11
+Learn more about this provider
+__Secure-ROLLOUT_TOKEN
+Used to track user’s interaction with embedded content.
+Maximum Storage Duration
+: 180 days
+Type
+: HTTP Cookie
+__Secure-YEC
+Stores the user's video player preferences using embedded YouTube video
+Maximum Storage Duration
+: Session
+Type
+: HTTP Cookie
+__Secure-YNID
+Used to track user’s interaction with embedded content.
+Maximum Storage Duration
+: 180 days
+Type
+: HTTP Cookie
+LAST_RESULT_ENTRY_KEY
+Used to track user’s interaction with embedded content.
+Maximum Storage Duration
+: Session
+Type
+: HTTP Cookie
+LogsDatabaseV2:V#||LogsRequestsStore
+Used to track user’s interaction with embedded content.
+Maximum Storage Duration
+: Persistent
+Type
+: IndexedDB
+ServiceWorkerLogsDatabase#SWHealthLog
+Necessary for the implementation and functionality of YouTube video-content on the website.  
+Maximum Storage Duration
+: Persistent
+Type
+: IndexedDB
+TESTCOOKIESENABLED
+Used to track user’s interaction with embedded content.
+Maximum Storage Duration
+: 1 day
+Type
+: HTTP Cookie
+VISITOR_INFO1_LIVE
+Tries to estimate the users' bandwidth on pages with integrated YouTube videos.
+Maximum Storage Duration
+: 180 days
+Type
+: HTTP Cookie
+YSC
+Registers a unique ID to keep statistics of what videos from YouTube the user has seen.
+Maximum Storage Duration
+: Session
+Type
+: HTTP Cookie
+yt-icons-last-purged
+Necessary for the implementation and functionality of YouTube video-content on the website.  
+Maximum Storage Duration
+: Persistent
+Type
+: HTML Local Storage
+YtIdbMeta#databases
+Used to track user’s interaction with embedded content.
+Maximum Storage Duration
+: Persistent
+Type
+: IndexedDB
+Unclassified   
+5
+Unclassified cookies are cookies that we are in the process of classifying, together with the providers of individual cookies.
+Apple
+1
+Learn more about this provider
+mtClientConfig_cachedSource_xp_amp_podcasts_paf
+Pending
+Maximum Storage Duration
+: Persistent
+Type
+: HTML Local Storage
+cepa.org
+3
+_hcc
+Pending
+Maximum Storage Duration
+: Session
+Type
+: HTTP Cookie
+_hcp
+Pending
+Maximum Storage Duration
+: 1 day
+Type
+: HTTP Cookie
+swpext86386
+Pending
+Maximum Storage Duration
+: 7 days
+Type
+: HTTP Cookie
+syndication.x.com
+1
+i/jot/embeds
+Pending
+Maximum Storage Duration
+: Session
+Type
+: Pixel Tracker
+Cross-domain consent
+[#BULK_CONSENT_DOMAINS_COUNT#]
+[#BULK_CONSENT_TITLE#]
+List of domains your consent applies to:
+ [#BULK_CONSENT_DOMAINS#]
+Cookie declaration last updated on 11/4/26 by 
+Cookiebot
+[#IABV2_TITLE#]
+[#IABV2_BODY_INTRO#]
+[#IABV2_BODY_LEGITIMATE_INTEREST_INTRO#]
+[#IABV2_BODY_PREFERENCE_INTRO#]
+[#IABV2_LABEL_PURPOSES#]
+[#IABV2_BODY_PURPOSES_INTRO#]
+[#IABV2_BODY_PURPOSES#]
+[#IABV2_LABEL_FEATURES#]
+[#IABV2_BODY_FEATURES_INTRO#]
+[#IABV2_BODY_FEATURES#]
+[#IABV2_LABEL_PARTNERS#]
+[#IABV2_BODY_PARTNERS_INTRO#]
+[#IABV2_BODY_PARTNERS#]
+About
+Cookies are small text files that can be used by websites to make a user's experience more efficient.
+The law states that we can store cookies on your device if they are strictly necessary for the operation of this site. For all other types of cookies we need your permission.
+This site uses different types of cookies. Some cookies are placed by third party services that appear on our pages.
+You can at any time change or withdraw your consent from the Cookie Declaration on our website.
+Learn more about who we are, how you can contact us and how we process personal data in our Privacy Policy.
+ Please state your consent ID and date when you contact us regarding your consent.
+
+Do not sell or share my personal information
+Do not sell or share my personal information
+
+Allow selection
+
+Customize
+
+OK
+
+Geopolitics
+
+Technology
+
+Defense Tech
+
+Insights & Analysis
+
+Latest Commentary
+
+Comprehensive Reports
+
+Podcasts
+
+The CEPA Podcast
+
+Inside Cyber Diplomacy Redux
+
+Events
+
+All Events
+
+CEPA Honors
+
+Transcripts
+
+About
+
+People
+
+Our Fellows
+
+Our Team
+
+Leadership & Governance
+
+Issues
+
+Security and Defense
+
+Authoritarian Threats
+
+Behind the Lines
+
+Behind the Lines Tracker
+
+Technology and Innovation
+
+Transatlantic Tech Policy Tracker
+
+Democracy
+
+Programs
+
+Democratic Resilience
+
+Transatlantic Defense and Security
+
+Tech Policy Program
+
+Defense Tech Initiative
+
+Global Shadow War Initiative
+
+Supporters
+
+Work With Us
+
+Contact
+
+CEPA Washington DC HQ
+
+CEPA Europe
+
+CEPA Brussels
+
+CEPA London
+
+Support Now
+
+Search
+
+Geopolitics
+
+Technology
+
+Defense Tech
+
+Insights & Analysis
+
+Latest Commentary
+
+Comprehensive Reports
+
+Podcasts
+
+The CEPA Podcast
+
+Inside Cyber Diplomacy Redux
+
+Events
+
+All Events
+
+CEPA Honors
+
+Transcripts
+
+About
+
+People
+
+Our Fellows
+
+Our Team
+
+Leadership & Governance
+
+Issues
+
+Security and Defense
+
+Authoritarian Threats
+
+Behind the Lines
+
+Behind the Lines Tracker
+
+Technology and Innovation
+
+Transatlantic Tech Policy Tracker
+
+Democracy
+
+Programs
+
+Democratic Resilience
+
+Transatlantic Defense and Security
+
+Tech Policy Program
+
+Defense Tech Initiative
+
+Global Shadow War Initiative
+
+Supporters
+
+Work With Us
+
+Contact
+
+CEPA Washington DC HQ
+
+CEPA Europe
+
+CEPA Brussels
+
+CEPA London
+
+Support Now
+
+								Article							
+
+								Russia Launching Near-Daily Attacks Across Europe							
+
+								By Ester Ljunggren							
+
+The Kremlin’s assaults on Europe are becoming part of everyday life. There is little sign that the continent knows how to respond.
+
+										November 25, 2026									
+
+									Learn More																	
+
+						Critical Minerals					
+
+						NATO Needs Joint Solution to Critical Minerals Threat					
+
+							By Sharon Hudson-Dean and Anping Zhu						
+
+								November 25, 2026							
+
+						Defense Innovation					
+
+						An Icelandic Home Guard to Help Secure the North Atlantic					
+
+							By Jan Kallberg						
+
+								November 25, 2026							
+
+						Artificial Intelligence					
+
+						AI’s Back Door to Finance					
+
+							By Padraig Nolan						
+
+								November 25, 2026							
+
+						China					
+
+						China Sends Post-Shenzhen Signals to Europe					
+
+							By Michael Sheridan						
+
+								November 23, 2026							
+
+						Hybrid Threats					
+
+						Poland Foils Russian ‘Mass Casualty Plot’					
+
+							By Stuart Dowell						
+
+								November 20, 2026							
+
+Latest analysis
+
+					Read the latest insights and commentary for CEPA's experts and contributors.				
+
+								NATO Needs Joint Solution to Critical Minerals Threat							
+
+								November 25, 2026 | By Sharon Hudson-Dean and Anping Zhu							
+
+The vulnerability of the West’s defense industries to Chinese dominance of critical minerals can only be overcome through US cooperation with NATO and other close allies.
+
+								An Icelandic Home Guard to Help Secure the North Atlantic							
+
+								November 25, 2026 | By Jan Kallberg							
+
+Remote but vital, Iceland needs to play its part in the West’s defense of the High North. A volunteer home guard could be the answer.
+
+								Murder Is Love, Says Putin Preacher							
+
+								November 25, 2026 | By Alexander Motyl							
+
+Russia continues to embrace staggeringly extreme words and ideas that are anathema to 21st century civilization.
+
+						Explore the Latest					
+
+Trending Topic
+
+					Frontline Arctic: The Evolution of Russia’s Military Posture in a Changing Arctic				
+
+Russia is turning the Arctic into a fortress, a frontline, and a contested space. US and NATO allies must understand the risks.
+
+					Learn More				
+
+								Sisters of Ukraine							
+
+November 18, 2026 at 5:30 pm on Capitol Hill
+
+									Learn More																	
+
+						Time for Drone Traffic Control					
+
+						Ronan Murphy and Marta Granados Hernández | July 2, 2026					
+
+						Read Full Article
+
+					Read More Content				
+
+					NATO Needs Joint Solution to Critical Minerals Threat				
+
+					An Icelandic Home Guard to Help Secure the North Atlantic				
+
+					Murder Is Love, Says Putin Preacher				
+
+					US Plans to Cut Off Iran’s Caspian Lifeline				
+
+					AI’s Back Door to Finance				
+
+					Russia Launching Near-Daily Attacks Across Europe				
+
+			Get the Latest		
+
+			Sign up to receive regular emails and stay informed about CEPA's work.		
+
+Email
+
+Submit
+
+Δ
+
+CEPA Europe
+
+					CEPA Brussels				
+
+						Learn More					
+
+					CEPA London				
+
+						Learn More					
+
+Quick Links
+
+Issues
+
+Experts
+
+Events
+
+Insights & Analysis
+
+About CEPA
+
+Privacy Policy
+
+Contact
+
+CEPA HQ
+
+1275 Pennsylvania Ave NW, Suite 400,
+Washington, DC 20004                    
+
+                        e. 
+info@cepa.org
+
+                        t. 
++1.202.961.2691
+
+Follow
+
+© 2026 Center for European Policy Analysis. All rights reserved.
+
+Get the Latest
+
+Sign up to receive regular emails to stay informed about CEPA’s work.
+
+Email
+
+Submit
+
+Δ
+
+			×			
+
+Notifications
+
+----
+
+ns
