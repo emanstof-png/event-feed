@@ -1,6 +1,6 @@
 Minyan Segulah
 https://segulah.org
-rendered 2026-11-29 01:00Z  status=None chars=0 iframes=0 srcdoc=0 next=False error=Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://segulah.org/
+rendered 2026-11-29 05:43Z  status=None chars=0 iframes=0 srcdoc=0 next=False error=Error: Page.goto: net::ERR_CONNECTION_CLOSED at https://segulah.org/
 Call log:
   - navigating to "https://segulah.org/", waiting until "load"
 

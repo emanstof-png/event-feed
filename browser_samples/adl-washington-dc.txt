@@ -1,6 +1,6 @@
 ADL Washington DC
 https://www.adl.org/take-action/attend-event
-rendered 2026-11-29 01:03Z  status=200 chars=25711 iframes=5 srcdoc=0 next=False error=
+rendered 2026-11-29 05:47Z  status=200 chars=25828 iframes=6 srcdoc=0 next=False error=
 
 
 
@@ -503,20 +503,6 @@ Youtube
 TikTok
 
 © 2026 Anti-Defamation League. All Rights Reserved.
-
-Your 3X match ends in:
-0
-1
-Days
-2
-2
-Hours
-5
-6
-Minutes
-0
-9
-Seconds
 
 ----
 
@@ -1072,6 +1058,16 @@ Youtube
 TikTok
 
 © 2026 Anti-Defamation League. All Rights Reserved.
+
+----
+
+Highlights from ADL's Never Is Now 2026 - YouTube
+Tap to unmute
+Highlights from ADL's Never Is Now 2026
+Anti-Defamation League
+Anti-Defamation League
+24.8K subscribers
+Watch on
 
 ----
 

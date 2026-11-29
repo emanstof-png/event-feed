@@ -1,6 +1,6 @@
 Avodah DC
 https://avodah.net
-rendered 2026-11-29 01:03Z  status=200 chars=13355 iframes=2 srcdoc=0 next=False error=
+rendered 2026-11-29 05:46Z  status=200 chars=13353 iframes=2 srcdoc=0 next=False error=
 
 
 
@@ -82,7 +82,7 @@ Financial Accountability
 
 Video Player
 
-00:05
+00:04
 00:00
 00:25
 Use Up/Down Arrow keys to increase or decrease volume.
@@ -188,16 +188,6 @@ Follow
 Powered by 
 
 ╳
-
-----
-
-How Avodah Shapes Lifelong Justice Leaders | Five Alumni Stories - YouTube
-Tap to unmute
-How Avodah Shapes Lifelong Justice Leaders | Five Alumni Stories
-Avodah
-Avodah
-291 subscribers
-Watch on
 
 ----
 
@@ -785,3 +775,12 @@ Avodah is a 501(c)3 tax-exempt organization and your donation is tax-deductible 
 
  Share this page 
 
+----
+
+How Avodah Shapes Lifelong Justice Leaders | Five Alumni Stories - YouTube
+Tap to unmute
+How Avodah Shapes Lifelong Justice Leaders | Five Alumni Stories
+Avodah
+Avodah
+291 subscribers
+Watch on
