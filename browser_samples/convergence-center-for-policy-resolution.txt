@@ -1,6 +1,6 @@
 Convergence Center for Policy Resolution
 https://convergencepolicy.org/events
-rendered 2026-11-29 01:06Z  status=200 chars=60000 iframes=8 srcdoc=0 next=True error=
+rendered 2026-11-29 05:51Z  status=200 chars=60000 iframes=8 srcdoc=0 next=True error=
 
 
 
@@ -1867,7 +1867,7 @@ Join our Community
 *
 " indicates required fields
 
-Email
+Instagram
 This field is for validation purposes and should be left unchanged.
 First Name
 Last Name
@@ -2408,4 +2408,4 @@ Health Starts Here
 Convergence Collaborative on Social Factors of Health
 .
 
-More than good health care is needed to achieve good health in communities and households. A growing body of research indicates that many “upstream” social factors, from housing conditions and the availability of good nutrition to the avai
+More than good health care is needed to achieve good health in communities and households. A growing body of research indicates that many “upstream” social factors, from housing conditions and the availability of good nutrition to the 

@@ -1,6 +1,6 @@
 American Compass
 https://americancompass.org/events/month
-rendered 2026-11-29 00:59Z  status=404 chars=6325 iframes=2 srcdoc=0 next=False error=
+rendered 2026-11-29 05:44Z  status=404 chars=6328 iframes=2 srcdoc=0 next=False error=
 
 
 
@@ -262,7 +262,7 @@ Subscribe
 
 Subscribe to receive updates, previews, and more.
 
-URL
+LinkedIn
 This field is for validation purposes and should be left unchanged.
 First Name
 (Required)
@@ -296,7 +296,7 @@ We detected unusual activity from your device or network. Reasons may include:
 
  JavaScript disabled or not working
 
- Automated (bot) activity on your network (IP 18.214.123.177)
+ Automated (bot) activity on your network (IP 3.42.157.109)
 
  Use of developer or inspection tools 
 
@@ -304,7 +304,7 @@ We detected unusual activity from your device or network. Reasons may include:
 
                 Submit feedback.
 
-ID: d45cef2d-5600-f2a0-f355-127fba4f9d03
+ID: 284149e1-55f5-fd69-03e9-6372ff4543b7
 
 Reason for contacting us (required):
 

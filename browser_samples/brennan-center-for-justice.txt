@@ -1,6 +1,6 @@
 Brennan Center for Justice
 https://brennancenter.org
-rendered 2026-11-29 01:00Z  status=200 chars=5000 iframes=3 srcdoc=0 next=False error=
+rendered 2026-11-29 05:45Z  status=200 chars=5000 iframes=3 srcdoc=0 next=False error=
 
 
 
@@ -328,11 +328,11 @@ Explained in 60 Seconds
 
       Fight fear with facts, straight from the experts  
 
-Mute Audio
+Play Audio
 
       What You Need to Know to Vote  
 
-Mute Audio
+Play Audio
 
       Why Election Results Can Take Time  
 
