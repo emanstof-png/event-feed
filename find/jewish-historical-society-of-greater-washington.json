@@ -1,0 +1,45 @@
+{
+ "row": "22",
+ "name": "Jewish Historical Society of Greater Washington",
+ "seed_url": "https://jhsgw.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:12Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15217b); www.bing.com 0 hits (200, 123234b); lite.duckduckgo.com 0 hits (202, 15212b)",
+ "probes": [
+  {
+   "url": "https://jhsgw.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://jhsgw.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://jhsgw.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <link rel=\"canonical\" href=\"https://jhsgw.org\" />\r\n    <title>Domain for Sale \u2013 jhsgw.org | Brandable & Ready to Use</title>\r\n    <meta name=\"descrip"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jhsgw.org",
+   "status": 200,
+   "final_url": "https://jhsgw.org/",
+   "title": "Domain for Sale \u2013 jhsgw.org | Brandable & Ready to Use",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://jhsgw.org"
+}

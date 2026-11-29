@@ -1,0 +1,165 @@
+{
+ "row": "149",
+ "name": "Hillel at Gallaudet University",
+ "seed_url": "https://gallaudethillel.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:16Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 123308b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.gallaudethillel.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.gallaudethillel.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n  <meta name=\"format"
+  },
+  {
+   "url": "https://www.gallaudethillel.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n  <meta name=\"format"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://gallaudethillel.org",
+   "status": 200,
+   "final_url": "https://www.gallaudethillel.org/",
+   "title": "Home | Gallaudet Hillel",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gallaudethillel.org/blog-feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.gallaudethillel.org/events"
+    },
+    {
+     "text": "\ud83d\udd4e 8 Nights Hanukkah Party & Comedy Show",
+     "url": "https://www.gallaudethillel.org/event-details-registration/8-nights-hanukkah-party-comedy-show"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.gallaudethillel.org/events",
+   "status": 200,
+   "final_url": "https://www.gallaudethillel.org/events",
+   "title": "Events | Congregation Beth Sarah",
+   "dates": 18,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "\ud83d\udd4e 8 Nights Hanukkah Party & Comedy Show",
+     "url": "https://www.gallaudethillel.org/event-details-registration/8-nights-hanukkah-party-comedy-show"
+    },
+    {
+     "text": "Hillel Shabbat Dinners",
+     "url": "https://www.gallaudethillel.org/event-details-registration/hillel-shabbat-dinners-2026-11-20-18-00"
+    },
+    {
+     "text": "\ud83d\udd6f\ufe0f Shabbat Dinner",
+     "url": "https://www.gallaudethillel.org/event-details-registration/shabbat-dinner"
+    },
+    {
+     "text": "Yom Kippur - Break The Fast",
+     "url": "https://www.gallaudethillel.org/event-details-registration/yom-kippur-break-the-fast"
+    },
+    {
+     "text": "Rosh Hashanah",
+     "url": "https://www.gallaudethillel.org/event-details-registration/rosh-hashanah"
+    },
+    {
+     "text": "Birthright Trip to Israel",
+     "url": "https://www.gallaudethillel.org/event-details-registration/birthright-trip-to-israel-1"
+    },
+    {
+     "text": "Passover Jewish Art Scavenger Dinner \ud83c\udfa8\ud83c\udf77",
+     "url": "https://www.gallaudethillel.org/event-details-registration/passover-jewish-art-scavenger-dinner"
+    },
+    {
+     "text": "\ud83c\udfee Shabbat Purim Dinner!",
+     "url": "https://www.gallaudethillel.org/event-details-registration/shabbat-purim-dinner"
+    },
+    {
+     "text": "Shabbat Chinese Lunar New Year Dinner",
+     "url": "https://www.gallaudethillel.org/event-details-registration/shabbat-chinese-lunar-new-year-dinner"
+    },
+    {
+     "text": "Latkes & Laughter: A Pre-Hanukkah Party",
+     "url": "https://www.gallaudethillel.org/event-details-registration/latkes-laughter-a-pre-hanukkah-party"
+    },
+    {
+     "text": "Shabbat Dinner & Social Night! \ud83d\udd6f\ufe0f",
+     "url": "https://www.gallaudethillel.org/event-details-registration/shabbat-dinner-social-night-1"
+    },
+    {
+     "text": "JDC Summit (Student Registration)",
+     "url": "https://www.gallaudethillel.org/event-details-registration/jdc-summit-student-registration"
+    },
+    {
+     "text": "Uzi Buzgalo at Gallaudet University",
+     "url": "https://www.gallaudethillel.org/event-details-registration/uzi-buzgalo-at-gallaudet-university"
+    },
+    {
+     "text": "Break The Fast: Yom Kippur Feast",
+     "url": "https://www.gallaudethillel.org/event-details-registration/break-the-fast-yom-kippur-feast-1"
+    },
+    {
+     "text": "Stop By For Bagels, Lox, & Schmoozing!",
+     "url": "https://www.gallaudethillel.org/event-details-registration/stop-by-for-bagels-lox-schmoozing"
+    },
+    {
+     "text": "Join A Birthright Israel Trip for Deaf & ASL Signing Jews!",
+     "url": "https://www.gallaudethillel.org/event-details-registration/join-a-birthright-israel-trip-for-deaf-asl-signing-jews"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.gallaudethillel.org/event-details-registration/8-nights-hanukkah-party-comedy-show",
+   "status": 200,
+   "final_url": "https://www.gallaudethillel.org/event-details-registration/8-nights-hanukkah-party-comedy-show",
+   "title": "\ud83d\udd4e 8 Nights Hanukkah Party & Comedy Show | Hillel At Gallaudet",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "\ud83d\udd4e 8 Nights Hanukkah Party & Comedy Show",
+     "start": "2026-12-04T18:00:00-05:00",
+     "url": null
+    }
+   ],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.gallaudethillel.org/events"
+    },
+    {
+     "text": "Buy Tickets",
+     "url": "https://www.zeffy.com/en-US/ticketing/eight-nights-begin-here"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.gallaudethillel.org/events"
+}

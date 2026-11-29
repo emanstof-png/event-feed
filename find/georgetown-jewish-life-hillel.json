@@ -1,0 +1,283 @@
+{
+ "row": "148",
+ "name": "Georgetown Jewish Life / Hillel",
+ "seed_url": "https://campusministry.georgetown.edu/programs/jewish-life-update",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:15Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132734b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://campusministry.georgetown.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://campusministry.georgetown.edu/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://campusministry.georgetown.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en\">\n<head>\n  <title>Campus Ministry |\n    Georgetown University</title>\n\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><script type=\"text/javascript\">(window."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://campusministry.georgetown.edu/programs/jewish-life-update",
+   "status": 200,
+   "final_url": "https://campusministry.georgetown.edu/programs/jewish-life-update/",
+   "title": "High Holy Days, Harvesting and Homelessness | Campus Ministry |\n    Georgetown University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://campusministry.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcampusministry.georgetown.edu%2Fprograms%2Fjewish-life-update%2F",
+    "https://campusministry.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcampusministry.georgetown.edu%2Fprograms%2Fjewish-life-update%2F&format=xml",
+    "https://campusministry.georgetown.edu/wp-json/wp/v2/posts/5797"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Religious Holy Day Calendar",
+     "url": "https://campusministry.georgetown.edu/faith-traditions/religious_holy_days/"
+    },
+    {
+     "text": "Campus Ministry Religious Services Calendar",
+     "url": "https://campusministry.georgetown.edu/services/religious-services-calendar/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://campusministry.georgetown.edu/category/programs/"
+    }
+   ],
+   "platform": "wordpress [WordPress]",
+   "error": ""
+  },
+  {
+   "url": "https://campusministry.georgetown.edu/",
+   "status": 200,
+   "final_url": "https://campusministry.georgetown.edu/",
+   "title": "Campus Ministry |\n    Georgetown University",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://campusministry.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcampusministry.georgetown.edu%2F",
+    "https://campusministry.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcampusministry.georgetown.edu%2F&format=xml",
+    "https://campusministry.georgetown.edu/wp-json/wp/v2/pages/235"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Religious Holy Day Calendar",
+     "url": "https://campusministry.georgetown.edu/faith-traditions/religious_holy_days/"
+    },
+    {
+     "text": "Campus Ministry Religious Services Calendar",
+     "url": "https://campusministry.georgetown.edu/services/religious-services-calendar/"
+    },
+    {
+     "text": "All Upcoming Events",
+     "url": "https://events.georgetown.edu/campusministry"
+    },
+    {
+     "text": "Interfaith Prayer for Peace and Justice",
+     "url": "https://events.georgetown.edu/campusministry/event/41997-interfaith-prayer-for-peace-and-justice"
+    },
+    {
+     "text": "Lessons & Carols",
+     "url": "https://events.georgetown.edu/campusministry/event/45484-lessons-carols"
+    },
+    {
+     "text": "Carols on the Hilltop",
+     "url": "https://events.georgetown.edu/campusministry/event/45495-carols-on-the-hilltop"
+    },
+    {
+     "text": "Finding Community and Identity: Serene Gonzalez\u2019s Journey at",
+     "url": "https://campusministry.georgetown.edu/programs/finding-community-and-identity-serene-gonzalezs-journey-at-georgetown/"
+    },
+    {
+     "text": "Chaplains\u2019 Tea: Building Community Through Hospitality, Dial",
+     "url": "https://campusministry.georgetown.edu/programs/chaplains-tea-building-community-through-hospitality-dialogue-and-snacks/"
+    }
+   ],
+   "platform": "wordpress [WordPress]",
+   "error": ""
+  },
+  {
+   "url": "https://campusministry.georgetown.edu/faith-traditions/religious_holy_days/",
+   "status": 200,
+   "final_url": "https://campusministry.georgetown.edu/faith-traditions/religious_holy_days/",
+   "title": "Religious Holy Day Calendar | Campus Ministry |\n    Georgetown University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://campusministry.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcampusministry.georgetown.edu%2Ffaith-traditions%2Freligious_holy_days%2F",
+    "https://campusministry.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcampusministry.georgetown.edu%2Ffaith-traditions%2Freligious_holy_days%2F&format=xml",
+    "https://campusministry.georgetown.edu/wp-json/wp/v2/pages/147",
+    "https://calendar.google.com/calendar/embed?src=c_d60q9csq0eat0h643e1qj6cn4o%40group.calendar.google.com&ctz=America%2FNew_York"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?src=c_d60q9csq0eat0h643e1qj6cn4o%40group.calendar.google.com&ctz=America%2FNew_York"
+   ],
+   "event_links": [
+    {
+     "text": "Campus Ministry Religious Services Calendar",
+     "url": "https://campusministry.georgetown.edu/services/religious-services-calendar/"
+    }
+   ],
+   "platform": "wordpress [WordPress]",
+   "error": ""
+  },
+  {
+   "url": "https://campusministry.georgetown.edu/services/religious-services-calendar/",
+   "status": 200,
+   "final_url": "https://campusministry.georgetown.edu/services/religious-services-calendar/",
+   "title": "Campus Ministry Religious Services Calendar | Campus Ministry |\n    Georgetown University",
+   "dates": 15,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://campusministry.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcampusministry.georgetown.edu%2Fservices%2Freligious-services-calendar%2F",
+    "https://campusministry.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcampusministry.georgetown.edu%2Fservices%2Freligious-services-calendar%2F&format=xml",
+    "https://campusministry.georgetown.edu/wp-json/wp/v2/pages/1195"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Religious Holy Day Calendar",
+     "url": "https://campusministry.georgetown.edu/faith-traditions/religious_holy_days/"
+    }
+   ],
+   "platform": "wordpress [WordPress]",
+   "error": ""
+  },
+  {
+   "url": "https://campusministry.georgetown.edu/category/programs/",
+   "status": 200,
+   "final_url": "https://campusministry.georgetown.edu/category/programs/",
+   "title": "Archive: Programs | Campus Ministry |\n    Georgetown University",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://campusministry.georgetown.edu/category/programs/feed/",
+    "https://campusministry.georgetown.edu/wp-json/wp/v2/categories/7"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Religious Holy Day Calendar",
+     "url": "https://campusministry.georgetown.edu/faith-traditions/religious_holy_days/"
+    },
+    {
+     "text": "Campus Ministry Religious Services Calendar",
+     "url": "https://campusministry.georgetown.edu/services/religious-services-calendar/"
+    },
+    {
+     "text": "Finding Community and Identity: Serene Gonzalez\u2019s Journey at",
+     "url": "https://campusministry.georgetown.edu/programs/finding-community-and-identity-serene-gonzalezs-journey-at-georgetown/"
+    },
+    {
+     "text": "Chaplains\u2019 Tea: Building Community Through Hospitality, Dial",
+     "url": "https://campusministry.georgetown.edu/programs/chaplains-tea-building-community-through-hospitality-dialogue-and-snacks/"
+    },
+    {
+     "text": "Georgetown Makes Connections with Jesuit Universities at JAS",
+     "url": "https://campusministry.georgetown.edu/programs/georgetown-makes-connections-with-jesuit-universities-at-jaspa/"
+    },
+    {
+     "text": "Bearing Witness at the Border: A Look Inside the Kino Immers",
+     "url": "https://campusministry.georgetown.edu/programs/bearing-witness-at-the-border-a-look-inside-the-kino-immersion-trip-to-nogales/"
+    },
+    {
+     "text": "Campus Ministry Hosts ACSLHE Conference: A Tapestry of Spiri",
+     "url": "https://campusministry.georgetown.edu/programs/campus-ministry-hosts-acslhe-conference-a-tapestry-of-spiritual-traditions/"
+    },
+    {
+     "text": "The Ministry of a Good Haircut",
+     "url": "https://campusministry.georgetown.edu/programs/the-ministry-of-a-good-haircut/"
+    },
+    {
+     "text": "Impactful Immersion: Georgetown\u2019s Magis Trip to Rome",
+     "url": "https://campusministry.georgetown.edu/programs/impactful-immersion-georgetowns-magis-trip-to-rome/"
+    },
+    {
+     "text": "Impactful Immersion: Georgetown\u2019s Magis Trip to Jordan",
+     "url": "https://campusministry.georgetown.edu/programs/impactful-immersion-gu-magis-trip-jordan/"
+    },
+    {
+     "text": "Impactful Immersion: Georgetown\u2019s Magis Trip to Korea",
+     "url": "https://campusministry.georgetown.edu/programs/magis-immersion-interview-south-korea/"
+    },
+    {
+     "text": "14",
+     "url": "https://campusministry.georgetown.edu/category/programs/page/14/"
+    }
+   ],
+   "platform": "wordpress [WordPress]",
+   "error": ""
+  },
+  {
+   "url": "https://events.georgetown.edu/campusministry",
+   "status": 200,
+   "final_url": "https://events.georgetown.edu/campusministry",
+   "title": "Campus Ministry Events | Georgetown University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Georgetown Events Calendar",
+     "url": "https://events.georgetown.edu/"
+    },
+    {
+     "text": "Planning an Event",
+     "url": "https://publicaffairs.georgetown.edu/protocol-and-events/"
+    },
+    {
+     "text": "Hilltop Campus Event Planning",
+     "url": "https://eventmanagement.georgetown.edu/"
+    },
+    {
+     "text": "Capitol Campus Event Planning",
+     "url": "https://capitolcampus.georgetown.edu/space-reservations/"
+    },
+    {
+     "text": "Accessible Events",
+     "url": "https://accessibility.georgetown.edu/events/"
+    },
+    {
+     "text": "Request Inclusion in Event Newsletter",
+     "url": "https://www.georgetown.edu/this-week-at-georgetown-newsletter/"
+    },
+    {
+     "text": "Capitol Campus Event Planning",
+     "url": "https://capitolcampus.georgetown.edu/space-reservations-2/"
+    },
+    {
+     "text": "Submit an Event",
+     "url": "https://events.georgetown.edu/submit/"
+    },
+    {
+     "text": "Academic Calendar",
+     "url": "https://registrar.georgetown.edu/academic-calendar"
+    },
+    {
+     "text": "Georgetown\n      Events Calendar",
+     "url": "https://sites.georgetown.edu/event-calendar"
+    }
+   ],
+   "platform": "wordpress [LiveWhale Calendar]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://campusministry.georgetown.edu/services/religious-services-calendar/"
+}

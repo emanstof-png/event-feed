@@ -1,0 +1,44 @@
+{
+ "row": "73",
+ "name": "Mercaz Menachem Chabad (Chevy Chase)",
+ "seed_url": "https://chabadcc.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:27Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130579b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://chabadcc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://chabadcc.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://chabadcc.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://chabadcc.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://chabadcc.org"
+}

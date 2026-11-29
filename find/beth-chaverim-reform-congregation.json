@@ -1,0 +1,62 @@
+{
+ "row": "97",
+ "name": "Beth Chaverim Reform Congregation",
+ "seed_url": "https://bethchaverim.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:42Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122662b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://bethchaverim.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://bethchaverim.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://bethchaverim.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"/>\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name=\"csrf-token\" content=\"YNVfxRWhUgdsSXt09fjXwKKlu3g38QVgwAXMht5a\">\n    <meta name=\"robots\" content=\"index, follow, max-ima"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bethchaverim.org",
+   "status": 200,
+   "final_url": "https://bethchaverim.org/",
+   "title": "Bethchaverim - All About Everything",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "David Carradine\u2019s Forgotten 1960s Western Series: The TV Ver",
+     "url": "https://custommapposter.com/article/david-carradine-s-forgotten-1960s-western-series-the-tv-version-of-shane-explained/17045"
+    },
+    {
+     "text": "Maia Ruth Lee: Double Vision Exhibition Review | Tina Kim Ga",
+     "url": "https://custommapposter.com/article/maia-ruth-lee-double-vision-exhibition-review-tina-kim-gallery-nyc/17045"
+    },
+    {
+     "text": "NASCAR Expands Mobility Pit Box Program & New Application Po",
+     "url": "https://custommapposter.com/article/nascar-expands-mobility-pit-box-program-new-application-portal-for-2027/17045"
+    },
+    {
+     "text": "Seventh Man Bailed in RAF Fairford Counter-Terror Investigat",
+     "url": "https://custommapposter.com/article/seventh-man-bailed-in-raf-fairford-counter-terror-investigation/17045"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://bethchaverim.org"
+}

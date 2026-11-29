@@ -1,0 +1,44 @@
+{
+ "row": "71",
+ "name": "Chabad of Alexandria-Arlington",
+ "seed_url": "https://chabadalexandria.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:26Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134119b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://chabadalexandria.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://chabadalexandria.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://chabadalexandria.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://chabadalexandria.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://chabadalexandria.org"
+}

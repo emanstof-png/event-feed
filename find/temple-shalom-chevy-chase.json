@@ -1,0 +1,44 @@
+{
+ "row": "105",
+ "name": "Temple Shalom (Chevy Chase)",
+ "seed_url": "https://templeshalomcc.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:47Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 117806b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://templeshalomcc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://templeshalomcc.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://templeshalomcc.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://templeshalomcc.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: templeshalomcc.org (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html fir"
+  }
+ ],
+ "best_page": "https://templeshalomcc.org"
+}

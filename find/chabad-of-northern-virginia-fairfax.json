@@ -1,0 +1,44 @@
+{
+ "row": "82",
+ "name": "Chabad of Northern Virginia (Fairfax)",
+ "seed_url": "https://chabadnova.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:33Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122524b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://chabadnova.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://chabadnova.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://chabadnova.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://chabadnova.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://chabadnova.org"
+}

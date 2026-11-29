@@ -1,0 +1,362 @@
+{
+ "row": "109",
+ "name": "Congregation B'nai Tzedek",
+ "seed_url": "https://bnaitzedek.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:50Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 135282b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.bnaitzedek.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.bnaitzedek.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.bnaitzedek.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n        <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"Home\" />\n    \n        <title>Congregation B&#039;nai Tzedek</title>\n    \n   "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bnaitzedek.org",
+   "status": 200,
+   "final_url": "https://www.bnaitzedek.org/",
+   "title": "Congregation B'nai Tzedek",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bnaitzedek.org/cal.php"
+    },
+    {
+     "text": "Life Cycle Events",
+     "url": "https://www.bnaitzedek.org/worship/life-cycle-events"
+    },
+    {
+     "text": "",
+     "url": "http://www.bnaitzedek.org/upcoming-programs.html"
+    },
+    {
+     "text": "Israel and Zionism: The Story of a People, A Land and an Ide",
+     "url": "https://www.bnaitzedek.org/event/israel-and-zionism-the-story-of-a-people-a-land-and-an-idea-with-rabbi-emeritus-weinblatt.html"
+    },
+    {
+     "text": "Rabbi Abe's Talmud Class",
+     "url": "https://www.bnaitzedek.org/event/rabbi-abe39s-talmud-class.html"
+    },
+    {
+     "text": "Torah Study with Rabbi Abe",
+     "url": "https://www.bnaitzedek.org/event/torah-study-with-rabbi-abe.html"
+    },
+    {
+     "text": "Poker Night with Brotherhood",
+     "url": "https://www.bnaitzedek.org/event/poker-night-with-brotherhood.html"
+    },
+    {
+     "text": "Bat Mitzvah of Danielle Yunes",
+     "url": "https://www.bnaitzedek.org/event/bat-mitzvah-of-danielle-yunes.html"
+    },
+    {
+     "text": "View Calendar",
+     "url": "https://www.bnaitzedek.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bnaitzedek.org/cal.php",
+   "status": 200,
+   "final_url": "https://www.bnaitzedek.org/calendar",
+   "title": "Calendar - Congregation B'nai Tzedek",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bnaitzedek.org/cal.php"
+    },
+    {
+     "text": "Life Cycle Events",
+     "url": "https://www.bnaitzedek.org/worship/life-cycle-events"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.bnaitzedek.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "10:15am Mr. Jon at CBT",
+     "url": "https://www.bnaitzedek.org/event/mr.-jon-at-cbt.html"
+    },
+    {
+     "text": "7:30pm Israel and Zionism: The Story of a People, A Land and",
+     "url": "https://www.bnaitzedek.org/event/israel-and-zionism-the-story-of-a-people-a-land-and-an-idea-with-rabbi-emeritus-weinblatt.html"
+    },
+    {
+     "text": "9:00am Torah Study with Rabbi Abe",
+     "url": "https://www.bnaitzedek.org/event/torah-study-with-rabbi-abe.html"
+    },
+    {
+     "text": "6:30pm An Evening with Ira Kohler",
+     "url": "https://www.bnaitzedek.org/event/an-evening-with-ira-kohler.html"
+    },
+    {
+     "text": "9:30am Bar Mitzvah of Aden Cohen",
+     "url": "https://www.bnaitzedek.org/event/bar-mitzvah-of-aden-cohen.html"
+    },
+    {
+     "text": "11:30am B'nai Boomers Hillwood Estate Tour & Lunch",
+     "url": "https://www.bnaitzedek.org/event/boomers-hillwood-tour-lunch.html"
+    },
+    {
+     "text": "7:30pm Rabbi Abe's Talmud Class",
+     "url": "https://www.bnaitzedek.org/event/rabbi-abe39s-talmud-class.html"
+    },
+    {
+     "text": "6:30pm Sigd Program",
+     "url": "https://www.bnaitzedek.org/event/sigd-program.html"
+    },
+    {
+     "text": "9:00am Bar Mitzvah of Matteo Seewald",
+     "url": "https://www.bnaitzedek.org/event/bar-mitzvah-of-matteo-seewald.html"
+    },
+    {
+     "text": "10:00am Sisterhood Mahjong Tournament",
+     "url": "https://www.bnaitzedek.org/event/sisterhood-mahjong-tournament1.html"
+    },
+    {
+     "text": "6:15pm Coffee with Inbal",
+     "url": "https://www.bnaitzedek.org/event/coffee-with-inbal10.html"
+    },
+    {
+     "text": "5:30pm Bar Mitzvah of Grayson Greenbaum",
+     "url": "https://www.bnaitzedek.org/event/bar-mitzvah-of-grayson-greenbaum.html"
+    },
+    {
+     "text": "4:30pm Everything but the Turkey",
+     "url": "https://www.bnaitzedek.org/event/everything-but-the-turkey.html"
+    },
+    {
+     "text": "6:30pm An Evening with Cantor Kapell",
+     "url": "https://www.bnaitzedek.org/event/an-evening-with-cantor-kapell.html"
+    },
+    {
+     "text": "7:30pm Poker Night with Brotherhood",
+     "url": "https://www.bnaitzedek.org/event/poker-night-with-brotherhood.html"
+    },
+    {
+     "text": "9:30am Bat Mitzvah of Danielle Yunes",
+     "url": "https://www.bnaitzedek.org/event/bat-mitzvah-of-danielle-yunes.html"
+    },
+    {
+     "text": "5:30pm Havdalanukkah",
+     "url": "https://www.bnaitzedek.org/event/havdalanukkah.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-21"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-05"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bnaitzedek.org/worship/life-cycle-events",
+   "status": 200,
+   "final_url": "https://www.bnaitzedek.org/worship/life-cycle-events",
+   "title": "Life Cycle Events - Congregation B'nai Tzedek",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bnaitzedek.org/cal.php"
+    },
+    {
+     "text": "Life Cycle Events",
+     "url": "https://www.bnaitzedek.org/worship/life-cycle-events"
+    },
+    {
+     "text": "Israel and Zionism: The Story of a People, A Land and an Ide",
+     "url": "https://www.bnaitzedek.org/event/israel-and-zionism-the-story-of-a-people-a-land-and-an-idea-with-rabbi-emeritus-weinblatt.html"
+    },
+    {
+     "text": "Rabbi Abe's Talmud Class",
+     "url": "https://www.bnaitzedek.org/event/rabbi-abe39s-talmud-class.html"
+    },
+    {
+     "text": "Torah Study with Rabbi Abe",
+     "url": "https://www.bnaitzedek.org/event/torah-study-with-rabbi-abe.html"
+    },
+    {
+     "text": "Poker Night with Brotherhood",
+     "url": "https://www.bnaitzedek.org/event/poker-night-with-brotherhood.html"
+    },
+    {
+     "text": "Bat Mitzvah of Danielle Yunes",
+     "url": "https://www.bnaitzedek.org/event/bat-mitzvah-of-danielle-yunes.html"
+    },
+    {
+     "text": "View Calendar",
+     "url": "https://www.bnaitzedek.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "http://www.bnaitzedek.org/upcoming-programs.html",
+   "status": 200,
+   "final_url": "https://www.bnaitzedek.org/upcoming-programs.html",
+   "title": "Upcoming Programs - Congregation B'nai Tzedek",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bnaitzedek.org/cal.php"
+    },
+    {
+     "text": "Life Cycle Events",
+     "url": "https://www.bnaitzedek.org/worship/life-cycle-events"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/rabbi-abe39s-talmud-class.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/israel-and-zionism-the-story-of-a-people-a-land-and-an-idea-with-rabbi-emeritus-weinblatt.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/everything-but-the-turkey.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/an-evening-with-cantor-kapell.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/poker-night-with-brotherhood.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/havdalanukkah.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/hanukkah-with-makom.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/community-candle-lighting1.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/hazak-lunch-and-learn-w/-american-friends-of-magen-david-adom.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/challah-baking-with-inbal-and-sisterhood.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/israel-panel-discusses-israeli-elections.html"
+    },
+    {
+     "text": "Torah Study with Rabbi Abe",
+     "url": "https://www.bnaitzedek.org/event/torah-study-with-rabbi-abe.html"
+    },
+    {
+     "text": "Bat Mitzvah of Danielle Yunes",
+     "url": "https://www.bnaitzedek.org/event/bat-mitzvah-of-danielle-yunes.html"
+    },
+    {
+     "text": "View Calendar",
+     "url": "https://www.bnaitzedek.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bnaitzedek.org/event/israel-and-zionism-the-story-of-a-people-a-land-and-an-idea-with-rabbi-emeritus-weinblatt.html",
+   "status": 200,
+   "final_url": "https://www.bnaitzedek.org/event/israel-and-zionism-the-story-of-a-people-a-land-and-an-idea-with-rabbi-emeritus-weinblatt.html",
+   "title": "Israel and Zionism: The Story of a People, A Land and an Idea with Rabbi Emeritus Weinblatt - Event - Congregation B'nai",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bnaitzedek.org/cal.php"
+    },
+    {
+     "text": "Life Cycle Events",
+     "url": "https://www.bnaitzedek.org/worship/life-cycle-events"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaitzedek.org/event/israel-and-zionism-the-story-of-a-people-a-land-and-an-idea-with-rabbi-emeritus-weinblatt.html?action=download"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.bnaitzedek.org/calendar"
+    },
+    {
+     "text": "Israel and Zionism: The Story of a People, A Land and an Ide",
+     "url": "https://www.bnaitzedek.org/event/israel-and-zionism-the-story-of-a-people-a-land-and-an-idea-with-rabbi-emeritus-weinblatt.html"
+    },
+    {
+     "text": "Rabbi Abe's Talmud Class",
+     "url": "https://www.bnaitzedek.org/event/rabbi-abe39s-talmud-class.html"
+    },
+    {
+     "text": "Torah Study with Rabbi Abe",
+     "url": "https://www.bnaitzedek.org/event/torah-study-with-rabbi-abe.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.bnaitzedek.org/cal.php"
+}

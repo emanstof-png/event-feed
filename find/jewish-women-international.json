@@ -1,0 +1,410 @@
+{
+ "row": "40",
+ "name": "Jewish Women International",
+ "seed_url": "https://jwi.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:14Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15163b); www.bing.com 0 hits (200, 130972b); lite.duckduckgo.com 0 hits (202, 15176b)",
+ "probes": [
+  {
+   "url": "https://www.jwi.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.jwi.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.jwi.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"initial-scale=1\">\n\n    <!-- This is Squarespace. --><!-- d"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jwi.org",
+   "status": 200,
+   "final_url": "https://www.jwi.org/",
+   "title": "JWI",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.jwi.org/home-2021?format=rss"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Collaborative of Jewish DV Programs",
+     "url": "https://www.jwi.org/collaborative"
+    },
+    {
+     "text": "College Campus Anti-Violence Programs",
+     "url": "https://www.jwi.org/college"
+    },
+    {
+     "text": "Jewish Gun Violence Prevention Roundtable",
+     "url": "https://www.jwi.org/jgvp-roundtable"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.jwi.org/calendar"
+    },
+    {
+     "text": "Become an IBIW Ambassador",
+     "url": "https://www.jwi.org/ibiw-ambassador-program"
+    },
+    {
+     "text": "Dec \n 4",
+     "url": "https://www.jwi.org/calendar/holding-space-dec4"
+    },
+    {
+     "text": "Dec \n 6",
+     "url": "https://www.jwi.org/calendar/ywin-philly-matsandchat"
+    },
+    {
+     "text": "Dec \n 8",
+     "url": "https://www.jwi.org/calendar/restart-ready-set-reinvent-dec8"
+    },
+    {
+     "text": "Dec \n 9",
+     "url": "https://www.jwi.org/calendar/ywin-denver-girls-gelt-together"
+    },
+    {
+     "text": "Dec \n 13",
+     "url": "https://www.jwi.org/calendar/women-to-watch-2026"
+    },
+    {
+     "text": "Dec \n 15",
+     "url": "https://www.jwi.org/calendar/restart-resilience-reclaimed-dec15"
+    },
+    {
+     "text": "Dec \n 15",
+     "url": "https://www.jwi.org/calendar/lifesavings-tttnov26"
+    },
+    {
+     "text": "Dec \n 18",
+     "url": "https://www.jwi.org/calendar/holding-space-dec18"
+    },
+    {
+     "text": "Jan \n 27",
+     "url": "https://www.jwi.org/calendar/jwiw-workshop3-dc"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.jwi.org/collaborative",
+   "status": 200,
+   "final_url": "https://www.jwi.org/collaborative",
+   "title": "Collaborative \u2014 JWI",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.jwi.org/collaborative?format=rss"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "College Campus Anti-Violence Programs",
+     "url": "https://www.jwi.org/college"
+    },
+    {
+     "text": "Jewish Gun Violence Prevention Roundtable",
+     "url": "https://www.jwi.org/jgvp-roundtable"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.jwi.org/calendar"
+    },
+    {
+     "text": "Become an IBIW Ambassador",
+     "url": "https://www.jwi.org/ibiw-ambassador-program"
+    },
+    {
+     "text": "Dec \n 15",
+     "url": "https://www.jwi.org/calendar/lifesavings-tttnov26"
+    },
+    {
+     "text": "Nov \n 3",
+     "url": "https://www.jwi.org/calendar/hfycle-lunchandlearn"
+    },
+    {
+     "text": "Oct \n 21",
+     "url": "https://www.jwi.org/calendar/hfysd-lunchandlearn"
+    },
+    {
+     "text": "Oct \n 13",
+     "url": "https://www.jwi.org/calendar/hfypb-lunchandlearn"
+    },
+    {
+     "text": "Sep \n 23",
+     "url": "https://www.jwi.org/calendar/lifesavings-tttsept26"
+    },
+    {
+     "text": "Jun \n 23",
+     "url": "https://www.jwi.org/calendar/lifesavings-bootcamp-ttt-june-2026"
+    },
+    {
+     "text": "Mar \n 25",
+     "url": "https://www.jwi.org/calendar/lifesavings-bootcamp-train-the-trainer-mar-26"
+    },
+    {
+     "text": "Jan \n 28",
+     "url": "https://www.jwi.org/calendar/ywin-denver-moneymadesimple"
+    },
+    {
+     "text": "Jan \n 14",
+     "url": "https://www.jwi.org/calendar/lifesavings-bootcamp-train-the-trainer-jan-2026"
+    },
+    {
+     "text": "Oct \n 21",
+     "url": "https://www.jwi.org/calendar/lifesavings-bootcamp-train-the-trainer-oct-2025"
+    },
+    {
+     "text": "Sep \n 29",
+     "url": "https://www.jwi.org/calendar/lifesavings-bootcamp-train-the-trainer-sept-25"
+    },
+    {
+     "text": "Sep \n 10",
+     "url": "https://www.jwi.org/calendar/national-alliance-townhall"
+    },
+    {
+     "text": "Jul \n 30",
+     "url": "https://www.jwi.org/calendar/lifesavings-bootcamp-train-the-trainer-july-2025"
+    },
+    {
+     "text": "Jun \n 23",
+     "url": "https://www.jwi.org/calendar/lifesavings-bootcamp-train-the-trainer-june-2025"
+    },
+    {
+     "text": "Jun \n 11",
+     "url": "https://www.jwi.org/calendar/national-alliance-june-2025"
+    },
+    {
+     "text": "May \n 29",
+     "url": "https://www.jwi.org/calendar/national-alliance-may-2025"
+    },
+    {
+     "text": "Apr \n 29",
+     "url": "https://www.jwi.org/calendar/national-alliance-april-2025"
+    },
+    {
+     "text": "Apr \n 7",
+     "url": "https://www.jwi.org/calendar/lifesavings-bootcamp-train-the-trainer-april-2025"
+    },
+    {
+     "text": "Feb \n 25",
+     "url": "https://www.jwi.org/calendar/lifesavings-bootcamp-train-the-trainer-feb-2025-8484b"
+    },
+    {
+     "text": "Feb \n 19",
+     "url": "https://www.jwi.org/calendar/national-alliance-feb-2025-2"
+    },
+    {
+     "text": "Feb \n 13",
+     "url": "https://www.jwi.org/calendar/national-alliance-feb-2025"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.jwi.org/college",
+   "status": 200,
+   "final_url": "https://www.jwi.org/college",
+   "title": "College Programs \u2014 JWI",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Collaborative of Jewish DV Programs",
+     "url": "https://www.jwi.org/collaborative"
+    },
+    {
+     "text": "Jewish Gun Violence Prevention Roundtable",
+     "url": "https://www.jwi.org/jgvp-roundtable"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.jwi.org/calendar"
+    },
+    {
+     "text": "Become an IBIW Ambassador",
+     "url": "https://www.jwi.org/ibiw-ambassador-program"
+    },
+    {
+     "text": "",
+     "url": "https://knowledgebase.also-chicago.org/knowledgebase/wp-content/uploads/2021/08/176946-PROOF6-Alliance-of-Local-Service-Org-Grant-Program-Booklet11.pdf"
+    },
+    {
+     "text": "Aug \n 4",
+     "url": "https://www.jwi.org/calendar/summer-intern-event-2021"
+    },
+    {
+     "text": "Aug \n 4",
+     "url": "https://www.jwi.org/calendar/summer-series-sweat"
+    },
+    {
+     "text": "Jul \n 14",
+     "url": "https://www.jwi.org/calendar/summer-series-2020-4"
+    },
+    {
+     "text": "Jul \n 7",
+     "url": "https://www.jwi.org/calendar/summer-series-2020-5"
+    },
+    {
+     "text": "Jun \n 30",
+     "url": "https://www.jwi.org/calendar/summer-series-2020-3"
+    },
+    {
+     "text": "Jun \n 23",
+     "url": "https://www.jwi.org/calendar/summer-series-2020-2"
+    },
+    {
+     "text": "Jun \n 16",
+     "url": "https://www.jwi.org/calendar/summer-series-2020-1"
+    },
+    {
+     "text": "Jul \n 16",
+     "url": "https://www.jwi.org/calendar/summer-series-2019-session-3"
+    },
+    {
+     "text": "Jul \n 9",
+     "url": "https://www.jwi.org/calendar/summer-series-2019-session-2"
+    },
+    {
+     "text": "Jul \n 2",
+     "url": "https://www.jwi.org/calendar/summer-series-2019-session-1"
+    },
+    {
+     "text": "Oct \n 29",
+     "url": "https://www.jwi.org/calendar/bystander-intervention-training-at-adelphi-university"
+    },
+    {
+     "text": "Oct \n 29",
+     "url": "https://www.jwi.org/calendar/brave-miss-world-screening-at-university-of-miami"
+    },
+    {
+     "text": "Oct \n 24",
+     "url": "https://www.jwi.org/calendar/change-the-culture-at"
+    },
+    {
+     "text": "Oct \n 23",
+     "url": "https://www.jwi.org/calendar/change-the-culture-at-florida-atlantic-university"
+    },
+    {
+     "text": "Oct \n 21",
+     "url": "https://www.jwi.org/calendar/safe-smart-dating-at-university-of-maryland"
+    },
+    {
+     "text": "Oct \n 19",
+     "url": "https://www.jwi.org/calendar/healthy-relationship-shabbat-at-nova-southeastern-university"
+    },
+    {
+     "text": "Oct \n 19",
+     "url": "https://www.jwi.org/calendar/healthy-relationship-shabbat-at-nova-southeastern-university-axt9y"
+    },
+    {
+     "text": "Oct \n 18",
+     "url": "https://www.jwi.org/calendar/brave-miss-world-screening-at-towson-university"
+    },
+    {
+     "text": "Oct \n 14",
+     "url": "https://www.jwi.org/calendar/safe-smart-dating-at-towson-university"
+    },
+    {
+     "text": "Oct \n 12",
+     "url": "https://www.jwi.org/calendar/healthy-relationship-shabbat-with-university-of-miami"
+    }
+   ],
+   "platform": "wordpress squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.jwi.org/jgvp-roundtable",
+   "status": 200,
+   "final_url": "https://www.jwi.org/jgvp-roundtable",
+   "title": "JGVP Roundtable \u2014 JWI",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Collaborative of Jewish DV Programs",
+     "url": "https://www.jwi.org/collaborative"
+    },
+    {
+     "text": "College Campus Anti-Violence Programs",
+     "url": "https://www.jwi.org/college"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.jwi.org/calendar"
+    },
+    {
+     "text": "Become an IBIW Ambassador",
+     "url": "https://www.jwi.org/ibiw-ambassador-program"
+    },
+    {
+     "text": "Gun Violence Prevention Resources",
+     "url": "https://www.jwi.org/jgvp-roundtable#resources"
+    },
+    {
+     "text": "Gun Violence Prevention Shabbat (I Should Have Gotten Involv",
+     "url": "https://rac.org/blog/gun-violence-prevention-shabbat-i-should-have-gotten-involved-sooner"
+    },
+    {
+     "text": "Gun Violence Prevention Resolution",
+     "url": "https://jewishpublicaffairs.org/resolutions/gun-violence-prevention/"
+    }
+   ],
+   "platform": "wordpress squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.jwi.org/calendar",
+   "status": 200,
+   "final_url": "https://www.jwi.org/calendar",
+   "title": "Calendar \u2014 JWI",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Collaborative of Jewish DV Programs",
+     "url": "https://www.jwi.org/collaborative"
+    },
+    {
+     "text": "College Campus Anti-Violence Programs",
+     "url": "https://www.jwi.org/college"
+    },
+    {
+     "text": "Jewish Gun Violence Prevention Roundtable",
+     "url": "https://www.jwi.org/jgvp-roundtable"
+    },
+    {
+     "text": "Become an IBIW Ambassador",
+     "url": "https://www.jwi.org/ibiw-ambassador-program"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://jwi.org"
+}

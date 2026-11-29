@@ -1,0 +1,74 @@
+{
+ "row": "65",
+ "name": "Chabad Washington DC (Chabad of DC)",
+ "seed_url": "https://chabaddc.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:22Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118313b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.ypchabad.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.ypchabad.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n  <meta name=\"format"
+  },
+  {
+   "url": "https://www.ypchabad.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n  <meta name=\"format"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://chabaddc.com",
+   "status": 200,
+   "final_url": "https://www.ypchabad.com/",
+   "title": "Redirecting...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.ypchabad.com/blog-feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "OUR EVENTS",
+     "url": "https://www.ypchabad.com/events"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.ypchabad.com/events",
+   "status": 200,
+   "final_url": "https://www.ypchabad.com/events",
+   "title": "Redirecting...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.ypchabad.com/blog-feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "3",
+     "url": "https://www.ypchabad.com/events/page/3"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://chabaddc.com"
+}

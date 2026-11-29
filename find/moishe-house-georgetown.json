@@ -1,0 +1,299 @@
+{
+ "row": "60",
+ "name": "Moishe House Georgetown",
+ "seed_url": "https://moishehouse.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:19Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130844b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://memglobal.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://memglobal.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://memglobal.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventLis"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://moishehouse.org",
+   "status": 200,
+   "final_url": "https://memglobal.org/",
+   "title": "Mem Global \u2013 Jewish community wherever you are",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://memglobal.org/",
+    "https://memglobal.org/es/",
+    "https://memglobal.org/ru/",
+    "https://memglobal.org/feed/"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://memglobal.org/programs/"
+    },
+    {
+     "text": "Capstone Programs",
+     "url": "https://memglobal.org/capstone-programs/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://memglobal.org/mem-global-retreats-calendar"
+    },
+    {
+     "text": "Find a Peer-Led Retreat",
+     "url": "https://memglobal.org/peer-led-retreat-calendar/"
+    },
+    {
+     "text": "Apply Now!",
+     "url": "https://memglobal.evareg.com/salesforce/event/setup/a5tPK000001wk6jYAA/00DA0000000HJsbMAG"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=36810"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=33445"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37337"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37342"
+    },
+    {
+     "text": "See All Retreats",
+     "url": "https://memglobal.org/calendar/"
+    }
+   ],
+   "platform": "wordpress [WPML ver:5.2.0 stt:1,45,2;]",
+   "error": ""
+  },
+  {
+   "url": "https://memglobal.org/programs/",
+   "status": 200,
+   "final_url": "https://memglobal.org/programs/",
+   "title": "Mem Global | Programs",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://memglobal.org/programs/",
+    "https://memglobal.org/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Capstone Programs",
+     "url": "https://memglobal.org/capstone-programs/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://memglobal.org/mem-global-retreats-calendar"
+    },
+    {
+     "text": "Find a Peer-Led Retreat",
+     "url": "https://memglobal.org/peer-led-retreat-calendar/"
+    }
+   ],
+   "platform": "wordpress [WPML ver:5.2.0 stt:1,45,2;]",
+   "error": ""
+  },
+  {
+   "url": "https://memglobal.org/capstone-programs/",
+   "status": 200,
+   "final_url": "https://memglobal.org/capstone-programs/",
+   "title": "Moishe House Without Walls | Mem Global",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://memglobal.org/capstone-programs/",
+    "https://memglobal.org/es/programas-capstone/",
+    "https://memglobal.org/ru/%d0%ba%d1%83%d0%bb%d1%8c%d0%bc%d0%b8%d0%bd%d0%b0%d1%86%d0%b8%d0%be%d0%bd%d0%bd%d0%b0%d1%8f-%d0%bf%d1%80%d0%be%d0%b3%d1%80%d0%b0%d0%bc%d0%bc%d0%b0/",
+    "https://memglobal.org/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://memglobal.org/programs/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://memglobal.org/mem-global-retreats-calendar"
+    },
+    {
+     "text": "Find a Peer-Led Retreat",
+     "url": "https://memglobal.org/peer-led-retreat-calendar/"
+    }
+   ],
+   "platform": "wordpress [WPML ver:5.2.0 stt:1,45,2;]",
+   "error": ""
+  },
+  {
+   "url": "https://memglobal.org/mem-global-retreats-calendar",
+   "status": 200,
+   "final_url": "https://memglobal.org/mem-global-retreats-calendar/",
+   "title": "Mem Global | Calendar",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://memglobal.org/mem-global-retreats-calendar/",
+    "https://memglobal.org/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://memglobal.org/programs/"
+    },
+    {
+     "text": "Capstone Programs",
+     "url": "https://memglobal.org/capstone-programs/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://memglobal.org/mem-global-retreats-calendar"
+    },
+    {
+     "text": "Find a Peer-Led Retreat",
+     "url": "https://memglobal.org/peer-led-retreat-calendar/"
+    },
+    {
+     "text": "Apply Now!",
+     "url": "https://memglobal.evareg.com/salesforce/event/setup/a5tPK000001wk6jYAA/00DA0000000HJsbMAG"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=36810"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=33445"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37337"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37342"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=38005"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37345"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37530"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=38008"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37349"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37350"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37724"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37604"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37446"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37605"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37448"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37447"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37638"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37603"
+    },
+    {
+     "text": "",
+     "url": "https://memglobal.org/mem-global-retreats-calendar/?popup_id=37627"
+    }
+   ],
+   "platform": "wordpress [WPML ver:5.2.0 stt:1,45,2;]",
+   "error": ""
+  },
+  {
+   "url": "https://memglobal.org/peer-led-retreat-calendar/",
+   "status": 200,
+   "final_url": "https://memglobal.org/peer-led-retreat-calendar/",
+   "title": "Mem Global | Peer-Led Retreat Calendar",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://memglobal.org/peer-led-retreat-calendar/",
+    "https://memglobal.org/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://memglobal.org/programs/"
+    },
+    {
+     "text": "Capstone Programs",
+     "url": "https://memglobal.org/capstone-programs/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://memglobal.org/mem-global-retreats-calendar"
+    }
+   ],
+   "platform": "wordpress [WPML ver:5.2.0 stt:1,45,2;]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://moishehouse.org"
+}

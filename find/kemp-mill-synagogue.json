@@ -1,0 +1,274 @@
+{
+ "row": "119",
+ "name": "Kemp Mill Synagogue",
+ "seed_url": "https://kmsynagogue.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:56Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129272b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.kmsynagogue.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.kmsynagogue.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.kmsynagogue.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n        <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"Home\" />\n    \n        <title>Kemp Mill Synagogue</title>\n    \n    \n    <!-- "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://kmsynagogue.org",
+   "status": 200,
+   "final_url": "https://www.kmsynagogue.org/",
+   "title": "Kemp Mill Synagogue",
+   "dates": 16,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Flyers for Upcoming Events",
+     "url": "https://www.kmsynagogue.org/upcoming-events1.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.kmsynagogue.org/cal.php"
+    },
+    {
+     "text": "Community Events & Listings",
+     "url": "https://www.kmsynagogue.org/community"
+    },
+    {
+     "text": "",
+     "url": "https://www.kmsynagogue.org/recordings-of-past-events.html"
+    },
+    {
+     "text": "here",
+     "url": "https://images.shulcloud.com/376/uploads/OnegShabbatSeries5787.png"
+    },
+    {
+     "text": "tinyurl.com/KMSChanukah2026",
+     "url": "https://www.kmsynagogue.org/event/chanukah-party2.html"
+    },
+    {
+     "text": "Great Jewish Thinkers with Rabbi Lubin",
+     "url": "https://www.kmsynagogue.org/event/great-jewish-thinkers-with-rabbi-lubin.html"
+    },
+    {
+     "text": "Caregiver Support Group",
+     "url": "https://www.kmsynagogue.org/event/caregiver-support-group4.html"
+    },
+    {
+     "text": "KMS Mishmar (Grades 6-12)",
+     "url": "https://www.kmsynagogue.org/event/kms-mishmar-grades-6-122.html"
+    },
+    {
+     "text": "Friday Night Oneg at private residence",
+     "url": "https://www.kmsynagogue.org/event/friday-night-oneg-at-private-residence1.html"
+    },
+    {
+     "text": "Women's Tefilla Group",
+     "url": "https://www.kmsynagogue.org/event/women39s-tefilla-group2.html"
+    },
+    {
+     "text": "View Calendar",
+     "url": "https://www.kmsynagogue.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.kmsynagogue.org/upcoming-events1.html",
+   "status": 200,
+   "final_url": "https://www.kmsynagogue.org/upcoming-events1.html",
+   "title": "Flyers for Upcoming Events - Kemp Mill Synagogue",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Flyers for Upcoming Events",
+     "url": "https://www.kmsynagogue.org/upcoming-events1.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.kmsynagogue.org/cal.php"
+    },
+    {
+     "text": "Community Events & Listings",
+     "url": "https://www.kmsynagogue.org/community"
+    },
+    {
+     "text": "",
+     "url": "https://www.kmsynagogue.org/_preview/large/uploads/OnegShabbatSeries-Winter5783.jpg"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.kmsynagogue.org/cal.php",
+   "status": 200,
+   "final_url": "https://www.kmsynagogue.org/calendar",
+   "title": "Calendar - Kemp Mill Synagogue",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Flyers for Upcoming Events",
+     "url": "https://www.kmsynagogue.org/upcoming-events1.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.kmsynagogue.org/cal.php"
+    },
+    {
+     "text": "Community Events & Listings",
+     "url": "https://www.kmsynagogue.org/community"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.kmsynagogue.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.kmsynagogue.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.kmsynagogue.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "Bar Mitzvah of Michael Ginsberg",
+     "url": "https://www.kmsynagogue.org/event/bar-mitzvah-of-michael-ginsberg.html"
+    },
+    {
+     "text": "Bar Mitzvah of Benjamin Marks",
+     "url": "https://www.kmsynagogue.org/event/bar-mitzvah-of-benjamin-marks.html"
+    },
+    {
+     "text": "SIR: Rabbi Dr. Zev Eleff",
+     "url": "https://www.kmsynagogue.org/event/sir-rabbi-dr.-zev-eleff.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.kmsynagogue.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-21"
+    },
+    {
+     "text": "",
+     "url": "https://www.kmsynagogue.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-05"
+    },
+    {
+     "text": "Chesed Event - Mitzvah Morning (YBM)",
+     "url": "https://www.kmsynagogue.org/event/chesed-event---yad-yehuda.html"
+    },
+    {
+     "text": "Davening, Donuts & Dvar (Youth)",
+     "url": "https://www.kmsynagogue.org/event/davening-donuts--dvar-youth.html"
+    },
+    {
+     "text": "Youth Program with Yad Yehuda- offsite",
+     "url": "https://www.kmsynagogue.org/event/youth-program-with-yad-yehuda--offsite.html"
+    },
+    {
+     "text": "Women's Lecture Series",
+     "url": "https://www.kmsynagogue.org/event/women39s-lecture-series.html"
+    },
+    {
+     "text": "Youth Shacharit",
+     "url": "https://www.kmsynagogue.org/event/youth-shacharit28.html"
+    },
+    {
+     "text": "Erica Brown- \"Gratitude in the Book of Mishlei\"",
+     "url": "https://www.kmsynagogue.org/event/erica-brown--34-gratitude-in-the-book-of-mishlei34.html"
+    },
+    {
+     "text": "Breakfast and Learning with Rabbi Lubin",
+     "url": "https://www.kmsynagogue.org/event/rabbi-lubin39s-shiur.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.kmsynagogue.org/community",
+   "status": 200,
+   "final_url": "https://www.kmsynagogue.org/community",
+   "title": "Community Events & Listings - Kemp Mill Synagogue",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Flyers for Upcoming Events",
+     "url": "https://www.kmsynagogue.org/upcoming-events1.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.kmsynagogue.org/cal.php"
+    },
+    {
+     "text": "Community Events & Listings",
+     "url": "https://www.kmsynagogue.org/community"
+    },
+    {
+     "text": "here",
+     "url": "https://images.shulcloud.com/376/uploads/Event-Flyers/ASIDatabase.pdf"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.kmsynagogue.org/recordings-of-past-events.html",
+   "status": 200,
+   "final_url": "https://www.kmsynagogue.org/recordings-of-past-events.html",
+   "title": "Recordings of Past Events - Kemp Mill Synagogue",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Flyers for Upcoming Events",
+     "url": "https://www.kmsynagogue.org/upcoming-events1.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.kmsynagogue.org/cal.php"
+    },
+    {
+     "text": "Community Events & Listings",
+     "url": "https://www.kmsynagogue.org/community"
+    },
+    {
+     "text": "Click here for archives of past events.",
+     "url": "https://www.kmsynagogue.org/past-kms-events.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  }
+ ],
+ "best_page": "https://kmsynagogue.org"
+}

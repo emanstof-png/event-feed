@@ -1,0 +1,45 @@
+{
+ "row": "132",
+ "name": "Cheder Jewish Community (Takoma Park)",
+ "seed_url": "https://chedercommunity.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:05Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130461b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.chedercommunity.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.chedercommunity.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.chedercommunity.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n\t<head>\n\t\t<title>CHEDER - Home</title><meta property=\"og:site_name\" content=\"CHEDER\" />\n<meta property=\"og:title\" content=\"CHEDER\" />\n<meta property=\"og:description\" content=\"Informal Jewish Prayer Group Minyan Synagogue that meets monthly to expose our children to J"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://chedercommunity.org",
+   "status": 200,
+   "final_url": "https://www.chedercommunity.org/",
+   "title": "CHEDER - Home",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://chedercommunity.org"
+}

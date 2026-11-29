@@ -1,0 +1,64 @@
+{
+ "row": "106",
+ "name": "Temple Chai",
+ "seed_url": "https://templechai.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:48Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129949b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://templechai.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://templechai.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://templechai.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"avada-html-layout-wide avada-html-header-position-top avada-is-100-percent-template\" lang=\"en\">\n<head>\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n\t<meta name=\"viewport\" content=\"width=dev"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://templechai.com",
+   "status": 200,
+   "final_url": "https://templechai.com/",
+   "title": "Home - Temple Chai",
+   "dates": 13,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://templechai.com/feed/",
+    "https://templechai.com/comments/feed/",
+    "https://templechai.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftemplechai.com%2F",
+    "https://templechai.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftemplechai.com%2F&format=xml",
+    "https://templechai.com/wp-json/wp/v2/pages/750"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://tcaz.shulcloud.com/calendar"
+    },
+    {
+     "text": "Torah Study with Rabbi Koppell",
+     "url": "https://tcaz.shulcloud.com/event/torah-study-5787.html"
+    },
+    {
+     "text": "2nd Cup with Rabbi Segal",
+     "url": "https://tcaz.shulcloud.com/event/2nd-cup-with-rabbi-segal2.html"
+    }
+   ],
+   "platform": "wordpress shulcloud [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://templechai.com"
+}

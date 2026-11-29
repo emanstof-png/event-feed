@@ -1,0 +1,44 @@
+{
+ "row": "47",
+ "name": "Israel American Council Washington DC",
+ "seed_url": "https://israelamericancouncil.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:15Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15192b); www.bing.com 0 hits (200, 134341b); lite.duckduckgo.com 0 hits (202, 15204b)",
+ "probes": [
+  {
+   "url": "https://israelamericancouncil.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://israelamericancouncil.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://israelamericancouncil.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://israelamericancouncil.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: israelamericancouncil.org (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.h"
+  }
+ ],
+ "best_page": "https://israelamericancouncil.org"
+}

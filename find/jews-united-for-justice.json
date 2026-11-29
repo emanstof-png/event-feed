@@ -1,0 +1,47 @@
+{
+ "row": "43",
+ "name": "Jews United for Justice",
+ "seed_url": "https://jewsunitedforjustice.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:15Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15182b); www.bing.com 0 hits (200, 118140b); lite.duckduckgo.com 0 hits (202, 15170b)",
+ "probes": [
+  {
+   "url": "https://jewsunitedforjustice.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html>\n<head>\n  <meta http-equiv=\"X-UA-Compatible\" content=\"chrome=1\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex\">\n  <title>Coming Soon</title>\n  \n  <link href=\"https://fonts.googleapis.com/css?family=Montserrat\" rel="
+  },
+  {
+   "url": "https://jewsunitedforjustice.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html>\n<head>\n  <meta http-equiv=\"X-UA-Compatible\" content=\"chrome=1\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex\">\n  <title>Coming Soon</title>\n  \n  <link href=\"https://fonts.googleapis.com/css?family=Montserrat\" rel="
+  },
+  {
+   "url": "https://jewsunitedforjustice.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html>\n<head>\n  <meta http-equiv=\"X-UA-Compatible\" content=\"chrome=1\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n  <meta name=\"robots\" content=\"noindex\">\n  <title>Coming Soon</title>\n  \n  <link href=\"https://fonts.googleapis.com/css?family=Montserrat\" rel="
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jewsunitedforjustice.org",
+   "status": 200,
+   "final_url": "https://jewsunitedforjustice.org/",
+   "title": "Coming Soon",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://jewsunitedforjustice.org"
+}

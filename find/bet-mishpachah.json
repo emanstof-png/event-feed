@@ -1,0 +1,90 @@
+{
+ "row": "6",
+ "name": "Bet Mishpachah",
+ "seed_url": "https://betmish.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:09Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15146b); www.bing.com 0 hits (200, 129602b); lite.duckduckgo.com 0 hits (202, 15152b)",
+ "probes": [
+  {
+   "url": "https://www.betmish.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.betmish.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.betmish.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n\t<head>\n\t\t<title>Bet Mishpachah - Home</title><meta property=\"og:site_name\" content=\"Bet Mishpachah\" />\n<meta property=\"og:title\" content=\"Bet Mishpachah\" />\n<meta property=\"og:description\" content=\"Bet Mishpachah is Washington&#039;s only Egalitarian Synagogue Embra"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://betmish.org",
+   "status": 200,
+   "final_url": "https://www.betmish.org/",
+   "title": "Bet Mishpachah - Home",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eventbrite.com/e/join-bet-mishpachah-at-the-dc-center-vigil-tickets-2004076599056?aff=oddtdtcreator&keep_tld=true",
+    "https://www.eventbrite.com/e/chanuka-concert-with-bet-mishpachah-and-hakol-tickets-2004391585188",
+    "https://www.eventbrite.com/e/2005308465602?aff=oddtdtcreator",
+    "https://www.eventbrite.com/e/jewish-teachings-on-death-and-dying-with-rabbi-jake-singer-beilin-tickets-2001641862694?aff=oddtdtcreator"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "element_settings.Button_59396708.default",
+     "url": "https://www.betmish.org/calendar.html"
+    },
+    {
+     "text": "RSVP for Tot Shabbat",
+     "url": "https://www.eventbrite.com/e/join-bet-mishpachah-at-the-dc-center-vigil-tickets-2004076599056?aff=oddtdtcreator&keep_tld=true"
+    },
+    {
+     "text": "Get Tickets Here",
+     "url": "https://www.eventbrite.com/e/chanuka-concert-with-bet-mishpachah-and-hakol-tickets-2004391585188"
+    },
+    {
+     "text": "Register for Class",
+     "url": "https://www.eventbrite.com/e/jewish-teachings-on-death-and-dying-with-rabbi-jake-singer-beilin-tickets-2001641862694?aff=oddtdtcreator"
+    }
+   ],
+   "platform": "eventbrite",
+   "error": ""
+  },
+  {
+   "url": "https://www.betmish.org/calendar.html",
+   "status": 200,
+   "final_url": "https://www.betmish.org/calendar.html",
+   "title": "Calendar - Bet Mishpachah",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://calendar.google.com/calendar/embed?src=betmish.org_u3idi4r7ndl1li6jgn6i08qf7c%40group.calendar.google.com&ctz=America%2FNew_York"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?src=betmish.org_u3idi4r7ndl1li6jgn6i08qf7c%40group.calendar.google.com&ctz=America%2FNew_York"
+   ],
+   "event_links": [
+    {
+     "text": "element_settings.Button_59396708.default",
+     "url": "https://www.betmish.org/calendar.html"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://betmish.org"
+}

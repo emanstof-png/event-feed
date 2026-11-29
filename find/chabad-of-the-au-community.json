@@ -1,0 +1,98 @@
+{
+ "row": "70",
+ "name": "Chabad of the AU Community",
+ "seed_url": "https://chabadau.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:25Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134088b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.chabadau.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.chabadau.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.chabadau.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n  <meta name=\"format"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://chabadau.org",
+   "status": 200,
+   "final_url": "https://www.chabadau.com/",
+   "title": "ChabadAU | For Students & Community",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/X9qvhw2VMPo?wmode=transparent&autoplay=0&mute=0&theme=dark&controls=1&autohide=1&loop=0&showinfo=0&rel=0&enablejsapi=0"
+   ],
+   "event_links": [
+    {
+     "text": "Holiday Programs",
+     "url": "https://www.chabadau.com/holidays"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.chabadau.com/team-3"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.chabadau.com/holidays",
+   "status": 200,
+   "final_url": "https://www.chabadau.com/holidays",
+   "title": "Holiday Programs  | Chabad AU | Students & Community",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.chabadau.com/team-3"
+    },
+    {
+     "text": "programs focusing on families and children?",
+     "url": "https://www.hebrewschooltoyou.com/events"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.chabadau.com/team-3",
+   "status": 200,
+   "final_url": "https://www.chabadau.com/team-3",
+   "title": "Calendar | Chabad AU | Students & Community",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Holiday Programs",
+     "url": "https://www.chabadau.com/holidays"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://chabadau.org"
+}

@@ -1,0 +1,328 @@
+{
+ "row": "150",
+ "name": "Maryland Hillel",
+ "seed_url": "https://marylandhillel.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:17Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 125591b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://marylandhillel.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 10,
+   "head": "{\"events\":[{\"id\":10003961,\"global_id\":\"marylandhillel.org?id=10003961\",\"global_id_lineage\":[\"marylandhillel.org?id=10003961\"],\"author\":\"37\",\"status\":\"publish\",\"date\":\"2026-09-16 17:40:15\",\"date_utc\":\"2026-09-16 21:40:15\",\"modified\":\"2026-09-18 11:15:18\",\"modified_utc\":\"2026-09-18 15:15:18\",\"url\":\"ht"
+  },
+  {
+   "url": "https://marylandhillel.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  },
+  {
+   "url": "https://marylandhillel.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://marylandhillel.org",
+   "status": 200,
+   "final_url": "https://marylandhillel.org/",
+   "title": "Maryland Hillel - Proudly Serving Jewish Terps",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://marylandhillel.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmarylandhillel.org%2F",
+    "https://marylandhillel.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmarylandhillel.org%2F&format=xml",
+    "https://marylandhillel.org/wp-json/wp/v2/pages/51",
+    "https://marylandhillel.org/wp-json/tribe/tickets/v1/",
+    "https://marylandhillel.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://marylandhillel.org/events/"
+    },
+    {
+     "text": "Submit an Event",
+     "url": "https://marylandhillel.org/events/submit-an-event/"
+    },
+    {
+     "text": "Reserve a Space",
+     "url": "https://marylandhillel.org/events/reserve-space/"
+    },
+    {
+     "text": "",
+     "url": "https://marylandhillel.org/event/hillel-greek-life-fellowship-4/2026-12-01/"
+    },
+    {
+     "text": "",
+     "url": "https://marylandhillel.org/event/tnt-14/2026-12-01/"
+    },
+    {
+     "text": "",
+     "url": "https://marylandhillel.org/event/tep-x-theta-chi-pizza-poker/"
+    }
+   ],
+   "platform": "wordpress tribe-events",
+   "error": ""
+  },
+  {
+   "url": "https://marylandhillel.org/events/",
+   "status": 200,
+   "final_url": "https://marylandhillel.org/events/",
+   "title": "Events for November 2026 \u2013 Maryland Hillel",
+   "dates": 131,
+   "jsonld": 83,
+   "jsonld_samples": [
+    {
+     "name": "Hillel Senior Shabbat",
+     "start": "2026-12-04T18:30:00-05:00",
+     "url": "https://marylandhillel.org/event/hillel-senior-shabbat/"
+    },
+    {
+     "name": "Birthright/ Onward 2026 Reunion Shabbat",
+     "start": "2026-12-04T18:30:00-05:00",
+     "url": "https://marylandhillel.org/event/birthright-onward-2026-reunion-shabbat/"
+    },
+    {
+     "name": "Night Seder",
+     "start": "2026-12-03T21:00:00-05:00",
+     "url": "https://marylandhillel.org/event/night-seder-4/2026-12-03/"
+    },
+    {
+     "name": "Hanukkah Challah Bake",
+     "start": "2026-12-03T19:30:00-05:00",
+     "url": "https://marylandhillel.org/event/hanukkah-challah-bake/"
+    },
+    {
+     "name": "Challah Bake (Alpha Phi, TEP, OX)",
+     "start": "2026-12-03T18:00:00-05:00",
+     "url": "https://marylandhillel.org/event/challah-bake-alpha-phi-tep-ox/"
+    }
+   ],
+   "hints": [
+    "https://marylandhillel.org/events/feed/",
+    "https://marylandhillel.org/wp-json/tribe/tickets/v1/",
+    "https://marylandhillel.org/wp-json/tribe/events/v1/",
+    "webcal://marylandhillel.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://marylandhillel.org/events/month/?ical=1",
+    "https://marylandhillel.org/events/month/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Submit an Event",
+     "url": "https://marylandhillel.org/events/submit-an-event/"
+    },
+    {
+     "text": "Reserve a Space",
+     "url": "https://marylandhillel.org/events/reserve-space/"
+    },
+    {
+     "text": "Previous Month",
+     "url": "https://marylandhillel.org/events/month/2026-10/"
+    },
+    {
+     "text": "List View",
+     "url": "https://marylandhillel.org/events/list/"
+    },
+    {
+     "text": "Calendar View",
+     "url": "https://marylandhillel.org/events/month/"
+    },
+    {
+     "text": "Next Month",
+     "url": "https://marylandhillel.org/events/month/2026-12/"
+    },
+    {
+     "text": "1",
+     "url": "https://marylandhillel.org/events/2026-11-01/"
+    },
+    {
+     "text": "JSU Full Board Meeting",
+     "url": "https://marylandhillel.org/event/jsu-full-board-meeting-3/"
+    },
+    {
+     "text": "2",
+     "url": "https://marylandhillel.org/events/2026-11-02/"
+    },
+    {
+     "text": "JSU Full Board Meeting",
+     "url": "https://marylandhillel.org/event/jsu-full-board-meeting-2/"
+    },
+    {
+     "text": "3",
+     "url": "https://marylandhillel.org/events/2026-11-03/"
+    },
+    {
+     "text": "",
+     "url": "https://marylandhillel.org/series/hillel-greek-life-fellowship-3/"
+    },
+    {
+     "text": "Hillel Greek Life Fellowship",
+     "url": "https://marylandhillel.org/event/hillel-greek-life-fellowship-4/2026-11-03/"
+    },
+    {
+     "text": "",
+     "url": "https://marylandhillel.org/series/tnt-4/"
+    },
+    {
+     "text": "TNT",
+     "url": "https://marylandhillel.org/event/tnt-14/2026-11-03/"
+    },
+    {
+     "text": "4",
+     "url": "https://marylandhillel.org/events/2026-11-04/"
+    },
+    {
+     "text": "The Pregnant Male Metaphor in Early Jewish and Christian Lit",
+     "url": "https://marylandhillel.org/event/the-pregnant-male-metaphor-in-early-jewish-and-christian-literature/"
+    },
+    {
+     "text": "5",
+     "url": "https://marylandhillel.org/events/2026-11-05/"
+    },
+    {
+     "text": "JSU Freshman Challah Bake",
+     "url": "https://marylandhillel.org/event/jsu-freshman-challah-bake/"
+    },
+    {
+     "text": "",
+     "url": "https://marylandhillel.org/series/night-seder-4/"
+    },
+    {
+     "text": "Night Seder",
+     "url": "https://marylandhillel.org/event/night-seder-4/2026-11-05/"
+    },
+    {
+     "text": "6",
+     "url": "https://marylandhillel.org/events/2026-11-06/"
+    },
+    {
+     "text": "Maryland Torah Bowl",
+     "url": "https://marylandhillel.org/event/maryland-torah-bowl-4/"
+    },
+    {
+     "text": "Freshman Shabbat",
+     "url": "https://marylandhillel.org/event/freshman-shabbat/"
+    },
+    {
+     "text": "Ruach Reform Shabbat!",
+     "url": "https://marylandhillel.org/event/ruach-reform-shabbat/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WP Rocket 3.24.2]",
+   "error": ""
+  },
+  {
+   "url": "https://marylandhillel.org/events/submit-an-event/",
+   "status": 200,
+   "final_url": "https://marylandhillel.org/events/submit-an-event/",
+   "title": "Submit an Event - Maryland Hillel",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://marylandhillel.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmarylandhillel.org%2Fevents%2Fsubmit-an-event%2F",
+    "https://marylandhillel.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmarylandhillel.org%2Fevents%2Fsubmit-an-event%2F&format=xml",
+    "https://marylandhillel.org/wp-json/wp/v2/pages/141",
+    "https://marylandhillel.org/wp-json/tribe/tickets/v1/",
+    "https://marylandhillel.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://marylandhillel.org/events/"
+    },
+    {
+     "text": "Reserve a Space",
+     "url": "https://marylandhillel.org/events/reserve-space/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WP Rocket 3.24.2]",
+   "error": ""
+  },
+  {
+   "url": "https://marylandhillel.org/events/reserve-space/",
+   "status": 200,
+   "final_url": "https://marylandhillel.org/events/reserve-space/",
+   "title": "Reserve a Space - Maryland Hillel",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://marylandhillel.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmarylandhillel.org%2Fevents%2Freserve-space%2F",
+    "https://marylandhillel.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmarylandhillel.org%2Fevents%2Freserve-space%2F&format=xml",
+    "https://marylandhillel.org/wp-json/wp/v2/pages/6397",
+    "https://marylandhillel.org/wp-json/tribe/tickets/v1/",
+    "https://marylandhillel.org/wp-json/tribe/events/v1/",
+    "https://marylandhillel.skedda.com/register?i=852130&k=k2jtrsSzL47OG3f9XfsGW6WF2u2XYv4K"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://marylandhillel.org/events/"
+    },
+    {
+     "text": "Submit an Event",
+     "url": "https://marylandhillel.org/events/submit-an-event/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WP Rocket 3.24.2]",
+   "error": ""
+  },
+  {
+   "url": "https://marylandhillel.org/event/hillel-greek-life-fellowship-4/2026-12-01/",
+   "status": 200,
+   "final_url": "https://marylandhillel.org/event/hillel-greek-life-fellowship-4/2026-12-01/",
+   "title": "Hillel Greek Life Fellowship - Maryland Hillel",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Hillel Greek Life Fellowship",
+     "start": "2026-12-01T17:00:00-05:00",
+     "url": "https://marylandhillel.org/event/hillel-greek-life-fellowship-4/2026-12-01/"
+    }
+   ],
+   "hints": [
+    "https://marylandhillel.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmarylandhillel.org%2Fevent%2Fhillel-greek-life-fellowship-4%2F2026-12-01%2F",
+    "https://marylandhillel.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmarylandhillel.org%2Fevent%2Fhillel-greek-life-fellowship-4%2F2026-12-01%2F&format=xml",
+    "https://marylandhillel.org/wp-json/wp/v2/tribe_events/10003961",
+    "https://marylandhillel.org/wp-json/tribe/tickets/v1/",
+    "https://marylandhillel.org/wp-json/tribe/events/v1/events/10003961"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://marylandhillel.org/events/"
+    },
+    {
+     "text": "Submit an Event",
+     "url": "https://marylandhillel.org/events/submit-an-event/"
+    },
+    {
+     "text": "Reserve a Space",
+     "url": "https://marylandhillel.org/events/reserve-space/"
+    },
+    {
+     "text": "Hillel Greek Life Fellowship",
+     "url": "https://marylandhillel.org/series/hillel-greek-life-fellowship-3/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WP Rocket 3.24.2]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://marylandhillel.org/events/"
+}

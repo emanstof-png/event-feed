@@ -1,0 +1,246 @@
+{
+ "row": "29",
+ "name": "Aish Center of Greater Washington",
+ "seed_url": "https://aishdc.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15190b); www.bing.com 0 hits (200, 133253b); lite.duckduckgo.com 0 hits (202, 15190b)",
+ "probes": [
+  {
+   "url": "https://www.aishgreaterwashington.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.aishgreaterwashington.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.aishgreaterwashington.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n        <meta name=\"description\" content=\"The Aish Center offers classes, social activities, and Shabbat and holiday services for those seeking to deepen thei"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://aishdc.org",
+   "status": 200,
+   "final_url": "https://www.aishgreaterwashington.org/",
+   "title": "Aish Center of Greater Washington",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Shabbat",
+     "url": "https://www.aishgreaterwashington.org/schedule"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.aishgreaterwashington.org/events.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.aishgreaterwashington.org/cal.php"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.aishgreaterwashington.org/calendar"
+    },
+    {
+     "text": "Shabbat Hanukkah Dinner",
+     "url": "https://www.aishgreaterwashington.org/event/shabbat-hanukkah-dinner-2026"
+    },
+    {
+     "text": "",
+     "url": "https://www.aishgreaterwashington.org/event/hanukkah-kids-party-2026"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.aishgreaterwashington.org/schedule",
+   "status": 200,
+   "final_url": "https://www.aishgreaterwashington.org/schedule",
+   "title": "Shabbat - Aish Center of Greater Washington",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Shabbat",
+     "url": "https://www.aishgreaterwashington.org/schedule"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.aishgreaterwashington.org/events.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.aishgreaterwashington.org/cal.php"
+    },
+    {
+     "text": "Shabbat Hanukkah Dinner",
+     "url": "https://www.aishgreaterwashington.org/event/shabbat-hanukkah-dinner-2026"
+    },
+    {
+     "text": "Hanukkah Kids' Party",
+     "url": "https://www.aishgreaterwashington.org/event/hanukkah-kids-party-2026"
+    },
+    {
+     "text": "View Calendar",
+     "url": "https://www.aishgreaterwashington.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.aishgreaterwashington.org/events.html",
+   "status": 200,
+   "final_url": "https://www.aishgreaterwashington.org/events.html",
+   "title": "Events - Aish Center of Greater Washington",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Shabbat",
+     "url": "https://www.aishgreaterwashington.org/schedule"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.aishgreaterwashington.org/events.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.aishgreaterwashington.org/cal.php"
+    },
+    {
+     "text": "here",
+     "url": "https://www.aishgreaterwashington.org/event/the-ultimate-odyssey"
+    },
+    {
+     "text": "Shabbat Hanukkah Dinner",
+     "url": "https://www.aishgreaterwashington.org/event/shabbat-hanukkah-dinner-2026"
+    },
+    {
+     "text": "Hanukkah Kids' Party",
+     "url": "https://www.aishgreaterwashington.org/event/hanukkah-kids-party-2026"
+    },
+    {
+     "text": "View Calendar",
+     "url": "https://www.aishgreaterwashington.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.aishgreaterwashington.org/cal.php",
+   "status": 200,
+   "final_url": "https://www.aishgreaterwashington.org/calendar",
+   "title": "Calendar - Aish Center of Greater Washington",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Shabbat",
+     "url": "https://www.aishgreaterwashington.org/schedule"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.aishgreaterwashington.org/events.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.aishgreaterwashington.org/cal.php"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.aishgreaterwashington.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.aishgreaterwashington.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.aishgreaterwashington.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.aishgreaterwashington.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-21"
+    },
+    {
+     "text": "",
+     "url": "https://www.aishgreaterwashington.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-05"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.aishgreaterwashington.org/calendar",
+   "status": 200,
+   "final_url": "https://www.aishgreaterwashington.org/calendar",
+   "title": "Calendar - Aish Center of Greater Washington",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Shabbat",
+     "url": "https://www.aishgreaterwashington.org/schedule"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.aishgreaterwashington.org/events.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.aishgreaterwashington.org/cal.php"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.aishgreaterwashington.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.aishgreaterwashington.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.aishgreaterwashington.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.aishgreaterwashington.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-21"
+    },
+    {
+     "text": "",
+     "url": "https://www.aishgreaterwashington.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-05"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.aishgreaterwashington.org/cal.php"
+}

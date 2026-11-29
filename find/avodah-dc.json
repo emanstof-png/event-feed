@@ -1,0 +1,53 @@
+{
+ "row": "42",
+ "name": "Avodah DC",
+ "seed_url": "https://avodah.net",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:15Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15135b); www.bing.com 0 hits (200, 134979b); lite.duckduckgo.com 0 hits (202, 15142b)",
+ "probes": [
+  {
+   "url": "https://avodah.net/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://avodah.net/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://avodah.net/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <link rel=\"stylesheet\" type=\"text/css\" media=\"all\" href=\"https://avodah.net/wp-content/themes/crat"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://avodah.net",
+   "status": 200,
+   "final_url": "https://avodah.net/",
+   "title": "Avodah",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://avodah.net/feed/",
+    "https://avodah.net/comments/feed/",
+    "https://avodah.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Favodah.net%2F",
+    "https://avodah.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Favodah.net%2F&format=xml",
+    "https://avodah.net/wp-json/wp/v2/pages/18979"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/MmchLcY-Jn8?feature=oembed"
+   ],
+   "event_links": [],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://avodah.net"
+}

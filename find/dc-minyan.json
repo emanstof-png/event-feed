@@ -1,0 +1,217 @@
+{
+ "row": "9",
+ "name": "DC Minyan",
+ "seed_url": "https://dcminyan.org/about/programs",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:10Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15147b); www.bing.com 0 hits (200, 133074b); lite.duckduckgo.com 0 hits (202, 15136b)",
+ "probes": [
+  {
+   "url": "https://dcminyan.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://dcminyan.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://dcminyan.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n        <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"Home\" />\n    \n        <title>DC Minyan</title>\n    \n    \n    <!-- Font Aweso"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://dcminyan.org/about/programs",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  },
+  {
+   "url": "https://dcminyan.org/",
+   "status": 200,
+   "final_url": "https://www.dcminyan.org/",
+   "title": "DC Minyan",
+   "dates": 17,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.dcminyan.org/programs"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.dcminyan.org/cal.php"
+    },
+    {
+     "text": "View Calendar",
+     "url": "https://www.dcminyan.org/calendar"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.dcminyan.org/about/programs"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.dcminyan.org/programs",
+   "status": 200,
+   "final_url": "https://www.dcminyan.org/programs",
+   "title": "Programs - DC Minyan",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.dcminyan.org/programs"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.dcminyan.org/cal.php"
+    },
+    {
+     "text": "View Calendar",
+     "url": "https://www.dcminyan.org/calendar"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.dcminyan.org/about/programs"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.dcminyan.org/cal.php",
+   "status": 200,
+   "final_url": "https://www.dcminyan.org/calendar",
+   "title": "Calendar - DC Minyan",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=America%2FNew_York&showTitle=0&showTabs=1&showNav=1&showDate=1&src=NTk0NTI3NTJkbjNodjNwYzYxZGV0OWczdWdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&src=bGc3ZTh1Y2hkYjM3Nm9mMjZkY2Q0Zzl1bXVpMjU1OHFAaW1wb3J0LmNhbGVuZGFyLmdvb2dsZS5jb20&src=ZW4udXNhI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&color=%234285F4&color=%23F6BF26&color=%23C0CA33",
+    "https://calendar.google.com/calendar/ical/59452752dn3hv3pc61det9g3ug%40group.calendar.google.com/public/basic.ics"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=America%2FNew_York&showTitle=0&showTabs=1&showNav=1&showDate=1&src=NTk0NTI3NTJkbjNodjNwYzYxZGV0OWczdWdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&src=bGc3ZTh1Y2hkYjM3Nm9mMjZkY2Q0Zzl1bXVpMjU1OHFAaW1wb3J0LmNhbGVuZGFyLmdvb2dsZS5jb20&src=ZW4udXNhI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&color=%234285F4&color=%23F6BF26&color=%23C0CA33"
+   ],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.dcminyan.org/programs"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.dcminyan.org/cal.php"
+    },
+    {
+     "text": "this link",
+     "url": "https://calendar.google.com/calendar/ical/59452752dn3hv3pc61det9g3ug%40group.calendar.google.com/public/basic.ics"
+    },
+    {
+     "text": "Google",
+     "url": "https://support.google.com/calendar/answer/37100?co=GENIE.Platform%3DDesktop&hl=en#zippy=%2Cadd-using-a-link?cbz=saEE"
+    },
+    {
+     "text": "Outlook",
+     "url": "https://support.microsoft.com/en-us/office/import-or-subscribe-to-a-calendar-in-outlook-on-the-web-503ffaf6-7b86-44fe-8dd6-8099d95f38df"
+    },
+    {
+     "text": "Apple",
+     "url": "https://support.apple.com/guide/calendar/subscribe-to-calendars-icl1022/mac?cbz=saEE"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.dcminyan.org/about/programs"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.dcminyan.org/calendar",
+   "status": 200,
+   "final_url": "https://www.dcminyan.org/calendar",
+   "title": "Calendar - DC Minyan",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=America%2FNew_York&showTitle=0&showTabs=1&showNav=1&showDate=1&src=NTk0NTI3NTJkbjNodjNwYzYxZGV0OWczdWdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&src=bGc3ZTh1Y2hkYjM3Nm9mMjZkY2Q0Zzl1bXVpMjU1OHFAaW1wb3J0LmNhbGVuZGFyLmdvb2dsZS5jb20&src=ZW4udXNhI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&color=%234285F4&color=%23F6BF26&color=%23C0CA33",
+    "https://calendar.google.com/calendar/ical/59452752dn3hv3pc61det9g3ug%40group.calendar.google.com/public/basic.ics"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=America%2FNew_York&showTitle=0&showTabs=1&showNav=1&showDate=1&src=NTk0NTI3NTJkbjNodjNwYzYxZGV0OWczdWdAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&src=bGc3ZTh1Y2hkYjM3Nm9mMjZkY2Q0Zzl1bXVpMjU1OHFAaW1wb3J0LmNhbGVuZGFyLmdvb2dsZS5jb20&src=ZW4udXNhI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&color=%234285F4&color=%23F6BF26&color=%23C0CA33"
+   ],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.dcminyan.org/programs"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.dcminyan.org/cal.php"
+    },
+    {
+     "text": "this link",
+     "url": "https://calendar.google.com/calendar/ical/59452752dn3hv3pc61det9g3ug%40group.calendar.google.com/public/basic.ics"
+    },
+    {
+     "text": "Google",
+     "url": "https://support.google.com/calendar/answer/37100?co=GENIE.Platform%3DDesktop&hl=en#zippy=%2Cadd-using-a-link?cbz=saEE"
+    },
+    {
+     "text": "Outlook",
+     "url": "https://support.microsoft.com/en-us/office/import-or-subscribe-to-a-calendar-in-outlook-on-the-web-503ffaf6-7b86-44fe-8dd6-8099d95f38df"
+    },
+    {
+     "text": "Apple",
+     "url": "https://support.apple.com/guide/calendar/subscribe-to-calendars-icl1022/mac?cbz=saEE"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.dcminyan.org/about/programs"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.dcminyan.org/about/programs",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  }
+ ],
+ "best_page": "https://dcminyan.org/"
+}

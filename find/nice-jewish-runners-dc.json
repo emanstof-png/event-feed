@@ -1,0 +1,91 @@
+{
+ "row": "36",
+ "name": "Nice Jewish Runners DC",
+ "seed_url": "https://heylo.group",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:14Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15179b); www.bing.com 0 hits (200, 132606b); lite.duckduckgo.com 0 hits (202, 15156b)",
+ "probes": [
+  {
+   "url": "https://www.heylo.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html lang=\"en\" style=\"height:100%\" data-sentry-element=\"Html\" data-sentry-component=\"MyDocument\" data-sentry-source-file=\"_document.tsx\"><head data-sentry-element=\"Head\" data-sentry-source-file=\"_document.tsx\"><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"wi"
+  },
+  {
+   "url": "https://www.heylo.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html lang=\"en\" style=\"height:100%\" data-sentry-element=\"Html\" data-sentry-component=\"MyDocument\" data-sentry-source-file=\"_document.tsx\"><head data-sentry-element=\"Head\" data-sentry-source-file=\"_document.tsx\"><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"wi"
+  },
+  {
+   "url": "https://www.heylo.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html lang=\"en\" style=\"height:100%\" data-sentry-element=\"Html\" data-sentry-component=\"MyDocument\" data-sentry-source-file=\"_document.tsx\"><head data-sentry-element=\"Head\" data-sentry-source-file=\"_document.tsx\"><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"wi"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://heylo.group",
+   "status": 200,
+   "final_url": "https://www.heylo.com/",
+   "title": "Heylo | Build a Stronger Community",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Midnight Runners 18 Global Chapters 20K runners at events ev",
+     "url": "https://www.heylo.com/g/-LmBjhGfivWBeac11cNQ"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.heylo.com/g/-LmBjhGfivWBeac11cNQ",
+   "status": 200,
+   "final_url": "https://www.heylo.com/g/-LmBjhGfivWBeac11cNQ",
+   "title": "Midnight Runners SF - Heylo",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Midnight Runners x Cal Academy of Sciences (Night Life) Fri,",
+     "url": "https://www.heylo.com/event/-P5yOcn1i6rOvs1RaJtN?redirect=0&context=group-page"
+    },
+    {
+     "text": "CIM - RUNNERS \ud83c\udfc3\ud83c\udffd\u200d\u2640\ufe0f\u200d\u27a1\ufe0f\ud83c\udfc3\ud83c\udffb\u200d\u27a1\ufe0f\ud83c\udfc3\ud83c\udffb\u200d\u2640\ufe0f\u200d\u27a1\ufe0f Sun, Dec 6, 3:00 PM",
+     "url": "https://www.heylo.com/event/-P7Ym1g7O0bT3zfj5-Cd?redirect=0&context=group-page"
+    },
+    {
+     "text": "CIM - CHEER SQUAD \ud83d\udce3 \ud83c\udf89 Sun, Dec 6, 5:00 PM 5 members",
+     "url": "https://www.heylo.com/event/-P7Ym8F2wp9U96n8eAfM?redirect=0&context=group-page"
+    },
+    {
+     "text": "\ud83d\udd14 Christmas Carol Run w/ Running Wylder \ud83c\udf84\ud83c\udfb6 Fri, Dec 11, 2:30",
+     "url": "https://www.heylo.com/event/-P7YLV88Q-jTvu_gfKlJ?redirect=0&context=group-page"
+    },
+    {
+     "text": "4rd Annual Santa's Soiree - A  Holiday Party \ud83c\udf84 Sat, Dec 12, ",
+     "url": "https://www.heylo.com/event/-P6GChW_b-rZVd4xCGW2?redirect=0&context=group-page"
+    },
+    {
+     "text": "Christmas Relays \ud83e\udd8c \ud83d\udef7 \ud83d\udca8 Sun, Dec 20, 4:30 PM 34 members",
+     "url": "https://www.heylo.com/event/-P4GjK4fKvKBZIM-J4l7?redirect=0&context=group-page"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.heylo.com/g/-LmBjhGfivWBeac11cNQ"
+}

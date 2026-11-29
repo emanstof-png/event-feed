@@ -1,0 +1,58 @@
+{
+ "row": "127",
+ "name": "Bethesda Jewish Congregation",
+ "seed_url": "https://bethesdajewish.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:02Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131150b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://bethesdajewish.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "CertificateVerifyError",
+   "events": 0
+  },
+  {
+   "url": "https://bethesdajewish.org/events/?ical=1",
+   "status": "CertificateVerifyError",
+   "events": 0
+  },
+  {
+   "url": "https://bethesdajewish.org/?ical=1",
+   "status": "CertificateVerifyError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bethesdajewish.org/events",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10). See https://curl.se/libcurl/c/libcurl"
+  },
+  {
+   "url": "https://bethesdajewish.org/",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10). See https://curl.se/libcurl/c/libcurl"
+  }
+ ],
+ "best_page": "https://bethesdajewish.org/events"
+}

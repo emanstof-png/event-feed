@@ -1,0 +1,44 @@
+{
+ "row": "145",
+ "name": "Jewish Graduate Student Initiative (JGSI) DC",
+ "seed_url": "https://thejgsi.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:14Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134169b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://thejgsi.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "CertificateVerifyError",
+   "events": 0
+  },
+  {
+   "url": "https://thejgsi.org/events/?ical=1",
+   "status": "CertificateVerifyError",
+   "events": 0
+  },
+  {
+   "url": "https://thejgsi.org/?ical=1",
+   "status": "CertificateVerifyError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://thejgsi.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "CertificateVerifyError: Failed to perform, curl: (60) SSL: no alternative certificate subject name matches target hostname 'thejgsi.org'. See https://curl.se/li"
+  }
+ ],
+ "best_page": "https://thejgsi.org"
+}

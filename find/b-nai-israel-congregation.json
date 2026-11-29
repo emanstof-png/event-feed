@@ -1,0 +1,614 @@
+{
+ "row": "110",
+ "name": "B'nai Israel Congregation",
+ "seed_url": "https://bnaiisraelcong.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:50Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118803b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.bnaiisraelcong.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.bnaiisraelcong.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.bnaiisraelcong.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n        <meta name=\"description\" content=\"&amp;lt;meta name=&amp;quot;facebook-domain-verification&amp;quot; content=&amp;quot;88d3nwuhguqsm0aqd4k33p8vbscc8r&"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bnaiisraelcong.org",
+   "status": 200,
+   "final_url": "https://www.bnaiisraelcong.org/",
+   "title": "B'nai Israel Congregation",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://vimeo.com/event/545520/embed"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bnaiisraelcong.org/cal.php"
+    },
+    {
+     "text": "Gold Kippah Program",
+     "url": "https://www.bnaiisraelcong.org/goldkippah"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.bnaiisraelcong.org/bisnsprograms"
+    },
+    {
+     "text": "Day School Family Programs",
+     "url": "https://www.bnaiisraelcong.org/dayschool"
+    },
+    {
+     "text": "L.I.F.E. Lecture Series",
+     "url": "https://www.bnaiisraelcong.org/lifelectures"
+    },
+    {
+     "text": "Summer Speaker Series 2026",
+     "url": "https://www.bnaiisraelcong.org/summerspeakers2026"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.bnaiisraelcong.org/eventsprograms"
+    },
+    {
+     "text": "Adult Education",
+     "url": "https://www.bnaiisraelcong.org/adulteducationprograms"
+    },
+    {
+     "text": "Day School",
+     "url": "https://www.bnaiisraelcong.org/dayschoolprograms"
+    },
+    {
+     "text": "Early Childhood Center",
+     "url": "https://www.bnaiisraelcong.org/eccevents"
+    },
+    {
+     "text": "Family Engagement",
+     "url": "https://www.bnaiisraelcong.org/familyprograms"
+    },
+    {
+     "text": "HAZAK",
+     "url": "https://www.bnaiisraelcong.org/hazakprograms"
+    },
+    {
+     "text": "Israel Affairs",
+     "url": "https://www.bnaiisraelcong.org/israelaffairsprograms"
+    },
+    {
+     "text": "Library",
+     "url": "https://www.bnaiisraelcong.org/libraryprograms"
+    },
+    {
+     "text": "L.I.F.E. Lectures",
+     "url": "https://www.bnaiisraelcong.org/lifelectureprograms"
+    },
+    {
+     "text": "Men's Club",
+     "url": "https://www.bnaiisraelcong.org/mensclubprograms"
+    },
+    {
+     "text": "Sisterhood",
+     "url": "https://www.bnaiisraelcong.org/sisterhoodprograms"
+    },
+    {
+     "text": "Social Action",
+     "url": "https://www.bnaiisraelcong.org/socialactionprograms"
+    },
+    {
+     "text": "Special Events",
+     "url": "https://www.bnaiisraelcong.org/specialevents"
+    },
+    {
+     "text": "Talmud Torah",
+     "url": "https://www.bnaiisraelcong.org/talmudtorahprograms"
+    },
+    {
+     "text": "Youth",
+     "url": "https://www.bnaiisraelcong.org/youthprograms"
+    },
+    {
+     "text": "Program Guide",
+     "url": "https://www.bnaiisraelcong.org/programguide"
+    },
+    {
+     "text": "Scroll  Newsletter",
+     "url": "https://images.shulcloud.com/13645/uploads/Documents/Scroll-Program-Guide/2026-Scroll/FINALDEC2026JAN2027ScrollWEB.pdf"
+    },
+    {
+     "text": "Calendar of Events",
+     "url": "https://www.bnaiisraelcong.org/calendar"
+    },
+    {
+     "text": "Click here",
+     "url": "http://www.bnaiisraelcong.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bnaiisraelcong.org/cal.php",
+   "status": 200,
+   "final_url": "https://www.bnaiisraelcong.org/calendar",
+   "title": "Calendar - B'nai Israel Congregation",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bnaiisraelcong.org/cal.php"
+    },
+    {
+     "text": "Gold Kippah Program",
+     "url": "https://www.bnaiisraelcong.org/goldkippah"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.bnaiisraelcong.org/bisnsprograms"
+    },
+    {
+     "text": "Day School Family Programs",
+     "url": "https://www.bnaiisraelcong.org/dayschool"
+    },
+    {
+     "text": "L.I.F.E. Lecture Series",
+     "url": "https://www.bnaiisraelcong.org/lifelectures"
+    },
+    {
+     "text": "Summer Speaker Series 2026",
+     "url": "https://www.bnaiisraelcong.org/summerspeakers2026"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.bnaiisraelcong.org/eventsprograms"
+    },
+    {
+     "text": "Adult Education",
+     "url": "https://www.bnaiisraelcong.org/adulteducationprograms"
+    },
+    {
+     "text": "Day School",
+     "url": "https://www.bnaiisraelcong.org/dayschoolprograms"
+    },
+    {
+     "text": "Early Childhood Center",
+     "url": "https://www.bnaiisraelcong.org/eccevents"
+    },
+    {
+     "text": "Family Engagement",
+     "url": "https://www.bnaiisraelcong.org/familyprograms"
+    },
+    {
+     "text": "HAZAK",
+     "url": "https://www.bnaiisraelcong.org/hazakprograms"
+    },
+    {
+     "text": "Israel Affairs",
+     "url": "https://www.bnaiisraelcong.org/israelaffairsprograms"
+    },
+    {
+     "text": "Library",
+     "url": "https://www.bnaiisraelcong.org/libraryprograms"
+    },
+    {
+     "text": "L.I.F.E. Lectures",
+     "url": "https://www.bnaiisraelcong.org/lifelectureprograms"
+    },
+    {
+     "text": "Men's Club",
+     "url": "https://www.bnaiisraelcong.org/mensclubprograms"
+    },
+    {
+     "text": "Sisterhood",
+     "url": "https://www.bnaiisraelcong.org/sisterhoodprograms"
+    },
+    {
+     "text": "Social Action",
+     "url": "https://www.bnaiisraelcong.org/socialactionprograms"
+    },
+    {
+     "text": "Special Events",
+     "url": "https://www.bnaiisraelcong.org/specialevents"
+    },
+    {
+     "text": "Talmud Torah",
+     "url": "https://www.bnaiisraelcong.org/talmudtorahprograms"
+    },
+    {
+     "text": "Youth",
+     "url": "https://www.bnaiisraelcong.org/youthprograms"
+    },
+    {
+     "text": "Program Guide",
+     "url": "https://www.bnaiisraelcong.org/programguide"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.bnaiisraelcong.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaiisraelcong.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.bnaiisraelcong.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bnaiisraelcong.org/goldkippah",
+   "status": 200,
+   "final_url": "https://www.bnaiisraelcong.org/goldkippah",
+   "title": "Gold Kippah Program - B'nai Israel Congregation",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://vimeo.com/event/545520/embed"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bnaiisraelcong.org/cal.php"
+    },
+    {
+     "text": "Gold Kippah Program",
+     "url": "https://www.bnaiisraelcong.org/goldkippah"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.bnaiisraelcong.org/bisnsprograms"
+    },
+    {
+     "text": "Day School Family Programs",
+     "url": "https://www.bnaiisraelcong.org/dayschool"
+    },
+    {
+     "text": "L.I.F.E. Lecture Series",
+     "url": "https://www.bnaiisraelcong.org/lifelectures"
+    },
+    {
+     "text": "Summer Speaker Series 2026",
+     "url": "https://www.bnaiisraelcong.org/summerspeakers2026"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.bnaiisraelcong.org/eventsprograms"
+    },
+    {
+     "text": "Adult Education",
+     "url": "https://www.bnaiisraelcong.org/adulteducationprograms"
+    },
+    {
+     "text": "Day School",
+     "url": "https://www.bnaiisraelcong.org/dayschoolprograms"
+    },
+    {
+     "text": "Early Childhood Center",
+     "url": "https://www.bnaiisraelcong.org/eccevents"
+    },
+    {
+     "text": "Family Engagement",
+     "url": "https://www.bnaiisraelcong.org/familyprograms"
+    },
+    {
+     "text": "HAZAK",
+     "url": "https://www.bnaiisraelcong.org/hazakprograms"
+    },
+    {
+     "text": "Israel Affairs",
+     "url": "https://www.bnaiisraelcong.org/israelaffairsprograms"
+    },
+    {
+     "text": "Library",
+     "url": "https://www.bnaiisraelcong.org/libraryprograms"
+    },
+    {
+     "text": "L.I.F.E. Lectures",
+     "url": "https://www.bnaiisraelcong.org/lifelectureprograms"
+    },
+    {
+     "text": "Men's Club",
+     "url": "https://www.bnaiisraelcong.org/mensclubprograms"
+    },
+    {
+     "text": "Sisterhood",
+     "url": "https://www.bnaiisraelcong.org/sisterhoodprograms"
+    },
+    {
+     "text": "Social Action",
+     "url": "https://www.bnaiisraelcong.org/socialactionprograms"
+    },
+    {
+     "text": "Special Events",
+     "url": "https://www.bnaiisraelcong.org/specialevents"
+    },
+    {
+     "text": "Talmud Torah",
+     "url": "https://www.bnaiisraelcong.org/talmudtorahprograms"
+    },
+    {
+     "text": "Youth",
+     "url": "https://www.bnaiisraelcong.org/youthprograms"
+    },
+    {
+     "text": "Program Guide",
+     "url": "https://www.bnaiisraelcong.org/programguide"
+    },
+    {
+     "text": "Scroll  Newsletter",
+     "url": "https://images.shulcloud.com/13645/uploads/Documents/Scroll-Program-Guide/2026-Scroll/FINALDEC2026JAN2027ScrollWEB.pdf"
+    },
+    {
+     "text": "Calendar of Events",
+     "url": "https://www.bnaiisraelcong.org/calendar"
+    },
+    {
+     "text": "Click here",
+     "url": "http://www.bnaiisraelcong.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bnaiisraelcong.org/bisnsprograms",
+   "status": 200,
+   "final_url": "https://www.bnaiisraelcong.org/eccprograms",
+   "title": "Programs - B'nai Israel Congregation",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://vimeo.com/event/545520/embed"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bnaiisraelcong.org/cal.php"
+    },
+    {
+     "text": "Gold Kippah Program",
+     "url": "https://www.bnaiisraelcong.org/goldkippah"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.bnaiisraelcong.org/bisnsprograms"
+    },
+    {
+     "text": "Day School Family Programs",
+     "url": "https://www.bnaiisraelcong.org/dayschool"
+    },
+    {
+     "text": "L.I.F.E. Lecture Series",
+     "url": "https://www.bnaiisraelcong.org/lifelectures"
+    },
+    {
+     "text": "Summer Speaker Series 2026",
+     "url": "https://www.bnaiisraelcong.org/summerspeakers2026"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.bnaiisraelcong.org/eventsprograms"
+    },
+    {
+     "text": "Adult Education",
+     "url": "https://www.bnaiisraelcong.org/adulteducationprograms"
+    },
+    {
+     "text": "Day School",
+     "url": "https://www.bnaiisraelcong.org/dayschoolprograms"
+    },
+    {
+     "text": "Early Childhood Center",
+     "url": "https://www.bnaiisraelcong.org/eccevents"
+    },
+    {
+     "text": "Family Engagement",
+     "url": "https://www.bnaiisraelcong.org/familyprograms"
+    },
+    {
+     "text": "HAZAK",
+     "url": "https://www.bnaiisraelcong.org/hazakprograms"
+    },
+    {
+     "text": "Israel Affairs",
+     "url": "https://www.bnaiisraelcong.org/israelaffairsprograms"
+    },
+    {
+     "text": "Library",
+     "url": "https://www.bnaiisraelcong.org/libraryprograms"
+    },
+    {
+     "text": "L.I.F.E. Lectures",
+     "url": "https://www.bnaiisraelcong.org/lifelectureprograms"
+    },
+    {
+     "text": "Men's Club",
+     "url": "https://www.bnaiisraelcong.org/mensclubprograms"
+    },
+    {
+     "text": "Sisterhood",
+     "url": "https://www.bnaiisraelcong.org/sisterhoodprograms"
+    },
+    {
+     "text": "Social Action",
+     "url": "https://www.bnaiisraelcong.org/socialactionprograms"
+    },
+    {
+     "text": "Special Events",
+     "url": "https://www.bnaiisraelcong.org/specialevents"
+    },
+    {
+     "text": "Talmud Torah",
+     "url": "https://www.bnaiisraelcong.org/talmudtorahprograms"
+    },
+    {
+     "text": "Youth",
+     "url": "https://www.bnaiisraelcong.org/youthprograms"
+    },
+    {
+     "text": "Program Guide",
+     "url": "https://www.bnaiisraelcong.org/programguide"
+    },
+    {
+     "text": "Scroll  Newsletter",
+     "url": "https://images.shulcloud.com/13645/uploads/Documents/Scroll-Program-Guide/2026-Scroll/FINALDEC2026JAN2027ScrollWEB.pdf"
+    },
+    {
+     "text": "Calendar of Events",
+     "url": "https://www.bnaiisraelcong.org/calendar"
+    },
+    {
+     "text": "Click here",
+     "url": "http://www.bnaiisraelcong.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bnaiisraelcong.org/dayschool",
+   "status": 200,
+   "final_url": "https://www.bnaiisraelcong.org/dayschool",
+   "title": "Day School Family Programs - B'nai Israel Congregation",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://vimeo.com/event/545520/embed"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bnaiisraelcong.org/cal.php"
+    },
+    {
+     "text": "Gold Kippah Program",
+     "url": "https://www.bnaiisraelcong.org/goldkippah"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.bnaiisraelcong.org/bisnsprograms"
+    },
+    {
+     "text": "Day School Family Programs",
+     "url": "https://www.bnaiisraelcong.org/dayschool"
+    },
+    {
+     "text": "L.I.F.E. Lecture Series",
+     "url": "https://www.bnaiisraelcong.org/lifelectures"
+    },
+    {
+     "text": "Summer Speaker Series 2026",
+     "url": "https://www.bnaiisraelcong.org/summerspeakers2026"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.bnaiisraelcong.org/eventsprograms"
+    },
+    {
+     "text": "Adult Education",
+     "url": "https://www.bnaiisraelcong.org/adulteducationprograms"
+    },
+    {
+     "text": "Day School",
+     "url": "https://www.bnaiisraelcong.org/dayschoolprograms"
+    },
+    {
+     "text": "Early Childhood Center",
+     "url": "https://www.bnaiisraelcong.org/eccevents"
+    },
+    {
+     "text": "Family Engagement",
+     "url": "https://www.bnaiisraelcong.org/familyprograms"
+    },
+    {
+     "text": "HAZAK",
+     "url": "https://www.bnaiisraelcong.org/hazakprograms"
+    },
+    {
+     "text": "Israel Affairs",
+     "url": "https://www.bnaiisraelcong.org/israelaffairsprograms"
+    },
+    {
+     "text": "Library",
+     "url": "https://www.bnaiisraelcong.org/libraryprograms"
+    },
+    {
+     "text": "L.I.F.E. Lectures",
+     "url": "https://www.bnaiisraelcong.org/lifelectureprograms"
+    },
+    {
+     "text": "Men's Club",
+     "url": "https://www.bnaiisraelcong.org/mensclubprograms"
+    },
+    {
+     "text": "Sisterhood",
+     "url": "https://www.bnaiisraelcong.org/sisterhoodprograms"
+    },
+    {
+     "text": "Social Action",
+     "url": "https://www.bnaiisraelcong.org/socialactionprograms"
+    },
+    {
+     "text": "Special Events",
+     "url": "https://www.bnaiisraelcong.org/specialevents"
+    },
+    {
+     "text": "Talmud Torah",
+     "url": "https://www.bnaiisraelcong.org/talmudtorahprograms"
+    },
+    {
+     "text": "Youth",
+     "url": "https://www.bnaiisraelcong.org/youthprograms"
+    },
+    {
+     "text": "Program Guide",
+     "url": "https://www.bnaiisraelcong.org/programguide"
+    },
+    {
+     "text": "Click here for Day School Family events",
+     "url": "https://bnaiisraelcongregation.shulcloud.com/dayschoolprograms"
+    },
+    {
+     "text": "Scroll Newsletter",
+     "url": "https://images.shulcloud.com/13645/uploads/Documents/Scroll-Program-Guide/2023-Scroll/WEBJulyAugust2023Scroll.pdf"
+    },
+    {
+     "text": "Calendar of Events",
+     "url": "https://www.bnaiisraelcong.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.bnaiisraelcong.org/cal.php"
+}

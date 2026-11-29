@@ -1,0 +1,174 @@
+{
+ "row": "155",
+ "name": "Charles E. Smith Jewish Day School",
+ "seed_url": "https://cesjds.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:20Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 124536b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.cesjds.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.cesjds.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.cesjds.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<!--[if lte IE 8]>         <html lang=\"en-US\" class=\"lt-ie9\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html lang=\"en-US\"> <!--<![endif]-->\n<head>\n\t<meta charset=\"utf-8\">\n\t\n\t<title>Home - Charles E Smith Jewish Day School</title>\n\t\n\n\t\t<script>\n\t\t\t\tdataLayer = [{ 'schoolDomain': 'www.cesjd"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cesjds.org",
+   "status": 200,
+   "final_url": "https://www.cesjds.org/",
+   "title": "Home - Charles E Smith Jewish Day School",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Admission Events",
+     "url": "https://www.cesjds.org/admission/events"
+    },
+    {
+     "text": "Middle School Merit Scholarship Program",
+     "url": "https://www.cesjds.org/admission/middle-school-merit-scholarship-program"
+    },
+    {
+     "text": "Sharon and Jacob (z\u201dl) Benus Social Entrepreneurship Program",
+     "url": "https://www.cesjds.org/academics/social-entrepreneurship"
+    },
+    {
+     "text": "Share Your Life Cycle Event",
+     "url": "https://www.cesjds.org/alumni/life-cycle-event"
+    },
+    {
+     "text": "View Full Calendar",
+     "url": "https://www.cesjds.org/fs/pages/2761"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cesjds.org/admission/events",
+   "status": 200,
+   "final_url": "https://www.cesjds.org/admission/events",
+   "title": "Admission Events - Charles E Smith Jewish Day School",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Middle School Merit Scholarship Program",
+     "url": "https://www.cesjds.org/admission/middle-school-merit-scholarship-program"
+    },
+    {
+     "text": "Sharon and Jacob (z\u201dl) Benus Social Entrepreneurship Program",
+     "url": "https://www.cesjds.org/academics/social-entrepreneurship"
+    },
+    {
+     "text": "Share Your Life Cycle Event",
+     "url": "https://www.cesjds.org/alumni/life-cycle-event"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cesjds.org/admission/middle-school-merit-scholarship-program",
+   "status": 200,
+   "final_url": "https://www.cesjds.org/admission/middle-school-merit-scholarship-program",
+   "title": "Middle School Merit Scholarship Program - Charles E Smith Jewish Day School",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Admission Events",
+     "url": "https://www.cesjds.org/admission/events"
+    },
+    {
+     "text": "Sharon and Jacob (z\u201dl) Benus Social Entrepreneurship Program",
+     "url": "https://www.cesjds.org/academics/social-entrepreneurship"
+    },
+    {
+     "text": "Share Your Life Cycle Event",
+     "url": "https://www.cesjds.org/alumni/life-cycle-event"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cesjds.org/academics/social-entrepreneurship",
+   "status": 200,
+   "final_url": "https://www.cesjds.org/academics/social-entrepreneurship",
+   "title": "Sharon and Jacob (z\u201dl) Benus Social Entrepreneurship Program - Charles E Smith Jewish Day School",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Admission Events",
+     "url": "https://www.cesjds.org/admission/events"
+    },
+    {
+     "text": "Middle School Merit Scholarship Program",
+     "url": "https://www.cesjds.org/admission/middle-school-merit-scholarship-program"
+    },
+    {
+     "text": "Share Your Life Cycle Event",
+     "url": "https://www.cesjds.org/alumni/life-cycle-event"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cesjds.org/alumni/life-cycle-event",
+   "status": 200,
+   "final_url": "https://www.cesjds.org/alumni/life-cycle-event",
+   "title": "Share Your Life Cycle Event - Charles E Smith Jewish Day School",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Admission Events",
+     "url": "https://www.cesjds.org/admission/events"
+    },
+    {
+     "text": "Middle School Merit Scholarship Program",
+     "url": "https://www.cesjds.org/admission/middle-school-merit-scholarship-program"
+    },
+    {
+     "text": "Sharon and Jacob (z\u201dl) Benus Social Entrepreneurship Program",
+     "url": "https://www.cesjds.org/academics/social-entrepreneurship"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.cesjds.org/admission/events"
+}

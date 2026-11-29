@@ -1,0 +1,135 @@
+{
+ "row": "49",
+ "name": "Louis D. Brandeis Center",
+ "seed_url": "https://brandeiscenter.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:16Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15160b); www.bing.com 0 hits (200, 134748b); lite.duckduckgo.com 0 hits (202, 15166b)",
+ "probes": [
+  {
+   "url": "https://brandeiscenter.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://brandeiscenter.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n\n<head>\n\t<meta charset=\"UTF-8\"/>\n \t <meta name=\"viewport\" content=\"width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0\">\n\n  \n\n\n\t<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Brandeis Center RSS Feed\" href=\"https://"
+  },
+  {
+   "url": "https://brandeiscenter.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n\n\n<head>\n\t<meta charset=\"UTF-8\"/>\n \t <meta name=\"viewport\" content=\"width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0\">\n\n  \n\n\n\t<link rel=\"alternate\" type=\"application/rss+xml\" title=\"Brandeis Center RSS Feed\" href=\"https://"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://brandeiscenter.com",
+   "status": 200,
+   "final_url": "https://brandeiscenter.com/",
+   "title": "Homepage | Brandeis Center",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://brandeiscenter.com/feed/",
+    "https://brandeiscenter.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbrandeiscenter.com%2F",
+    "https://brandeiscenter.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbrandeiscenter.com%2F&format=xml",
+    "https://brandeiscenter.com/wp-json/wp/v2/pages/6795"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://brandeiscenter.com/events/"
+    },
+    {
+     "text": "Go to Events",
+     "url": "https://brandeiscenter.com/category/events/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.5.1]",
+   "error": ""
+  },
+  {
+   "url": "https://brandeiscenter.com/events/",
+   "status": 200,
+   "final_url": "https://brandeiscenter.com/events/",
+   "title": "Events | Brandeis Center",
+   "dates": 51,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://brandeiscenter.com/feed/",
+    "https://brandeiscenter.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbrandeiscenter.com%2Fevents%2F",
+    "https://brandeiscenter.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbrandeiscenter.com%2Fevents%2F&format=xml",
+    "https://brandeiscenter.com/wp-json/wp/v2/pages/17936"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://brandeiscenter.com/category/press-room/events/"
+    },
+    {
+     "text": "Events (blog)",
+     "url": "https://brandeiscenter.com/category/blog/events-blog/"
+    },
+    {
+     "text": "2",
+     "url": "https://brandeiscenter.com/events/page/2"
+    },
+    {
+     "text": "3",
+     "url": "https://brandeiscenter.com/events/page/3"
+    },
+    {
+     "text": "13",
+     "url": "https://brandeiscenter.com/events/page/13"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.5.1]",
+   "error": ""
+  },
+  {
+   "url": "https://brandeiscenter.com/category/events/",
+   "status": 200,
+   "final_url": "https://brandeiscenter.com/category/events/",
+   "title": "Events - Brandeis Center",
+   "dates": 23,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://brandeiscenter.com/feed/",
+    "https://brandeiscenter.com/category/press-room/events/feed/",
+    "https://brandeiscenter.com/wp-json/wp/v2/categories/4230"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://brandeiscenter.com/events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://brandeiscenter.com/category/events"
+    },
+    {
+     "text": "Events (blog)",
+     "url": "https://brandeiscenter.com/category/events-blog"
+    },
+    {
+     "text": "26",
+     "url": "https://brandeiscenter.com/category/events/page/26/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.5.1]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://brandeiscenter.com/events/"
+}

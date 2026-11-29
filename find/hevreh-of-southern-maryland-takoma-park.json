@@ -1,0 +1,117 @@
+{
+ "row": "131",
+ "name": "Hevreh of Southern Maryland (Takoma Park)",
+ "seed_url": "https://hevreh.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:04Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 126919b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.hevreh.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.hevreh.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.hevreh.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n  <meta name=\"format"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hevreh.org",
+   "status": 200,
+   "final_url": "https://www.hevreh.org/",
+   "title": "Home | Hevreh of Southern Berkshire | Great Barrington, MA",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.hevreh.org/blog-feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming",
+     "url": "https://www.hevreh.org/upcoming"
+    }
+   ],
+   "platform": "wix eventbrite shulcloud [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.hevreh.org/upcoming",
+   "status": 200,
+   "final_url": "https://www.hevreh.org/upcoming",
+   "title": "Upcoming | Hevreh",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://calendar.google.com/calendar/embed?src=u47gm3nkve07afg9b3ittst8uc%40group.calendar.google.com&ctz=America%2FNew_York"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "View Calendar",
+     "url": "https://calendar.google.com/calendar/embed?src=u47gm3nkve07afg9b3ittst8uc%40group.calendar.google.com&ctz=America%2FNew_York"
+    },
+    {
+     "text": "Chanukah Shabbat: Lighting the First Candle",
+     "url": "https://www.hevreh.org/event-details/chanukah-shabbat-lighting-the-first-candle"
+    },
+    {
+     "text": "Tot Shabbat",
+     "url": "https://www.hevreh.org/event-details/tot-shabbat-2026-12-05-09-00"
+    },
+    {
+     "text": "Yachad Chanukah",
+     "url": "https://www.hevreh.org/event-details/yachad-chanukah-4"
+    },
+    {
+     "text": "Light Up the Lanes! Hevreh's Chanukah Bowling Party",
+     "url": "https://www.hevreh.org/event-details/light-up-the-lanes-hevrehs-chanukah-bowling-party"
+    },
+    {
+     "text": "Rosh Chodesh Plus Chanukah Potluck",
+     "url": "https://www.hevreh.org/event-details/rosh-chodesh-plus-chanukah-potluck-1"
+    },
+    {
+     "text": "Chanukah Shabbat: Eight Nights of Light & Latke Oneg",
+     "url": "https://www.hevreh.org/event-details/chanukah-shabbat-eight-nights-of-light-latke-oneg"
+    },
+    {
+     "text": "The Future is Peace",
+     "url": "https://www.hevreh.org/event-details/the-future-is-peace"
+    },
+    {
+     "text": "Mahjong!",
+     "url": "https://www.hevreh.org/event-details/mahjong-3"
+    },
+    {
+     "text": "Breaking Bread Kitchen",
+     "url": "https://www.hevreh.org/event-details/breaking-bread-kitchen-2027-01-07-15-30"
+    },
+    {
+     "text": "The Hevreh Beit Midrash: Reading Beyond The Headlines",
+     "url": "https://www.hevreh.org/event-details/the-hevreh-beit-midrash-reading-beyond-the-headlines-2027-01-13-19-00"
+    },
+    {
+     "text": "Community Shabbat",
+     "url": "https://www.hevreh.org/event-details/community-shabbat-2027-01-29-18-00"
+    }
+   ],
+   "platform": "wix eventbrite shulcloud [Wix.com Website Builder]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.hevreh.org/upcoming"
+}

@@ -1,0 +1,44 @@
+{
+ "row": "154",
+ "name": "Mosaic Outdoor Mountain Club of Maryland",
+ "seed_url": "https://mosaicmd.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:19Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 115792b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://mosaicmd.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "SSLError",
+   "events": 0
+  },
+  {
+   "url": "https://mosaicmd.org/events/?ical=1",
+   "status": "SSLError",
+   "events": 0
+  },
+  {
+   "url": "https://mosaicmd.org/?ical=1",
+   "status": "SSLError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://mosaicmd.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "SSLError: Failed to perform, curl: (35) BoringSSL SSL_connect: Connection closed abruptly (SSL_ERROR_SYSCALL; error queue empty) in connection to mosaicmd.org:4"
+  }
+ ],
+ "best_page": "https://mosaicmd.org"
+}

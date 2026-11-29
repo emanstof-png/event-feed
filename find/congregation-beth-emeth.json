@@ -1,0 +1,334 @@
+{
+ "row": "96",
+ "name": "Congregation Beth Emeth",
+ "seed_url": "https://bethemeth.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:41Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 135348b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.bethemeth.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.bethemeth.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.bethemeth.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n        <meta name=\"description\" content=\"Congregation Beth Emeth is a welcoming, inclusive, and egalitarian Conservative Jewish community. Balancing traditio"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bethemeth.org",
+   "status": 200,
+   "final_url": "https://www.bethemeth.org/",
+   "title": "Congregation Beth Emeth",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bethemeth.org/cal.php"
+    },
+    {
+     "text": "Adult Programs",
+     "url": "https://www.bethemeth.org/adult_programs"
+    },
+    {
+     "text": "Sisterhood Events",
+     "url": "https://www.bethemeth.org/sisterhood-events"
+    },
+    {
+     "text": "Israeli Dance Classes",
+     "url": "https://www.bethemeth.org/event/israeli-dance"
+    },
+    {
+     "text": "Programs Offered",
+     "url": "https://www.bethemeth.org/beecc-programs.html"
+    },
+    {
+     "text": "Upcoming Torah Readings",
+     "url": "https://www.bethemeth.org/upcoming-torah-readings"
+    },
+    {
+     "text": "Shabbat Morning Service",
+     "url": "https://www.bethemeth.org/event/shabbat-morning-service6.html"
+    },
+    {
+     "text": "No Religious School",
+     "url": "https://www.bethemeth.org/event/no-religious-school48.html"
+    },
+    {
+     "text": "Erev Shabbat Service",
+     "url": "https://www.bethemeth.org/event/erev-shabbat-service79.html"
+    },
+    {
+     "text": "Hazak Meeting: Letting the Light Shine, What Hanukkah Can Te",
+     "url": "https://www.bethemeth.org/event/hazakdecembermeeting"
+    },
+    {
+     "text": "CBE Calendar",
+     "url": "https://www.bethemeth.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bethemeth.org/cal.php",
+   "status": 200,
+   "final_url": "https://www.bethemeth.org/calendar",
+   "title": "Calendar - Congregation Beth Emeth",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bethemeth.org/cal.php"
+    },
+    {
+     "text": "Adult Programs",
+     "url": "https://www.bethemeth.org/adult_programs"
+    },
+    {
+     "text": "Sisterhood Events",
+     "url": "https://www.bethemeth.org/sisterhood-events"
+    },
+    {
+     "text": "Israeli Dance Classes",
+     "url": "https://www.bethemeth.org/event/israeli-dance"
+    },
+    {
+     "text": "Programs Offered",
+     "url": "https://www.bethemeth.org/beecc-programs.html"
+    },
+    {
+     "text": "Upcoming Torah Readings",
+     "url": "https://www.bethemeth.org/upcoming-torah-readings"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.bethemeth.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.bethemeth.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.bethemeth.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "No Religious School",
+     "url": "https://www.bethemeth.org/event/no-religious-school48.html"
+    },
+    {
+     "text": "9:00am Morning Minyan",
+     "url": "https://www.bethemeth.org/event/morning-minyan100.html"
+    },
+    {
+     "text": "1:00pm Drop-in Mahjong",
+     "url": "https://www.bethemeth.org/event/drop-in-mahjong.html"
+    },
+    {
+     "text": "7:00pm Sisterhood Book Club",
+     "url": "https://www.bethemeth.org/event/sisterhood-book-club2.html"
+    },
+    {
+     "text": "4:30pm Religious School (Grades 3-7)",
+     "url": "https://www.bethemeth.org/event/religious-school-grades-3-74.html"
+    },
+    {
+     "text": "8:00pm Evening Minyan",
+     "url": "https://www.bethemeth.org/event/evening-minyan104.html"
+    },
+    {
+     "text": "7:00pm Sisterhood Mahjong Club",
+     "url": "https://www.bethemeth.org/event/sisterhood-mahjong-club1.html"
+    },
+    {
+     "text": "6:00pm Erev Shabbat Service",
+     "url": "https://www.bethemeth.org/event/erev-shabbat-service79.html"
+    },
+    {
+     "text": "9:00am Shabbat Morning Service",
+     "url": "https://www.bethemeth.org/event/shabbat-morning-service6.html"
+    },
+    {
+     "text": "9:00am Religious School (Grades K-7)",
+     "url": "https://www.bethemeth.org/event/religious-school-grades-k-740.html"
+    },
+    {
+     "text": "10:00am Sisterhood Knitting & Craft Club",
+     "url": "https://www.bethemeth.org/event/sisterhood-knitting--craft-club.html"
+    },
+    {
+     "text": "12:00pm Sisterhood Paid Up Brunch",
+     "url": "https://www.bethemeth.org/event/sisterhood-paid-up-brunch3.html"
+    },
+    {
+     "text": "12:15pm Chai School",
+     "url": "https://www.bethemeth.org/event/chai-school35.html"
+    },
+    {
+     "text": "Thanksgiving Food Drive Ends",
+     "url": "https://www.bethemeth.org/event/thanksgiving-food-drive-ends.html"
+    },
+    {
+     "text": "8:00pm Hazak Meeting: Building Peace in the Middle East",
+     "url": "https://www.bethemeth.org/event/hazak-meeting-building-peace-in-the-middle-east.html"
+    },
+    {
+     "text": "No BEECC",
+     "url": "https://www.bethemeth.org/event/no-beecc59.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bethemeth.org/adult_programs",
+   "status": 200,
+   "final_url": "https://www.bethemeth.org/adult_programs",
+   "title": "Adult Programs - Congregation Beth Emeth",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bethemeth.org/cal.php"
+    },
+    {
+     "text": "Adult Programs",
+     "url": "https://www.bethemeth.org/adult_programs"
+    },
+    {
+     "text": "Sisterhood Events",
+     "url": "https://www.bethemeth.org/sisterhood-events"
+    },
+    {
+     "text": "Israeli Dance Classes",
+     "url": "https://www.bethemeth.org/event/israeli-dance"
+    },
+    {
+     "text": "Programs Offered",
+     "url": "https://www.bethemeth.org/beecc-programs.html"
+    },
+    {
+     "text": "Upcoming Torah Readings",
+     "url": "https://www.bethemeth.org/upcoming-torah-readings"
+    },
+    {
+     "text": "calendar",
+     "url": "https://www.bethemeth.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bethemeth.org/sisterhood-events",
+   "status": 200,
+   "final_url": "https://www.bethemeth.org/sisterhood-events",
+   "title": "Sisterhood Events - Congregation Beth Emeth",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bethemeth.org/cal.php"
+    },
+    {
+     "text": "Adult Programs",
+     "url": "https://www.bethemeth.org/adult_programs"
+    },
+    {
+     "text": "Sisterhood Events",
+     "url": "https://www.bethemeth.org/sisterhood-events"
+    },
+    {
+     "text": "Israeli Dance Classes",
+     "url": "https://www.bethemeth.org/event/israeli-dance"
+    },
+    {
+     "text": "Programs Offered",
+     "url": "https://www.bethemeth.org/beecc-programs.html"
+    },
+    {
+     "text": "Upcoming Torah Readings",
+     "url": "https://www.bethemeth.org/upcoming-torah-readings"
+    },
+    {
+     "text": "CBE calendar",
+     "url": "https://www.bethemeth.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.bethemeth.org/event/israeli-dance",
+   "status": 200,
+   "final_url": "https://www.bethemeth.org/event/israeli-dance",
+   "title": "Israeli Dance Classes - Event - Congregation Beth Emeth",
+   "dates": 13,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.bethemeth.org/cal.php"
+    },
+    {
+     "text": "Adult Programs",
+     "url": "https://www.bethemeth.org/adult_programs"
+    },
+    {
+     "text": "Sisterhood Events",
+     "url": "https://www.bethemeth.org/sisterhood-events"
+    },
+    {
+     "text": "Israeli Dance Classes",
+     "url": "https://www.bethemeth.org/event/israeli-dance"
+    },
+    {
+     "text": "Programs Offered",
+     "url": "https://www.bethemeth.org/beecc-programs.html"
+    },
+    {
+     "text": "Upcoming Torah Readings",
+     "url": "https://www.bethemeth.org/upcoming-torah-readings"
+    },
+    {
+     "text": "",
+     "url": "https://www.bethemeth.org/event/israeli-dance?action=download"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.bethemeth.org/event/israeli-dance"
+}

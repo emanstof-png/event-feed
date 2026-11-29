@@ -1,0 +1,435 @@
+{
+ "row": "51",
+ "name": "Davis Center MLK Mitzvah Day",
+ "seed_url": "https://daviscenter.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:16Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15094b); www.bing.com 0 hits (200, 128461b); lite.duckduckgo.com 0 hits (202, 15180b)",
+ "probes": [
+  {
+   "url": "https://www.daviscenter.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 10,
+   "head": "{\"events\":[{\"id\":10000409,\"global_id\":\"www.daviscenter.org?id=10000409\",\"global_id_lineage\":[\"www.daviscenter.org?id=10000409\"],\"author\":\"4\",\"status\":\"publish\",\"date\":\"2025-09-24 15:05:55\",\"date_utc\":\"2025-09-24 15:05:55\",\"modified\":\"2026-07-09 15:20:45\",\"modified_utc\":\"2026-07-09 19:20:45\",\"url\":\"h"
+  },
+  {
+   "url": "https://www.daviscenter.org/events/?ical=1",
+   "status": 200,
+   "events": 30,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//The Davis Center for Social Justice - ECPv6.18.5//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:The Davis Center for Social Justice\r\nX-ORIGINAL-URL:https://www.daviscenter.org\r\nX-WR-CALDESC:Events for The Davis Center for Social Justice\r\nR"
+  },
+  {
+   "url": "https://www.daviscenter.org/?ical=1",
+   "status": 200,
+   "events": 30,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//The Davis Center for Social Justice - ECPv6.18.5//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:The Davis Center for Social Justice\r\nX-ORIGINAL-URL:https://www.daviscenter.org\r\nX-WR-CALDESC:Events for The Davis Center for Social Justice\r\nR"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://daviscenter.org",
+   "status": 200,
+   "final_url": "https://www.daviscenter.org/",
+   "title": "Home - The Davis Center for Social Justice",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.daviscenter.org/feed/",
+    "https://www.daviscenter.org/feed/atom/",
+    "https://www.daviscenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.daviscenter.org%2F",
+    "https://www.daviscenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.daviscenter.org%2F&format=xml",
+    "https://www.daviscenter.org/wp-json/wp/v2/pages/277",
+    "https://www.daviscenter.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Gun Violence Prevention Group",
+     "url": "https://www.daviscenter.org/get-involved/gun-violence-prevention-group/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.daviscenter.org/events/"
+    },
+    {
+     "text": "Click here to explore all of our \"Democracy 250\" programs",
+     "url": "https://www.daviscenter.org/democracy-250/"
+    },
+    {
+     "text": "",
+     "url": "https://www.daviscenter.org/series/serve-with-sinai-dc-diaper-bank/"
+    },
+    {
+     "text": "Serve with Sinai: DC Diaper Bank",
+     "url": "https://www.daviscenter.org/event/serve-with-sinai-dc-diaper-bank/2026-12-08/"
+    },
+    {
+     "text": "",
+     "url": "https://www.daviscenter.org/series/volunteer-with-tsmjr-at-a-wider-circle/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2026-12-17/"
+    },
+    {
+     "text": "",
+     "url": "https://www.daviscenter.org/series/serve-with-sinai-so-others-might-eat/"
+    },
+    {
+     "text": "Serve with Sinai: So Others Might Eat",
+     "url": "https://www.daviscenter.org/event/serve-with-sinai-so-others-might-eat/2026-12-27/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-01-21/"
+    },
+    {
+     "text": "",
+     "url": "https://www.daviscenter.org/series/democracy-250/"
+    },
+    {
+     "text": "Civil Rights Trip to the South",
+     "url": "https://www.daviscenter.org/event/civil-rights-trip-2027/"
+    }
+   ],
+   "platform": "wordpress tribe-events shulcloud [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.daviscenter.org/get-involved/gun-violence-prevention-group/",
+   "status": 200,
+   "final_url": "https://www.daviscenter.org/get-involved/gun-violence-prevention-group/",
+   "title": "Gun Violence Prevention Group - The Davis Center for Social Justice",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.daviscenter.org/feed/",
+    "https://www.daviscenter.org/feed/atom/",
+    "https://www.daviscenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.daviscenter.org%2Fget-involved%2Fgun-violence-prevention-group%2F",
+    "https://www.daviscenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.daviscenter.org%2Fget-involved%2Fgun-violence-prevention-group%2F&format=xml",
+    "https://www.daviscenter.org/wp-json/wp/v2/pages/498",
+    "https://www.daviscenter.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.daviscenter.org/events/"
+    },
+    {
+     "text": "DC Area Interfaith Gun Violence Prevention Network",
+     "url": "https://www.daviscenter.org/wp-content/uploads/2023/03/GVP-Interfaith-Network.pdf"
+    }
+   ],
+   "platform": "wordpress tribe-events shulcloud [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.daviscenter.org/events/",
+   "status": 200,
+   "final_url": "https://www.daviscenter.org/events/",
+   "title": "Events from December 8 \u2013 August 19, 2027 \u2013 The Davis Center for Social Justice",
+   "dates": 17,
+   "jsonld": 12,
+   "jsonld_samples": [
+    {
+     "name": "Serve with Sinai: A Wider Circle",
+     "start": "2027-08-19T10:00:00+00:00",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-08-19/"
+    },
+    {
+     "name": "Serve with Sinai: A Wider Circle",
+     "start": "2027-07-15T10:00:00+00:00",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-07-15/"
+    },
+    {
+     "name": "Serve with Sinai: A Wider Circle",
+     "start": "2027-06-17T10:00:00+00:00",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-06-17/"
+    },
+    {
+     "name": "Serve with Sinai: A Wider Circle",
+     "start": "2027-05-20T10:00:00+00:00",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-05-20/"
+    },
+    {
+     "name": "Serve with Sinai: A Wider Circle",
+     "start": "2027-04-15T10:00:00+00:00",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-04-15/"
+    }
+   ],
+   "hints": [
+    "https://www.daviscenter.org/feed/",
+    "https://www.daviscenter.org/feed/atom/",
+    "https://www.daviscenter.org/events/feed/",
+    "https://www.daviscenter.org/wp-json/tribe/events/v1/",
+    "webcal://www.daviscenter.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://www.daviscenter.org/events/list/?ical=1",
+    "https://www.daviscenter.org/events/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Gun Violence Prevention Group",
+     "url": "https://www.daviscenter.org/get-involved/gun-violence-prevention-group/"
+    },
+    {
+     "text": "List",
+     "url": "https://www.daviscenter.org/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://www.daviscenter.org/events/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://www.daviscenter.org/events/today/"
+    },
+    {
+     "text": "",
+     "url": "https://www.daviscenter.org/events/list/?eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://www.daviscenter.org/events/list/page/2/"
+    },
+    {
+     "text": "Serve with Sinai: DC Diaper Bank",
+     "url": "https://www.daviscenter.org/event/serve-with-sinai-dc-diaper-bank/2026-12-08/"
+    },
+    {
+     "text": "Serve with Sinai: DC Diaper Bank",
+     "url": "https://www.daviscenter.org/series/serve-with-sinai-dc-diaper-bank/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2026-12-17/"
+    },
+    {
+     "text": "Volunteer with TSMJR at A Wider Circle",
+     "url": "https://www.daviscenter.org/series/volunteer-with-tsmjr-at-a-wider-circle/"
+    },
+    {
+     "text": "Serve with Sinai: So Others Might Eat",
+     "url": "https://www.daviscenter.org/event/serve-with-sinai-so-others-might-eat/2026-12-27/"
+    },
+    {
+     "text": "Serve with Sinai: So Others Might Eat",
+     "url": "https://www.daviscenter.org/series/serve-with-sinai-so-others-might-eat/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-01-21/"
+    },
+    {
+     "text": "Civil Rights Trip to the South",
+     "url": "https://www.daviscenter.org/event/civil-rights-trip-2027/"
+    },
+    {
+     "text": "Democracy 250",
+     "url": "https://www.daviscenter.org/series/democracy-250/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-02-18/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-03-18/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-04-15/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-05-20/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-06-17/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-07-15/"
+    },
+    {
+     "text": "Serve with Sinai: A Wider Circle",
+     "url": "https://www.daviscenter.org/event/a-wider-circle-2/2027-08-19/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.daviscenter.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://www.daviscenter.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://www.daviscenter.org/events/list/?ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events shulcloud [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.daviscenter.org/democracy-250/",
+   "status": 200,
+   "final_url": "https://www.daviscenter.org/democracy-250/",
+   "title": "Democracy 250 - The Davis Center for Social Justice",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Civil Rights Trip to the South",
+     "start": "2027-02-11T00:00:00-05:00",
+     "url": "https://www.daviscenter.org/event/civil-rights-trip-2027/"
+    }
+   ],
+   "hints": [
+    "https://www.daviscenter.org/feed/",
+    "https://www.daviscenter.org/feed/atom/",
+    "https://www.daviscenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.daviscenter.org%2Fdemocracy-250%2F",
+    "https://www.daviscenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.daviscenter.org%2Fdemocracy-250%2F&format=xml",
+    "https://www.daviscenter.org/wp-json/wp/v2/pages/4874",
+    "https://www.daviscenter.org/wp-json/tribe/events/v1/",
+    "webcal://www.daviscenter.org/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=democracy-250",
+    "https://www.daviscenter.org/events/list/?shortcode=b6ecf2f2&ical=1",
+    "https://www.daviscenter.org/events/list/?shortcode=b6ecf2f2&outlook-ical=1#038;ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Gun Violence Prevention Group",
+     "url": "https://www.daviscenter.org/get-involved/gun-violence-prevention-group/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.daviscenter.org/events/"
+    },
+    {
+     "text": "click here",
+     "url": "https://www.templesinaidc.org/event/tuesday-adult-class-judaism-in-america-at-250/2026-10-06/"
+    },
+    {
+     "text": "",
+     "url": "https://www.daviscenter.org/events/list/?pagename=democracy-250&shortcode=b6ecf2f2&eventDisplay=past"
+    },
+    {
+     "text": "Today",
+     "url": "https://www.daviscenter.org/events/list/?pagename=democracy-250&shortcode=b6ecf2f2"
+    },
+    {
+     "text": "Civil Rights Trip to the South",
+     "url": "https://www.daviscenter.org/event/civil-rights-trip-2027/"
+    },
+    {
+     "text": "Democracy 250",
+     "url": "https://www.daviscenter.org/series/democracy-250/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.daviscenter.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist%26tribe_events_cat%3Ddemocracy-250"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://www.daviscenter.org/?post_type=tribe_events&ical=1&eventDisplay=list&tribe_events_cat=democracy-250"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://www.daviscenter.org/events/list/?shortcode=b6ecf2f2&ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://www.daviscenter.org/events/list/?shortcode=b6ecf2f2&outlook-ical=1#038;ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events shulcloud [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.daviscenter.org/series/serve-with-sinai-dc-diaper-bank/",
+   "status": 200,
+   "final_url": "https://www.daviscenter.org/series/serve-with-sinai-dc-diaper-bank/",
+   "title": "Serve with Sinai: DC Diaper Bank - The Davis Center for Social Justice",
+   "dates": 0,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Serve with Sinai: DC Diaper Bank",
+     "start": "2026-12-08T10:00:00+00:00",
+     "url": "https://www.daviscenter.org/event/serve-with-sinai-dc-diaper-bank/2026-12-08/"
+    }
+   ],
+   "hints": [
+    "https://www.daviscenter.org/feed/",
+    "https://www.daviscenter.org/feed/atom/",
+    "https://www.daviscenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.daviscenter.org%2Fseries%2Fserve-with-sinai-dc-diaper-bank%2F",
+    "https://www.daviscenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.daviscenter.org%2Fseries%2Fserve-with-sinai-dc-diaper-bank%2F&format=xml",
+    "https://www.daviscenter.org/wp-json/tribe/events/v1/",
+    "webcal://www.daviscenter.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://www.daviscenter.org/events/summary/?related_series=4061&ical=1",
+    "https://www.daviscenter.org/events/summary/?related_series=4061&outlook-ical=1#038;ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Gun Violence Prevention Group",
+     "url": "https://www.daviscenter.org/get-involved/gun-violence-prevention-group/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.daviscenter.org/events/"
+    },
+    {
+     "text": "List",
+     "url": "https://www.daviscenter.org/events/list/?related_series=4061"
+    },
+    {
+     "text": "Month",
+     "url": "https://www.daviscenter.org/events/month/?related_series=4061"
+    },
+    {
+     "text": "Day",
+     "url": "https://www.daviscenter.org/events/today/?related_series=4061"
+    },
+    {
+     "text": "",
+     "url": "https://www.daviscenter.org/events/summary/?related_series=4061&eventDisplay=past"
+    },
+    {
+     "text": "Today",
+     "url": "https://www.daviscenter.org/events/summary/?related_series=4061"
+    },
+    {
+     "text": "Serve with Sinai: DC Diaper Bank",
+     "url": "https://www.daviscenter.org/event/serve-with-sinai-dc-diaper-bank/2026-12-08/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fwww.daviscenter.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://www.daviscenter.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://www.daviscenter.org/events/summary/?related_series=4061&ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://www.daviscenter.org/events/summary/?related_series=4061&outlook-ical=1#038;ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events shulcloud [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.daviscenter.org/events/"
+}

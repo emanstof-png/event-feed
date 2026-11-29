@@ -1,0 +1,44 @@
+{
+ "row": "138",
+ "name": "Shalom Education Center",
+ "seed_url": "https://shalomec.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:09Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131899b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://shalomec.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://shalomec.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://shalomec.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://shalomec.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: shalomec.org (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html first for"
+  }
+ ],
+ "best_page": "https://shalomec.org"
+}

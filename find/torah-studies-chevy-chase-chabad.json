@@ -1,0 +1,47 @@
+{
+ "row": "88",
+ "name": "Torah Studies Chevy Chase (Chabad)",
+ "seed_url": "https://torahstudies.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:36Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 119330b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.torahstudies.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "\r\n\r\n<!doctype html>\r\n<html class=\"no-js\">\r\n<head>\r\n                <!-- Begin Inspectlet Embed Code -->\n        <script type=\"text/javascript\" id=\"inspectletjs\">\n        window.__insp = window.__insp || [];\n        __insp.push(['wid', 1718509306]);\n        (function() {\n        function ldinsp(){if("
+  },
+  {
+   "url": "https://www.torahstudies.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\r\n\r\n<!doctype html>\r\n<html class=\"no-js\">\r\n<head>\r\n                <!-- Begin Inspectlet Embed Code -->\n        <script type=\"text/javascript\" id=\"inspectletjs\">\n        window.__insp = window.__insp || [];\n        __insp.push(['wid', 1718509306]);\n        (function() {\n        function ldinsp(){if("
+  },
+  {
+   "url": "https://www.torahstudies.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<script lang='JavaScript'>\n\t\tdocument.location.href='index.html?ical=1';\n\t</script><script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092\" integrity=\"sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawa"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://torahstudies.com",
+   "status": 200,
+   "final_url": "https://www.torahstudies.com/",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://torahstudies.com"
+}

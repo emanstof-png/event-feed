@@ -1,0 +1,328 @@
+{
+ "row": "100",
+ "name": "Temple Beth Torah",
+ "seed_url": "https://bethtorah.net",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:44Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130540b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://bethtorah.net/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://bethtorah.net/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html dir=\"ltr\" lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\n\t\t<!-- All in One SEO 5.0.3 - aioseo.com -->\n\t<meta name=\"description\" content=\"Category containing all events posts"
+  },
+  {
+   "url": "https://bethtorah.net/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html dir=\"ltr\" lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\n\t\t<!-- All in One SEO 5.0.3 - aioseo.com -->\n\t<meta name=\"description\" content=\"WELCOME HOME Wherever you stand in y"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bethtorah.net",
+   "status": 200,
+   "final_url": "https://bethtorah.net/",
+   "title": "Home - Temple Beth Torah",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://bethtorah.net/feed/",
+    "https://bethtorah.net/comments/feed/",
+    "https://bethtorah.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethtorah.net%2F",
+    "https://bethtorah.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethtorah.net%2F&format=xml",
+    "https://bethtorah.net/wp-json/wp/v2/pages/6"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://bethtorah.net/calendar"
+    },
+    {
+     "text": "Featured News and Events",
+     "url": "https://bethtorah.net/featured-news-and-events"
+    },
+    {
+     "text": "Lifecycle Events",
+     "url": "https://bethtorah.net/participate/lifecycle-events/"
+    },
+    {
+     "text": "B-Mitzvah Program",
+     "url": "https://bethtorah.net/learn#b-mitzvah-program"
+    },
+    {
+     "text": "View our full calendar here",
+     "url": "https://bethtorah.net/calendar/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/featured-news/religious-school-interest/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/back-to-school-shabbat/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/new-prospective-member-shabbat/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/high-holidays/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.3]",
+   "error": ""
+  },
+  {
+   "url": "https://bethtorah.net/calendar",
+   "status": 200,
+   "final_url": "https://bethtorah.net/calendar/",
+   "title": "Calendar of events - Temple Beth Torah",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://bethtorah.net/feed/",
+    "https://bethtorah.net/comments/feed/",
+    "https://bethtorah.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethtorah.net%2Fcalendar%2F",
+    "https://bethtorah.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethtorah.net%2Fcalendar%2F&format=xml",
+    "https://bethtorah.net/wp-json/wp/v2/pages/1172"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://bethtorah.net/calendar"
+    },
+    {
+     "text": "Featured News and Events",
+     "url": "https://bethtorah.net/featured-news-and-events"
+    },
+    {
+     "text": "Lifecycle Events",
+     "url": "https://bethtorah.net/participate/lifecycle-events/"
+    },
+    {
+     "text": "B-Mitzvah Program",
+     "url": "https://bethtorah.net/learn#b-mitzvah-program"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.3]",
+   "error": ""
+  },
+  {
+   "url": "https://bethtorah.net/featured-news-and-events",
+   "status": 200,
+   "final_url": "https://bethtorah.net/featured-news-and-events/",
+   "title": "Women Giving Back - Temple Beth Torah",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://bethtorah.net/feed/",
+    "https://bethtorah.net/comments/feed/"
+   ],
+   "iframes": [
+    "https://bethtorah.net/smicha-and-simcha/embed/#?secret=5Y1gvaRpU4#?secret=WjYjkAkM6z"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://bethtorah.net/calendar"
+    },
+    {
+     "text": "Featured News and Events",
+     "url": "https://bethtorah.net/featured-news-and-events"
+    },
+    {
+     "text": "Lifecycle Events",
+     "url": "https://bethtorah.net/participate/lifecycle-events/"
+    },
+    {
+     "text": "B-Mitzvah Program",
+     "url": "https://bethtorah.net/learn#b-mitzvah-program"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/featured-news/religious-school-interest/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/back-to-school-shabbat/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/new-prospective-member-shabbat/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/high-holidays/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/community-seder/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/featured-news/preparing-for-mourning-april-12-2026/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/featured-news/operation-deploy-your-dress/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/featured-news/tbt-summer-schedule/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/featured-news/final-reminder-to-register/"
+    },
+    {
+     "text": "",
+     "url": "https://bethtorah.net/events/featured-news/shabbat-services-for-june/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.3]",
+   "error": ""
+  },
+  {
+   "url": "https://bethtorah.net/participate/lifecycle-events/",
+   "status": 200,
+   "final_url": "https://bethtorah.net/participate/lifecycle-events/",
+   "title": "Lifecycle Events - Temple Beth Torah",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://bethtorah.net/feed/",
+    "https://bethtorah.net/comments/feed/",
+    "https://bethtorah.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethtorah.net%2Fparticipate%2Flifecycle-events%2F",
+    "https://bethtorah.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethtorah.net%2Fparticipate%2Flifecycle-events%2F&format=xml",
+    "https://bethtorah.net/wp-json/wp/v2/pages/1188"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://bethtorah.net/calendar"
+    },
+    {
+     "text": "Featured News and Events",
+     "url": "https://bethtorah.net/featured-news-and-events"
+    },
+    {
+     "text": "B-Mitzvah Program",
+     "url": "https://bethtorah.net/learn#b-mitzvah-program"
+    },
+    {
+     "text": "Rabbi Laird",
+     "url": "https://bethtorah.net/participate/lifecycle-events/rabbi@bethtorah.net"
+    },
+    {
+     "text": "Birth/Brit Chayim",
+     "url": "https://bethtorah.net/participate/lifecycle-events#birth-brit-chayim"
+    },
+    {
+     "text": "Brit Milah",
+     "url": "https://bethtorah.net/participate/lifecycle-events#brit-milah"
+    },
+    {
+     "text": "Baby Naming",
+     "url": "https://bethtorah.net/participate/lifecycle-events#baby-naming"
+    },
+    {
+     "text": "Pidyon Haben",
+     "url": "https://bethtorah.net/participate/lifecycle-events#pidyon-haben"
+    },
+    {
+     "text": "Consecration & Confirmation",
+     "url": "https://bethtorah.net/participate/lifecycle-events#consecration-and-confirmation"
+    },
+    {
+     "text": "Consecration",
+     "url": "https://bethtorah.net/participate/lifecycle-events#consecration"
+    },
+    {
+     "text": "Confirmation",
+     "url": "https://bethtorah.net/participate/lifecycle-events#confirmation"
+    },
+    {
+     "text": "B-Mitzvah, Bar-Mitzvah, Bat-Mitzvah",
+     "url": "https://bethtorah.net/participate/lifecycle-events#b-mitzvah"
+    },
+    {
+     "text": "Marriage",
+     "url": "https://bethtorah.net/participate/lifecycle-events#marriage"
+    },
+    {
+     "text": "Weddings",
+     "url": "https://bethtorah.net/participate/lifecycle-events#weddings"
+    },
+    {
+     "text": "Conversion",
+     "url": "https://bethtorah.net/participate/lifecycle-events#conversion"
+    },
+    {
+     "text": "Annual Congregational Events",
+     "url": "https://bethtorah.net/participate/community#annual-congregational-events"
+    },
+    {
+     "text": "Other Events",
+     "url": "https://bethtorah.net/participate/community#annual-congregational-events-other-events"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.3]",
+   "error": ""
+  },
+  {
+   "url": "https://bethtorah.net/learn#b-mitzvah-program",
+   "status": 200,
+   "final_url": "https://bethtorah.net/learn/",
+   "title": "Learn - Temple Beth Torah",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://bethtorah.net/feed/",
+    "https://bethtorah.net/comments/feed/",
+    "https://bethtorah.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethtorah.net%2Flearn%2F",
+    "https://bethtorah.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethtorah.net%2Flearn%2F&format=xml",
+    "https://bethtorah.net/wp-json/wp/v2/pages/381"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://bethtorah.net/calendar"
+    },
+    {
+     "text": "Featured News and Events",
+     "url": "https://bethtorah.net/featured-news-and-events"
+    },
+    {
+     "text": "Lifecycle Events",
+     "url": "https://bethtorah.net/participate/lifecycle-events/"
+    },
+    {
+     "text": "B-Mitzvah Program",
+     "url": "https://bethtorah.net/learn#b-mitzvah-program"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.3]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://bethtorah.net/calendar"
+}

@@ -1,0 +1,382 @@
+{
+ "row": "130",
+ "name": "Havurah Shalom (Silver Spring)",
+ "seed_url": "https://havurahshalom.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:03Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118053b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.havurahshalom.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.havurahshalom.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.havurahshalom.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n        <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"Home\" />\n    \n        <title>Havurah Shalom</title>\n    \n    \n    <!-- Font "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://havurahshalom.org",
+   "status": 200,
+   "final_url": "https://www.havurahshalom.org/",
+   "title": "Havurah Shalom",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Planning an Event",
+     "url": "https://www.havurahshalom.org/planning-an-activity.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.havurahshalom.org/cal.php"
+    },
+    {
+     "text": "Torah Reading Schedule",
+     "url": "https://www.havurahshalom.org/torah-reading-schedule.html"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.havurahshalom.org/calendar"
+    },
+    {
+     "text": "Mishkan HaKol",
+     "url": "https://www.havurahshalom.org/event/mishkan-hakol.html"
+    },
+    {
+     "text": "(IP) Sanctuary Hub Meeting",
+     "url": "https://www.havurahshalom.org/event/ip-sanctuary-hub-meeting.html"
+    },
+    {
+     "text": "Middle School",
+     "url": "https://www.havurahshalom.org/event/havurah-middle-school2.html"
+    },
+    {
+     "text": "High School",
+     "url": "https://www.havurahshalom.org/event/havurah-high-school3.html"
+    },
+    {
+     "text": "Parenting Huddle; Dad's Gathering, Facilitated by Rabbi Benj",
+     "url": "https://www.havurahshalom.org/event/parenting-huddle-dad39s-gathering-facilitated-by-rabbi-benjamin.html"
+    },
+    {
+     "text": "(HYB) Shabbat Morning",
+     "url": "https://www.havurahshalom.org/event/hyb-shabbat-morning2.html"
+    },
+    {
+     "text": "(IP) Shabbat School",
+     "url": "https://www.havurahshalom.org/event/ip-shabbat-school3.html"
+    },
+    {
+     "text": "(IP) Parenting Huddle: The Many Faces of Chanukah",
+     "url": "https://www.havurahshalom.org/event/ip-parenting-huddle-the-many-faces-of-chanukah.html"
+    },
+    {
+     "text": "(HYB) Haftorah Study with Emily Simon",
+     "url": "https://www.havurahshalom.org/event/admin-monthly-haftorah-class.html"
+    },
+    {
+     "text": "(HYB) Chanukah Celebration",
+     "url": "https://www.havurahshalom.org/event/hyb-chanukah-celebration1.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.havurahshalom.org/planning-an-activity.html",
+   "status": 200,
+   "final_url": "https://www.havurahshalom.org/planning-an-activity.html",
+   "title": "Planning an Activity - Havurah Shalom",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Planning an Event",
+     "url": "https://www.havurahshalom.org/planning-an-activity.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.havurahshalom.org/cal.php"
+    },
+    {
+     "text": "Torah Reading Schedule",
+     "url": "https://www.havurahshalom.org/torah-reading-schedule.html"
+    },
+    {
+     "text": "Worksheet for Event Planning",
+     "url": "https://images.shulcloud.com/946/uploads/WorksheetforEventPlanning2025.pdf"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.havurahshalom.org/calendar"
+    },
+    {
+     "text": "Mishkan HaKol",
+     "url": "https://www.havurahshalom.org/event/mishkan-hakol.html"
+    },
+    {
+     "text": "(IP) Sanctuary Hub Meeting",
+     "url": "https://www.havurahshalom.org/event/ip-sanctuary-hub-meeting.html"
+    },
+    {
+     "text": "Middle School",
+     "url": "https://www.havurahshalom.org/event/havurah-middle-school2.html"
+    },
+    {
+     "text": "High School",
+     "url": "https://www.havurahshalom.org/event/havurah-high-school3.html"
+    },
+    {
+     "text": "Parenting Huddle; Dad's Gathering, Facilitated by Rabbi Benj",
+     "url": "https://www.havurahshalom.org/event/parenting-huddle-dad39s-gathering-facilitated-by-rabbi-benjamin.html"
+    },
+    {
+     "text": "(HYB) Shabbat Morning",
+     "url": "https://www.havurahshalom.org/event/hyb-shabbat-morning2.html"
+    },
+    {
+     "text": "(IP) Shabbat School",
+     "url": "https://www.havurahshalom.org/event/ip-shabbat-school3.html"
+    },
+    {
+     "text": "(IP) Parenting Huddle: The Many Faces of Chanukah",
+     "url": "https://www.havurahshalom.org/event/ip-parenting-huddle-the-many-faces-of-chanukah.html"
+    },
+    {
+     "text": "(HYB) Haftorah Study with Emily Simon",
+     "url": "https://www.havurahshalom.org/event/admin-monthly-haftorah-class.html"
+    },
+    {
+     "text": "(HYB) Chanukah Celebration",
+     "url": "https://www.havurahshalom.org/event/hyb-chanukah-celebration1.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.havurahshalom.org/cal.php",
+   "status": 200,
+   "final_url": "https://www.havurahshalom.org/calendar",
+   "title": "Calendar - Havurah Shalom",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Planning an Event",
+     "url": "https://www.havurahshalom.org/planning-an-activity.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.havurahshalom.org/cal.php"
+    },
+    {
+     "text": "Torah Reading Schedule",
+     "url": "https://www.havurahshalom.org/torah-reading-schedule.html"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.havurahshalom.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.havurahshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.havurahshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.havurahshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-21"
+    },
+    {
+     "text": "",
+     "url": "https://www.havurahshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-05"
+    },
+    {
+     "text": "(IP) Monthly Music Jam",
+     "url": "https://www.havurahshalom.org/event/ip-monthly-music-jam10.html"
+    },
+    {
+     "text": "(ZM) Book Group: The Covenant of Water, by Abraham Verghese",
+     "url": "https://www.havurahshalom.org/event/zm-book-group-the-covenant-of-water-by-abraham-verghese.html"
+    },
+    {
+     "text": "Bat Mitzvah Run-Through",
+     "url": "https://www.havurahshalom.org/event/bat-mitzvah-run-through1.html"
+    },
+    {
+     "text": "(HYB) Solidarity Kabbalat Shabbat",
+     "url": "https://www.havurahshalom.org/event/hyb-solidarity-kabbalat-shabbat3.html"
+    },
+    {
+     "text": "(HYB) Shabbat Morning",
+     "url": "https://www.havurahshalom.org/event/hyb-shabbat-morning2.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.havurahshalom.org/torah-reading-schedule.html",
+   "status": 200,
+   "final_url": "https://www.havurahshalom.org/torah-reading-schedule.html",
+   "title": "Torah Reading Schedule - Havurah Shalom",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Planning an Event",
+     "url": "https://www.havurahshalom.org/planning-an-activity.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.havurahshalom.org/cal.php"
+    },
+    {
+     "text": "Torah Reading Schedule",
+     "url": "https://www.havurahshalom.org/torah-reading-schedule.html"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.havurahshalom.org/calendar"
+    },
+    {
+     "text": "Mishkan HaKol",
+     "url": "https://www.havurahshalom.org/event/mishkan-hakol.html"
+    },
+    {
+     "text": "(IP) Sanctuary Hub Meeting",
+     "url": "https://www.havurahshalom.org/event/ip-sanctuary-hub-meeting.html"
+    },
+    {
+     "text": "Middle School",
+     "url": "https://www.havurahshalom.org/event/havurah-middle-school2.html"
+    },
+    {
+     "text": "High School",
+     "url": "https://www.havurahshalom.org/event/havurah-high-school3.html"
+    },
+    {
+     "text": "Parenting Huddle; Dad's Gathering, Facilitated by Rabbi Benj",
+     "url": "https://www.havurahshalom.org/event/parenting-huddle-dad39s-gathering-facilitated-by-rabbi-benjamin.html"
+    },
+    {
+     "text": "(HYB) Shabbat Morning",
+     "url": "https://www.havurahshalom.org/event/hyb-shabbat-morning2.html"
+    },
+    {
+     "text": "(IP) Shabbat School",
+     "url": "https://www.havurahshalom.org/event/ip-shabbat-school3.html"
+    },
+    {
+     "text": "(IP) Parenting Huddle: The Many Faces of Chanukah",
+     "url": "https://www.havurahshalom.org/event/ip-parenting-huddle-the-many-faces-of-chanukah.html"
+    },
+    {
+     "text": "(HYB) Haftorah Study with Emily Simon",
+     "url": "https://www.havurahshalom.org/event/admin-monthly-haftorah-class.html"
+    },
+    {
+     "text": "(HYB) Chanukah Celebration",
+     "url": "https://www.havurahshalom.org/event/hyb-chanukah-celebration1.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.havurahshalom.org/calendar",
+   "status": 200,
+   "final_url": "https://www.havurahshalom.org/calendar",
+   "title": "Calendar - Havurah Shalom",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Planning an Event",
+     "url": "https://www.havurahshalom.org/planning-an-activity.html"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.havurahshalom.org/cal.php"
+    },
+    {
+     "text": "Torah Reading Schedule",
+     "url": "https://www.havurahshalom.org/torah-reading-schedule.html"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.havurahshalom.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.havurahshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.havurahshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.havurahshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-21"
+    },
+    {
+     "text": "",
+     "url": "https://www.havurahshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-05"
+    },
+    {
+     "text": "(IP) Monthly Music Jam",
+     "url": "https://www.havurahshalom.org/event/ip-monthly-music-jam10.html"
+    },
+    {
+     "text": "(ZM) Book Group: The Covenant of Water, by Abraham Verghese",
+     "url": "https://www.havurahshalom.org/event/zm-book-group-the-covenant-of-water-by-abraham-verghese.html"
+    },
+    {
+     "text": "Bat Mitzvah Run-Through",
+     "url": "https://www.havurahshalom.org/event/bat-mitzvah-run-through1.html"
+    },
+    {
+     "text": "(HYB) Solidarity Kabbalat Shabbat",
+     "url": "https://www.havurahshalom.org/event/hyb-solidarity-kabbalat-shabbat3.html"
+    },
+    {
+     "text": "(HYB) Shabbat Morning",
+     "url": "https://www.havurahshalom.org/event/hyb-shabbat-morning2.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.havurahshalom.org/cal.php"
+}

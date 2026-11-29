@@ -1,0 +1,44 @@
+{
+ "row": "59",
+ "name": "Jewish Teen Leadership Institute",
+ "seed_url": "https://jtli.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:18Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134542b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://jtli.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://jtli.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://jtli.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jtli.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: jtli.org (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html first for mor"
+  }
+ ],
+ "best_page": "https://jtli.org"
+}

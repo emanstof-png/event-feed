@@ -1,0 +1,44 @@
+{
+ "row": "99",
+ "name": "Congregation Olam Tikvah",
+ "seed_url": "https://olamtikvah.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:43Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122959b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://olamtikvah.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "CertificateVerifyError",
+   "events": 0
+  },
+  {
+   "url": "https://olamtikvah.org/events/?ical=1",
+   "status": "CertificateVerifyError",
+   "events": 0
+  },
+  {
+   "url": "https://olamtikvah.org/?ical=1",
+   "status": "CertificateVerifyError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://olamtikvah.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "CertificateVerifyError: Failed to perform, curl: (60) SSL: no alternative certificate subject name matches target hostname 'olamtikvah.org'. See https://curl.se"
+  }
+ ],
+ "best_page": "https://olamtikvah.org"
+}

@@ -1,0 +1,44 @@
+{
+ "row": "137",
+ "name": "Silver Spring Learning Center",
+ "seed_url": "https://silverspringlearningcenter.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:09Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 135521b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://silverspringlearningcenter.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://silverspringlearningcenter.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://silverspringlearningcenter.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://silverspringlearningcenter.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: silverspringlearningcenter.org (Domain name not found). See https://curl.se/libcurl/c/libcurl-err"
+  }
+ ],
+ "best_page": "https://silverspringlearningcenter.org"
+}

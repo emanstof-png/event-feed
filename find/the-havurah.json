@@ -1,0 +1,75 @@
+{
+ "row": "14",
+ "name": "The Havurah",
+ "seed_url": "https://thehav.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15164b); www.bing.com 0 hits (200, 116078b); lite.duckduckgo.com 0 hits (202, 15152b)",
+ "probes": [
+  {
+   "url": "https://www.thehav.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.thehav.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.thehav.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n\t<head>\n\t\t<title>Welcome to the Hav</title><meta property=\"og:site_name\" content=\"The &nbsp; &nbsp; &nbsp; Hav\" />\n<meta property=\"og:title\" content=\"The &nbsp; &nbsp; &nbsp; Hav\" />\n<meta property=\"og:description\" content=\"\u05e2\u05b7\u05dc \u05d0\u05b5\u05bd\u05dc\u05b6\u05d4 \u05d0\u05b2\u05e0\u05b4\u05d9 \u05d1\u05d5\u05b9\u05db\u05b4\u05d9\u05b8\u05d4 For these do I we"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://thehav.org",
+   "status": 200,
+   "final_url": "https://www.thehav.org/",
+   "title": "Welcome to the Hav",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Shabbat Services & Calendar of Events",
+     "url": "https://www.thehav.org/shabbat-services--calendar-of-events.html"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.thehav.org/shabbat-services--calendar-of-events.html",
+   "status": 200,
+   "final_url": "https://www.thehav.org/shabbat-services--calendar-of-events.html",
+   "title": "Shabbat Services & Calendar of Events",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://calendar.google.com/calendar/embed?showTitle=0&showCalendars=0&mode=AGENDA&height=600&wkst=1&bgcolor=%23FFFFFF&src=pubcal@thehav.org&color=%23182C57&ctz=America/New_York&pli=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Shabbat Services & Calendar of Events",
+     "url": "https://www.thehav.org/shabbat-services--calendar-of-events.html"
+    },
+    {
+     "text": "AT THIS LINK .",
+     "url": "https://calendar.google.com/calendar/embed?showTitle=0&showCalendars=0&mode=AGENDA&height=600&wkst=1&bgcolor=%23FFFFFF&src=pubcal@thehav.org&color=%23182C57&ctz=America/New_York&pli=1"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.thehav.org/shabbat-services--calendar-of-events.html"
+}

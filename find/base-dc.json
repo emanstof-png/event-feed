@@ -1,0 +1,44 @@
+{
+ "row": "27",
+ "name": "Base DC",
+ "seed_url": "https://basedc.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15138b); www.bing.com 0 hits (200, 129052b); lite.duckduckgo.com 0 hits (202, 15132b)",
+ "probes": [
+  {
+   "url": "https://basedc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://basedc.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://basedc.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://basedc.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: basedc.org (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html first for m"
+  }
+ ],
+ "best_page": "https://basedc.org"
+}

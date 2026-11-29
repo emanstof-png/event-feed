@@ -1,0 +1,231 @@
+{
+ "row": "55",
+ "name": "JCrafts",
+ "seed_url": "https://jcrafts.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:17Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15052b); www.bing.com 0 hits (200, 142112b); lite.duckduckgo.com 0 hits (202, 15144b)",
+ "probes": [
+  {
+   "url": "https://jcrafts.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://jcrafts.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  },
+  {
+   "url": "https://jcrafts.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jcrafts.org",
+   "status": 200,
+   "final_url": "https://jcrafts.org/",
+   "title": "JCrafts.org",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Chocolate Series",
+     "url": "https://jcrafts.org/workshops"
+    },
+    {
+     "text": "JScience Series",
+     "url": "https://jcrafts.org/jscience"
+    },
+    {
+     "text": "Ritual Arts Mitzvah Series",
+     "url": "https://jcrafts.org/holidays-3"
+    },
+    {
+     "text": "NEW! Special Event Series",
+     "url": "https://jcrafts.org/special-events"
+    },
+    {
+     "text": "Folder: \n Events",
+     "url": "https://jcrafts.org/new-folder"
+    },
+    {
+     "text": "TICKETS!",
+     "url": "https://jcrafts.org/tickets"
+    },
+    {
+     "text": "Private Events",
+     "url": "https://jcrafts.org/privateevents"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://jcrafts.org/workshops",
+   "status": 200,
+   "final_url": "https://jcrafts.org/workshops",
+   "title": "Workshops \u2014 JCrafts.org",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "JScience Series",
+     "url": "https://jcrafts.org/jscience"
+    },
+    {
+     "text": "Ritual Arts Mitzvah Series",
+     "url": "https://jcrafts.org/holidays-3"
+    },
+    {
+     "text": "NEW! Special Event Series",
+     "url": "https://jcrafts.org/special-events"
+    },
+    {
+     "text": "Folder: \n Events",
+     "url": "https://jcrafts.org/new-folder"
+    },
+    {
+     "text": "TICKETS!",
+     "url": "https://jcrafts.org/tickets"
+    },
+    {
+     "text": "Private Events",
+     "url": "https://jcrafts.org/privateevents"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://jcrafts.org/jscience",
+   "status": 200,
+   "final_url": "https://jcrafts.org/jscience",
+   "title": "JScience \u2014 JCrafts.org",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Chocolate Series",
+     "url": "https://jcrafts.org/workshops"
+    },
+    {
+     "text": "Ritual Arts Mitzvah Series",
+     "url": "https://jcrafts.org/holidays-3"
+    },
+    {
+     "text": "NEW! Special Event Series",
+     "url": "https://jcrafts.org/special-events"
+    },
+    {
+     "text": "Folder: \n Events",
+     "url": "https://jcrafts.org/new-folder"
+    },
+    {
+     "text": "TICKETS!",
+     "url": "https://jcrafts.org/tickets"
+    },
+    {
+     "text": "Private Events",
+     "url": "https://jcrafts.org/privateevents"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://jcrafts.org/holidays-3",
+   "status": 200,
+   "final_url": "https://jcrafts.org/holidays-3",
+   "title": "Ritual Arts (Mitzvah) Series 1 \u2014 JCrafts.org",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Chocolate Series",
+     "url": "https://jcrafts.org/workshops"
+    },
+    {
+     "text": "JScience Series",
+     "url": "https://jcrafts.org/jscience"
+    },
+    {
+     "text": "NEW! Special Event Series",
+     "url": "https://jcrafts.org/special-events"
+    },
+    {
+     "text": "Folder: \n Events",
+     "url": "https://jcrafts.org/new-folder"
+    },
+    {
+     "text": "TICKETS!",
+     "url": "https://jcrafts.org/tickets"
+    },
+    {
+     "text": "Private Events",
+     "url": "https://jcrafts.org/privateevents"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://jcrafts.org/special-events",
+   "status": 200,
+   "final_url": "https://jcrafts.org/special-events",
+   "title": "Special Event Series \u2014 JCrafts.org",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Chocolate Series",
+     "url": "https://jcrafts.org/workshops"
+    },
+    {
+     "text": "JScience Series",
+     "url": "https://jcrafts.org/jscience"
+    },
+    {
+     "text": "Ritual Arts Mitzvah Series",
+     "url": "https://jcrafts.org/holidays-3"
+    },
+    {
+     "text": "Folder: \n Events",
+     "url": "https://jcrafts.org/new-folder"
+    },
+    {
+     "text": "Schedule",
+     "url": "https://jcrafts.org/tickets"
+    },
+    {
+     "text": "Private Events",
+     "url": "https://jcrafts.org/privateevents"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://jcrafts.org/special-events"
+}

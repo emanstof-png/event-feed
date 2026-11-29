@@ -1,0 +1,45 @@
+{
+ "row": "13",
+ "name": "Tikkun Leil Shabbat DC",
+ "seed_url": "https://tikkunleilshabbat.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:10Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15168b); www.bing.com 0 hits (200, 130112b); lite.duckduckgo.com 0 hits (202, 15162b)",
+ "probes": [
+  {
+   "url": "https://tikkunleilshabbat.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://tikkunleilshabbat.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://tikkunleilshabbat.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<HTML> <HEAD><META HTTP-EQUIV=Refresh CONTENT=\"0; url=http://tikkunleilshabbat.blogspot.com/\">  </HEAD> </HTML> "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://tikkunleilshabbat.org",
+   "status": 200,
+   "final_url": "https://tikkunleilshabbat.org/",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://tikkunleilshabbat.org"
+}

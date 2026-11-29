@@ -1,0 +1,44 @@
+{
+ "row": "18",
+ "name": "Washington Heights Congregation (Bridge Shul)",
+ "seed_url": "https://bridgeshul.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15186b); www.bing.com 0 hits (200, 131522b); lite.duckduckgo.com 0 hits (202, 15174b)",
+ "probes": [
+  {
+   "url": "https://bridgeshul.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "CertificateVerifyError",
+   "events": 0
+  },
+  {
+   "url": "https://bridgeshul.com/events/?ical=1",
+   "status": "CertificateVerifyError",
+   "events": 0
+  },
+  {
+   "url": "https://bridgeshul.com/?ical=1",
+   "status": "CertificateVerifyError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bridgeshul.com",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10). See https://curl.se/libcurl/c/libcurl"
+  }
+ ],
+ "best_page": "https://bridgeshul.com"
+}

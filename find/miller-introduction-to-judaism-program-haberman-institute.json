@@ -1,0 +1,244 @@
+{
+ "row": "31",
+ "name": "Miller Introduction to Judaism Program (Haberman Institute)",
+ "seed_url": "https://habermaninstitute.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15218b); www.bing.com 0 hits (200, 131921b); lite.duckduckgo.com 0 hits (202, 15200b)",
+ "probes": [
+  {
+   "url": "https://www.habermaninstitute.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.habermaninstitute.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.habermaninstitute.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"initial-scale=1\">\n\n    <!-- This is Squarespace. --><!-- h"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://habermaninstitute.org",
+   "status": 200,
+   "final_url": "https://www.habermaninstitute.org/",
+   "title": "Haberman Institutute for Jewish Studies",
+   "dates": 29,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.habermaninstitute.org/home-index?format=rss"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Recording Archive",
+     "url": "https://www.habermaninstitute.org/program-recordings"
+    },
+    {
+     "text": "Program Sponsors",
+     "url": "https://www.habermaninstitute.org/program-sponsorships"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.habermaninstitute.org/programs"
+    },
+    {
+     "text": "Nov \n 30",
+     "url": "https://www.habermaninstitute.org/events2627/2026/9/3/the-other-ellis-island-jewish-immigration-through-galveston-texas"
+    },
+    {
+     "text": "Dec \n 9",
+     "url": "https://www.habermaninstitute.org/events2627/2026/10/15/jews-and-the-american-revolution-washingtons-correspondence-with-the-jews-of-newport"
+    },
+    {
+     "text": "Dec \n 14",
+     "url": "https://www.habermaninstitute.org/events2627/2026/12/27/beyond-exceptionalism-antisemitism-education-and-the-american-jewish-future-event"
+    },
+    {
+     "text": "Dec \n 16",
+     "url": "https://www.habermaninstitute.org/events2627/2026/12/16/author-talk-with-james-loeffler-exceptional-hatred-antisemitism-and-the-fight-over-free-speech-in-modern-america"
+    },
+    {
+     "text": "Jan \n 13",
+     "url": "https://www.habermaninstitute.org/events2627/2027/1/13/breaking-the-stained-glass-ceiling-when-women-became-orthodox-rabbis"
+    },
+    {
+     "text": "Jan \n 20",
+     "url": "https://www.habermaninstitute.org/events2627/2027/1/20/what-we-talk-about-when-we-talk-about-ai"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.habermaninstitute.org/program-recordings",
+   "status": 200,
+   "final_url": "https://www.habermaninstitute.org/program-recordings",
+   "title": "Program Recordings \u2014 Haberman Institute for Jewish Studies",
+   "dates": 60,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Program Sponsors",
+     "url": "https://www.habermaninstitute.org/program-sponsorships"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.habermaninstitute.org/programs"
+    },
+    {
+     "text": "",
+     "url": "https://www.habermaninstitute.org/podcast-archive/2026/10/8/israels-upcoming-election-politics-parties-and-possibilities"
+    },
+    {
+     "text": "",
+     "url": "https://www.habermaninstitute.org/podcast-archive/2026/9/9/the-jewish-calendar-logic-complexity-and-the-wisdom-of-jewish-time"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.habermaninstitute.org/program-sponsorships",
+   "status": 200,
+   "final_url": "https://www.habermaninstitute.org/program-sponsorships",
+   "title": "Program Sponsors \u2014 Haberman Institute for Jewish Studies",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Recording Archive",
+     "url": "https://www.habermaninstitute.org/program-recordings"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.habermaninstitute.org/programs"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.habermaninstitute.org/programs",
+   "status": 200,
+   "final_url": "https://www.habermaninstitute.org/currentlectures",
+   "title": "Current Lectures New \u2014 Haberman Institute for Jewish Studies",
+   "dates": 18,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Recording Archive",
+     "url": "https://www.habermaninstitute.org/program-recordings"
+    },
+    {
+     "text": "Program Sponsors",
+     "url": "https://www.habermaninstitute.org/program-sponsorships"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.habermaninstitute.org/programs"
+    },
+    {
+     "text": "Nov \n 30",
+     "url": "https://www.habermaninstitute.org/events2627/2026/9/3/the-other-ellis-island-jewish-immigration-through-galveston-texas"
+    },
+    {
+     "text": "Dec \n 9",
+     "url": "https://www.habermaninstitute.org/events2627/2026/10/15/jews-and-the-american-revolution-washingtons-correspondence-with-the-jews-of-newport"
+    },
+    {
+     "text": "Dec \n 14",
+     "url": "https://www.habermaninstitute.org/events2627/2026/12/27/beyond-exceptionalism-antisemitism-education-and-the-american-jewish-future-event"
+    },
+    {
+     "text": "Dec \n 16",
+     "url": "https://www.habermaninstitute.org/events2627/2026/12/16/author-talk-with-james-loeffler-exceptional-hatred-antisemitism-and-the-fight-over-free-speech-in-modern-america"
+    },
+    {
+     "text": "Jan \n 13",
+     "url": "https://www.habermaninstitute.org/events2627/2027/1/13/breaking-the-stained-glass-ceiling-when-women-became-orthodox-rabbis"
+    },
+    {
+     "text": "Jan \n 20",
+     "url": "https://www.habermaninstitute.org/events2627/2027/1/20/what-we-talk-about-when-we-talk-about-ai"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.habermaninstitute.org/events2627/2026/9/3/the-other-ellis-island-jewish-immigration-through-galveston-texas",
+   "status": 200,
+   "final_url": "https://www.habermaninstitute.org/events2627/2026/9/3/the-other-ellis-island-jewish-immigration-through-galveston-texas",
+   "title": "The Other Ellis Island:  Jewish Immigration Through Galveston, Texas \u2014 Haberman Institute for Jewish Studies",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "The Other Ellis Island:  Jewish Immigration Through Galveston, Texas \u2014 Haberman Institute for Jewish Studies",
+     "start": "2026-11-30T19:30:00-0500",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.habermaninstitute.org/events2627/2026/9/3/the-other-ellis-island-jewish-immigration-through-galveston-texas?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Recording Archive",
+     "url": "https://www.habermaninstitute.org/program-recordings"
+    },
+    {
+     "text": "Program Sponsors",
+     "url": "https://www.habermaninstitute.org/program-sponsorships"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.habermaninstitute.org/programs"
+    },
+    {
+     "text": "Back to All Events",
+     "url": "https://www.habermaninstitute.org/events2627"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Other%20Ellis%20Island%3A%20%20Jewish%20Immigration%20Through%20Galveston%2C%20Texas&dates=20261201T003000Z/20261201T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.habermaninstitute.org/events2627/2026/9/3/the-other-ellis-island-jewish-immigration-through-galveston-texas?format=ical"
+    },
+    {
+     "text": "The Jewish History of Atlanta: Jews in the Melting Pot of Di",
+     "url": "https://www.habermaninstitute.org/events2627/2026/8/10/the-jewish-history-of-atlanta-jews-in-the-melting-pot-of-dixie"
+    },
+    {
+     "text": "Jews and the American Revolution: Washington's Correspondenc",
+     "url": "https://www.habermaninstitute.org/events2627/2026/10/15/jews-and-the-american-revolution-washingtons-correspondence-with-the-jews-of-newport"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.habermaninstitute.org/program-recordings"
+}

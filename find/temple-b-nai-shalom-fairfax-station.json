@@ -1,0 +1,442 @@
+{
+ "row": "98",
+ "name": "Temple B'nai Shalom (Fairfax Station)",
+ "seed_url": "https://templebnaishalom.shulcloud.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:43Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132873b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.tbs-online.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.tbs-online.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.tbs-online.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n        <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"Home\" />\n    \n        <title>Temple B&#039;nai Shalom</title>\n    \n    \n    "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://templebnaishalom.shulcloud.com",
+   "status": 200,
+   "final_url": "https://www.tbs-online.org/",
+   "title": "Temple B'nai Shalom",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.tbs-online.org/cal.php"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.tbs-online.org/calendar"
+    },
+    {
+     "text": "Shabbat  FamilyWorship Service with Children's Birthday Bles",
+     "url": "https://www.tbs-online.org/event/shabbat-familyworship-service-with-children39s-birthday-blessings---bring-your-menorah.html"
+    },
+    {
+     "text": "Shabbat Worship Services - 8th Day Chanukah -bring your meno",
+     "url": "https://www.tbs-online.org/event/8th-day-chanukah--bring-your-menorah.html"
+    },
+    {
+     "text": "John Zeitlin becomes Bar Mitzvah",
+     "url": "https://www.tbs-online.org/event/bar-mitzvah-of-john-zeitlin.html"
+    },
+    {
+     "text": "Shabbat Worship Service with Adult Anniversary blessings",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service-with-adult-anniversary-blessings3.html"
+    },
+    {
+     "text": "TBS Shabbat Worship Service at Home -Zoom Service",
+     "url": "https://www.tbs-online.org/event/zoom-shabbat-worship-service.html"
+    },
+    {
+     "text": "Family Shabbat Worship Service with Children's birthday bles",
+     "url": "https://www.tbs-online.org/event/family-shabbat-worship-service-with-children39s-birthday-blessings1.html"
+    },
+    {
+     "text": "Shabbat Worship Service",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service7.html"
+    },
+    {
+     "text": "Brayden Roberts becomes Bar Mitzvah",
+     "url": "https://www.tbs-online.org/event/bar-mitzvah-of-brayden-roberts.html"
+    },
+    {
+     "text": "Social Action Shabbat Worship Service with Adult Anniversary",
+     "url": "https://www.tbs-online.org/event/social-action-shabbat-worship-service.html"
+    },
+    {
+     "text": "Shabbat Worship Service",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service16.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.tbs-online.org/cal.php",
+   "status": 200,
+   "final_url": "https://www.tbs-online.org/calendar",
+   "title": "Calendar - Temple B'nai Shalom",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.tbs-online.org/cal.php"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.tbs-online.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.tbs-online.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.tbs-online.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "No Religious School",
+     "url": "https://www.tbs-online.org/event/no-religious-school12.html"
+    },
+    {
+     "text": "No Small Group Hebrew",
+     "url": "https://www.tbs-online.org/event/no-small-group-hebrew12.html"
+    },
+    {
+     "text": "No Small Group Hebrew",
+     "url": "https://www.tbs-online.org/event/no-small-group-hebrew13.html"
+    },
+    {
+     "text": "Mac and Cheese Collection begins",
+     "url": "https://www.tbs-online.org/event/mac-and-cheese-collection-begins.html"
+    },
+    {
+     "text": "Office Closed",
+     "url": "https://www.tbs-online.org/event/office-closed12.html"
+    },
+    {
+     "text": "No Small Group Hebrew",
+     "url": "https://www.tbs-online.org/event/no-small-group-hebrew14.html"
+    },
+    {
+     "text": "No Small Group Hebrew",
+     "url": "https://www.tbs-online.org/event/no-small-group-hebrew15.html"
+    },
+    {
+     "text": "office closed",
+     "url": "https://www.tbs-online.org/event/office-closed14.html"
+    },
+    {
+     "text": "Office Closed",
+     "url": "https://www.tbs-online.org/event/office-closed16.html"
+    },
+    {
+     "text": "No Religious School",
+     "url": "https://www.tbs-online.org/event/no-religious-school13.html"
+    },
+    {
+     "text": "1st Night of Chanukah",
+     "url": "https://www.tbs-online.org/event/1st-night-of-chanukah.html"
+    },
+    {
+     "text": "2nd night of Chanukah",
+     "url": "https://www.tbs-online.org/event/2nd-night-of-chanukah.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.tbs-online.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-21"
+    },
+    {
+     "text": "",
+     "url": "https://www.tbs-online.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-05"
+    },
+    {
+     "text": "LIFE Presents: Israeli Election - What Happens Now? (CANCELL",
+     "url": "https://www.tbs-online.org/event/life-presents-a-follow-up-on-israels-election-process.html"
+    },
+    {
+     "text": "Religious School Committee Mtg @ TBS",
+     "url": "https://www.tbs-online.org/event/religious-school-committee-mtg3.html"
+    },
+    {
+     "text": "Post Confirmation Class",
+     "url": "https://www.tbs-online.org/event/post-confirmation-class4.html"
+    },
+    {
+     "text": "Thanksgiving Service at Abiding Presence - 40th Anniversary",
+     "url": "https://www.tbs-online.org/event/thanksgiving-service-at-abiding-presence---41st-anniversary.html"
+    },
+    {
+     "text": "Shabbat Worship Service",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service15.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.tbs-online.org/calendar",
+   "status": 200,
+   "final_url": "https://www.tbs-online.org/calendar",
+   "title": "Calendar - Temple B'nai Shalom",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.tbs-online.org/cal.php"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.tbs-online.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.tbs-online.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.tbs-online.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "No Religious School",
+     "url": "https://www.tbs-online.org/event/no-religious-school12.html"
+    },
+    {
+     "text": "No Small Group Hebrew",
+     "url": "https://www.tbs-online.org/event/no-small-group-hebrew12.html"
+    },
+    {
+     "text": "No Small Group Hebrew",
+     "url": "https://www.tbs-online.org/event/no-small-group-hebrew13.html"
+    },
+    {
+     "text": "Mac and Cheese Collection begins",
+     "url": "https://www.tbs-online.org/event/mac-and-cheese-collection-begins.html"
+    },
+    {
+     "text": "Office Closed",
+     "url": "https://www.tbs-online.org/event/office-closed12.html"
+    },
+    {
+     "text": "No Small Group Hebrew",
+     "url": "https://www.tbs-online.org/event/no-small-group-hebrew14.html"
+    },
+    {
+     "text": "No Small Group Hebrew",
+     "url": "https://www.tbs-online.org/event/no-small-group-hebrew15.html"
+    },
+    {
+     "text": "office closed",
+     "url": "https://www.tbs-online.org/event/office-closed14.html"
+    },
+    {
+     "text": "Office Closed",
+     "url": "https://www.tbs-online.org/event/office-closed16.html"
+    },
+    {
+     "text": "No Religious School",
+     "url": "https://www.tbs-online.org/event/no-religious-school13.html"
+    },
+    {
+     "text": "1st Night of Chanukah",
+     "url": "https://www.tbs-online.org/event/1st-night-of-chanukah.html"
+    },
+    {
+     "text": "2nd night of Chanukah",
+     "url": "https://www.tbs-online.org/event/2nd-night-of-chanukah.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.tbs-online.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-21"
+    },
+    {
+     "text": "",
+     "url": "https://www.tbs-online.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-05"
+    },
+    {
+     "text": "LIFE Presents: Israeli Election - What Happens Now? (CANCELL",
+     "url": "https://www.tbs-online.org/event/life-presents-a-follow-up-on-israels-election-process.html"
+    },
+    {
+     "text": "Religious School Committee Mtg @ TBS",
+     "url": "https://www.tbs-online.org/event/religious-school-committee-mtg3.html"
+    },
+    {
+     "text": "Post Confirmation Class",
+     "url": "https://www.tbs-online.org/event/post-confirmation-class4.html"
+    },
+    {
+     "text": "Thanksgiving Service at Abiding Presence - 40th Anniversary",
+     "url": "https://www.tbs-online.org/event/thanksgiving-service-at-abiding-presence---41st-anniversary.html"
+    },
+    {
+     "text": "Shabbat Worship Service",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service15.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.tbs-online.org/event/shabbat-familyworship-service-with-children39s-birthday-blessings---bring-your-menorah.html",
+   "status": 200,
+   "final_url": "https://www.tbs-online.org/event/shabbat-familyworship-service-with-children39s-birthday-blessings---bring-your-menorah.html",
+   "title": "Shabbat  FamilyWorship Service with Children's Birthday Blessings - Bring Your Menorah - Event - Temple B'nai Shalom",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.tbs-online.org/cal.php"
+    },
+    {
+     "text": "",
+     "url": "https://www.tbs-online.org/event/shabbat-familyworship-service-with-children39s-birthday-blessings---bring-your-menorah.html?action=download"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.tbs-online.org/calendar"
+    },
+    {
+     "text": "Shabbat  FamilyWorship Service with Children's Birthday Bles",
+     "url": "https://www.tbs-online.org/event/shabbat-familyworship-service-with-children39s-birthday-blessings---bring-your-menorah.html"
+    },
+    {
+     "text": "Shabbat Worship Services - 8th Day Chanukah -bring your meno",
+     "url": "https://www.tbs-online.org/event/8th-day-chanukah--bring-your-menorah.html"
+    },
+    {
+     "text": "John Zeitlin becomes Bar Mitzvah",
+     "url": "https://www.tbs-online.org/event/bar-mitzvah-of-john-zeitlin.html"
+    },
+    {
+     "text": "Shabbat Worship Service with Adult Anniversary blessings",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service-with-adult-anniversary-blessings3.html"
+    },
+    {
+     "text": "TBS Shabbat Worship Service at Home -Zoom Service",
+     "url": "https://www.tbs-online.org/event/zoom-shabbat-worship-service.html"
+    },
+    {
+     "text": "Family Shabbat Worship Service with Children's birthday bles",
+     "url": "https://www.tbs-online.org/event/family-shabbat-worship-service-with-children39s-birthday-blessings1.html"
+    },
+    {
+     "text": "Shabbat Worship Service",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service7.html"
+    },
+    {
+     "text": "Brayden Roberts becomes Bar Mitzvah",
+     "url": "https://www.tbs-online.org/event/bar-mitzvah-of-brayden-roberts.html"
+    },
+    {
+     "text": "Social Action Shabbat Worship Service with Adult Anniversary",
+     "url": "https://www.tbs-online.org/event/social-action-shabbat-worship-service.html"
+    },
+    {
+     "text": "Shabbat Worship Service",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service16.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.tbs-online.org/event/8th-day-chanukah--bring-your-menorah.html",
+   "status": 200,
+   "final_url": "https://www.tbs-online.org/event/8th-day-chanukah--bring-your-menorah.html",
+   "title": "Shabbat Worship Services - 8th Day Chanukah -bring your menorah! - Event - Temple B'nai Shalom",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.tbs-online.org/cal.php"
+    },
+    {
+     "text": "",
+     "url": "https://www.tbs-online.org/event/8th-day-chanukah--bring-your-menorah.html?action=download"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.tbs-online.org/calendar"
+    },
+    {
+     "text": "Shabbat  FamilyWorship Service with Children's Birthday Bles",
+     "url": "https://www.tbs-online.org/event/shabbat-familyworship-service-with-children39s-birthday-blessings---bring-your-menorah.html"
+    },
+    {
+     "text": "Shabbat Worship Services - 8th Day Chanukah -bring your meno",
+     "url": "https://www.tbs-online.org/event/8th-day-chanukah--bring-your-menorah.html"
+    },
+    {
+     "text": "John Zeitlin becomes Bar Mitzvah",
+     "url": "https://www.tbs-online.org/event/bar-mitzvah-of-john-zeitlin.html"
+    },
+    {
+     "text": "Shabbat Worship Service with Adult Anniversary blessings",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service-with-adult-anniversary-blessings3.html"
+    },
+    {
+     "text": "TBS Shabbat Worship Service at Home -Zoom Service",
+     "url": "https://www.tbs-online.org/event/zoom-shabbat-worship-service.html"
+    },
+    {
+     "text": "Family Shabbat Worship Service with Children's birthday bles",
+     "url": "https://www.tbs-online.org/event/family-shabbat-worship-service-with-children39s-birthday-blessings1.html"
+    },
+    {
+     "text": "Shabbat Worship Service",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service7.html"
+    },
+    {
+     "text": "Brayden Roberts becomes Bar Mitzvah",
+     "url": "https://www.tbs-online.org/event/bar-mitzvah-of-brayden-roberts.html"
+    },
+    {
+     "text": "Social Action Shabbat Worship Service with Adult Anniversary",
+     "url": "https://www.tbs-online.org/event/social-action-shabbat-worship-service.html"
+    },
+    {
+     "text": "Shabbat Worship Service",
+     "url": "https://www.tbs-online.org/event/shabbat-worship-service16.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.tbs-online.org/cal.php"
+}

@@ -1,0 +1,481 @@
+{
+ "row": "134",
+ "name": "JewishROC (Jewish Rockville Outreach Center)",
+ "seed_url": "https://jewishroc.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:06Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 124806b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.jewishroc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.jewishroc.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.jewishroc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jewishroc.org",
+   "status": 200,
+   "final_url": "https://www.jewishroc.org/",
+   "title": "JewishROC",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Schedule",
+     "url": "https://www.jewishroc.org/events-2-0v68G"
+    },
+    {
+     "text": "Upcoming",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events"
+    },
+    {
+     "text": "Folder: \n Holidays & Events",
+     "url": "https://www.jewishroc.org/holidays-events"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.jewishroc.org/events-2-0v68G",
+   "status": 200,
+   "final_url": "https://www.jewishroc.org/events-2-0v68G",
+   "title": "Schedule \u2014 JewishROC",
+   "dates": 74,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-54hzd-pd8sy-64sj3-yyss5-24fnn-brlyg?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-hhd3g-63asf-86jc7-fh9eb-8rf2d-sdy22-bs45e-sjpdm-la63n?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-hhd3g-h8h7c-m9mte-m7ert-w8wgj-rkpha-228gb-3p8d6-6zyr8?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-le5pm-4eer5-faet2-5y9fe-g6khe-8krwz-gzkls-mhadf-yfp8h-er75y-59kra?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-cyc4g-c4jdd-pf6l6-ehhp9-ebylb-l8bgh-93jgn-46cbd?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-bbprb-zyekt-s8yaz-z7cyp?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-kc9ym-alh77-x6kzj-4ywmc-dpecx-fk59m-abb2t?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-42tyk-wxm5a-sbrj5-eh5ch?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-kc9ym-wnfkr-3f8sn-x52ed-gp6yy?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-kc9ym-wnfkr-p96by-ynwte-l9zze-catxt-4nnaj-rrr6n-rzrta-5968x?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-54hzd-pd8sy-64sj3-yyss5-24fnn-brlyg-yrx8d?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-hhd3g-63asf-86jc7-fh9eb-8rf2d-sdy22-bs45e-sjpdm-la63n-fbdmt?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-hhd3g-h8h7c-m9mte-m7ert-w8wgj-rkpha-228gb-3p8d6-6zyr8-hr67r?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-cyc4g-c4jdd-pf6l6-ehhp9-ebylb-l8bgh-93jgn-46cbd-2frln?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-bbprb-zyekt-s8yaz-z7cyp-xw8kx?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-kc9ym-alh77-x6kzj-4ywmc-dpecx-fk59m-abb2t-8ed2n?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-42tyk-mc7rk-scbsg-dgygj?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-kc9ym-wnfkr-3f8sn-syb3s-jay2x?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-kc9ym-wnfkr-p96by-ynwte-l9zze-6yrzr?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-54hzd-pd8sy-64sj3-yyss5-24fnn-brlyg-yrx8d-yz5f2?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-hhd3g-63asf-86jc7-fh9eb-8rf2d-sdy22-bs45e-sjpdm-la63n-fbdmt-fe544?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-hhd3g-h8h7c-m9mte-m7ert-w8wgj-rkpha-228gb-3p8d6-6zyr8-hr67r-rebzh?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-cyc4g-c4jdd-pf6l6-ehhp9-ebylb-l8bgh-93jgn-46cbd-2frln-clfez?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-bbprb-zyekt-s8yaz-z7cyp-xw8kx-3ybk3?format=ical",
+    "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-kc9ym-alh77-x6kzj-4ywmc-dpecx-fk59m-abb2t-8ed2n-dfgem?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events"
+    },
+    {
+     "text": "Folder: \n Holidays & Events",
+     "url": "https://www.jewishroc.org/holidays-events"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-54hzd-pd8sy-64sj3-yyss5-24fnn-brlyg"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Tanach%3A%20Book%20of%20Isaiah%20&dates=20261129T150000Z/20261129T160000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-54hzd-pd8sy-64sj3-yyss5-24fnn-brlyg?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-hhd3g-63asf-86jc7-fh9eb-8rf2d-sdy22-bs45e-sjpdm-la63n"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Contemporary%20Issues%20In%20Jewish%20Law%20&dates=20261129T160000Z/20261129T170000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-hhd3g-63asf-86jc7-fh9eb-8rf2d-sdy22-bs45e-sjpdm-la63n?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-hhd3g-h8h7c-m9mte-m7ert-w8wgj-rkpha-228gb-3p8d6-6zyr8"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Proverbs%20with%20the%20Vilna%20Gaon%20&dates=20261130T003000Z/20261130T020000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-hhd3g-h8h7c-m9mte-m7ert-w8wgj-rkpha-228gb-3p8d6-6zyr8?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-le5pm-4eer5-faet2-5y9fe-g6khe-8krwz-gzkls-mhadf-yfp8h-er75y-59kra"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Daily%20Morning%20Class%20&dates=20261130T140000Z/20261130T160000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-le5pm-4eer5-faet2-5y9fe-g6khe-8krwz-gzkls-mhadf-yfp8h-er75y-59kra?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-cyc4g-c4jdd-pf6l6-ehhp9-ebylb-l8bgh-93jgn-46cbd"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Advanced%20Kabbalah%3A%20Book%20of%20Yetzirah%20&dates=20261201T003000Z/20261201T020000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-cyc4g-c4jdd-pf6l6-ehhp9-ebylb-l8bgh-93jgn-46cbd?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-bbprb-zyekt-s8yaz-z7cyp"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Parasha%20of%20the%20Week%20Part%20I%20&dates=20261202T003000Z/20261202T020000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-bbprb-zyekt-s8yaz-z7cyp?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-kc9ym-alh77-x6kzj-4ywmc-dpecx-fk59m-abb2t"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Classic%20Kabbalah%20101%20&dates=20261203T003000Z/20261203T020000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-kc9ym-alh77-x6kzj-4ywmc-dpecx-fk59m-abb2t?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/events-2-0v68G/tanach-book-of-isaiah-1-syr8l-ge53x-6b7ch-26zp6-42tyk-wxm5a-sbrj5-eh5ch"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Kabbalah%20in%20the%20Weekly%20Parasha%20&dates=20261204T003000Z/20261204T020000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.jewishroc.org/holidays-upcoming-events",
+   "status": 200,
+   "final_url": "https://www.jewishroc.org/holidays-upcoming-events",
+   "title": "Upcoming \u2014 JewishROC",
+   "dates": 34,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b-z8fb4?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/hoshana-rabbah?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/pizza-in-the-sukkah?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-tmxch?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-gbbxl?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-p9928-f7tfw?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-p9928?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-zac5d?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-nngp5?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-49zzy-frtkk?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-49zzy?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/worldwide-tisha-bav-event?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/purim-party-whyac-z7nlx?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/purim-party-whyac?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Schedule",
+     "url": "https://www.jewishroc.org/events-2-0v68G"
+    },
+    {
+     "text": "Folder: \n Holidays & Events",
+     "url": "https://www.jewishroc.org/holidays-events"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=End%20of%20Year%20Hanukkah%20Party&dates=20261206T223000Z/20261207T020000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b-z8fb4"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Zot%20Chanukkah%20&dates=20261212T163000Z/20261212T190000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b-z8fb4?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/hoshana-rabbah"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Hoshana%20Rabbah%20Special%20Learning%20&dates=20261002T001500Z/20261002T011500Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/hoshana-rabbah?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=BBQ%20In%20The%20Sukkah&dates=20261001T230000Z/20261002T001500Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/pizza-in-the-sukkah"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Pizza%20In%20The%20Sukkah%20&dates=20260928T230000Z/20260929T003000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/pizza-in-the-sukkah?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-tmxch"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Sukkot%20-%20Day%20I%20Morning%20Service%20w%2F%20Arba%20Minim&dates=20260926T123000Z/20260926T161500Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-tmxch?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-gbbxl"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Erev%20Sukkot%20-%20Yom%20Tov%20Diner%20in%20the%20Sukkah&dates=20260925T233000Z/20260926T013000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-gbbxl?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Erev%20Sukkot%20-%20Mincha%20%26amp%3B%20Maariv%20&dates=20260925T223000Z/20260925T233000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.jewishroc.org/holidays-events",
+   "status": 200,
+   "final_url": "https://www.jewishroc.org/holidays-upcoming-events",
+   "title": "Upcoming \u2014 JewishROC",
+   "dates": 34,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b-z8fb4?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/hoshana-rabbah?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/pizza-in-the-sukkah?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-tmxch?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-gbbxl?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-p9928-f7tfw?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-p9928?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-zac5d?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-nngp5?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-49zzy-frtkk?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-49zzy?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/worldwide-tisha-bav-event?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/purim-party-whyac-z7nlx?format=ical",
+    "https://www.jewishroc.org/holidays-upcoming-events/purim-party-whyac?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Schedule",
+     "url": "https://www.jewishroc.org/events-2-0v68G"
+    },
+    {
+     "text": "Folder: \n Holidays & Events",
+     "url": "https://www.jewishroc.org/holidays-events"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=End%20of%20Year%20Hanukkah%20Party&dates=20261206T223000Z/20261207T020000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b-z8fb4"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Zot%20Chanukkah%20&dates=20261212T163000Z/20261212T190000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609-kkp6b-z8fb4?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/hoshana-rabbah"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Hoshana%20Rabbah%20Special%20Learning%20&dates=20261002T001500Z/20261002T011500Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/hoshana-rabbah?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=BBQ%20In%20The%20Sukkah&dates=20261001T230000Z/20261002T001500Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/1c9mctda5a050wkcxvh7qsoghdz609?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/pizza-in-the-sukkah"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Pizza%20In%20The%20Sukkah%20&dates=20260928T230000Z/20260929T003000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/pizza-in-the-sukkah?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-tmxch"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Sukkot%20-%20Day%20I%20Morning%20Service%20w%2F%20Arba%20Minim&dates=20260926T123000Z/20260926T161500Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-tmxch?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-gbbxl"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Erev%20Sukkot%20-%20Yom%20Tov%20Diner%20in%20the%20Sukkah&dates=20260925T233000Z/20260926T013000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me-gbbxl?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.jewishroc.org/holidays-upcoming-events/erev-rosh-hashana-sept-11-yom-tov-dinner-w-new-year-mini-seder-k3yhz-p29wz-pshp5-4ps7b-cn9cm-kdgjc-87bb9-h27me"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Erev%20Sukkot%20-%20Mincha%20%26amp%3B%20Maariv%20&dates=20260925T223000Z/20260925T233000Z&location=11304%20Old%20Georgetown%20Road%2C%20North%20Bethesda%2C%20MD%2C%2020852%2C%20United%20States"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.jewishroc.org/events-2-0v68G"
+}

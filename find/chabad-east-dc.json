@@ -1,0 +1,58 @@
+{
+ "row": "67",
+ "name": "Chabad East DC",
+ "seed_url": "https://chabadeastdc.com/calendar/view/events.asp?cat=0&mosadid=11459&sectionid=4344135&tdate=11/20/2026",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:24Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129841b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://chabadeastdc.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://chabadeastdc.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://chabadeastdc.com/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://chabadeastdc.com/calendar/view/events.asp?cat=0&mosadid=11459&sectionid=4344135&tdate=11/20/2026",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  },
+  {
+   "url": "https://chabadeastdc.com/",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://chabadeastdc.com/calendar/view/events.asp?cat=0&mosadid=11459&sectionid=4344135&tdate=11/20/2026"
+}

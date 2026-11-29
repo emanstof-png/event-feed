@@ -1,0 +1,45 @@
+{
+ "row": "128",
+ "name": "Bethesda-Chevy Chase Jewish Community Group",
+ "seed_url": "https://bccjcg.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:02Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131823b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://bccjcg.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://bccjcg.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://bccjcg.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html>\n<head>\n\t<meta charset=\"UTF-8\">\n    <title>Bethesda-Chevy Chase Jewish Community Group (BCC-JCG) Home Page</title>\n    <link rel=\"shortcut icon\" href=\"/favicon.ico\">    \n<!--- link to external style sheet --->\t\n\t<link href=\"css/styles2.css\" type=\"text/css\" rel=\"stylesheet\"/> \n\t"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bccjcg.org",
+   "status": 200,
+   "final_url": "https://bccjcg.org/",
+   "title": "Bethesda-Chevy Chase Jewish Community Group (BCC-JCG) Home Page",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://bccjcg.org"
+}

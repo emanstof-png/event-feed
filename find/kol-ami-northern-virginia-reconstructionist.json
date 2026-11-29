@@ -1,0 +1,363 @@
+{
+ "row": "93",
+ "name": "Kol Ami (Northern Virginia Reconstructionist)",
+ "seed_url": "https://kolamivirginia.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:40Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122552b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.kolamivirginia.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.kolamivirginia.org/events/?ical=1",
+   "status": 200,
+   "events": 956,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//wp-events-plugin.com//7.7.1//EN\r\nTZID:America/New_York\r\nX-WR-TIMEZONE:America/New_York\r\nBEGIN:VEVENT\r\nUID:3651@kolamivirginia.org\r\nDTSTART;TZID=America/New_York:20240407T160000\r\nDTEND;TZID=America/New_York:20240407T183000\r\nDTSTAMP:20230823T193129Z\r\nURL:https:/"
+  },
+  {
+   "url": "https://www.kolamivirginia.org/?ical=1",
+   "status": 200,
+   "events": 209,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//wp-events-plugin.com//7.7.1//EN\r\nTZID:America/New_York\r\nX-WR-TIMEZONE:America/New_York\r\nBEGIN:VEVENT\r\nUID:5418@kolamivirginia.org\r\nDTSTART;TZID=America/New_York:20261129T090000\r\nDTEND;TZID=America/New_York:20261129T093000\r\nDTSTAMP:20250122T205248Z\r\nURL:https:/"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://kolamivirginia.org",
+   "status": 200,
+   "final_url": "https://www.kolamivirginia.org/",
+   "title": "Kol Ami, Reconstructionist Jewish Community in Northern VA",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.kolamivirginia.org/feed/",
+    "https://www.kolamivirginia.org/feed/atom/",
+    "https://www.kolamivirginia.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kolamivirginia.org%2F",
+    "https://www.kolamivirginia.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kolamivirginia.org%2F&format=xml",
+    "https://www.kolamivirginia.org/wp-json/wp/v2/pages/2"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.kolamivirginia.org/calendar/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kolamivirginia.org/events/shabbos-dinner-9/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kolamivirginia.org/events/18707/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-4-2026-12-07/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kolamivirginia.org/events/shabbat-morning-service-53/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kolamivirginia.org/events/tot-shabbat-2-2026-12-12/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kolamivirginia.org/events/shabbat-morning-service-54/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-4-2026-12-21/"
+    },
+    {
+     "text": "View Full Calendar",
+     "url": "https://www.kolamivirginia.org/calendar/upcoming-events/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.kolamivirginia.org/calendar/",
+   "status": 200,
+   "final_url": "https://www.kolamivirginia.org/calendar/upcoming-events/",
+   "title": "Upcoming Kol Ami Events | Northern Virginia Jewish Community",
+   "dates": 91,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.kolamivirginia.org/feed/",
+    "https://www.kolamivirginia.org/feed/atom/",
+    "https://www.kolamivirginia.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kolamivirginia.org%2Fcalendar%2Fupcoming-events%2F",
+    "https://www.kolamivirginia.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kolamivirginia.org%2Fcalendar%2Fupcoming-events%2F&format=xml",
+    "https://www.kolamivirginia.org/wp-json/wp/v2/pages/6"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.kolamivirginia.org/calendar/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kolamivirginia.org/calendar/upcoming-events/?mo=10&yr=2026"
+    },
+    {
+     "text": "",
+     "url": "https://www.kolamivirginia.org/calendar/upcoming-events/?mo=12&yr=2026"
+    },
+    {
+     "text": "1",
+     "url": "https://www.kolamivirginia.org/events/morning-minyan-2-2026-11-01/"
+    },
+    {
+     "text": "2",
+     "url": "https://www.kolamivirginia.org/events/2026-11-02/?scope=\u201dall\u201d"
+    },
+    {
+     "text": "Morning Minyan",
+     "url": "https://www.kolamivirginia.org/events/morning-minyan-2026-11-02/"
+    },
+    {
+     "text": "Lunchtime Learning with Rabbi Bruce Aft",
+     "url": "https://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-3-2026-11-02/"
+    },
+    {
+     "text": "Lunchtime Learning with Rabbi Bruce Aft",
+     "url": "https://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-4-2026-11-02/"
+    },
+    {
+     "text": "4",
+     "url": "https://www.kolamivirginia.org/events/morning-minyan-2026-11-04/"
+    },
+    {
+     "text": "6",
+     "url": "https://www.kolamivirginia.org/events/morning-minyan-2026-11-06/"
+    },
+    {
+     "text": "7",
+     "url": "https://www.kolamivirginia.org/events/2026-11-07/?scope=\u201dall\u201d"
+    },
+    {
+     "text": "Shabbat Morning Service",
+     "url": "https://www.kolamivirginia.org/events/shabbat-morning-service-38/"
+    },
+    {
+     "text": "Tot Shabbat",
+     "url": "https://www.kolamivirginia.org/events/tot-shabbat-2-2026-11-07/"
+    },
+    {
+     "text": "8",
+     "url": "https://www.kolamivirginia.org/events/morning-minyan-2-2026-11-08/"
+    },
+    {
+     "text": "9",
+     "url": "https://www.kolamivirginia.org/events/2026-11-09/?scope=\u201dall\u201d"
+    },
+    {
+     "text": "Morning Minyan",
+     "url": "https://www.kolamivirginia.org/events/morning-minyan-2026-11-09/"
+    },
+    {
+     "text": "Lunchtime Learning with Rabbi Bruce Aft",
+     "url": "https://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-3-2026-11-09/"
+    },
+    {
+     "text": "Lunchtime Learning with Rabbi Bruce Aft",
+     "url": "https://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-4-2026-11-09/"
+    },
+    {
+     "text": "11",
+     "url": "https://www.kolamivirginia.org/events/morning-minyan-2026-11-11/"
+    },
+    {
+     "text": "13",
+     "url": "https://www.kolamivirginia.org/events/2026-11-13/?scope=\u201dall\u201d"
+    },
+    {
+     "text": "Morning Minyan",
+     "url": "https://www.kolamivirginia.org/events/morning-minyan-2026-11-13/"
+    },
+    {
+     "text": "Shabbat Evening",
+     "url": "https://www.kolamivirginia.org/events/shabbos-dinner-8/"
+    },
+    {
+     "text": "15",
+     "url": "https://www.kolamivirginia.org/events/morning-minyan-2-2026-11-15/"
+    },
+    {
+     "text": "16",
+     "url": "https://www.kolamivirginia.org/events/2026-11-16/?scope=\u201dall\u201d"
+    },
+    {
+     "text": "Morning Minyan",
+     "url": "https://www.kolamivirginia.org/events/morning-minyan-2026-11-16/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.kolamivirginia.org/events/shabbos-dinner-9/",
+   "status": 200,
+   "final_url": "https://www.kolamivirginia.org/events/shabbos-dinner-9/",
+   "title": "Shabbat Evening | Kol Ami - Reconstructionist Jewish Community in Northern VA",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Shabbat Evening",
+     "start": "2026-12-04T18:00:00-05:00",
+     "url": "https://www.kolamivirginia.org/events/shabbos-dinner-9/"
+    }
+   ],
+   "hints": [
+    "https://www.kolamivirginia.org/feed/",
+    "https://www.kolamivirginia.org/feed/atom/",
+    "https://www.kolamivirginia.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kolamivirginia.org%2Fevents%2Fshabbos-dinner-9%2F",
+    "https://www.kolamivirginia.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kolamivirginia.org%2Fevents%2Fshabbos-dinner-9%2F&format=xml",
+    "webcal://www.kolamivirginia.org/events/shabbos-dinner-9/ical/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.kolamivirginia.org/calendar/"
+    },
+    {
+     "text": "Download ICS",
+     "url": "https://www.kolamivirginia.org/events/shabbos-dinner-9/ical/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&text=Shabbat+Evening&dates=20261204T180000/20261204T200000&details=Begin+your+Shabbat+with+music%2C+meaning%2C+and+togetherness%2C+led+by+Rachel+Friendly.%C2%A0+Afterward%2C+enjoy+a+relaxed%2C+delicious+dinner+and+a+chance+to+connect+with+others+in+the+warmth+of+community.+It%E2%80%99s+a+wonderful+opportunity+to+unwind%2C+share+stories%2C+and+enjoy+the+simple+joy+of+Shabbat+together.Please+%3Ca+href%3D%22https%3A%2F%2Fwww.signupgenius.com%2Fgo%2F8050F4CA5A82DA0FC1-65542306-shabbat%23%2F%22%3ERSVP%3C%2Fa%3E+to+let+us+know+how+many+will+be+coming+and+what+potluck+dish+you.For+location+information%2C+please%C2%A0%3Ca+title%3D%22Contact%22+href%3D%22https%3A%2F%2Fwww.kolamivirginia.org%2Fcontact%2F%22%3Econtact+us.%C2%A0%3C%2Fa%3E%26nbsp%3B&location=&trp=false&sprop=https%3A%2F%2Fwww.kolamivirginia.org%2Fevents%2Fshabbos-dinner-9%2F&sprop=name:Kol+Ami&ctz=America%2FNew_York"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://www.kolamivirginia.org/events/shabbos-dinner-9/ical/"
+    },
+    {
+     "text": "Office 365",
+     "url": "https://outlook.office.com/calendar/0/deeplink/compose?allday=false&body=Begin+your+Shabbat+with+music%2C+meaning%2C+and+togetherness%2C+led+by+Rachel+Friendly.%C2%A0+Afterward%2C+enjoy+a+relaxed%2C+delicious+dinner+and+a+chance+to+connect+with+others+in+the+warmth+of+community.+It%E2%80%99s+a+wonderful+opportunity+to+unwind%2C+share+stories%2C+and+enjoy+the+simple+joy+of+Shabbat+together.Please+%3Ca+href%3D%22https%3A%2F%2Fwww.signupgenius.com%2Fgo%2F8050F4CA5A82DA0FC1-65542306-shabbat%23%2F%22%3ERSVP%3C%2Fa%3E+to+let+us+know+how+many+will+be+coming+and+what+potluck+dish+you.For+location+information%2C+please%C2%A0%3Ca+title%3D%22Contact%22+href%3D%22https%3A%2F%2Fwww.kolamivirginia.org%2Fcontact%2F%22%3Econtact+us.%C2%A0%3C%2Fa%3E%26nbsp%3B&location=&path=/calendar/action/compose&rru=addevent&startdt=2026-12-04T18%3A00%3A00-05%3A00&enddt=2026-12-04T20%3A00%3A00-05%3A00&subject=Shabbat+Evening"
+    },
+    {
+     "text": "Outlook Live",
+     "url": "https://outlook.live.com/calendar/0/deeplink/compose?allday=false&body=Begin+your+Shabbat+with+music%2C+meaning%2C+and+togetherness%2C+led+by+Rachel+Friendly.%C2%A0+Afterward%2C+enjoy+a+relaxed%2C+delicious+dinner+and+a+chance+to+connect+with+others+in+the+warmth+of+community.+It%E2%80%99s+a+wonderful+opportunity+to+unwind%2C+share+stories%2C+and+enjoy+the+simple+joy+of+Shabbat+together.Please+%3Ca+href%3D%22https%3A%2F%2Fwww.signupgenius.com%2Fgo%2F8050F4CA5A82DA0FC1-65542306-shabbat%23%2F%22%3ERSVP%3C%2Fa%3E+to+let+us+know+how+many+will+be+coming+and+what+potluck+dish+you.For+location+information%2C+please%C2%A0%3Ca+title%3D%22Contact%22+href%3D%22https%3A%2F%2Fwww.kolamivirginia.org%2Fcontact%2F%22%3Econtact+us.%C2%A0%3C%2Fa%3E%26nbsp%3B&location=&path=/calendar/action/compose&rru=addevent&startdt=2026-12-04T18%3A00%3A00-05%3A00&enddt=2026-12-04T20%3A00%3A00-05%3A00&subject=Shabbat+Evening"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.kolamivirginia.org/events/18707/",
+   "status": 200,
+   "final_url": "https://www.kolamivirginia.org/events/18707/",
+   "title": "Hanukkah Celebration | Kol Ami - Reconstructionist Jewish Community in Northern VA",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Hanukkah Celebration",
+     "start": "2026-12-06T16:30:00-05:00",
+     "url": "https://www.kolamivirginia.org/events/18707/"
+    }
+   ],
+   "hints": [
+    "https://www.kolamivirginia.org/feed/",
+    "https://www.kolamivirginia.org/feed/atom/",
+    "https://www.kolamivirginia.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kolamivirginia.org%2Fevents%2F18707%2F",
+    "https://www.kolamivirginia.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kolamivirginia.org%2Fevents%2F18707%2F&format=xml",
+    "webcal://www.kolamivirginia.org/events/18707/ical/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.kolamivirginia.org/calendar/"
+    },
+    {
+     "text": "Download ICS",
+     "url": "https://www.kolamivirginia.org/events/18707/ical/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&text=Hanukkah+Celebration&dates=20261206T163000/20261206T183000&details=%3Cstrong%3ECelebrate+Hanukkah+with+Kol+Ami%21%3C%2Fstrong%3EJoin+us+for+an+evening+of+light%2C+music%2C+community%2C+and+celebration.%C2%A0+We%E2%80%99ll+light+the+Hanukkah+menorah+together%2C+enjoy+festive+food%2C+sing%2C+and+celebrate.For+more+information+or+to+join+in+the+festivities%2C+please+%3Ca+title%3D%22Contact+Kol+Ami%22+href%3D%22https%3A%2F%2Fwww.kolamivirginia.org%2Fcontact%2F%22%3Econtact+us.%3C%2Fa%3E&location=&trp=false&sprop=https%3A%2F%2Fwww.kolamivirginia.org%2Fevents%2F18707%2F&sprop=name:Kol+Ami&ctz=America%2FNew_York"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://www.kolamivirginia.org/events/18707/ical/"
+    },
+    {
+     "text": "Office 365",
+     "url": "https://outlook.office.com/calendar/0/deeplink/compose?allday=false&body=%3Cstrong%3ECelebrate+Hanukkah+with+Kol+Ami%21%3C%2Fstrong%3EJoin+us+for+an+evening+of+light%2C+music%2C+community%2C+and+celebration.%C2%A0+We%E2%80%99ll+light+the+Hanukkah+menorah+together%2C+enjoy+festive+food%2C+sing%2C+and+celebrate.For+more+information+or+to+join+in+the+festivities%2C+please+%3Ca+title%3D%22Contact+Kol+Ami%22+href%3D%22https%3A%2F%2Fwww.kolamivirginia.org%2Fcontact%2F%22%3Econtact+us.%3C%2Fa%3E&location=&path=/calendar/action/compose&rru=addevent&startdt=2026-12-06T16%3A30%3A00-05%3A00&enddt=2026-12-06T18%3A30%3A00-05%3A00&subject=Hanukkah+Celebration"
+    },
+    {
+     "text": "Outlook Live",
+     "url": "https://outlook.live.com/calendar/0/deeplink/compose?allday=false&body=%3Cstrong%3ECelebrate+Hanukkah+with+Kol+Ami%21%3C%2Fstrong%3EJoin+us+for+an+evening+of+light%2C+music%2C+community%2C+and+celebration.%C2%A0+We%E2%80%99ll+light+the+Hanukkah+menorah+together%2C+enjoy+festive+food%2C+sing%2C+and+celebrate.For+more+information+or+to+join+in+the+festivities%2C+please+%3Ca+title%3D%22Contact+Kol+Ami%22+href%3D%22https%3A%2F%2Fwww.kolamivirginia.org%2Fcontact%2F%22%3Econtact+us.%3C%2Fa%3E&location=&path=/calendar/action/compose&rru=addevent&startdt=2026-12-06T16%3A30%3A00-05%3A00&enddt=2026-12-06T18%3A30%3A00-05%3A00&subject=Hanukkah+Celebration"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-4-2026-12-07/",
+   "status": 200,
+   "final_url": "https://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-4-2026-12-07/",
+   "title": "Lunchtime Learning with Rabbi Bruce Aft | Kol Ami - Reconstructionist Jewish Community in Northern VA",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Lunchtime Learning with Rabbi Bruce Aft",
+     "start": "2026-12-07T12:30:00-05:00",
+     "url": "https://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-4-2026-12-07/"
+    }
+   ],
+   "hints": [
+    "https://www.kolamivirginia.org/feed/",
+    "https://www.kolamivirginia.org/feed/atom/",
+    "https://www.kolamivirginia.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kolamivirginia.org%2Fevents%2Flunchtime-learning-with-rabbi-bruce-aft-4-2026-12-07%2F",
+    "https://www.kolamivirginia.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kolamivirginia.org%2Fevents%2Flunchtime-learning-with-rabbi-bruce-aft-4-2026-12-07%2F&format=xml",
+    "webcal://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-4-2026-12-07/ical/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.kolamivirginia.org/calendar/"
+    },
+    {
+     "text": "Download ICS",
+     "url": "https://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-4-2026-12-07/ical/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&text=Lunchtime+Learning+with+Rabbi+Bruce+Aft%C2%A0&dates=20261207T123000/20261207T133000&details=Take+a+break+from+your+day+and+join+Rabbi+Bruce+Aft+for+lively+and+thought-provoking+conversations+about+contemporary+Jewish+topics.+Together%2C+we%E2%80%99ll+explore+how+Jewish+tradition+and+wisdom+connect+to+today%26%238217%3Bs+questions+and+issues.%3Cb%3EClasses+meet+Mondays+at+12%3A30+p.m.%3C%2Fb%3E%3Cb%3E%3C%2Fb%3E%3Cstrong%3E%3Ca+href%3D%22https%3A%2F%2Fkolaminova.breezechms.com%2Fform%2FLunchtimeLearn%22%3ERegister+here%3C%2Fa%3E%3C%2Fstrong%3E+to+be+added+to+the+class+list+and+receive+updates+about+upcoming+sessions+and+program+information.&location=&trp=false&sprop=https%3A%2F%2Fwww.kolamivirginia.org%2Fevents%2Flunchtime-learning-with-rabbi-bruce-aft-4-2026-12-07%2F&sprop=name:Kol+Ami&ctz=America%2FNew_York"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://www.kolamivirginia.org/events/lunchtime-learning-with-rabbi-bruce-aft-4-2026-12-07/ical/"
+    },
+    {
+     "text": "Office 365",
+     "url": "https://outlook.office.com/calendar/0/deeplink/compose?allday=false&body=Take+a+break+from+your+day+and+join+Rabbi+Bruce+Aft+for+lively+and+thought-provoking+conversations+about+contemporary+Jewish+topics.+Together%2C+we%E2%80%99ll+explore+how+Jewish+tradition+and+wisdom+connect+to+today%26%238217%3Bs+questions+and+issues.%3Cb%3EClasses+meet+Mondays+at+12%3A30+p.m.%3C%2Fb%3E%3Cb%3E%3C%2Fb%3E%3Cstrong%3E%3Ca+href%3D%22https%3A%2F%2Fkolaminova.breezechms.com%2Fform%2FLunchtimeLearn%22%3ERegister+here%3C%2Fa%3E%3C%2Fstrong%3E+to+be+added+to+the+class+list+and+receive+updates+about+upcoming+sessions+and+program+information.&location=&path=/calendar/action/compose&rru=addevent&startdt=2026-12-07T12%3A30%3A00-05%3A00&enddt=2026-12-07T13%3A30%3A00-05%3A00&subject=Lunchtime+Learning+with+Rabbi+Bruce+Aft%C2%A0"
+    },
+    {
+     "text": "Outlook Live",
+     "url": "https://outlook.live.com/calendar/0/deeplink/compose?allday=false&body=Take+a+break+from+your+day+and+join+Rabbi+Bruce+Aft+for+lively+and+thought-provoking+conversations+about+contemporary+Jewish+topics.+Together%2C+we%E2%80%99ll+explore+how+Jewish+tradition+and+wisdom+connect+to+today%26%238217%3Bs+questions+and+issues.%3Cb%3EClasses+meet+Mondays+at+12%3A30+p.m.%3C%2Fb%3E%3Cb%3E%3C%2Fb%3E%3Cstrong%3E%3Ca+href%3D%22https%3A%2F%2Fkolaminova.breezechms.com%2Fform%2FLunchtimeLearn%22%3ERegister+here%3C%2Fa%3E%3C%2Fstrong%3E+to+be+added+to+the+class+list+and+receive+updates+about+upcoming+sessions+and+program+information.&location=&path=/calendar/action/compose&rru=addevent&startdt=2026-12-07T12%3A30%3A00-05%3A00&enddt=2026-12-07T13%3A30%3A00-05%3A00&subject=Lunchtime+Learning+with+Rabbi+Bruce+Aft%C2%A0"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.kolamivirginia.org/calendar/"
+}

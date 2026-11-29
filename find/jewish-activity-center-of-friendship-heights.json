@@ -1,0 +1,44 @@
+{
+ "row": "102",
+ "name": "Jewish Activity Center of Friendship Heights",
+ "seed_url": "https://thejcenter.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:45Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131214b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://thejcenter.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://thejcenter.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://thejcenter.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://thejcenter.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://thejcenter.org"
+}

@@ -1,0 +1,44 @@
+{
+ "row": "23",
+ "name": "Jewish Genealogical Society of Greater Washington",
+ "seed_url": "https://jgsgw.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:12Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15252b); www.bing.com 0 hits (200, 131209b); lite.duckduckgo.com 0 hits (202, 15228b)",
+ "probes": [
+  {
+   "url": "https://jgsgw.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://jgsgw.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://jgsgw.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jgsgw.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://jgsgw.org"
+}

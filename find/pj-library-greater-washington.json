@@ -1,0 +1,110 @@
+{
+ "row": "153",
+ "name": "PJ Library Greater Washington",
+ "seed_url": "https://pjlibrary.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:19Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 123260b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://pjlibrary.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://pjlibrary.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://pjlibrary.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html lang=\"en\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\" >\r\n<head id=\"head\"><title>\r\n\tFree Books for Jewish Children and Their Families | PJ Library\r\n</title><meta name=\"description\" content=\"PJ Library mails free Jewish children's books & music to families with Jewish children as"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://pjlibrary.org",
+   "status": 200,
+   "final_url": "https://pjlibrary.org/home",
+   "title": "Free Books for Jewish Children and Their Families | PJ Library",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Get Together Program",
+     "url": "https://pjlibrary.org/gettogether"
+    },
+    {
+     "text": "Program Professional Dashboard",
+     "url": "https://prof.pjlibrary.org/Communities/Program-Professional-Resource-Center"
+    }
+   ],
+   "platform": "blackbaud",
+   "error": ""
+  },
+  {
+   "url": "https://pjlibrary.org/",
+   "status": 200,
+   "final_url": "https://pjlibrary.org/home",
+   "title": "Free Books for Jewish Children and Their Families | PJ Library",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Get Together Program",
+     "url": "https://pjlibrary.org/gettogether"
+    },
+    {
+     "text": "Program Professional Dashboard",
+     "url": "https://prof.pjlibrary.org/Communities/Program-Professional-Resource-Center"
+    }
+   ],
+   "platform": "blackbaud",
+   "error": ""
+  },
+  {
+   "url": "https://pjlibrary.org/gettogether",
+   "status": 200,
+   "final_url": "https://pjlibrary.org/gettogether",
+   "title": "Host Friends With PJ Library\u2019s Get Together Program | PJ Library",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Program Professional Dashboard",
+     "url": "https://prof.pjlibrary.org/Communities/Program-Professional-Resource-Center"
+    }
+   ],
+   "platform": "blackbaud",
+   "error": ""
+  },
+  {
+   "url": "https://prof.pjlibrary.org/Communities/Program-Professional-Resource-Center",
+   "status": 200,
+   "final_url": "https://prof.pjlibrary.org/log-on?returnurl=%2Fprogram-prof-resource-center&code=login_required",
+   "title": "Log in  | PP Resource Center",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://pjlibrary.org"
+}

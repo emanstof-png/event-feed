@@ -1,0 +1,266 @@
+{
+ "row": "91",
+ "name": "Agudas Achim Congregation",
+ "seed_url": "https://agudasachim-va.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:38Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 138527b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.agudasachim-va.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.agudasachim-va.org/events/?ical=1",
+   "status": 200,
+   "events": 50,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//wp-events-plugin.com//7.7.1//EN\r\nTZID:America/New_York\r\nX-WR-TIMEZONE:America/New_York\r\nBEGIN:VEVENT\r\nUID:2@agudasachim-va.org\r\nDTSTART;TZID=America/New_York:20251101T090000\r\nDTEND;TZID=America/New_York:20251101T090000\r\nDTSTAMP:20251023T152412Z\r\nURL:https://ww"
+  },
+  {
+   "url": "https://www.agudasachim-va.org/?ical=1",
+   "status": 200,
+   "events": 50,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//wp-events-plugin.com//7.7.1//EN\r\nTZID:America/New_York\r\nX-WR-TIMEZONE:America/New_York\r\nBEGIN:VEVENT\r\nUID:245@agudasachim-va.org\r\nDTSTART;TZID=America/New_York:20261129T090000\r\nDTEND;TZID=America/New_York:20261129T090000\r\nDTSTAMP:20251023T152442Z\r\nURL:https://"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://agudasachim-va.org",
+   "status": 200,
+   "final_url": "https://www.agudasachim-va.org/",
+   "title": "Agudas Achim Congregation - Alexandria, VA",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.agudasachim-va.org/feed/",
+    "https://www.agudasachim-va.org/feed/atom/",
+    "https://www.agudasachim-va.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.agudasachim-va.org%2F",
+    "https://www.agudasachim-va.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.agudasachim-va.org%2F&format=xml",
+    "https://www.agudasachim-va.org/wp-json/wp/v2/pages/2"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.agudasachim-va.org/calendar/"
+    },
+    {
+     "text": "Lifecycle Events",
+     "url": "https://www.agudasachim-va.org/jewish-life/lifecycle-events/"
+    },
+    {
+     "text": "Sisterhood Shabbat",
+     "url": "https://www.agudasachim-va.org/events/sisterhood-shabbat/"
+    }
+   ],
+   "platform": "wordpress shulcloud [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.agudasachim-va.org/calendar/",
+   "status": 200,
+   "final_url": "https://www.agudasachim-va.org/calendar/",
+   "title": "Calendar | Agudas Achim Congregation - Conservative Synagogue in Alexandria, VA",
+   "dates": 280,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.agudasachim-va.org/feed/",
+    "https://www.agudasachim-va.org/feed/atom/",
+    "https://www.agudasachim-va.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.agudasachim-va.org%2Fcalendar%2F",
+    "https://www.agudasachim-va.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.agudasachim-va.org%2Fcalendar%2F&format=xml",
+    "https://www.agudasachim-va.org/wp-json/wp/v2/pages/97"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Lifecycle Events",
+     "url": "https://www.agudasachim-va.org/jewish-life/lifecycle-events/"
+    },
+    {
+     "text": "",
+     "url": "https://www.agudasachim-va.org/calendar/?mo=10&yr=2026"
+    },
+    {
+     "text": "",
+     "url": "https://www.agudasachim-va.org/calendar/?mo=12&yr=2026"
+    },
+    {
+     "text": "1",
+     "url": "https://www.agudasachim-va.org/events/2026-11-01/"
+    },
+    {
+     "text": "Sunday Morning Minyan",
+     "url": "https://www.agudasachim-va.org/events/sunday-morning-minyan-2026-11-01/"
+    },
+    {
+     "text": "Tot Shabbat",
+     "url": "https://www.agudasachim-va.org/events/tot-shabbat-2026-09-05-2026-09-06-2026-09-07-2026-09-08-2026-09-09-2026-09-10-2026-09-11-2026-09-12-2026-09-13-2026-09-14-2026-09-15-2026-09-16-2026-09-17-2026-09-18-2026-09-19-2026-09-2-31-2026-11-01/"
+    },
+    {
+     "text": "Knitting Club",
+     "url": "https://www.agudasachim-va.org/events/knitting-club-2025-11-02-2025-11-09-2025-11-16-2025-11-23-2025-11-30-2025-12-07-2025-12-14-2025-12-21-2025-12-28-2026-01-04-2026-01-11-2026-01-18-2026-01-25-2026-02-01-2026-02-08-2026-02-25-2026-11-01/"
+    },
+    {
+     "text": "Evening Minyan",
+     "url": "https://www.agudasachim-va.org/events/evening-minyan-2026-11-01/"
+    },
+    {
+     "text": "2",
+     "url": "https://www.agudasachim-va.org/events/2026-11-02/"
+    },
+    {
+     "text": "Morning Minyan",
+     "url": "https://www.agudasachim-va.org/events/weekday-minyan-2026-11-02/"
+    },
+    {
+     "text": "Tot Shabbat",
+     "url": "https://www.agudasachim-va.org/events/tot-shabbat-2026-09-05-2026-09-06-2026-09-07-2026-09-08-2026-09-09-2026-09-10-2026-09-11-2026-09-12-2026-09-13-2026-09-14-2026-09-15-2026-09-16-2026-09-17-2026-09-18-2026-09-19-2026-09-2-01-2026-11-02/"
+    },
+    {
+     "text": "Evening Minyan",
+     "url": "https://www.agudasachim-va.org/events/evening-minyan-2026-11-02/"
+    },
+    {
+     "text": "3",
+     "url": "https://www.agudasachim-va.org/events/2026-11-03/"
+    },
+    {
+     "text": "Morning Minyan",
+     "url": "https://www.agudasachim-va.org/events/weekday-minyan-2026-11-03/"
+    },
+    {
+     "text": "Tot Shabbat",
+     "url": "https://www.agudasachim-va.org/events/tot-shabbat-2026-09-05-2026-09-06-2026-09-07-2026-09-08-2026-09-09-2026-09-10-2026-09-11-2026-09-12-2026-09-13-2026-09-14-2026-09-15-2026-09-16-2026-09-17-2026-09-18-2026-09-19-2026-09-2-02-2026-11-03/"
+    },
+    {
+     "text": "Evening Minyan",
+     "url": "https://www.agudasachim-va.org/events/evening-minyan-2026-11-03/"
+    },
+    {
+     "text": "4",
+     "url": "https://www.agudasachim-va.org/events/2026-11-04/"
+    },
+    {
+     "text": "Morning Minyan",
+     "url": "https://www.agudasachim-va.org/events/weekday-minyan-2026-11-04/"
+    },
+    {
+     "text": "Tot Shabbat",
+     "url": "https://www.agudasachim-va.org/events/tot-shabbat-2026-09-05-2026-09-06-2026-09-07-2026-09-08-2026-09-09-2026-09-10-2026-09-11-2026-09-12-2026-09-13-2026-09-14-2026-09-15-2026-09-16-2026-09-17-2026-09-18-2026-09-19-2026-09-2-03-2026-11-04/"
+    },
+    {
+     "text": "Evening Minyan",
+     "url": "https://www.agudasachim-va.org/events/evening-minyan-2026-11-04/"
+    },
+    {
+     "text": "5",
+     "url": "https://www.agudasachim-va.org/events/2026-11-05/"
+    },
+    {
+     "text": "Morning Minyan",
+     "url": "https://www.agudasachim-va.org/events/weekday-minyan-2026-11-05/"
+    },
+    {
+     "text": "Tot Shabbat",
+     "url": "https://www.agudasachim-va.org/events/tot-shabbat-2026-09-05-2026-09-06-2026-09-07-2026-09-08-2026-09-09-2026-09-10-2026-09-11-2026-09-12-2026-09-13-2026-09-14-2026-09-15-2026-09-16-2026-09-17-2026-09-18-2026-09-19-2026-09-2-04-2026-11-05/"
+    },
+    {
+     "text": "Israel after the Elections - What Next? Iran, Gaza and the A",
+     "url": "https://www.agudasachim-va.org/events/an-evening-with-dan-feferman-israel-the-middle-east-and-the-changing-regional-landscape/"
+    },
+    {
+     "text": "Evening Minyan",
+     "url": "https://www.agudasachim-va.org/events/evening-minyan-2026-11-05/"
+    }
+   ],
+   "platform": "wordpress shulcloud [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.agudasachim-va.org/jewish-life/lifecycle-events/",
+   "status": 200,
+   "final_url": "https://www.agudasachim-va.org/jewish-life/lifecycle-events/",
+   "title": "Lifecycle Events | Agudas Achim Congregation - Conservative Synagogue in Alexandria, VA",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.agudasachim-va.org/feed/",
+    "https://www.agudasachim-va.org/feed/atom/",
+    "https://www.agudasachim-va.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.agudasachim-va.org%2Fjewish-life%2Flifecycle-events%2F",
+    "https://www.agudasachim-va.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.agudasachim-va.org%2Fjewish-life%2Flifecycle-events%2F&format=xml",
+    "https://www.agudasachim-va.org/wp-json/wp/v2/pages/51"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.agudasachim-va.org/calendar/"
+    }
+   ],
+   "platform": "wordpress shulcloud [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.agudasachim-va.org/events/sisterhood-shabbat/",
+   "status": 200,
+   "final_url": "https://www.agudasachim-va.org/events/sisterhood-shabbat/",
+   "title": "Sisterhood Shabbat | Agudas Achim Congregation - Conservative Synagogue in Alexandria, VA",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Sisterhood Shabbat",
+     "start": "2027-01-16T09:00:00-05:00",
+     "url": "https://www.agudasachim-va.org/events/sisterhood-shabbat/"
+    }
+   ],
+   "hints": [
+    "https://www.agudasachim-va.org/feed/",
+    "https://www.agudasachim-va.org/feed/atom/",
+    "https://www.agudasachim-va.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.agudasachim-va.org%2Fevents%2Fsisterhood-shabbat%2F",
+    "https://www.agudasachim-va.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.agudasachim-va.org%2Fevents%2Fsisterhood-shabbat%2F&format=xml",
+    "webcal://www.agudasachim-va.org/events/sisterhood-shabbat/ical/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.agudasachim-va.org/calendar/"
+    },
+    {
+     "text": "Lifecycle Events",
+     "url": "https://www.agudasachim-va.org/jewish-life/lifecycle-events/"
+    },
+    {
+     "text": "Download ICS",
+     "url": "https://www.agudasachim-va.org/events/sisterhood-shabbat/ical/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&text=Sisterhood+Shabbat&dates=20270116T090000/20270116T130000&details=Sisterhood+Shabbat+will+take+place+on+January+16%2C+2027%2C+and%2C+as+has+been+our+custom%2C+we+would+like+Sisterhood+members+to+take+as+many+roles+as+possible+in+conducting+the+service.%C2%A0+Attached+is+a+chart+showing+all+the+roles+are+available.%C2%A0+Please+contact+me+by+email+%28%3Ca+href%3D%22mailto%3Alenore.garon%40gmail.com%22%3Elenore.garon%40gmail.com%3C%2Fa%3E%29+or+phone+or+text+%28703-869-8475%29+to+tell+me+what+you+would+like+to+do.Positions+are+first-come%2C+first-served.%C2%A0+Some+of+these+positions+have+been+done+by+the+same+person+for+several+years%2C+and+if+you+are+first%2C+you%E2%80%99ll+do+it+again.%C2%A0+But+I+STRONGLY+encourage+those+of+you+who+have+never+before+participated+or+who+have+only+ever+done+one+thing+to+try+something+new%21%C2%A0+There+are+plenty+of+people+available+to+help+you%2C+and+Hazzan+Dienstfrey+can+direct+you+to+a+website+on+which+every+part+of+the+service+is+recorded.Please+find+the+sign-up+below%2C%3Ca+href%3D%22https%3A%2F%2Fwww.agudasachim-va.org%2Fwp-content%2Fuploads%2F2026%2F11%2FSisterhood-Shabbat-template-for-circulating.pdf%22%3ESisterhood+Shabbat+template+for+circulating%3C%2Fa%3E%26nbsp%3B&location=&trp=false&sprop=https%3A%2F%2Fwww.agudasachim-va.org%2Fevents%2Fsisterhood-shabbat%2F&sprop=name:Agudas+Achim+Congregation&ctz=America%2FNew_York"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://www.agudasachim-va.org/events/sisterhood-shabbat/ical/"
+    },
+    {
+     "text": "Office 365",
+     "url": "https://outlook.office.com/calendar/0/deeplink/compose?allday=false&body=Sisterhood+Shabbat+will+take+place+on+January+16%2C+2027%2C+and%2C+as+has+been+our+custom%2C+we+would+like+Sisterhood+members+to+take+as+many+roles+as+possible+in+conducting+the+service.%C2%A0+Attached+is+a+chart+showing+all+the+roles+are+available.%C2%A0+Please+contact+me+by+email+%28%3Ca+href%3D%22mailto%3Alenore.garon%40gmail.com%22%3Elenore.garon%40gmail.com%3C%2Fa%3E%29+or+phone+or+text+%28703-869-8475%29+to+tell+me+what+you+would+like+to+do.Positions+are+first-come%2C+first-served.%C2%A0+Some+of+these+positions+have+been+done+by+the+same+person+for+several+years%2C+and+if+you+are+first%2C+you%E2%80%99ll+do+it+again.%C2%A0+But+I+STRONGLY+encourage+those+of+you+who+have+never+before+participated+or+who+have+only+ever+done+one+thing+to+try+something+new%21%C2%A0+There+are+plenty+of+people+available+to+help+you%2C+and+Hazzan+Dienstfrey+can+direct+you+to+a+website+on+which+every+part+of+the+service+is+recorded.Please+find+the+sign-up+below%2C%3Ca+href%3D%22https%3A%2F%2Fwww.agudasachim-va.org%2Fwp-content%2Fuploads%2F2026%2F11%2FSisterhood-Shabbat-template-for-circulating.pdf%22%3ESisterhood+Shabbat+template+for+circulating%3C%2Fa%3E%26nbsp%3B&location=&path=/calendar/action/compose&rru=addevent&startdt=2027-01-16T09%3A00%3A00-05%3A00&enddt=2027-01-16T13%3A00%3A00-05%3A00&subject=Sisterhood+Shabbat"
+    },
+    {
+     "text": "Outlook Live",
+     "url": "https://outlook.live.com/calendar/0/deeplink/compose?allday=false&body=Sisterhood+Shabbat+will+take+place+on+January+16%2C+2027%2C+and%2C+as+has+been+our+custom%2C+we+would+like+Sisterhood+members+to+take+as+many+roles+as+possible+in+conducting+the+service.%C2%A0+Attached+is+a+chart+showing+all+the+roles+are+available.%C2%A0+Please+contact+me+by+email+%28%3Ca+href%3D%22mailto%3Alenore.garon%40gmail.com%22%3Elenore.garon%40gmail.com%3C%2Fa%3E%29+or+phone+or+text+%28703-869-8475%29+to+tell+me+what+you+would+like+to+do.Positions+are+first-come%2C+first-served.%C2%A0+Some+of+these+positions+have+been+done+by+the+same+person+for+several+years%2C+and+if+you+are+first%2C+you%E2%80%99ll+do+it+again.%C2%A0+But+I+STRONGLY+encourage+those+of+you+who+have+never+before+participated+or+who+have+only+ever+done+one+thing+to+try+something+new%21%C2%A0+There+are+plenty+of+people+available+to+help+you%2C+and+Hazzan+Dienstfrey+can+direct+you+to+a+website+on+which+every+part+of+the+service+is+recorded.Please+find+the+sign-up+below%2C%3Ca+href%3D%22https%3A%2F%2Fwww.agudasachim-va.org%2Fwp-content%2Fuploads%2F2026%2F11%2FSisterhood-Shabbat-template-for-circulating.pdf%22%3ESisterhood+Shabbat+template+for+circulating%3C%2Fa%3E%26nbsp%3B&location=&path=/calendar/action/compose&rru=addevent&startdt=2027-01-16T09%3A00%3A00-05%3A00&enddt=2027-01-16T13%3A00%3A00-05%3A00&subject=Sisterhood+Shabbat"
+    }
+   ],
+   "platform": "wordpress shulcloud [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.agudasachim-va.org/calendar/"
+}

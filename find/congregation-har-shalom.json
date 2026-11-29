@@ -1,0 +1,533 @@
+{
+ "row": "108",
+ "name": "Congregation Har Shalom",
+ "seed_url": "https://harshalom.org/calendar",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:49Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 123339b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.harshalom.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.harshalom.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.harshalom.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n        <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"Home\" />\n    \n        <title>Congregation Har Shalom</title>\n    \n    \n    <"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://harshalom.org/calendar",
+   "status": 200,
+   "final_url": "https://www.harshalom.org/calendar",
+   "title": "Calendar - Congregation Har Shalom",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.harshalom.org/cal.php"
+    },
+    {
+     "text": "Upcoming Events & Programs",
+     "url": "https://www.harshalom.org/events"
+    },
+    {
+     "text": "Young Families Events & Services",
+     "url": "https://www.harshalom.org/youngfamilies"
+    },
+    {
+     "text": "Youth Events & Services",
+     "url": "https://www.harshalom.org/youth"
+    },
+    {
+     "text": "Teen Events",
+     "url": "https://www.harshalom.org/teens"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.harshalom.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.harshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.harshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "Rabbi Deborah Sacks Mintz Scholar-in-Residence Weekend",
+     "url": "https://www.harshalom.org/event/rabbi-deborah-sacks-mintz-scholar-in-residence-weekend.html"
+    },
+    {
+     "text": "Sherman ECC CLOSED - Thanksgiving Break",
+     "url": "https://www.harshalom.org/event/sherman-ecc-closed---thanksgiving-break.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.harshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-21"
+    },
+    {
+     "text": "",
+     "url": "https://www.harshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-05"
+    },
+    {
+     "text": "Thanksgiving Service Project: Basket Delivery",
+     "url": "https://www.harshalom.org/event/thanksgiving-service-project-basket-delivery.html"
+    },
+    {
+     "text": "Mah Jongg and Mimosas",
+     "url": "https://www.harshalom.org/event/intro-to-mah-jongg.html"
+    },
+    {
+     "text": "K-4 Youth Program (Meet the Author - Karen Rostoker-Gruber)",
+     "url": "https://www.harshalom.org/event/k-4-youth-program-karch-author-visit.html"
+    },
+    {
+     "text": "Blueprint (Grade 8 & up)",
+     "url": "https://www.harshalom.org/event/blueprint-grade-8--up.html"
+    },
+    {
+     "text": "KindSoup for the Soul (Virtual)",
+     "url": "https://www.harshalom.org/event/kindsoup-for-the-soul.html"
+    },
+    {
+     "text": "New Schneider BM Rehearsal",
+     "url": "https://www.harshalom.org/event/new-schneider-bm-rehearsal.html"
+    },
+    {
+     "text": "Har Shalom Board Meeting",
+     "url": "https://www.harshalom.org/event/har-shalom-board-meeting5.html"
+    },
+    {
+     "text": "Sunflower Bakery - Pickup Location",
+     "url": "https://www.harshalom.org/event/sunflower-bakery---pickup-location2.html"
+    },
+    {
+     "text": "Reagan Stien BM Photos",
+     "url": "https://www.harshalom.org/event/reagan-stien-bm-photos.html"
+    },
+    {
+     "text": "Kabbalat Shabbat",
+     "url": "https://www.harshalom.org/event/kabbalat-shabbat2.html"
+    },
+    {
+     "text": "Parashat Hashavuah (Weekly Torah Discussion)",
+     "url": "https://www.harshalom.org/event/parashat-hashavuah-weekly-torah-discussion.html"
+    },
+    {
+     "text": "BM - Reagan Stien",
+     "url": "https://www.harshalom.org/event/bm---reagan-stien.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.harshalom.org/",
+   "status": 200,
+   "final_url": "https://www.harshalom.org/",
+   "title": "Congregation Har Shalom",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.harshalom.org/cal.php"
+    },
+    {
+     "text": "Upcoming Events & Programs",
+     "url": "https://www.harshalom.org/events"
+    },
+    {
+     "text": "Young Families Events & Services",
+     "url": "https://www.harshalom.org/youngfamilies"
+    },
+    {
+     "text": "Youth Events & Services",
+     "url": "https://www.harshalom.org/youth"
+    },
+    {
+     "text": "Teen Events",
+     "url": "https://www.harshalom.org/teens"
+    },
+    {
+     "text": "Parashat Hashavuah (Weekly Torah Discussion)",
+     "url": "https://www.harshalom.org/event/parashat-hashavuah-weekly-torah-discussion.html"
+    },
+    {
+     "text": "BM - Reagan Stien",
+     "url": "https://www.harshalom.org/event/bm---reagan-stien.html"
+    },
+    {
+     "text": "Max Friedman BM Rehearsal",
+     "url": "https://www.harshalom.org/event/max-friedman-bm-rehearsal.html"
+    },
+    {
+     "text": "Noah New-Schneider Bonus Rehearsal",
+     "url": "https://www.harshalom.org/event/noah-new-schneider-bonus-rehearsal.html"
+    },
+    {
+     "text": "Talk - The Golden Decade: Jews in Postwar America",
+     "url": "https://www.harshalom.org/event/the-golden-decade-jews-in-postwar-america.html"
+    },
+    {
+     "text": "View Calendar",
+     "url": "https://www.harshalom.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.harshalom.org/cal.php",
+   "status": 200,
+   "final_url": "https://www.harshalom.org/calendar",
+   "title": "Calendar - Congregation Har Shalom",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.harshalom.org/cal.php"
+    },
+    {
+     "text": "Upcoming Events & Programs",
+     "url": "https://www.harshalom.org/events"
+    },
+    {
+     "text": "Young Families Events & Services",
+     "url": "https://www.harshalom.org/youngfamilies"
+    },
+    {
+     "text": "Youth Events & Services",
+     "url": "https://www.harshalom.org/youth"
+    },
+    {
+     "text": "Teen Events",
+     "url": "https://www.harshalom.org/teens"
+    },
+    {
+     "text": "Clear",
+     "url": "https://www.harshalom.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.harshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-10-01"
+    },
+    {
+     "text": "",
+     "url": "https://www.harshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-01"
+    },
+    {
+     "text": "Rabbi Deborah Sacks Mintz Scholar-in-Residence Weekend",
+     "url": "https://www.harshalom.org/event/rabbi-deborah-sacks-mintz-scholar-in-residence-weekend.html"
+    },
+    {
+     "text": "Sherman ECC CLOSED - Thanksgiving Break",
+     "url": "https://www.harshalom.org/event/sherman-ecc-closed---thanksgiving-break.html"
+    },
+    {
+     "text": "",
+     "url": "https://www.harshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-21"
+    },
+    {
+     "text": "",
+     "url": "https://www.harshalom.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-12-05"
+    },
+    {
+     "text": "Thanksgiving Service Project: Basket Delivery",
+     "url": "https://www.harshalom.org/event/thanksgiving-service-project-basket-delivery.html"
+    },
+    {
+     "text": "Mah Jongg and Mimosas",
+     "url": "https://www.harshalom.org/event/intro-to-mah-jongg.html"
+    },
+    {
+     "text": "K-4 Youth Program (Meet the Author - Karen Rostoker-Gruber)",
+     "url": "https://www.harshalom.org/event/k-4-youth-program-karch-author-visit.html"
+    },
+    {
+     "text": "Blueprint (Grade 8 & up)",
+     "url": "https://www.harshalom.org/event/blueprint-grade-8--up.html"
+    },
+    {
+     "text": "KindSoup for the Soul (Virtual)",
+     "url": "https://www.harshalom.org/event/kindsoup-for-the-soul.html"
+    },
+    {
+     "text": "New Schneider BM Rehearsal",
+     "url": "https://www.harshalom.org/event/new-schneider-bm-rehearsal.html"
+    },
+    {
+     "text": "Har Shalom Board Meeting",
+     "url": "https://www.harshalom.org/event/har-shalom-board-meeting5.html"
+    },
+    {
+     "text": "Sunflower Bakery - Pickup Location",
+     "url": "https://www.harshalom.org/event/sunflower-bakery---pickup-location2.html"
+    },
+    {
+     "text": "Reagan Stien BM Photos",
+     "url": "https://www.harshalom.org/event/reagan-stien-bm-photos.html"
+    },
+    {
+     "text": "Kabbalat Shabbat",
+     "url": "https://www.harshalom.org/event/kabbalat-shabbat2.html"
+    },
+    {
+     "text": "Parashat Hashavuah (Weekly Torah Discussion)",
+     "url": "https://www.harshalom.org/event/parashat-hashavuah-weekly-torah-discussion.html"
+    },
+    {
+     "text": "BM - Reagan Stien",
+     "url": "https://www.harshalom.org/event/bm---reagan-stien.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.harshalom.org/events",
+   "status": 200,
+   "final_url": "https://www.harshalom.org/events",
+   "title": "Upcoming Events & Programs - Congregation Har Shalom",
+   "dates": 26,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.harshalom.org/cal.php"
+    },
+    {
+     "text": "Upcoming Events & Programs",
+     "url": "https://www.harshalom.org/events"
+    },
+    {
+     "text": "Young Families Events & Services",
+     "url": "https://www.harshalom.org/youngfamilies"
+    },
+    {
+     "text": "Youth Events & Services",
+     "url": "https://www.harshalom.org/youth"
+    },
+    {
+     "text": "Teen Events",
+     "url": "https://www.harshalom.org/teens"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.harshalom.org/calendar"
+    },
+    {
+     "text": "Talk - The Golden Decade: Jews in Postwar America",
+     "url": "https://www.harshalom.org/event/the-golden-decade-jews-in-postwar-america.html"
+    },
+    {
+     "text": "Sisterhood - Book Club",
+     "url": "https://www.harshalom.org/event/sisterhood---book-club.html"
+    },
+    {
+     "text": "Mah Jongg & Mimosas (Beginner Maj Lessons) with Rabbi Rosenb",
+     "url": "https://www.harshalom.org/event/hold-mah-jongg-beginners-class.html"
+    },
+    {
+     "text": "Torah Trope: Unlocking the Logic Behind the Chant",
+     "url": "https://www.harshalom.org/event/torah-trope-unlocking-the-logic-behind-the-chant-with-cantor-max-silverstone.html"
+    },
+    {
+     "text": "Parashat Hashavuah (Weekly Shabbat Torah Discussion)",
+     "url": "https://www.harshalom.org/event/parashat-hashavuah-weekly-torah-discussion.html"
+    },
+    {
+     "text": "Gan Shabbat",
+     "url": "https://www.harshalom.org/event/gan-shabbat7.html"
+    },
+    {
+     "text": "Shabbat Shelanu",
+     "url": "https://www.harshalom.org/event/shabbat-shelanu.html"
+    },
+    {
+     "text": "Menorah Lighting Celebration at Westfield Montgomery",
+     "url": "https://www.harshalom.org/event/menorah-lighting-celebration.html"
+    },
+    {
+     "text": "Men's Club - Brunch & Speaker Series",
+     "url": "https://www.harshalom.org/event/men39s-club---brunch.html"
+    },
+    {
+     "text": "Sisterhood Crochet Class",
+     "url": "https://www.harshalom.org/event/sisterhood-crochet.html"
+    },
+    {
+     "text": "Chanukah Party: Fire and Ice",
+     "url": "https://www.harshalom.org/event/hold-chanukah-party.html"
+    },
+    {
+     "text": "Sherman ECC Special to Me Day",
+     "url": "https://www.harshalom.org/event/sherman-ecc-special-to-me-day1.html"
+    },
+    {
+     "text": "Sherman ECC Young Family Chanukah Dinner",
+     "url": "https://www.harshalom.org/event/sherman-ecc-young-family-hanukah-dinner.html"
+    },
+    {
+     "text": "Sisterhood Rosh Hodesh Service",
+     "url": "https://www.harshalom.org/event/sisterhood-rosh-hodesh-service1.html"
+    },
+    {
+     "text": "Shabbat Nashuvah Experience",
+     "url": "https://www.harshalom.org/event/shabbat-nashuva-experience.html"
+    },
+    {
+     "text": "Stay and Play - Mah Jongg & Other Games",
+     "url": "https://www.harshalom.org/event/stay-and-play-mah-jongg.html"
+    },
+    {
+     "text": "Chagigat HaSiddur & Mitzvah Date Reveal",
+     "url": "https://www.harshalom.org/event/mitzvah-date-reveal.html"
+    },
+    {
+     "text": "K-4 Youth Program",
+     "url": "https://www.harshalom.org/event/k-4-youth-program.html"
+    },
+    {
+     "text": "Hesed Soup-Making",
+     "url": "https://www.harshalom.org/event/hesed-soup-making.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.harshalom.org/youngfamilies",
+   "status": 200,
+   "final_url": "https://www.harshalom.org/youngfamilies",
+   "title": "Young Families Events & Services - Congregation Har Shalom",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.harshalom.org/cal.php"
+    },
+    {
+     "text": "Upcoming Events & Programs",
+     "url": "https://www.harshalom.org/events"
+    },
+    {
+     "text": "Young Families Events & Services",
+     "url": "https://www.harshalom.org/youngfamilies"
+    },
+    {
+     "text": "Youth Events & Services",
+     "url": "https://www.harshalom.org/youth"
+    },
+    {
+     "text": "Teen Events",
+     "url": "https://www.harshalom.org/teens"
+    },
+    {
+     "text": "Shabbat Chaverim",
+     "url": "https://www.harshalom.org/event/shabbat-chaverim.html"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.harshalom.org/calendar"
+    },
+    {
+     "text": "Sherman ECC Special to Me Day",
+     "url": "https://www.harshalom.org/event/sherman-ecc-special-to-me-day1.html"
+    },
+    {
+     "text": "Sherman ECC Young Family Chanukah Dinner",
+     "url": "https://www.harshalom.org/event/sherman-ecc-young-family-hanukah-dinner.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.harshalom.org/youth",
+   "status": 200,
+   "final_url": "https://www.harshalom.org/youth",
+   "title": "Youth Events & Services - Congregation Har Shalom",
+   "dates": 25,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.harshalom.org/cal.php"
+    },
+    {
+     "text": "Upcoming Events & Programs",
+     "url": "https://www.harshalom.org/events"
+    },
+    {
+     "text": "Young Families Events & Services",
+     "url": "https://www.harshalom.org/youngfamilies"
+    },
+    {
+     "text": "Youth Events & Services",
+     "url": "https://www.harshalom.org/youth"
+    },
+    {
+     "text": "Teen Events",
+     "url": "https://www.harshalom.org/teens"
+    },
+    {
+     "text": "Shabbat Chaverim",
+     "url": "https://www.harshalom.org/event/shabbat-chaverim.html"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.harshalom.org/calendar"
+    },
+    {
+     "text": "Chagigat HaSiddur & Mitzvah Date Reveal",
+     "url": "https://www.harshalom.org/event/mitzvah-date-reveal.html"
+    },
+    {
+     "text": "K-4 Youth Program",
+     "url": "https://www.harshalom.org/event/k-4-youth-program.html"
+    },
+    {
+     "text": "Tikkun Olam Club",
+     "url": "https://www.harshalom.org/event/tikkun-olam-club1.html"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.harshalom.org/events"
+}

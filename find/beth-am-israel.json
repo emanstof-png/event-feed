@@ -1,0 +1,497 @@
+{
+ "row": "17",
+ "name": "Beth Am Israel",
+ "seed_url": "https://bethamisrael.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15152b); www.bing.com 0 hits (200, 122464b); lite.duckduckgo.com 0 hits (202, 15164b)",
+ "probes": [
+  {
+   "url": "https://bethamisrael.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 10,
+   "head": "{\"events\":[{\"id\":10014125,\"global_id\":\"bethamisrael.org?id=10014125\",\"global_id_lineage\":[\"bethamisrael.org?id=10014125\"],\"author\":\"3\",\"status\":\"publish\",\"date\":\"2026-09-03 18:06:20\",\"date_utc\":\"2026-09-03 22:06:20\",\"modified\":\"2026-10-08 09:05:30\",\"modified_utc\":\"2026-10-08 13:05:30\",\"url\":\"https:\\"
+  },
+  {
+   "url": "https://bethamisrael.org/events/?ical=1",
+   "status": 200,
+   "events": 7,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Beth Am Israel - ECPv6.18.4//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:Beth Am Israel\r\nX-ORIGINAL-URL:https://bethamisrael.org\r\nX-WR-CALDESC:Events for Beth Am Israel\r\nREFRESH-INTERVAL;VALUE=DURATION:PT1H\r\nX-Robots-Tag:noindex\r\nX-PUBLI"
+  },
+  {
+   "url": "https://bethamisrael.org/?ical=1",
+   "status": 200,
+   "events": 7,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Beth Am Israel - ECPv6.18.4//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:Beth Am Israel\r\nX-ORIGINAL-URL:https://bethamisrael.org\r\nX-WR-CALDESC:Events for Beth Am Israel\r\nREFRESH-INTERVAL;VALUE=DURATION:PT1H\r\nX-Robots-Tag:noindex\r\nX-PUBLI"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bethamisrael.org",
+   "status": 200,
+   "final_url": "https://bethamisrael.org/",
+   "title": "Beth Am Israel \u2013 Building Meaningful Jewish Lives Together  \u2013 Conservative Synagogue in Philadelphia",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://bethamisrael.org/feed/",
+    "https://bethamisrael.org/comments/feed/",
+    "https://bethamisrael.org/calendar/?ical=1",
+    "https://bethamisrael.org/home-extended/feed/",
+    "https://bethamisrael.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethamisrael.org%2F",
+    "https://bethamisrael.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethamisrael.org%2F&format=xml",
+    "https://bethamisrael.org/wp-json/wp/v2/pages/859",
+    "https://bethamisrael.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://bethamisrael.org/calendar"
+    },
+    {
+     "text": "Beit Midrash Series: Intermarriage",
+     "url": "https://bethamisrael.org/calendar/beit-midrash-series-intermarriage/"
+    },
+    {
+     "text": "Celebrating 20 Years of Hazzan Harold\u2019s Music and Light",
+     "url": "https://bethamisrael.org/calendar/music-light-celebrating-20-years-with-hazzan-harold/"
+    },
+    {
+     "text": "",
+     "url": "https://bethamisrael.org/calendar/"
+    }
+   ],
+   "platform": "wordpress tribe-events shulcloud [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://bethamisrael.org/calendar",
+   "status": 200,
+   "final_url": "https://bethamisrael.org/calendar/",
+   "title": "Events from November 29 \u2013 December 4 \u2013 Beth Am Israel",
+   "dates": 18,
+   "jsonld": 12,
+   "jsonld_samples": [
+    {
+     "name": "Hanukkah",
+     "start": "2026-12-04T00:00:00-05:00",
+     "url": "https://bethamisrael.org/calendar/hanukkah/"
+    },
+    {
+     "name": "Shorashim (Roots) Jewish Education Program",
+     "start": "2026-12-03T16:30:00-05:00",
+     "url": "https://bethamisrael.org/calendar/shorashim-roots-jewish-education-program-2/2026-12-03/"
+    },
+    {
+     "name": "Kiddush Cookers",
+     "start": "2026-12-03T16:30:00-05:00",
+     "url": "https://bethamisrael.org/calendar/kiddush-cookers/2026-12-03/"
+    },
+    {
+     "name": "Thursday Morning Mishnah",
+     "start": "2026-12-03T09:00:00-05:00",
+     "url": "https://bethamisrael.org/calendar/thursday-morning-mishnah/2026-12-03/"
+    },
+    {
+     "name": "Morning Tefilah",
+     "start": "2026-12-03T08:30:00-05:00",
+     "url": "https://bethamisrael.org/calendar/morning-tefilah-3/2026-12-03/"
+    }
+   ],
+   "hints": [
+    "https://bethamisrael.org/feed/",
+    "https://bethamisrael.org/comments/feed/",
+    "https://bethamisrael.org/calendar/?ical=1",
+    "https://bethamisrael.org/calendar/feed/",
+    "https://bethamisrael.org/wp-json/tribe/events/v1/",
+    "webcal://bethamisrael.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://bethamisrael.org/calendar/list/?ical=1",
+    "https://bethamisrael.org/calendar/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://bethamisrael.org/calendar"
+    },
+    {
+     "text": "Month",
+     "url": "https://bethamisrael.org/calendar/month/"
+    },
+    {
+     "text": "",
+     "url": "https://bethamisrael.org/calendar/list/?eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://bethamisrael.org/calendar/list/page/2/"
+    },
+    {
+     "text": "Today",
+     "url": "https://bethamisrael.org/calendar/list/"
+    },
+    {
+     "text": "Hoop Heads Basketball",
+     "url": "https://bethamisrael.org/calendar/hoop-heads-basketball/2026-11-29/"
+    },
+    {
+     "text": "Hoop Heads Basketball",
+     "url": "https://bethamisrael.org/series/hoop-heads-basketball/"
+    },
+    {
+     "text": "Sunday Minyan",
+     "url": "https://bethamisrael.org/calendar/sunday-minyan/2026-11-29/"
+    },
+    {
+     "text": "Sunday Minyan",
+     "url": "https://bethamisrael.org/series/sunday-minyan/"
+    },
+    {
+     "text": "BAI Tots: Nitzanim Holiday Crafternoon",
+     "url": "https://bethamisrael.org/calendar/bai-tots-nitzanim-holiday-crafternoon/2026-11-29/"
+    },
+    {
+     "text": "BAI Tots: Nitzanim Holiday Crafternoon",
+     "url": "https://bethamisrael.org/series/bai-tots-nitzanim-holiday-crafternoon/"
+    },
+    {
+     "text": "Morning Tefilah",
+     "url": "https://bethamisrael.org/calendar/morning-tefilah-3/2026-11-30/"
+    },
+    {
+     "text": "Morning Tefilah",
+     "url": "https://bethamisrael.org/series/morning-tefilah-3/"
+    },
+    {
+     "text": "Morning Tefilah",
+     "url": "https://bethamisrael.org/calendar/morning-tefilah-3/2026-12-01/"
+    },
+    {
+     "text": "Beit Midrash Series: Intermarriage",
+     "url": "https://bethamisrael.org/calendar/beit-midrash-series-intermarriage/"
+    },
+    {
+     "text": "30-Minute Morning Meditation",
+     "url": "https://bethamisrael.org/calendar/30-minute-morning-meditation-2/2026-12-02/"
+    },
+    {
+     "text": "30-Minute Morning Meditation",
+     "url": "https://bethamisrael.org/series/30-minute-morning-meditation-2/"
+    },
+    {
+     "text": "Morning Tefilah",
+     "url": "https://bethamisrael.org/calendar/morning-tefilah-3/2026-12-03/"
+    },
+    {
+     "text": "Thursday Morning Mishnah",
+     "url": "https://bethamisrael.org/calendar/thursday-morning-mishnah/2026-12-03/"
+    },
+    {
+     "text": "Thursday Morning Mishnah",
+     "url": "https://bethamisrael.org/series/thursday-morning-mishnah/"
+    },
+    {
+     "text": "Kiddush Cookers",
+     "url": "https://bethamisrael.org/calendar/kiddush-cookers/2026-12-03/"
+    },
+    {
+     "text": "Kiddush Cookers",
+     "url": "https://bethamisrael.org/series/kiddush-cookers/"
+    },
+    {
+     "text": "Shorashim (Roots) Jewish Education Program",
+     "url": "https://bethamisrael.org/calendar/shorashim-roots-jewish-education-program-2/2026-12-03/"
+    },
+    {
+     "text": "Shorashim (Roots) Jewish Education Program",
+     "url": "https://bethamisrael.org/series/shorashim-roots-jewish-education-program-2/"
+    },
+    {
+     "text": "Hanukkah",
+     "url": "https://bethamisrael.org/calendar/hanukkah/"
+    }
+   ],
+   "platform": "wordpress tribe-events shulcloud [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://bethamisrael.org/calendar/beit-midrash-series-intermarriage/",
+   "status": 200,
+   "final_url": "https://bethamisrael.org/calendar/beit-midrash-series-intermarriage/",
+   "title": "Events for November 2026 \u2013 Beth Am Israel",
+   "dates": 5,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Beit Midrash Series: Intermarriage",
+     "start": "2026-12-01T19:30:00-05:00",
+     "url": "https://bethamisrael.org/calendar/beit-midrash-series-intermarriage/"
+    }
+   ],
+   "hints": [
+    "https://bethamisrael.org/feed/",
+    "https://bethamisrael.org/comments/feed/",
+    "https://bethamisrael.org/calendar/?ical=1",
+    "https://bethamisrael.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethamisrael.org%2Fcalendar%2Fbeit-midrash-series-intermarriage%2F",
+    "https://bethamisrael.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethamisrael.org%2Fcalendar%2Fbeit-midrash-series-intermarriage%2F&format=xml",
+    "https://bethamisrael.org/wp-json/wp/v2/tribe_events/59041",
+    "https://bethamisrael.org/wp-json/tribe/events/v1/events/59041",
+    "webcal://bethamisrael.org/calendar/beit-midrash-series-intermarriage/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://bethamisrael.org/calendar"
+    },
+    {
+     "text": "\u00ab All Events",
+     "url": "https://bethamisrael.org/calendar/"
+    },
+    {
+     "text": "\u00ab  Morning Tefilah",
+     "url": "https://bethamisrael.org/calendar/morning-tefilah-3/2026-12-01/"
+    },
+    {
+     "text": "30-Minute Morning Meditation  \u00bb",
+     "url": "https://bethamisrael.org/calendar/30-minute-morning-meditation-2/2026-12-02/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261201T193000/20261201T213000&text=Beit%20Midrash%20Series%3A%20Intermarriage&details=Tuesday%2C+December+1+at+7%3A30pm+-+%E2%81%A0%E2%80%98On+the+History+of+Intermarriage%E2%80%99Join+Rabbi+Ari+Saks+for+a+conversation+focused+on+the+long+history+of+intermarriage+in+Jewish+life.+Rabbi+Saks+will+share+sources+from+the+Bible%2C+the+Talmud%2C+and+medieval+and+modern+rabbinic+writings+that+together+paint+a+complex+and+nuanced+picture.Tuesday%2C+December+8+at+7%3A30pm+-+%E2%81%A0%E2%80%98The+Torah+of+Interfaithing%E2%80%99From+%3Ca+href%3D%22https%3A%2F%2Finterfaithingpod.com%22%3Einterfaithing.com%3C%2Fa%3E+%E2%80%94+%E2%80%9CAt+Interfaithing%2C+we+believe+that+embracing+two+faiths+under+one+roof+is+possible.+Doing+so+looks+like+many+things+and+differs+between+families%2C+but+the+desire+to+honor+and+affirm+two+faith+traditions+is+the+foundation.%E2%80%9DJoin+Rabbi+Saks+for+a+discussion+of+interfaithing.Rabbi+Ari+SaksAri+recently+completed+an+11-year+career+as+a+full-time+pulpit+rabbi+with+stops+at+Beth+Mordecai+in+Perth+Amboy+%282012-2017%29+and+the+Huntington+Jewish+Center+on+Long+Island+%282017-2023%29.+During+these+years+he+served+as+Preside+%28View+Full+event+Description+Here%3A+https%3A%2F%2Fbethamisrael.org%2Fcalendar%2Fbeit-midrash-series-intermarriage%2F%29&trp=false&ctz=America/New_York&sprop=website:https://bethamisrael.org"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://bethamisrael.org/calendar/beit-midrash-series-intermarriage/?ical=1"
+    },
+    {
+     "text": "Featured Event",
+     "url": "https://bethamisrael.org/calendar/category/featured-event/"
+    },
+    {
+     "text": "",
+     "url": "https://bethamisrael.org/calendar/music-light-celebrating-20-years-with-hazzan-harold/"
+    }
+   ],
+   "platform": "wordpress tribe-events shulcloud [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://bethamisrael.org/calendar/music-light-celebrating-20-years-with-hazzan-harold/",
+   "status": 200,
+   "final_url": "https://bethamisrael.org/calendar/music-light-celebrating-20-years-with-hazzan-harold/",
+   "title": "Events for November 2026 \u2013 Beth Am Israel",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Celebrating 20 Years of Hazzan Harold&#8217;s Music and Light",
+     "start": "2026-12-04T17:30:00-05:00",
+     "url": "https://bethamisrael.org/calendar/music-light-celebrating-20-years-with-hazzan-harold/"
+    }
+   ],
+   "hints": [
+    "https://bethamisrael.org/feed/",
+    "https://bethamisrael.org/comments/feed/",
+    "https://bethamisrael.org/calendar/?ical=1",
+    "https://bethamisrael.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethamisrael.org%2Fcalendar%2Fmusic-light-celebrating-20-years-with-hazzan-harold%2F",
+    "https://bethamisrael.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fbethamisrael.org%2Fcalendar%2Fmusic-light-celebrating-20-years-with-hazzan-harold%2F&format=xml",
+    "https://bethamisrael.org/wp-json/wp/v2/tribe_events/58912",
+    "https://bethamisrael.org/wp-json/tribe/events/v1/events/58912",
+    "webcal://bethamisrael.org/calendar/music-light-celebrating-20-years-with-hazzan-harold/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://bethamisrael.org/calendar"
+    },
+    {
+     "text": "\u00ab All Events",
+     "url": "https://bethamisrael.org/calendar/"
+    },
+    {
+     "text": "\u00ab  BAI Tots: Shabbat Pizza Playdate",
+     "url": "https://bethamisrael.org/calendar/bai-tots-shabbat-pizza-playdate/2026-12-04/"
+    },
+    {
+     "text": "Musical Kabbalat Shabbat  \u00bb",
+     "url": "https://bethamisrael.org/calendar/musical-kabbalat-shabbat/2026-12-04/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261204T173000/20261204T203000&text=Celebrating%2020%20Years%20of%20Hazzan%20Harold%26%238217%3Bs%20Music%20and%20Light&details=%3Cdiv%3EThe+evening+begins+with+a+special+reception+before+Musical+Kabbalat+Shabbat.+Dinner+and+musical+tribute+to+follow+services.%3C%2Fdiv%3E%3Cdiv%3E%3Cdiv%3E%3Cdiv%3E%3Cdiv%3EContributions+in+honor+of+Hazzan+Harold+can+be+made+to+the+synagogue+%3Ca+href%3D%22https%3A%2F%2Fbethamisrael.shulcloud.com%2Fpayment.php%22%3EGeneral+Fund%3C%2Fa%3E.Registration+required.+%3Ca+href%3D%22https%3A%2F%2Fbethamisrael.shulcloud.com%2Fform%2Fhazzan_harold.html%22%3ERSVP+Here%3C%2Fa%3E.%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3C%2Fdiv%3E&trp=false&ctz=America/New_York&sprop=website:https://bethamisrael.org"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://bethamisrael.org/calendar/music-light-celebrating-20-years-with-hazzan-harold/?ical=1"
+    },
+    {
+     "text": "Featured Event",
+     "url": "https://bethamisrael.org/calendar/category/featured-event/"
+    },
+    {
+     "text": "",
+     "url": "https://bethamisrael.org/calendar/beit-midrash-series-intermarriage/"
+    }
+   ],
+   "platform": "wordpress tribe-events shulcloud [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://bethamisrael.org/calendar/",
+   "status": 200,
+   "final_url": "https://bethamisrael.org/calendar/",
+   "title": "Events from November 29 \u2013 December 4 \u2013 Beth Am Israel",
+   "dates": 18,
+   "jsonld": 12,
+   "jsonld_samples": [
+    {
+     "name": "Hanukkah",
+     "start": "2026-12-04T00:00:00-05:00",
+     "url": "https://bethamisrael.org/calendar/hanukkah/"
+    },
+    {
+     "name": "Shorashim (Roots) Jewish Education Program",
+     "start": "2026-12-03T16:30:00-05:00",
+     "url": "https://bethamisrael.org/calendar/shorashim-roots-jewish-education-program-2/2026-12-03/"
+    },
+    {
+     "name": "Kiddush Cookers",
+     "start": "2026-12-03T16:30:00-05:00",
+     "url": "https://bethamisrael.org/calendar/kiddush-cookers/2026-12-03/"
+    },
+    {
+     "name": "Thursday Morning Mishnah",
+     "start": "2026-12-03T09:00:00-05:00",
+     "url": "https://bethamisrael.org/calendar/thursday-morning-mishnah/2026-12-03/"
+    },
+    {
+     "name": "Morning Tefilah",
+     "start": "2026-12-03T08:30:00-05:00",
+     "url": "https://bethamisrael.org/calendar/morning-tefilah-3/2026-12-03/"
+    }
+   ],
+   "hints": [
+    "https://bethamisrael.org/feed/",
+    "https://bethamisrael.org/comments/feed/",
+    "https://bethamisrael.org/calendar/?ical=1",
+    "https://bethamisrael.org/calendar/feed/",
+    "https://bethamisrael.org/wp-json/tribe/events/v1/",
+    "webcal://bethamisrael.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://bethamisrael.org/calendar/list/?ical=1",
+    "https://bethamisrael.org/calendar/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://bethamisrael.org/calendar"
+    },
+    {
+     "text": "Month",
+     "url": "https://bethamisrael.org/calendar/month/"
+    },
+    {
+     "text": "",
+     "url": "https://bethamisrael.org/calendar/list/?eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://bethamisrael.org/calendar/list/page/2/"
+    },
+    {
+     "text": "Today",
+     "url": "https://bethamisrael.org/calendar/list/"
+    },
+    {
+     "text": "Hoop Heads Basketball",
+     "url": "https://bethamisrael.org/calendar/hoop-heads-basketball/2026-11-29/"
+    },
+    {
+     "text": "Hoop Heads Basketball",
+     "url": "https://bethamisrael.org/series/hoop-heads-basketball/"
+    },
+    {
+     "text": "Sunday Minyan",
+     "url": "https://bethamisrael.org/calendar/sunday-minyan/2026-11-29/"
+    },
+    {
+     "text": "Sunday Minyan",
+     "url": "https://bethamisrael.org/series/sunday-minyan/"
+    },
+    {
+     "text": "BAI Tots: Nitzanim Holiday Crafternoon",
+     "url": "https://bethamisrael.org/calendar/bai-tots-nitzanim-holiday-crafternoon/2026-11-29/"
+    },
+    {
+     "text": "BAI Tots: Nitzanim Holiday Crafternoon",
+     "url": "https://bethamisrael.org/series/bai-tots-nitzanim-holiday-crafternoon/"
+    },
+    {
+     "text": "Morning Tefilah",
+     "url": "https://bethamisrael.org/calendar/morning-tefilah-3/2026-11-30/"
+    },
+    {
+     "text": "Morning Tefilah",
+     "url": "https://bethamisrael.org/series/morning-tefilah-3/"
+    },
+    {
+     "text": "Morning Tefilah",
+     "url": "https://bethamisrael.org/calendar/morning-tefilah-3/2026-12-01/"
+    },
+    {
+     "text": "Beit Midrash Series: Intermarriage",
+     "url": "https://bethamisrael.org/calendar/beit-midrash-series-intermarriage/"
+    },
+    {
+     "text": "30-Minute Morning Meditation",
+     "url": "https://bethamisrael.org/calendar/30-minute-morning-meditation-2/2026-12-02/"
+    },
+    {
+     "text": "30-Minute Morning Meditation",
+     "url": "https://bethamisrael.org/series/30-minute-morning-meditation-2/"
+    },
+    {
+     "text": "Morning Tefilah",
+     "url": "https://bethamisrael.org/calendar/morning-tefilah-3/2026-12-03/"
+    },
+    {
+     "text": "Thursday Morning Mishnah",
+     "url": "https://bethamisrael.org/calendar/thursday-morning-mishnah/2026-12-03/"
+    },
+    {
+     "text": "Thursday Morning Mishnah",
+     "url": "https://bethamisrael.org/series/thursday-morning-mishnah/"
+    },
+    {
+     "text": "Kiddush Cookers",
+     "url": "https://bethamisrael.org/calendar/kiddush-cookers/2026-12-03/"
+    },
+    {
+     "text": "Kiddush Cookers",
+     "url": "https://bethamisrael.org/series/kiddush-cookers/"
+    },
+    {
+     "text": "Shorashim (Roots) Jewish Education Program",
+     "url": "https://bethamisrael.org/calendar/shorashim-roots-jewish-education-program-2/2026-12-03/"
+    },
+    {
+     "text": "Shorashim (Roots) Jewish Education Program",
+     "url": "https://bethamisrael.org/series/shorashim-roots-jewish-education-program-2/"
+    },
+    {
+     "text": "Hanukkah",
+     "url": "https://bethamisrael.org/calendar/hanukkah/"
+    }
+   ],
+   "platform": "wordpress tribe-events shulcloud [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://bethamisrael.org/calendar"
+}

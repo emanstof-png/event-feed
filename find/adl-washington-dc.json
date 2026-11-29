@@ -1,0 +1,76 @@
+{
+ "row": "48",
+ "name": "ADL Washington DC",
+ "seed_url": "https://adl.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:15Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15158b); www.bing.com 0 hits (200, 130388b); lite.duckduckgo.com 0 hits (202, 15152b)",
+ "probes": [
+  {
+   "url": "https://www.adl.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.adl.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script>window.dataLayer = window.dataLayer || [];\n        dataLayer.push({\"event\":\"pageGrouping\",\"language\":\"English\",\"pageType\":\"Landing Page\",\"siteSection\":\"Landing Page\",\"published\":\""
+  },
+  {
+   "url": "https://www.adl.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script>window.dataLayer = window.dataLayer || [];\n        dataLayer.push({\"event\":\"pageGrouping\",\"language\":\"English\",\"pageType\":\"Landing Page - Limited Access\",\"siteSection\":\"Landing Pa"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://adl.org",
+   "status": 200,
+   "final_url": "https://www.adl.org/",
+   "title": "Homepage ORG | ADL",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://adl.tfaforms.net/4667668"
+   ],
+   "event_links": [
+    {
+     "text": "Attend an Event",
+     "url": "https://www.adl.org/take-action/attend-event"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.adl.org/take-action/attend-event",
+   "status": 200,
+   "final_url": "https://www.adl.org/take-action/attend-event",
+   "title": "Events | ADL",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.adl.org/media/oembed?url=https%3A//youtu.be/Vd9mYuxqrfs%3Fsi%3D9Y6fSI1Ll-DNX6vD&max_width=0&max_height=0&hash=dpjSGphvLGy2m89qJrGWmNhpH_PKYh6MrZjhVcvkbvo",
+    "https://adl.tfaforms.net/4667595",
+    "https://adl.tfaforms.net/4667668"
+   ],
+   "event_links": [
+    {
+     "text": "Learn More",
+     "url": "https://support.adl.org/event/2026-orange-county-marcus-m-kaufman-jurisprudence-awards-dinner/e786905"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.adl.org/take-action/attend-event"
+}

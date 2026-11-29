@@ -1,0 +1,184 @@
+{
+ "row": "46",
+ "name": "J Street DC Metro",
+ "seed_url": "https://jstreet.org/get-involved/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:15Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15152b); www.bing.com 0 hits (200, 119335b); lite.duckduckgo.com 0 hits (202, 15152b)",
+ "probes": [
+  {
+   "url": "https://jstreet.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://jstreet.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n          \n        <meta charset=\"utf-8\" />\n<noscript><style>form.antibot > * { display: none !important; } form.antibot noscript { display: block !important; }</style>\n</noscript><meta name=\"description\" content=\""
+  },
+  {
+   "url": "https://jstreet.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n          \n        <meta charset=\"utf-8\" />\n<noscript><style>form.antibot > * { display: none !important; } form.antibot noscript { display: block !important; }</style>\n</noscript><meta name=\"description\" content=\""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jstreet.org/get-involved/events",
+   "status": 200,
+   "final_url": "https://jstreet.org/get-involved/events",
+   "title": "Events | J Street",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "2027 Spring National Leadership Summit",
+     "url": "https://jstreet.org/event/2027-spring-national-leadership-summit"
+    },
+    {
+     "text": "J Street's 2027 National Convention",
+     "url": "https://jstreet.org/event/j-streets-2027-national-convention"
+    },
+    {
+     "text": "J Street's 2026 Convention",
+     "url": "https://jstreet.org/event/j-streets-2026-convention"
+    },
+    {
+     "text": "J Street Rabbinical & Cantorial Cabinet Summer Book Club",
+     "url": "https://jstreet.org/event/j-street-rabbinical-cantorial-cabinet-summer-book-club"
+    },
+    {
+     "text": "The Gallanter-Winograd Policy Center Launch",
+     "url": "https://jstreet.org/event/policy-center-launch"
+    },
+    {
+     "text": "View More Past Events",
+     "url": "https://jstreet.org/get-involved/events/past"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://jstreet.org/",
+   "status": 200,
+   "final_url": "https://jstreet.org/",
+   "title": "J Street: The political home for pro-Israel, pro-peace, pro-democracy Americans",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://jstreet.org/media/oembed?url=https%3A//www.youtube.com/watch%3Fv%3DcxttVH8l4mY&max_width=0&max_height=0&hash=Xfa8aDxw5p5ym6_TOALbwVarLuVpZ1y4h0tXU-DLL84"
+   ],
+   "event_links": [
+    {
+     "text": "Attend an Event",
+     "url": "https://jstreet.org/get-involved/events"
+    },
+    {
+     "text": "Attend J Street's 2027 Convention",
+     "url": "https://jstreet.org/event/j-streets-2027-national-convention"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://jstreet.org/event/2027-spring-national-leadership-summit",
+   "status": 200,
+   "final_url": "https://jstreet.org/event/2027-spring-national-leadership-summit",
+   "title": "2027 Spring National Leadership Summit | J Street",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Attend an Event",
+     "url": "https://jstreet.org/get-involved/events"
+    },
+    {
+     "text": "Book Here",
+     "url": "https://book.passkey.com/event/51305583/owner/560/home"
+    },
+    {
+     "text": "You can register for the event here.",
+     "url": "https://jstreet.org/2027-spring-national-leadership-summit"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://jstreet.org/event/j-streets-2027-national-convention",
+   "status": 200,
+   "final_url": "https://jstreet.org/event/j-streets-2027-national-convention",
+   "title": "J Street's 2027 National Convention | J Street",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Attend an Event",
+     "url": "https://jstreet.org/get-involved/events"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://jstreet.org/event/j-streets-2026-convention",
+   "status": 200,
+   "final_url": "https://jstreet.org/event/j-streets-2026-convention",
+   "title": "J Street's 2026 Convention | J Street",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Attend an Event",
+     "url": "https://jstreet.org/get-involved/events"
+    },
+    {
+     "text": "Convention",
+     "url": "https://jstreet.org/event-type/convention"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://jstreet.org/event/j-street-rabbinical-cantorial-cabinet-summer-book-club",
+   "status": 200,
+   "final_url": "https://jstreet.org/event/j-street-rabbinical-cantorial-cabinet-summer-book-club",
+   "title": "J Street Rabbinical & Cantorial Cabinet Summer Book Club | J Street",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Attend an Event",
+     "url": "https://jstreet.org/get-involved/events"
+    }
+   ],
+   "platform": "wordpress drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://jstreet.org/event/j-street-rabbinical-cantorial-cabinet-summer-book-club"
+}

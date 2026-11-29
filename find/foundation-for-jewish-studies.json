@@ -1,0 +1,256 @@
+{
+ "row": "30",
+ "name": "Foundation for Jewish Studies",
+ "seed_url": "https://foundjs.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15182b); www.bing.com 0 hits (200, 119026b); lite.duckduckgo.com 0 hits (202, 15175b)",
+ "probes": [
+  {
+   "url": "https://www.gamereactor.pt/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.gamereactor.pt/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.gamereactor.pt/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"pt\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t\t<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"https://www.gamereactor.pt/wp-content/themes/gamereacto"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://foundjs.org",
+   "status": 200,
+   "final_url": "https://www.gamereactor.pt/casinos-online-portugal/",
+   "title": "Os Melhores Casinos Online Portugal 2026: Guia e B\u00f3nus",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gamereactor.pt/feed/",
+    "https://www.gamereactor.pt/comments/feed/",
+    "https://www.gamereactor.pt/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.gamereactor.pt%2Fcasinos-online-portugal%2F",
+    "https://www.gamereactor.pt/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.gamereactor.pt%2Fcasinos-online-portugal%2F&format=xml",
+    "https://www.gamereactor.pt/wp-json/wp/v2/gambling/168992",
+    "https://www.gamereactor.eu/online-casinos/",
+    "https://www.gamereactor.asia/casino-truc-tuyen/",
+    "https://www.gamereactor.asia/online-casino-thailand/",
+    "https://www.gamereactor.se/casino-pa-natet/",
+    "https://www.gamereactor.pt/cassinos-online-brasil/",
+    "https://www.gamereactor.pl/najlepsze-kasyna-online/",
+    "https://www.gamereactor.no/casino-pa-nett/",
+    "https://www.gamereactor.eu/beste-casinos-nederland/",
+    "https://www.gamereactor.eu/beste-casinos-belgie/",
+    "https://www.gamereactor.jp/online-casinos/",
+    "https://www.gamereactor.asia/kasino-online/",
+    "https://www.gamereactor.eu/online-kaszino/",
+    "https://www.gamereactor.fr/casino-en-ligne/",
+    "https://www.gamereactor.fr/casino-en-ligne-canada/",
+    "https://www.gamereactor.fi/nettikasinot/",
+    "https://www.gamereactor.es/casinos-online-usa/",
+    "https://www.gamereactor.es/casinos-online-espana/",
+    "https://www.gamereactor.eu/us-casinos/",
+    "https://www.gamereactor.eu/online-casinos-ireland/",
+    "https://www.gamereactor.eu/online-casinos-australia/"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.gamereactor.pt/",
+   "status": 200,
+   "final_url": "https://www.gamereactor.pt/",
+   "title": "Not\u00edcias, An\u00e1lises, Antevis\u00f5es | Gamereactor Portugal",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gamereactor.pt/feed/",
+    "https://www.gamereactor.pt/comments/feed/",
+    "https://www.gamereactor.kr/",
+    "https://www.gamereactor.eu/",
+    "https://www.gamereactor.dk/",
+    "https://www.gamereactor.se/",
+    "https://www.gamereactor.no/",
+    "https://www.gamereactor.fi/",
+    "https://www.gamereactor.de/",
+    "https://www.gamereactor.es/",
+    "https://www.gamereactor.fr/",
+    "https://www.gamereactor.it/",
+    "https://www.gamereactor.nl/",
+    "https://www.gamereactor.pl/",
+    "https://www.gamereactor.cz/",
+    "https://www.gamereactor.gr/",
+    "https://www.gamereactor.com.tr/",
+    "https://www.gamereactor.cn/",
+    "https://www.gamereactor.jp/",
+    "https://www.gamereactor.asia/",
+    "https://www.gamereactor.vn/",
+    "https://www.gamereactor.ph/",
+    "https://www.gamereactor.ro/",
+    "https://www.gamereactor.me/",
+    "https://www.gamereactor.pt/rss/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "4 \n \n Nvidia quebra o calend\u00e1rio de drivers para lan\u00e7ar de u",
+     "url": "https://www.gamereactor.pt/nvidia-quebra-o-calendario-de-drivers-para-lancar-de-urgencia-a-correcao/"
+    },
+    {
+     "text": "4 \n \n S.T.A.L.K.E.R. 2: Heart of Chornobyl \n PC/Xbox Series ",
+     "url": "https://www.gamereactor.pt/stalker-2-heart-of-chornobyl-9513/"
+    },
+    {
+     "text": "5 \n \n The Sinking City 2 \n PC/PS5/Xbox Series X \u00b7 Frogwares ",
+     "url": "https://www.gamereactor.pt/the-sinking-city-2-158933/"
+    },
+    {
+     "text": "9 \n \n Duskfade \n PC/PS5/Xbox Series X \u00b7 Weird Beluga Studio ",
+     "url": "https://www.gamereactor.pt/duskfade-176983/"
+    },
+    {
+     "text": "2 \n \n Grand Theft Auto VI \n PS5/Xbox Series X \u00b7 Rockstar Gam",
+     "url": "https://www.gamereactor.pt/grand-theft-auto-vi-26141/"
+    },
+    {
+     "text": "6 \n \n Turok: Origins \n Xbox Series X/PS5/Nintendo Switch 2 \u00b7",
+     "url": "https://www.gamereactor.pt/turok-origins-171813/"
+    },
+    {
+     "text": "8 \n \n Hela: of Mice & Magic \n Xbox Series X/PS5/PC \u00b7 Windup ",
+     "url": "https://www.gamereactor.pt/hela-of-mice-magic-170753/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.gamereactor.pt/nvidia-quebra-o-calendario-de-drivers-para-lancar-de-urgencia-a-correcao/",
+   "status": 200,
+   "final_url": "https://www.gamereactor.pt/nvidia-quebra-o-calendario-de-drivers-para-lancar-de-urgencia-a-correcao/",
+   "title": "Nvidia quebra o calend\u00e1rio de drivers para lan\u00e7ar de urg\u00eancia a corre\u00e7\u00e3o GeForce por receio de esgotamento de SSDs - Gam",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gamereactor.pt/feed/",
+    "https://www.gamereactor.pt/comments/feed/",
+    "https://www.gamereactor.pt/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.gamereactor.pt%2Fnvidia-quebra-o-calendario-de-drivers-para-lancar-de-urgencia-a-correcao%2F",
+    "https://www.gamereactor.pt/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.gamereactor.pt%2Fnvidia-quebra-o-calendario-de-drivers-para-lancar-de-urgencia-a-correcao%2F&format=xml",
+    "https://www.gamereactor.pt/wp-json/wp/v2/posts/174200",
+    "https://www.gamereactor.pt/rss/"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.gamereactor.pt/stalker-2-heart-of-chornobyl-9513/",
+   "status": 200,
+   "final_url": "https://www.gamereactor.pt/stalker-2-heart-of-chornobyl-9513/",
+   "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl - Gamereactor Portugal",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gamereactor.pt/feed/",
+    "https://www.gamereactor.pt/comments/feed/",
+    "https://www.gamereactor.pt/stalker-2-heart-of-chornobyl-9513/feed/",
+    "https://www.gamereactor.pt/wp-json/wp/v2/gr_game/3005",
+    "https://www.gamereactor.pt/rss/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Not\u00edcias \n S.T.A.L.K.E.R. 2: Heart of Chornobyl o pr\u00e9-carreg",
+     "url": "https://www.gamereactor.pt/stalker-2-heart-of-chornobyl-o-pre-carregamento-ja-esta-disponivel-no-xbox-series-x-s-1216183/"
+    },
+    {
+     "text": "Not\u00edcias \n S.T.A.L.K.E.R. 2: Heart of Chornobyl \u00e9 executado ",
+     "url": "https://www.gamereactor.pt/stalker-2-heart-of-chornobyl-e-executado-em-30-quadros-por-segundo-para-xbox-series-s-1170993/"
+    },
+    {
+     "text": "Not\u00edcias \n S.T.A.L.K.E.R. 2: Heart of Chornobyl roda a 60 qu",
+     "url": "https://www.gamereactor.pt/stalker-2-heart-of-chornobyl-roda-a-60-quadros-por-segundo-no-xbox-series-x-1164923/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.gamereactor.pt/the-sinking-city-2-158933/",
+   "status": 200,
+   "final_url": "https://www.gamereactor.pt/the-sinking-city-2-158933/",
+   "title": "The Sinking City 2 - Gamereactor Portugal",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gamereactor.pt/feed/",
+    "https://www.gamereactor.pt/comments/feed/",
+    "https://www.gamereactor.pt/the-sinking-city-2-158933/feed/",
+    "https://www.gamereactor.pt/wp-json/wp/v2/gr_game/23963",
+    "https://www.gamereactor.pt/rss/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Not\u00edcias \n The Sinking City 2 ser\u00e1 lan\u00e7ado para PC, PS5 e Xb",
+     "url": "https://www.gamereactor.pt/the-sinking-city-2-sera-lancado-para-pc-ps5-e-xbox-series-x-s-em-agosto-1658553/"
+    },
+    {
+     "text": "Not\u00edcias \n The Sinking City 2 foi anunciado, chegando ao PC,",
+     "url": "https://www.gamereactor.pt/the-sinking-city-2-foi-anunciado-chegando-ao-pc-ps5-e-xbox-series-no-proximo-ano-1065143/"
+    },
+    {
+     "text": "Resident Evil Requiem \n PC, PS5, Xbox Series X",
+     "url": "https://www.gamereactor.pt/resident-evil-requiem-179943/"
+    },
+    {
+     "text": "Alan Wake 2 \n PC, Xbox Series X, PS5",
+     "url": "https://www.gamereactor.pt/alan-wake-2/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.gamereactor.pt/duskfade-176983/",
+   "status": 200,
+   "final_url": "https://www.gamereactor.pt/duskfade-176983/",
+   "title": "Duskfade - Gamereactor Portugal",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gamereactor.pt/feed/",
+    "https://www.gamereactor.pt/comments/feed/",
+    "https://www.gamereactor.pt/duskfade-176983/feed/",
+    "https://www.gamereactor.pt/wp-json/wp/v2/gr_game/25749",
+    "https://www.gamereactor.pt/rss/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Valorant \n PC, PS5, Xbox Series X",
+     "url": "https://www.gamereactor.pt/valorant-102293/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://foundjs.org"
+}

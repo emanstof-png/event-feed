@@ -1,0 +1,98 @@
+{
+ "row": "68",
+ "name": "Chabad Georgetown",
+ "seed_url": "https://chabadgeorgetown.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:24Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 136437b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.chabadgeorgetown.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.chabadgeorgetown.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.chabadgeorgetown.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n  <meta name=\"format"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://chabadgeorgetown.com",
+   "status": 200,
+   "final_url": "https://www.chabadgeorgetown.com/",
+   "title": "Home | Chabad Georgetown | Washington",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Wood Burn Event",
+     "url": "https://www.chabadgeorgetown.com/woodburn"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.chabadgeorgetown.com/calendar"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.chabadgeorgetown.com/woodburn",
+   "status": 200,
+   "final_url": "https://www.chabadgeorgetown.com/woodburn",
+   "title": "Wood Burn | Chabad Georgetown | Washington",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.chabadgeorgetown.com/calendar"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.chabadgeorgetown.com/calendar",
+   "status": 200,
+   "final_url": "https://www.chabadgeorgetown.com/calendar",
+   "title": "Chabad Georgetown | Calendar",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://calendar.google.com/calendar/embed?src=0edqkcqp0vjbt6c4qcgkrqvfp4%40group.calendar.google.com&ctz=America%2FNew_York"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Wood Burn Event",
+     "url": "https://www.chabadgeorgetown.com/woodburn"
+    },
+    {
+     "text": "Click to view/add to your calendar",
+     "url": "https://calendar.google.com/calendar/embed?src=0edqkcqp0vjbt6c4qcgkrqvfp4%40group.calendar.google.com&ctz=America%2FNew_York"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.chabadgeorgetown.com/woodburn"
+}

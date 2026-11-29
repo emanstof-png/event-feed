@@ -1,0 +1,66 @@
+{
+ "row": "20",
+ "name": "Washington Jewish Music Festival",
+ "seed_url": "https://wjmf.org/schedule.html",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15175b); www.bing.com 0 hits (200, 131277b); lite.duckduckgo.com 0 hits (202, 15188b)",
+ "probes": [
+  {
+   "url": "https://wjmf.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://wjmf.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://wjmf.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\r\n<!-- saved from url=(0017)https://wjmf.org/ -->\r\n<html lang=\"id-ID\" data-di-loaded=\"1\"><iframe src=\"javascript:void(0)\" title=\"\" role=\"presentation\" style=\"width: 0px; height: 0px; border: 0px; display: none;\" src=\"./PauToto_ Slot Gacor Bikin Senyum, Toto Terpercaya Bikin Dompet Ici"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://wjmf.org/schedule.html",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  },
+  {
+   "url": "https://wjmf.org/",
+   "status": 200,
+   "final_url": "https://wjmf.org/",
+   "title": "PauToto: Slot Gacor Bikin Senyum, Toto Terpercaya Bikin Dompet Icip-icip Cuan 2026!",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://wjmf.org/PauToto_ Slot Gacor Bikin Senyum, Toto Terpercaya Bikin Dompet Icip-icip Cuan 2026!_files/anchor.html",
+    "https://wjmf.org/PauToto_ Slot Gacor Bikin Senyum, Toto Terpercaya Bikin Dompet Icip-icip Cuan 2026!_files/saved_resource(4).html",
+    "https://wjmf.org/PauToto_ Slot Gacor Bikin Senyum, Toto Terpercaya Bikin Dompet Icip-icip Cuan 2026!_files/saved_resource(5).html",
+    "https://wjmf.org/PauToto_ Slot Gacor Bikin Senyum, Toto Terpercaya Bikin Dompet Icip-icip Cuan 2026!_files/syncframe.html",
+    "https://wjmf.org/PauToto_ Slot Gacor Bikin Senyum, Toto Terpercaya Bikin Dompet Icip-icip Cuan 2026!_files/saved_resource(6).html",
+    "https://wjmf.org/PauToto_ Slot Gacor Bikin Senyum, Toto Terpercaya Bikin Dompet Icip-icip Cuan 2026!_files/worker-new.html"
+   ],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://wjmf.org/"
+}

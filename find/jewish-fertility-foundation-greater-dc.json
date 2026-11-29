@@ -1,0 +1,628 @@
+{
+ "row": "56",
+ "name": "Jewish Fertility Foundation Greater DC",
+ "seed_url": "https://jewishfertilityfoundation.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:17Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15114b); www.bing.com 0 hits (200, 134392b); lite.duckduckgo.com 0 hits (202, 15212b)",
+ "probes": [
+  {
+   "url": "https://jewishfertilityfoundation.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 10,
+   "head": "\n\n{\"events\":[{\"id\":10001856,\"global_id\":\"jewishfertilityfoundation.org?id=10001856\",\"global_id_lineage\":[\"jewishfertilityfoundation.org?id=10001856\"],\"author\":\"1\",\"status\":\"publish\",\"date\":\"2024-02-05 17:35:25\",\"date_utc\":\"2024-02-05 17:35:25\",\"modified\":\"2026-11-10 21:00:36\",\"modified_utc\":\"2026-11"
+  },
+  {
+   "url": "https://jewishfertilityfoundation.org/events/?ical=1",
+   "status": 200,
+   "events": 23,
+   "head": "\n\nBEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Jewish Fertility Foundation - ECPv6.18.4.1//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:Jewish Fertility Foundation\r\nX-ORIGINAL-URL:https://jewishfertilityfoundation.org\r\nX-WR-CALDESC:Events for Jewish Fertility Foundation\r\nREFRESH-INT"
+  },
+  {
+   "url": "https://jewishfertilityfoundation.org/?ical=1",
+   "status": 200,
+   "events": 23,
+   "head": "\n\nBEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Jewish Fertility Foundation - ECPv6.18.4.1//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:Jewish Fertility Foundation\r\nX-ORIGINAL-URL:https://jewishfertilityfoundation.org\r\nX-WR-CALDESC:Events for Jewish Fertility Foundation\r\nREFRESH-INT"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jewishfertilityfoundation.org",
+   "status": 200,
+   "final_url": "https://jewishfertilityfoundation.org/",
+   "title": "Home | Jewish Fertility Foundation",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://jewishfertilityfoundation.org/feed/",
+    "https://jewishfertilityfoundation.org/events/?ical=1",
+    "https://jewishfertilityfoundation.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://jewishfertilityfoundation.org/events/"
+    },
+    {
+     "text": "National",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/"
+    },
+    {
+     "text": "Support Group",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=support-group"
+    },
+    {
+     "text": "Virtual",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?format=virtual"
+    },
+    {
+     "text": "OncoFertility Community Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/peer-to-peer-support-group-for-the-oncofertility-community-cancer-previvors-and-survivors-taking-charge-of-their-fertility/2026-12-03/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-natl-oncofertility-support-group/"
+    },
+    {
+     "text": "Atlanta",
+     "url": "https://jewishfertilityfoundation.org/events/community/atlanta/"
+    },
+    {
+     "text": "Social",
+     "url": "https://jewishfertilityfoundation.org/events/community/atlanta/?type=social"
+    },
+    {
+     "text": "In-Person",
+     "url": "https://jewishfertilityfoundation.org/events/community/atlanta/?format=in-person"
+    },
+    {
+     "text": "Atlanta Candles & Cocoa: For the Current and Hopeful Single ",
+     "url": "https://jewishfertilityfoundation.org/event/candlesandcocoa/"
+    },
+    {
+     "text": "LGBTQ+ Family-Building Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/jff-national-lgbtq-support-group/2026-12-07/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-national-lgbtq-support-group/"
+    },
+    {
+     "text": "Houston",
+     "url": "https://jewishfertilityfoundation.org/events/community/houston/"
+    },
+    {
+     "text": "Support Group",
+     "url": "https://jewishfertilityfoundation.org/events/community/houston/?type=support-group"
+    },
+    {
+     "text": "Virtual",
+     "url": "https://jewishfertilityfoundation.org/events/community/houston/?format=virtual"
+    },
+    {
+     "text": "Houston Infertility Support Group for Women",
+     "url": "https://jewishfertilityfoundation.org/event/housupport/2026-12-07/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-hou-virtual-infertility-support-group/"
+    },
+    {
+     "text": "Denver",
+     "url": "https://jewishfertilityfoundation.org/events/community/denver/"
+    },
+    {
+     "text": "Support Group",
+     "url": "https://jewishfertilityfoundation.org/events/community/denver/?type=support-group"
+    },
+    {
+     "text": "Virtual",
+     "url": "https://jewishfertilityfoundation.org/events/community/denver/?format=virtual"
+    },
+    {
+     "text": "Denver Primary Infertility Support Group for Women",
+     "url": "https://jewishfertilityfoundation.org/event/jff-denver-infertility-support-group/2026-12-07/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-den-primary-virtual-infertility-support-group/"
+    },
+    {
+     "text": "Cleveland",
+     "url": "https://jewishfertilityfoundation.org/events/community/cleveland/"
+    },
+    {
+     "text": "Support Group",
+     "url": "https://jewishfertilityfoundation.org/events/community/cleveland/?type=support-group"
+    },
+    {
+     "text": "Virtual",
+     "url": "https://jewishfertilityfoundation.org/events/community/cleveland/?format=virtual"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.191.0]",
+   "error": ""
+  },
+  {
+   "url": "https://jewishfertilityfoundation.org/events/",
+   "status": 200,
+   "final_url": "https://jewishfertilityfoundation.org/events/",
+   "title": "Infertility Support Groups & Events | Jewish Fertility Foundation",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://jewishfertilityfoundation.org/feed/",
+    "https://jewishfertilityfoundation.org/events/?ical=1",
+    "https://jewishfertilityfoundation.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Atlanta",
+     "url": "https://jewishfertilityfoundation.org/events/community/atlanta/"
+    },
+    {
+     "text": "Birmingham",
+     "url": "https://jewishfertilityfoundation.org/events/community/birmingham/"
+    },
+    {
+     "text": "Cincinnati",
+     "url": "https://jewishfertilityfoundation.org/events/community/cincinnati/"
+    },
+    {
+     "text": "Cleveland",
+     "url": "https://jewishfertilityfoundation.org/events/community/cleveland/"
+    },
+    {
+     "text": "Denver",
+     "url": "https://jewishfertilityfoundation.org/events/community/denver/"
+    },
+    {
+     "text": "Detroit",
+     "url": "https://jewishfertilityfoundation.org/events/community/detroit/"
+    },
+    {
+     "text": "Greater DC",
+     "url": "https://jewishfertilityfoundation.org/events/community/greater-dc/"
+    },
+    {
+     "text": "Houston",
+     "url": "https://jewishfertilityfoundation.org/events/community/houston/"
+    },
+    {
+     "text": "Nevada",
+     "url": "https://jewishfertilityfoundation.org/events/community/nevada/"
+    },
+    {
+     "text": "Pittsburgh",
+     "url": "https://jewishfertilityfoundation.org/events/community/pittsburgh/"
+    },
+    {
+     "text": "South Florida",
+     "url": "https://jewishfertilityfoundation.org/events/community/south-florida/"
+    },
+    {
+     "text": "National",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/"
+    },
+    {
+     "text": "Educational",
+     "url": "https://jewishfertilityfoundation.org/events/?type=educational"
+    },
+    {
+     "text": "Social",
+     "url": "https://jewishfertilityfoundation.org/events/?type=social"
+    },
+    {
+     "text": "Support Group",
+     "url": "https://jewishfertilityfoundation.org/events/?type=support-group"
+    },
+    {
+     "text": "In-Person",
+     "url": "https://jewishfertilityfoundation.org/events/?format=in-person"
+    },
+    {
+     "text": "Virtual",
+     "url": "https://jewishfertilityfoundation.org/events/?format=virtual"
+    },
+    {
+     "text": "Support Group",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=support-group"
+    },
+    {
+     "text": "Virtual",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?format=virtual"
+    },
+    {
+     "text": "OncoFertility Community Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/peer-to-peer-support-group-for-the-oncofertility-community-cancer-previvors-and-survivors-taking-charge-of-their-fertility/2026-12-03/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-natl-oncofertility-support-group/"
+    },
+    {
+     "text": "Social",
+     "url": "https://jewishfertilityfoundation.org/events/community/atlanta/?type=social"
+    },
+    {
+     "text": "In-Person",
+     "url": "https://jewishfertilityfoundation.org/events/community/atlanta/?format=in-person"
+    },
+    {
+     "text": "Atlanta Candles & Cocoa: For the Current and Hopeful Single ",
+     "url": "https://jewishfertilityfoundation.org/event/candlesandcocoa/"
+    },
+    {
+     "text": "LGBTQ+ Family-Building Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/jff-national-lgbtq-support-group/2026-12-07/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.191.0]",
+   "error": ""
+  },
+  {
+   "url": "https://jewishfertilityfoundation.org/events/community/national/",
+   "status": 200,
+   "final_url": "https://jewishfertilityfoundation.org/events/community/national/",
+   "title": "National Fertility Events & Support Groups | Jewish Fertility Foundation",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://jewishfertilityfoundation.org/feed/",
+    "https://jewishfertilityfoundation.org/events/?ical=1",
+    "https://jewishfertilityfoundation.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://jewishfertilityfoundation.org/events/"
+    },
+    {
+     "text": "Atlanta",
+     "url": "https://jewishfertilityfoundation.org/events/community/atlanta/"
+    },
+    {
+     "text": "Birmingham",
+     "url": "https://jewishfertilityfoundation.org/events/community/birmingham/"
+    },
+    {
+     "text": "Cincinnati",
+     "url": "https://jewishfertilityfoundation.org/events/community/cincinnati/"
+    },
+    {
+     "text": "Cleveland",
+     "url": "https://jewishfertilityfoundation.org/events/community/cleveland/"
+    },
+    {
+     "text": "Denver",
+     "url": "https://jewishfertilityfoundation.org/events/community/denver/"
+    },
+    {
+     "text": "Detroit",
+     "url": "https://jewishfertilityfoundation.org/events/community/detroit/"
+    },
+    {
+     "text": "Greater DC",
+     "url": "https://jewishfertilityfoundation.org/events/community/greater-dc/"
+    },
+    {
+     "text": "Houston",
+     "url": "https://jewishfertilityfoundation.org/events/community/houston/"
+    },
+    {
+     "text": "Nevada",
+     "url": "https://jewishfertilityfoundation.org/events/community/nevada/"
+    },
+    {
+     "text": "Pittsburgh",
+     "url": "https://jewishfertilityfoundation.org/events/community/pittsburgh/"
+    },
+    {
+     "text": "South Florida",
+     "url": "https://jewishfertilityfoundation.org/events/community/south-florida/"
+    },
+    {
+     "text": "Educational",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=educational"
+    },
+    {
+     "text": "Social",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=social"
+    },
+    {
+     "text": "Support Group",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=support-group"
+    },
+    {
+     "text": "In-Person",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?format=in-person"
+    },
+    {
+     "text": "Virtual",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?format=virtual"
+    },
+    {
+     "text": "OncoFertility Community Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/peer-to-peer-support-group-for-the-oncofertility-community-cancer-previvors-and-survivors-taking-charge-of-their-fertility/2026-12-03/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-natl-oncofertility-support-group/"
+    },
+    {
+     "text": "LGBTQ+ Family-Building Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/jff-national-lgbtq-support-group/2026-12-07/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-national-lgbtq-support-group/"
+    },
+    {
+     "text": "The Fertility Class",
+     "url": "https://jewishfertilityfoundation.org/event/fertilityclass/"
+    },
+    {
+     "text": "Postpartum Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/postpartumsupport/2026-12-10/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-national-postpartum-support-group/"
+    },
+    {
+     "text": "Pregnancy After Infertility Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/pregnant-after-infertility-peer-to-peer-support-group/2026-12-14/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.191.0]",
+   "error": ""
+  },
+  {
+   "url": "https://jewishfertilityfoundation.org/events/community/national/?type=support-group",
+   "status": 200,
+   "final_url": "https://jewishfertilityfoundation.org/events/community/national/?type=support-group",
+   "title": "National Fertility Events & Support Groups | Jewish Fertility Foundation",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://jewishfertilityfoundation.org/feed/",
+    "https://jewishfertilityfoundation.org/events/?ical=1",
+    "https://jewishfertilityfoundation.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://jewishfertilityfoundation.org/events/"
+    },
+    {
+     "text": "All",
+     "url": "https://jewishfertilityfoundation.org/events/?type=support-group"
+    },
+    {
+     "text": "Atlanta",
+     "url": "https://jewishfertilityfoundation.org/events/community/atlanta/?type=support-group"
+    },
+    {
+     "text": "Birmingham",
+     "url": "https://jewishfertilityfoundation.org/events/community/birmingham/?type=support-group"
+    },
+    {
+     "text": "Cincinnati",
+     "url": "https://jewishfertilityfoundation.org/events/community/cincinnati/?type=support-group"
+    },
+    {
+     "text": "Cleveland",
+     "url": "https://jewishfertilityfoundation.org/events/community/cleveland/?type=support-group"
+    },
+    {
+     "text": "Denver",
+     "url": "https://jewishfertilityfoundation.org/events/community/denver/?type=support-group"
+    },
+    {
+     "text": "Detroit",
+     "url": "https://jewishfertilityfoundation.org/events/community/detroit/?type=support-group"
+    },
+    {
+     "text": "Greater DC",
+     "url": "https://jewishfertilityfoundation.org/events/community/greater-dc/?type=support-group"
+    },
+    {
+     "text": "Houston",
+     "url": "https://jewishfertilityfoundation.org/events/community/houston/?type=support-group"
+    },
+    {
+     "text": "Nevada",
+     "url": "https://jewishfertilityfoundation.org/events/community/nevada/?type=support-group"
+    },
+    {
+     "text": "Pittsburgh",
+     "url": "https://jewishfertilityfoundation.org/events/community/pittsburgh/?type=support-group"
+    },
+    {
+     "text": "South Florida",
+     "url": "https://jewishfertilityfoundation.org/events/community/south-florida/?type=support-group"
+    },
+    {
+     "text": "National",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=support-group"
+    },
+    {
+     "text": "Educational",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=educational"
+    },
+    {
+     "text": "Social",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=social"
+    },
+    {
+     "text": "In-Person",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=support-group&format=in-person"
+    },
+    {
+     "text": "Virtual",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=support-group&format=virtual"
+    },
+    {
+     "text": "Virtual",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?format=virtual"
+    },
+    {
+     "text": "OncoFertility Community Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/peer-to-peer-support-group-for-the-oncofertility-community-cancer-previvors-and-survivors-taking-charge-of-their-fertility/2026-12-03/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-natl-oncofertility-support-group/"
+    },
+    {
+     "text": "LGBTQ+ Family-Building Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/jff-national-lgbtq-support-group/2026-12-07/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-national-lgbtq-support-group/"
+    },
+    {
+     "text": "Postpartum Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/postpartumsupport/2026-12-10/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-national-postpartum-support-group/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.191.0]",
+   "error": ""
+  },
+  {
+   "url": "https://jewishfertilityfoundation.org/events/community/national/?format=virtual",
+   "status": 200,
+   "final_url": "https://jewishfertilityfoundation.org/events/community/national/?format=virtual",
+   "title": "National Fertility Events & Support Groups | Jewish Fertility Foundation",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://jewishfertilityfoundation.org/feed/",
+    "https://jewishfertilityfoundation.org/events/?ical=1",
+    "https://jewishfertilityfoundation.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://jewishfertilityfoundation.org/events/"
+    },
+    {
+     "text": "All",
+     "url": "https://jewishfertilityfoundation.org/events/?format=virtual"
+    },
+    {
+     "text": "Atlanta",
+     "url": "https://jewishfertilityfoundation.org/events/community/atlanta/?format=virtual"
+    },
+    {
+     "text": "Birmingham",
+     "url": "https://jewishfertilityfoundation.org/events/community/birmingham/?format=virtual"
+    },
+    {
+     "text": "Cincinnati",
+     "url": "https://jewishfertilityfoundation.org/events/community/cincinnati/?format=virtual"
+    },
+    {
+     "text": "Cleveland",
+     "url": "https://jewishfertilityfoundation.org/events/community/cleveland/?format=virtual"
+    },
+    {
+     "text": "Denver",
+     "url": "https://jewishfertilityfoundation.org/events/community/denver/?format=virtual"
+    },
+    {
+     "text": "Detroit",
+     "url": "https://jewishfertilityfoundation.org/events/community/detroit/?format=virtual"
+    },
+    {
+     "text": "Greater DC",
+     "url": "https://jewishfertilityfoundation.org/events/community/greater-dc/?format=virtual"
+    },
+    {
+     "text": "Houston",
+     "url": "https://jewishfertilityfoundation.org/events/community/houston/?format=virtual"
+    },
+    {
+     "text": "Nevada",
+     "url": "https://jewishfertilityfoundation.org/events/community/nevada/?format=virtual"
+    },
+    {
+     "text": "Pittsburgh",
+     "url": "https://jewishfertilityfoundation.org/events/community/pittsburgh/?format=virtual"
+    },
+    {
+     "text": "South Florida",
+     "url": "https://jewishfertilityfoundation.org/events/community/south-florida/?format=virtual"
+    },
+    {
+     "text": "National",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?format=virtual"
+    },
+    {
+     "text": "Educational",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?format=virtual&type=educational"
+    },
+    {
+     "text": "Social",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?format=virtual&type=social"
+    },
+    {
+     "text": "Support Group",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?format=virtual&type=support-group"
+    },
+    {
+     "text": "In-Person",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?format=in-person"
+    },
+    {
+     "text": "Support Group",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=support-group"
+    },
+    {
+     "text": "OncoFertility Community Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/peer-to-peer-support-group-for-the-oncofertility-community-cancer-previvors-and-survivors-taking-charge-of-their-fertility/2026-12-03/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-natl-oncofertility-support-group/"
+    },
+    {
+     "text": "LGBTQ+ Family-Building Support Group",
+     "url": "https://jewishfertilityfoundation.org/event/jff-national-lgbtq-support-group/2026-12-07/"
+    },
+    {
+     "text": "See more dates",
+     "url": "https://jewishfertilityfoundation.org/series/jff-national-lgbtq-support-group/"
+    },
+    {
+     "text": "Educational",
+     "url": "https://jewishfertilityfoundation.org/events/community/national/?type=educational"
+    },
+    {
+     "text": "The Fertility Class",
+     "url": "https://jewishfertilityfoundation.org/event/fertilityclass/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.191.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://jewishfertilityfoundation.org/events/"
+}

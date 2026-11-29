@@ -1,0 +1,281 @@
+{
+ "row": "53",
+ "name": "Washington Society of the Jewish Deaf",
+ "seed_url": "https://wsjdeaf.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:16Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15112b); www.bing.com 0 hits (200, 134480b); lite.duckduckgo.com 0 hits (202, 15210b)",
+ "probes": [
+  {
+   "url": "https://wsjdeaf.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "{\"events\":[],\"rest_url\":\"https:\\/\\/wsjdeaf.com\\/wp-json\\/tribe\\/events\\/v1\\/events\\/?page=1&per_page=10&start_date=2026-11-27 00:00:00&end_date=2028-11-28 23:59:59&status=publish\",\"total\":0,\"total_pages\":0}"
+  },
+  {
+   "url": "https://wsjdeaf.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  },
+  {
+   "url": "https://wsjdeaf.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://wsjdeaf.com",
+   "status": 200,
+   "final_url": "https://wsjdeaf.com/",
+   "title": "Washington Society of the Jewish Deaf \u2013 Deaf Jewish Community of DC/MD/VA",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://wsjdeaf.com/feed/",
+    "https://wsjdeaf.com/comments/feed/",
+    "https://wsjdeaf.com/events/?ical=1",
+    "https://wsjdeaf.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwsjdeaf.com%2F",
+    "https://wsjdeaf.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwsjdeaf.com%2F&format=xml",
+    "https://wsjdeaf.com/wp-json/wp/v2/pages/5",
+    "https://wsjdeaf.com/wp-json/tribe/tickets/v1/",
+    "https://wsjdeaf.com/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://wsjdeaf.com/events-enews/"
+    },
+    {
+     "text": "WSJD Events",
+     "url": "https://wsjdeaf.com/events/category/wsjd/"
+    },
+    {
+     "text": "Community Events",
+     "url": "https://wsjdeaf.com/events/category/community/"
+    },
+    {
+     "text": "Zoom Tutorials",
+     "url": "https://wsjdeaf.com/events-enews/zoom-tutorials/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Elementor 4.3.5; features: additional_cu]",
+   "error": ""
+  },
+  {
+   "url": "https://wsjdeaf.com/events-enews/",
+   "status": 200,
+   "final_url": "https://wsjdeaf.com/events-enews/",
+   "title": "Events & eNews \u2013 Washington Society of the Jewish Deaf",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://wsjdeaf.com/feed/",
+    "https://wsjdeaf.com/comments/feed/",
+    "https://wsjdeaf.com/events/?ical=1",
+    "https://wsjdeaf.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwsjdeaf.com%2Fevents-enews%2F",
+    "https://wsjdeaf.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwsjdeaf.com%2Fevents-enews%2F&format=xml",
+    "https://wsjdeaf.com/wp-json/wp/v2/pages/2685",
+    "https://wsjdeaf.com/wp-json/tribe/tickets/v1/",
+    "https://wsjdeaf.com/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "WSJD Events",
+     "url": "https://wsjdeaf.com/events/category/wsjd/"
+    },
+    {
+     "text": "Community Events",
+     "url": "https://wsjdeaf.com/events/category/community/"
+    },
+    {
+     "text": "Zoom Tutorials",
+     "url": "https://wsjdeaf.com/events-enews/zoom-tutorials/"
+    },
+    {
+     "text": "",
+     "url": "https://wsjdeaf.com//events/category/wsjd/"
+    },
+    {
+     "text": "",
+     "url": "https://wsjdeaf.com//events/category/community/"
+    },
+    {
+     "text": "",
+     "url": "https://wsjdeaf.com//events-enews/e-news-signup/"
+    },
+    {
+     "text": "",
+     "url": "https://wsjdeaf.com//events-enews/zoom-tutorials/"
+    },
+    {
+     "text": "",
+     "url": "https://wsjdeaf.com//events-enews/e-news-archive/"
+    },
+    {
+     "text": "",
+     "url": "https://wsjdeaf.com//events-enews/photo-gallery-2/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Elementor 4.3.5; features: additional_cu]",
+   "error": ""
+  },
+  {
+   "url": "https://wsjdeaf.com/events/category/wsjd/",
+   "status": 200,
+   "final_url": "https://wsjdeaf.com/events/category/wsjd/",
+   "title": "Upcoming Events \u203a WSJD \u203a  \u2013 Washington Society of the Jewish Deaf",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://wsjdeaf.com/feed/",
+    "https://wsjdeaf.com/comments/feed/",
+    "https://wsjdeaf.com/events/?ical=1",
+    "https://wsjdeaf.com/events/feed/",
+    "https://wsjdeaf.com/wp-json/wp/v2/tribe_events_cat/19",
+    "https://wsjdeaf.com/wp-json/tribe/tickets/v1/",
+    "https://wsjdeaf.com/wp-json/tribe/events/v1/events/?categories=wsjd"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://wsjdeaf.com/events-enews/"
+    },
+    {
+     "text": "Community Events",
+     "url": "https://wsjdeaf.com/events/category/community/"
+    },
+    {
+     "text": "Zoom Tutorials",
+     "url": "https://wsjdeaf.com/events-enews/zoom-tutorials/"
+    },
+    {
+     "text": "List",
+     "url": "https://wsjdeaf.com/events/category/wsjd/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://wsjdeaf.com/events/category/wsjd/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://wsjdeaf.com/events/category/wsjd/today/"
+    },
+    {
+     "text": "",
+     "url": "https://wsjdeaf.com/events/category/wsjd/list/?eventDisplay=past"
+    },
+    {
+     "text": "Jewish Geography with Rabbi Yehoshua Soudakoff",
+     "url": "https://wsjdeaf.com/event/jewish-geography-with-rabbi-yehoshua-soudakoff/"
+    },
+    {
+     "text": "Passover Seder 2024",
+     "url": "https://wsjdeaf.com/event/passover-seder-2024/"
+    },
+    {
+     "text": "Purim Celebration",
+     "url": "https://wsjdeaf.com/event/purim-celebration/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Elementor 4.3.5; features: additional_cu]",
+   "error": ""
+  },
+  {
+   "url": "https://wsjdeaf.com/events/category/community/",
+   "status": 200,
+   "final_url": "https://wsjdeaf.com/events/category/community/",
+   "title": "Upcoming Events \u203a Community \u203a  \u2013 Washington Society of the Jewish Deaf",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://wsjdeaf.com/feed/",
+    "https://wsjdeaf.com/comments/feed/",
+    "https://wsjdeaf.com/events/?ical=1",
+    "https://wsjdeaf.com/events/feed/",
+    "https://wsjdeaf.com/wp-json/wp/v2/tribe_events_cat/20",
+    "https://wsjdeaf.com/wp-json/tribe/tickets/v1/",
+    "https://wsjdeaf.com/wp-json/tribe/events/v1/events/?categories=community"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://wsjdeaf.com/events-enews/"
+    },
+    {
+     "text": "WSJD Events",
+     "url": "https://wsjdeaf.com/events/category/wsjd/"
+    },
+    {
+     "text": "Zoom Tutorials",
+     "url": "https://wsjdeaf.com/events-enews/zoom-tutorials/"
+    },
+    {
+     "text": "List",
+     "url": "https://wsjdeaf.com/events/category/community/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://wsjdeaf.com/events/category/community/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://wsjdeaf.com/events/category/community/today/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Elementor 4.3.5; features: additional_cu]",
+   "error": ""
+  },
+  {
+   "url": "https://wsjdeaf.com/events-enews/zoom-tutorials/",
+   "status": 200,
+   "final_url": "https://wsjdeaf.com/events-enews/zoom-tutorials/",
+   "title": "Zoom Tutorials \u2013 Washington Society of the Jewish Deaf",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://wsjdeaf.com/feed/",
+    "https://wsjdeaf.com/comments/feed/",
+    "https://wsjdeaf.com/events/?ical=1",
+    "https://wsjdeaf.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwsjdeaf.com%2Fevents-enews%2Fzoom-tutorials%2F",
+    "https://wsjdeaf.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwsjdeaf.com%2Fevents-enews%2Fzoom-tutorials%2F&format=xml",
+    "https://wsjdeaf.com/wp-json/wp/v2/pages/2642",
+    "https://wsjdeaf.com/wp-json/tribe/tickets/v1/",
+    "https://wsjdeaf.com/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [
+    "https://player.vimeo.com/video/401313723?color&autopause=0&loop=0&muted=0&title=1&portrait=1&byline=1#t="
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://wsjdeaf.com/events-enews/"
+    },
+    {
+     "text": "WSJD Events",
+     "url": "https://wsjdeaf.com/events/category/wsjd/"
+    },
+    {
+     "text": "Community Events",
+     "url": "https://wsjdeaf.com/events/category/community/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Elementor 4.3.5; features: additional_cu]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://wsjdeaf.com/events/category/wsjd/"
+}

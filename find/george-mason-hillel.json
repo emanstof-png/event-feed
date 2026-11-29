@@ -1,0 +1,64 @@
+{
+ "row": "101",
+ "name": "George Mason Hillel",
+ "seed_url": "https://masonhillel.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:45Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 119328b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.masonhillel.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.masonhillel.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.masonhillel.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  \n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n\n  <link rel=\"icon"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://masonhillel.org",
+   "status": 200,
+   "final_url": "https://www.masonhillel.org/",
+   "title": "George Mason Hillel | Jewish Student Life | Northern Virginia",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.masonhillel.org/calendar"
+    }
+   ],
+   "platform": "wix eventbrite [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.masonhillel.org/calendar",
+   "status": 200,
+   "final_url": "https://www.masonhillel.org/calendar",
+   "title": "Calendar | Mason Hillel",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wix eventbrite [Wix.com Website Builder]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://masonhillel.org"
+}

@@ -1,0 +1,189 @@
+{
+ "row": "41",
+ "name": "Hadassah Greater Washington",
+ "seed_url": "https://hadassah.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:14Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15178b); www.bing.com 0 hits (200, 119375b); lite.duckduckgo.com 0 hits (202, 15184b)",
+ "probes": [
+  {
+   "url": "https://www.hadassah.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.hadassah.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><!-- Last Published: Tue Nov 24 2026 18:29:37 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain=\"www.hadassah.org\" data-wf-page=\"65661226655214bfee5ea085\" data-wf-site=\"5f207c2cb5e70085bd1bd76e\" data-wf-intellimize-customer-id=\"117251882\" lang=\"en\"><head><meta charset=\"utf"
+  },
+  {
+   "url": "https://www.hadassah.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><!-- Last Published: Tue Nov 24 2026 18:29:37 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain=\"www.hadassah.org\" data-wf-page=\"687fe19599fca2dc99e78263\" data-wf-site=\"5f207c2cb5e70085bd1bd76e\" data-wf-intellimize-customer-id=\"117251882\" lang=\"en\"><head><meta charset=\"utf"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hadassah.org",
+   "status": 200,
+   "final_url": "https://www.hadassah.org/",
+   "title": "Hadassah | The Women's Zionist Organization of America",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Find an Event",
+     "url": "https://www.hadassah.org/events"
+    },
+    {
+     "text": "Yahrzeit Program",
+     "url": "https://www.hadassah.org/donate/yahrzeit"
+    }
+   ],
+   "platform": "webflow salesforce",
+   "error": ""
+  },
+  {
+   "url": "https://www.hadassah.org/events",
+   "status": 200,
+   "final_url": "https://www.hadassah.org/events",
+   "title": "National Calendar of Events",
+   "dates": 296,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Yahrzeit Program",
+     "url": "https://www.hadassah.org/donate/yahrzeit"
+    },
+    {
+     "text": "Register",
+     "url": "https://hwzoa.networkforgood.com/events/79007-mw-cns-hitc-avaaz-at-the-chicago-shakespeare-theater"
+    },
+    {
+     "text": "Register",
+     "url": "https://hwzoa.networkforgood.com/events/84950-mw-gd-carol-ann-schwartz-hadassah-national-president-comes-to-detroit"
+    },
+    {
+     "text": "Register",
+     "url": "https://hwzoa.networkforgood.com/events/97599-metro-nnj-associates-happy-hour-2026"
+    },
+    {
+     "text": "Register",
+     "url": "https://midwest.hadassah.org/event/evolve-in-pittsburgh-jewish-heritage-night-at-pnc-park-2026/e819619"
+    },
+    {
+     "text": "Register",
+     "url": "https://metro.hadassah.org/event/hadassah-caldwell-chapter-comedy-bingo-night/e840337"
+    },
+    {
+     "text": "Register",
+     "url": "https://west.hadassah.org/event/gsw-or-houston-chapter-or-anne-frank-group-chanukah-shmanukah-funraiser/e862016"
+    },
+    {
+     "text": "Register",
+     "url": "https://florida.hadassah.org/event/chai-at-the-bay-woman-to-woman-interest-circle-11-2-26/e857687"
+    },
+    {
+     "text": "Register",
+     "url": "https://metro.hadassah.org/event/hadassah-rockland-chapter-november-book-club/e861779"
+    },
+    {
+     "text": "Register",
+     "url": "https://metro.hadassah.org/event/hadassah-berkshire-hills-chapter-hanukkah-celebration/e858650"
+    },
+    {
+     "text": "Register",
+     "url": "https://florida.hadassah.org/event/rabin-hadassah-of-valencia-latkes-libations-and-little-luxuries-12-01-26/e849211"
+    },
+    {
+     "text": "Register",
+     "url": "https://florida.hadassah.org/event/florida-broward-region-spread-the-light-of-hanukkah-12-01-26/e863742"
+    },
+    {
+     "text": "Register",
+     "url": "https://florida.hadassah.org/event/orlando-december-luncheon-2026-12-01-26/e862951"
+    },
+    {
+     "text": "Register",
+     "url": "https://metro.hadassah.org/event/hadassah-oceanside-chapter-pottery-night/e863927"
+    },
+    {
+     "text": "Register",
+     "url": "https://west.hadassah.org/event/dmr-or-valley-of-the-sun-chapter-eight-flavors-of-light-hanukkah-party/e866166"
+    },
+    {
+     "text": "Register",
+     "url": "https://west.hadassah.org/event/dmr-or-greater-denver-chapter-game-day-and-installation-of-board/e835748"
+    },
+    {
+     "text": "Register",
+     "url": "https://west.hadassah.org/event/gsw-or-austin-chapter-holiday-card-making/e858090"
+    },
+    {
+     "text": "Register",
+     "url": "https://florida.hadassah.org/event/jacksonville-how-to-avoid-being-scammed-12-02-26/e857811"
+    },
+    {
+     "text": "Register",
+     "url": "https://florida.hadassah.org/event/simcha-tea-with-an-author-12-02-26/e863848"
+    },
+    {
+     "text": "Register",
+     "url": "https://west.hadassah.org/event/hsc-or-northern-area-or-emek-ha-ilanot-group-hanukkah-party/e865052"
+    },
+    {
+     "text": "Register",
+     "url": "https://florida.hadassah.org/event/martin-county-chanukkah-luncheon-12-3-26/e840347"
+    },
+    {
+     "text": "Register",
+     "url": "https://metro.hadassah.org/event/hadassah-ahava-machar-chapter-hanukkah-party/e856933"
+    },
+    {
+     "text": "Register",
+     "url": "https://west.hadassah.org/event/hsc-or-northern-area-chanukah-brunch/e855770"
+    },
+    {
+     "text": "Register",
+     "url": "https://west.hadassah.org/event/hsc-or-long-beach-orange-county-area-or-irvine-kadima-group-mahjonggukkah/e859358"
+    },
+    {
+     "text": "Register",
+     "url": "https://metro.hadassah.org/event/hadassah-sea-port-chapter-hanukkah-celebration/e860913"
+    }
+   ],
+   "platform": "webflow salesforce",
+   "error": ""
+  },
+  {
+   "url": "https://www.hadassah.org/donate/yahrzeit",
+   "status": 200,
+   "final_url": "https://www.hadassah.org/donate/yahrzeit",
+   "title": "Perpetual Yahrzeit Program",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Find an Event",
+     "url": "https://www.hadassah.org/events"
+    }
+   ],
+   "platform": "webflow salesforce",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.hadassah.org/events"
+}
