@@ -19,7 +19,7 @@ permissions:
 
 concurrency:
   group: render-${{ inputs.list || 'main' }}
-  cancel-in-progress: true
+  cancel-in-progress: false   # Nov 29: re-dispatching killed 5 of 7 census renders; queue instead
 
 jobs:
   render:

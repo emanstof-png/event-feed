@@ -68,6 +68,21 @@ their own, (b) blocked, timing out, 404 or behind a login from GitHub even with 
   supplies a calendar URL.
 - Nov 29 (Eric approved): a first-pass 'no public calendar' call is provisional until a second scout check; 50 census groups listed by a coarse first pass came off after that check (wrong address, browser-readable events page, or a posted recurring rule).
 
+## A run is not done until every method has been read (Eric's directive, Nov 29)
+
+The census run stopped at the feed job: 65 of 473 groups read, the rest left as saved pages or never rendered.
+The feed job (feedtest.yml) reads ONLY ical / api / xhr / rss / recurring rows. With no AI key on GitHub, every
+html / jsonld / browser / stealth row yields nothing there. Those rows are read by this chain, and the chain is part of every run:
+1. Dispatch feedtest AND rawfetch AND render for the list. Never re-dispatch render for a list while one is running
+   (render.yml queues now; before Nov 29 a re-dispatch cancelled the running job, which killed 5 of 7 census renders).
+2. Wait for all three to finish, pull, and count: rows with a saved page, rows blank/blocked, rows with no file. Rows with
+   no file = render again. Do not go on while a job is running (stale-page lesson below).
+3. Haiku scouts with `briefs/SCOUT_EXTRACT.md` read every saved page (4 files per batch), in the same sitting.
+4. Merge feed events + extracted events, filter by preferences.json, load the Sheet.
+5. Report coverage as one line per method: groups tried / groups that returned events / groups not read and why.
+   "Done" means step 5 shows no group in "not read". A feed-only result is a partial run and must be called that.
+Do not stop after step 1 to wait for Eric. The only stop is a rule that needs his say-so (do-not-scrape, preferences).
+
 ## The goal, in one sentence
 
 For each organization in the Sources tab, find WHERE THAT ORGANIZATION PUBLISHES ITS
