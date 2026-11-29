@@ -1,0 +1,7 @@
+Mintwood Zendo
+http://www.mintwoodzendo.org/
+rendered 2026-11-29 01:06Z  status=None chars=0 iframes=0 srcdoc=0 next=False error=Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.mintwoodzendo.org/
+Call log:
+  - navigating to "http://www.mintwoodzendo.org/", waiting until "load"
+
+
