@@ -1,0 +1,92 @@
+{
+ "row": "143",
+ "name": "Xa Loi Temple Meditation Center",
+ "seed_url": "https://xaloitemple.com/calendar.html",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:25Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129574b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.xaloitemple.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.xaloitemple.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.xaloitemple.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n\t<head>\n\t\t<title>XA LOI TEMPLE MARYLAND - Xa Loi Temple Meditation Center</title><meta property=\"og:site_name\" content=\"XA LOI TEMPLE MARYLAND\" />\n<meta property=\"og:title\" content=\"Xa Loi Temple Meditation Center\" />\n<meta property=\"og:description\" content=\"Buddhist"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://xaloitemple.com/calendar.html",
+   "status": 200,
+   "final_url": "https://www.xaloitemple.com/calendar.html",
+   "title": "Calendar of Events - XA LOI TEMPLE MARYLAND",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://xaloitemple.onechurchsoftware.com/embed/events/calendar"
+   ],
+   "event_links": [
+    {
+     "text": "Coming Events",
+     "url": "https://www.xaloitemple.com/coming-events.html"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.xaloitemple.com/",
+   "status": 200,
+   "final_url": "https://www.xaloitemple.com/",
+   "title": "XA LOI TEMPLE MARYLAND - Xa Loi Temple Meditation Center",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.weebly.com/weebly/apps/generateMap.php?map=google&elementid=278440411285929265&ineditor=0&control=3&width=auto&height=250px&overviewmap=0&scalecontrol=0&typecontrol=0&zoom=15&long=-77.43961929999999&lat=39.3362239&domain=www&point=1&align=1&reseller=false"
+   ],
+   "event_links": [
+    {
+     "text": "Coming Events",
+     "url": "https://www.xaloitemple.com/coming-events.html"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.xaloitemple.com/coming-events.html",
+   "status": 200,
+   "final_url": "https://www.xaloitemple.com/coming-events.html",
+   "title": "Fundraiser Events - XA LOI TEMPLE MARYLAND",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Coming Events",
+     "url": "https://www.xaloitemple.com/coming-events.html"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.xaloitemple.com/"
+}

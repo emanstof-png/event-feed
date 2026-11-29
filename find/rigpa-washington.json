@@ -1,0 +1,539 @@
+{
+ "row": "100",
+ "name": "Rigpa Washington",
+ "seed_url": "https://usa.rigpa.org/program",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:56Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132543b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://usa.rigpa.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://usa.rigpa.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://usa.rigpa.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://usa.rigpa.org/program",
+   "status": 200,
+   "final_url": "https://usa.rigpa.org/program",
+   "title": "Upcoming Programs \u2014 Rigpa Fellowship",
+   "dates": 98,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec9?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec16?format=ical",
+    "https://usa.rigpa.org/program/the-healing-power-of-mind-according-to-buddhist-wisdom-retreat-nov14?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-nov11?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-nov10?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-nov4?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-nov3?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-oct28?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-oct27?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-oct21?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-oct20?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-oct14?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-oct13?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-oct7?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-oct6?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-sept29?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-sept22?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-sept15?format=ical",
+    "https://usa.rigpa.org/program/the-healing-power-of-mind-part-2?format=ical",
+    "https://usa.rigpa.org/program/matrix-and-the-four-noble-truths-a-search-for-wisdom?format=ical",
+    "https://usa.rigpa.org/program/the-healing-power-of-mind?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-breaking-free-from-repeating-patterns-j2s9g?format=ical",
+    "https://usa.rigpa.org/program/public-talk-ringu-tulku-rinpoche?format=ical",
+    "https://usa.rigpa.org/program/retreat-courage-of-compassion?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Tibetan Buddhist Calendar",
+     "url": "https://tibetanbuddhistcalendar.org"
+    },
+    {
+     "text": "International Programs",
+     "url": "https://www.rigpa.org/upcoming-events2"
+    },
+    {
+     "text": "Folder: \n Calendar",
+     "url": "https://usa.rigpa.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Heart%20of%20The%20Tibetan%20Book%20of%20Living%20and%20Dying%20-%20Becoming%20Friends%20with%20Uncertainty%20and%20Change%20&dates=20261203T000000Z/20261203T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2?format=ical"
+    },
+    {
+     "text": "Link to Register",
+     "url": "https://crm.usa.rigpa.org/civicrm/event/register?id=684&reset=1"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec9"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Heart%20of%20The%20Tibetan%20Book%20of%20Living%20and%20Dying%20-%20Becoming%20Friends%20with%20Uncertainty%20and%20Change%20&dates=20261210T000000Z/20261210T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec9?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec16"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Heart%20of%20The%20Tibetan%20Book%20of%20Living%20and%20Dying%20-%20Becoming%20Friends%20with%20Uncertainty%20and%20Change&dates=20261217T000000Z/20261217T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec16?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-healing-power-of-mind-according-to-buddhist-wisdom-retreat-nov14"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Healing%20Power%20of%20Mind%20-%20According%20to%20Buddhist%20wisdom&dates=20261114T170000Z/20261119T023000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-healing-power-of-mind-according-to-buddhist-wisdom-retreat-nov14?format=ical"
+    },
+    {
+     "text": "REGISTER HERE",
+     "url": "https://crm.usa.rigpa.org/civicrm/event/register?id=676&reset=1"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-nov11"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Heart%20of%20The%20Tibetan%20Book%20of%20Living%20and%20Dying%20-%20Becoming%20Friends%20with%20Uncertainty%20and%20Change%20&dates=20261112T000000Z/20261112T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-nov11?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-nov10"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Turning%20Inwards%20-%20Discovering%20Inner%20Freedom&dates=20261110T230000Z/20261111T003000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-nov10?format=ical"
+    },
+    {
+     "text": "More Information",
+     "url": "https://usa.rigpa.org/discovering-inner-freedom-course-series"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-nov4"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://usa.rigpa.org/",
+   "status": 200,
+   "final_url": "https://usa.rigpa.org/",
+   "title": "Rigpa Fellowship, United States",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Programs",
+     "url": "https://usa.rigpa.org/program"
+    },
+    {
+     "text": "Tibetan Buddhist Calendar",
+     "url": "https://tibetanbuddhistcalendar.org"
+    },
+    {
+     "text": "International Programs",
+     "url": "https://www.rigpa.org/upcoming-events2"
+    },
+    {
+     "text": "Folder: \n Calendar",
+     "url": "https://usa.rigpa.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/discovering-inner-freedom-course-series"
+    },
+    {
+     "text": "",
+     "url": "https://crm.usa.rigpa.org/civicrm/event/info?reset=1&id=676"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.rigpa.org/upcoming-events2",
+   "status": 200,
+   "final_url": "https://rigpa.org/events/",
+   "title": "Events from November 29 \u2013 February 27, 2027 \u2013 Rigpa.org",
+   "dates": 14,
+   "jsonld": 6,
+   "jsonld_samples": [
+    {
+     "name": "Calm and Clear \u2013 Silent Meditation Retreat",
+     "start": "2027-02-27T00:00:00+01:00",
+     "url": "https://rigpa.org/event/calm-and-clear-retreat/"
+    },
+    {
+     "name": "Teachings on Chapter 9 of the Bodhicharyavatara",
+     "start": "2027-01-11T00:00:00+01:00",
+     "url": "https://rigpa.org/event/ch9-bca-shedra2027/"
+    },
+    {
+     "name": "New years retreat Coming Home to Ourselves: Meeting Emotions with Presence",
+     "start": "2026-12-30T00:00:00+01:00",
+     "url": "https://rigpa.org/event/ny-retreat-berlin/"
+    },
+    {
+     "name": "Buddhist Parenting with Awareness, Peace and Joy",
+     "start": "2026-10-20T19:00:00+02:00",
+     "url": "https://rigpa.org/event/buddhist-parenting-course-2026/"
+    },
+    {
+     "name": "Drop in Meditation Online",
+     "start": "2026-01-01T08:00:00+01:00",
+     "url": "https://rigpa.org/event/drop-in-meditation-online/"
+    }
+   ],
+   "hints": [
+    "https://rigpa.org/feed/",
+    "https://rigpa.org/comments/feed/",
+    "https://rigpa.org/events/?ical=1",
+    "https://rigpa.org/events/feed/",
+    "https://rigpa.org/wp-json/tribe/events/v1/",
+    "https://rigpa.org/fr/events/",
+    "https://rigpa.org/es/events/",
+    "https://rigpa.org/de/events/",
+    "https://rigpa.org/it/events/",
+    "webcal://rigpa.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://rigpa.org/events/list/?ical=1",
+    "https://rigpa.org/events/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programme Calendar",
+     "url": "https://rigpa.org/events"
+    },
+    {
+     "text": "Tibetan Buddhist Calendar",
+     "url": "https://rigpa.org/tibetan-buddhist-calendar/"
+    },
+    {
+     "text": "List",
+     "url": "https://rigpa.org/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://rigpa.org/events/month/"
+    },
+    {
+     "text": "",
+     "url": "https://rigpa.org/events/list/?paged=1&eventDisplay=past"
+    },
+    {
+     "text": "Meditation Breaks in southern France",
+     "url": "https://rigpa.org/event/meditation-breaks-in-southern-france/"
+    },
+    {
+     "text": "Drop in Meditation Online",
+     "url": "https://rigpa.org/event/drop-in-meditation-online/"
+    },
+    {
+     "text": "Buddhist Parenting with Awareness, Peace and Joy",
+     "url": "https://rigpa.org/event/buddhist-parenting-course-2026/"
+    },
+    {
+     "text": "New years retreat Coming Home to Ourselves: Meeting Emotions",
+     "url": "https://rigpa.org/event/ny-retreat-berlin/"
+    },
+    {
+     "text": "Teachings on Chapter 9 of the Bodhicharyavatara",
+     "url": "https://rigpa.org/event/ch9-bca-shedra2027/"
+    },
+    {
+     "text": "Calm and Clear \u2013 Silent Meditation Retreat",
+     "url": "https://rigpa.org/event/calm-and-clear-retreat/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Frigpa.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://rigpa.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://rigpa.org/events/list/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://rigpa.org/events/list/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [Redux 4.4.11]",
+   "error": ""
+  },
+  {
+   "url": "https://usa.rigpa.org/calendar",
+   "status": 200,
+   "final_url": "https://usa.rigpa.org/program",
+   "title": "Upcoming Programs \u2014 Rigpa Fellowship",
+   "dates": 98,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec9?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec16?format=ical",
+    "https://usa.rigpa.org/program/the-healing-power-of-mind-according-to-buddhist-wisdom-retreat-nov14?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-nov11?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-nov10?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-nov4?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-nov3?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-oct28?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-oct27?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-oct21?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-oct20?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-oct14?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-oct13?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-oct7?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-oct6?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-sept29?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-sept22?format=ical",
+    "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-sept15?format=ical",
+    "https://usa.rigpa.org/program/the-healing-power-of-mind-part-2?format=ical",
+    "https://usa.rigpa.org/program/matrix-and-the-four-noble-truths-a-search-for-wisdom?format=ical",
+    "https://usa.rigpa.org/program/the-healing-power-of-mind?format=ical",
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-breaking-free-from-repeating-patterns-j2s9g?format=ical",
+    "https://usa.rigpa.org/program/public-talk-ringu-tulku-rinpoche?format=ical",
+    "https://usa.rigpa.org/program/retreat-courage-of-compassion?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Tibetan Buddhist Calendar",
+     "url": "https://tibetanbuddhistcalendar.org"
+    },
+    {
+     "text": "International Programs",
+     "url": "https://www.rigpa.org/upcoming-events2"
+    },
+    {
+     "text": "Folder: \n Calendar",
+     "url": "https://usa.rigpa.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Heart%20of%20The%20Tibetan%20Book%20of%20Living%20and%20Dying%20-%20Becoming%20Friends%20with%20Uncertainty%20and%20Change%20&dates=20261203T000000Z/20261203T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2?format=ical"
+    },
+    {
+     "text": "Link to Register",
+     "url": "https://crm.usa.rigpa.org/civicrm/event/register?id=684&reset=1"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec9"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Heart%20of%20The%20Tibetan%20Book%20of%20Living%20and%20Dying%20-%20Becoming%20Friends%20with%20Uncertainty%20and%20Change%20&dates=20261210T000000Z/20261210T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec9?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec16"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Heart%20of%20The%20Tibetan%20Book%20of%20Living%20and%20Dying%20-%20Becoming%20Friends%20with%20Uncertainty%20and%20Change&dates=20261217T000000Z/20261217T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec16?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-healing-power-of-mind-according-to-buddhist-wisdom-retreat-nov14"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Healing%20Power%20of%20Mind%20-%20According%20to%20Buddhist%20wisdom&dates=20261114T170000Z/20261119T023000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-healing-power-of-mind-according-to-buddhist-wisdom-retreat-nov14?format=ical"
+    },
+    {
+     "text": "REGISTER HERE",
+     "url": "https://crm.usa.rigpa.org/civicrm/event/register?id=676&reset=1"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-nov11"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Heart%20of%20The%20Tibetan%20Book%20of%20Living%20and%20Dying%20-%20Becoming%20Friends%20with%20Uncertainty%20and%20Change%20&dates=20261112T000000Z/20261112T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-nov11?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-nov10"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Turning%20Inwards%20-%20Discovering%20Inner%20Freedom&dates=20261110T230000Z/20261111T003000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/discovering-inner-freedom-turning-inwards-nov10?format=ical"
+    },
+    {
+     "text": "More Information",
+     "url": "https://usa.rigpa.org/discovering-inner-freedom-course-series"
+    },
+    {
+     "text": "",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-nov4"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2",
+   "status": 200,
+   "final_url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2",
+   "title": "The Heart of The Tibetan Book of Living and Dying - Becoming Friends with Uncertainty and Change  \u2014 Rigpa Fellowship",
+   "dates": 5,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "The Heart of The Tibetan Book of Living and Dying - Becoming Friends with Uncertainty and Change  \u2014 Rigpa Fellowship",
+     "start": "2026-12-02T16:00:00-0800",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Programs",
+     "url": "https://usa.rigpa.org/program"
+    },
+    {
+     "text": "Tibetan Buddhist Calendar",
+     "url": "https://tibetanbuddhistcalendar.org"
+    },
+    {
+     "text": "International Programs",
+     "url": "https://www.rigpa.org/upcoming-events2"
+    },
+    {
+     "text": "Folder: \n Calendar",
+     "url": "https://usa.rigpa.org/calendar"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Heart%20of%20The%20Tibetan%20Book%20of%20Living%20and%20Dying%20-%20Becoming%20Friends%20with%20Uncertainty%20and%20Change%20&dates=20261203T000000Z/20261203T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2?format=ical"
+    },
+    {
+     "text": "Link to Register",
+     "url": "https://crm.usa.rigpa.org/civicrm/event/register?id=684&reset=1"
+    },
+    {
+     "text": "Previous \n Previous \n November 14 \n The Healing Power of Min",
+     "url": "https://usa.rigpa.org/program/the-healing-power-of-mind-according-to-buddhist-wisdom-retreat-nov14"
+    },
+    {
+     "text": "Next \n Next \n December 9 \n The Heart of The Tibetan Book of ",
+     "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec9"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2?format=ical",
+   "status": 200,
+   "final_url": "https://usa.rigpa.org/program/the-heart-of-the-tibetan-book-of-living-and-dying-becoming-friends-with-uncertainty-and-change-dec2?format=ical",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://usa.rigpa.org/program"
+}

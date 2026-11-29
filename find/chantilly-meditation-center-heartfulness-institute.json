@@ -1,0 +1,103 @@
+{
+ "row": "22",
+ "name": "Chantilly Meditation Center (Heartfulness Institute)",
+ "seed_url": "https://heartfulness.us/calendar",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:12Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15172b); www.bing.com 0 hits (200, 122329b); lite.duckduckgo.com 0 hits (202, 15166b)",
+ "probes": [
+  {
+   "url": "https://heartfulness.us/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://heartfulness.us/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" class=\"no-js\">\n\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\n\n\n\t<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1."
+  },
+  {
+   "url": "https://heartfulness.us/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" class=\"no-js\">\n\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\n\n\n\t<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://heartfulness.us/calendar",
+   "status": 200,
+   "final_url": "https://heartfulness.us/calendar/",
+   "title": "Calendar \u2013 Heartfulness Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://heartfulness.us/feed/",
+    "https://heartfulness.us/comments/feed/",
+    "https://heartfulness.us/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fheartfulness.us%2Fcalendar%2F",
+    "https://heartfulness.us/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fheartfulness.us%2Fcalendar%2F&format=xml",
+    "https://heartfulness.us/wp-json/wp/v2/pages/26018",
+    "https://heartfulness.us/esp/calendar/",
+    "https://heartfulness.us/wp-json/tribe/tickets/v1/"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [Elementor 3.30.2; settings: css_print_me]",
+   "error": ""
+  },
+  {
+   "url": "https://heartfulness.us/",
+   "status": 200,
+   "final_url": "https://heartfulness.us/",
+   "title": "Heartfulness Institute \u2013 Meditation, Relaxation, Yoga, Spirituality",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://heartfulness.us/feed/",
+    "https://heartfulness.us/comments/feed/",
+    "https://heartfulness.us/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fheartfulness.us%2F",
+    "https://heartfulness.us/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fheartfulness.us%2F&format=xml",
+    "https://heartfulness.us/wp-json/wp/v2/pages/27591",
+    "https://heartfulness.us/esp/",
+    "https://heartfulness.us/wp-json/tribe/tickets/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "More Events",
+     "url": "https://heartfulness.us/events/"
+    }
+   ],
+   "platform": "wordpress [Elementor 3.30.2; settings: css_print_me]",
+   "error": ""
+  },
+  {
+   "url": "https://heartfulness.us/events/",
+   "status": 200,
+   "final_url": "https://heartfulness.us/events/",
+   "title": "Events \u2013 Heartfulness Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://heartfulness.us/feed/",
+    "https://heartfulness.us/comments/feed/",
+    "https://heartfulness.us/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fheartfulness.us%2Fevents%2F",
+    "https://heartfulness.us/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fheartfulness.us%2Fevents%2F&format=xml",
+    "https://heartfulness.us/wp-json/wp/v2/pages/27611",
+    "https://heartfulness.us/esp/events/",
+    "https://heartfulness.us/wp-json/tribe/tickets/v1/"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [Elementor 3.30.2; settings: css_print_me]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://heartfulness.us/calendar"
+}

@@ -1,0 +1,129 @@
+{
+ "row": "89",
+ "name": "Nur Ashki Jerrahi Sufi Circle DC",
+ "seed_url": "https://nurashkijerrahi.org/contact/dervish-communities/washington-dc",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:49Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121285b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://nurashkijerrahi.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://nurashkijerrahi.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<!-- Mobile Specific Metas & Favicons -->\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0\"><link rel=\"shortcut icon\" href=\"http://nurashk"
+  },
+  {
+   "url": "https://nurashkijerrahi.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<!-- Mobile Specific Metas & Favicons -->\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0\"><link rel=\"shortcut icon\" href=\"http://nurashk"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://nurashkijerrahi.org/contact/dervish-communities/washington-dc",
+   "status": 200,
+   "final_url": "https://nurashkijerrahi.org/contact/dervish-communities/washington-dc/",
+   "title": "Washington, DC - The Sufi Lodge",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://nurashkijerrahi.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnurashkijerrahi.org%2Fcontact%2Fdervish-communities%2Fwashington-dc%2F",
+    "https://nurashkijerrahi.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnurashkijerrahi.org%2Fcontact%2Fdervish-communities%2Fwashington-dc%2F&format=xml",
+    "https://nurashkijerrahi.org/wp-json/wp/v2/pages/4346",
+    "http://nurashkijerrahi.org/wp-content/plugins/category-specific-rss-feed-menu/wp_cat_rss_style.css"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://nurashkijerrahi.org/calendar-of-events/"
+    },
+    {
+     "text": "Events Program",
+     "url": "http://sufibooks.com"
+    }
+   ],
+   "platform": "wordpress [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://nurashkijerrahi.org/",
+   "status": 200,
+   "final_url": "https://nurashkijerrahi.org/",
+   "title": "Nur Ashki Jerrahi Community - The Sufi Lodge - New York City",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://nurashkijerrahi.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnurashkijerrahi.org%2F",
+    "https://nurashkijerrahi.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnurashkijerrahi.org%2F&format=xml",
+    "https://nurashkijerrahi.org/wp-json/wp/v2/pages/42",
+    "http://nurashkijerrahi.org/wp-content/plugins/category-specific-rss-feed-menu/wp_cat_rss_style.css"
+   ],
+   "iframes": [
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/968172469&color=%23f60896&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true",
+    "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/107542645&color=%23f60896&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://nurashkijerrahi.org/calendar-of-events/"
+    },
+    {
+     "text": "Events Program",
+     "url": "http://sufibooks.com"
+    }
+   ],
+   "platform": "wordpress [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://nurashkijerrahi.org/calendar-of-events/",
+   "status": 200,
+   "final_url": "https://nurashkijerrahi.org/calendar-of-events/",
+   "title": "Calendar of Events - The Sufi Lodge",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://nurashkijerrahi.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnurashkijerrahi.org%2Fcalendar-of-events%2F",
+    "https://nurashkijerrahi.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnurashkijerrahi.org%2Fcalendar-of-events%2F&format=xml",
+    "https://nurashkijerrahi.org/wp-json/wp/v2/pages/17",
+    "http://nurashkijerrahi.org/wp-content/plugins/category-specific-rss-feed-menu/wp_cat_rss_style.css",
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=America%2FNew_York&src=ZmpvaWZsMTB1cDl0ZTcyZHQ2cmloZXJmMzBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%230B8043&showTitle=0&showNav=1&showDate=1&showCalendars=0&showTz=1",
+    "https://calendar.google.com/calendar/ical/fjoifl10up9te72dt6riherf30%40group.calendar.google.com/public/basic.ics",
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&bgcolor=%23ffffff&showTitle=0&showNav=0&showPrint=0&showTabs=0&showCalendars=0&mode=AGENDA&showDate=0&src=ZmpvaWZsMTB1cDl0ZTcyZHQ2cmloZXJmMzBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%230B8043"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=America%2FNew_York&src=ZmpvaWZsMTB1cDl0ZTcyZHQ2cmloZXJmMzBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%230B8043&showTitle=0&showNav=1&showDate=1&showCalendars=0&showTz=1",
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&bgcolor=%23ffffff&showTitle=0&showNav=0&showPrint=0&showTabs=0&showCalendars=0&mode=AGENDA&showDate=0&src=ZmpvaWZsMTB1cDl0ZTcyZHQ2cmloZXJmMzBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%230B8043"
+   ],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://calendar.google.com/calendar?cid=ZmpvaWZsMTB1cDl0ZTcyZHQ2cmloZXJmMzBAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.google.com/calendar/ical/fjoifl10up9te72dt6riherf30%40group.calendar.google.com/public/basic.ics"
+    },
+    {
+     "text": "Events Program",
+     "url": "http://sufibooks.com"
+    }
+   ],
+   "platform": "wordpress [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://nurashkijerrahi.org/contact/dervish-communities/washington-dc"
+}

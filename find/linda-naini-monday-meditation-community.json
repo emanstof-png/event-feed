@@ -1,0 +1,528 @@
+{
+ "row": "65",
+ "name": "Linda Naini Monday Meditation & Community",
+ "seed_url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:34Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131081b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://lindanaini.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 8,
+   "head": "{\"events\":[{\"id\":3143,\"global_id\":\"lindanaini.com?id=3143\",\"global_id_lineage\":[\"lindanaini.com?id=3143\"],\"author\":\"1\",\"status\":\"publish\",\"date\":\"2026-09-25 01:20:37\",\"date_utc\":\"2026-09-25 05:20:37\",\"modified\":\"2026-09-25 01:20:37\",\"modified_utc\":\"2026-09-25 05:20:37\",\"url\":\"https:\\/\\/lindanaini.co"
+  },
+  {
+   "url": "https://lindanaini.com/events/?ical=1",
+   "status": 200,
+   "events": 8,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Linda Naini - ECPv6.18.5//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:Linda Naini\r\nX-ORIGINAL-URL:https://lindanaini.com\r\nX-WR-CALDESC:Events for Linda Naini\r\nREFRESH-INTERVAL;VALUE=DURATION:PT1H\r\nX-Robots-Tag:noindex\r\nX-PUBLISHED-TTL:PT"
+  },
+  {
+   "url": "https://lindanaini.com/?ical=1",
+   "status": 200,
+   "events": 8,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Linda Naini - ECPv6.18.5//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:Linda Naini\r\nX-ORIGINAL-URL:https://lindanaini.com\r\nX-WR-CALDESC:Events for Linda Naini\r\nREFRESH-INTERVAL;VALUE=DURATION:PT1H\r\nX-Robots-Tag:noindex\r\nX-PUBLISHED-TTL:PT"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/",
+   "status": 200,
+   "final_url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/",
+   "title": "Monday Meditation & Community \u2013 In Person in Takoma Park & Online \u2013 Linda Naini",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Monday Meditation &#038; Community \u2013 In Person in Takoma Park &#038; Online",
+     "start": "2026-11-30T19:00:00-05:00",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/"
+    }
+   ],
+   "hints": [
+    "https://lindanaini.com/feed/",
+    "https://lindanaini.com?ical=1",
+    "https://lindanaini.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Flindanaini.com%2Fevent%2Fmonday-meditation-community-in-person-in-takoma-park-online-28%2F",
+    "https://lindanaini.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Flindanaini.com%2Fevent%2Fmonday-meditation-community-in-person-in-takoma-park-online-28%2F&format=xml",
+    "https://lindanaini.com/wp-json/wp/v2/tribe_events/3143",
+    "https://lindanaini.com/wp-json/tribe/events/v1/events/3143",
+    "webcal://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "http://lindanaini.com?post_type=tribe_events"
+    },
+    {
+     "text": "\u00ab All Events",
+     "url": "https://lindanaini.com"
+    },
+    {
+     "text": "\u00ab  Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-34/"
+    },
+    {
+     "text": "Comfortable With Uncertainty  \u00bb",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-35/"
+    },
+    {
+     "text": "Insight Meditation Community of Washington",
+     "url": "https://imcw.org/Calendar/Event-Calendar/EventId/3585/e/drop-in-class-online-1-mar-2021"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261130T190000/20261130T203000&text=Monday%20Meditation%20%26%23038%3B%20Community%20%E2%80%93%20In%20Person%20in%20Takoma%20Park%20%26%23038%3B%20Online&details=%3Cp+style%3D%22font-weight%3A+400%3B%22%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EPlease+join+me+via+Zoom+or+in+person+on+Monday+evening+to+meditate%2C+connect%2C+and+practice+various+self-compassion+exercises.+Details+for+attending+in+person+and+online+are+below.%3C%2Fspan%3E%3C%2Fp%3E+%3Ch3%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3E%3Cstrong%3EJoin+Zoom+Meeting%3C%2Fstrong%3E%3C%2Fspan%3E%3C%2Fh3%3E%3Ca+href%3D%22https%3A%2F%2Fzoom.us%2Fj%2F861079179%3Fpwd%3DTmw2VlhsUmVkSXA5V0NVS00vVXRRQT09%22%3Ehttps%3A%2F%2Fzoom.us%2Fj%2F861079179%3Fpwd%3DTmw2VlhsUmVkSXA5V0NVS00vVXRRQT09%3C%2Fa%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EMeeting+ID%3A+861+079+179%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EPassword%3A+182356%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EOne+tap+mobile%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3E%2B16468769923%2C%2C861079179%23+US+%28New+York%29%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3E%2B13126266799%2C%2C861079179%23+US+%28Chicago%3C%2Fspan%3E%3Ch3%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3E%3Cb%3EAttending+In+Person%3C%2Fb%3E%3C%2Fspan%3E%3C%2Fh3%3E%3Cp+style%3D%22font-weight%3A+400%3B%22%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EIf+you+are+attending+in+person%2C+you+will+need+to+do+the+f%3C%2Fspan%3E%3C%2Fp%3E+%28View+Full+event+Description+Here%3A+https%3A%2F%2Flindanaini.com%2Fevent%2Fmonday-meditation-community-in-person-in-takoma-park-online-28%2F%29&location=Seekers%20Church,%20276%20Carroll%20Street,%20NW,%20Takoma%20Park,%20DC,%2020012,%20United%20States&trp=false&ctz=America/New_York&sprop=website:https://lindanaini.com"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/?ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://lindanaini.com/",
+   "status": 200,
+   "final_url": "https://lindanaini.com/",
+   "title": "Events from November 30 \u2013 January 31, 2027 \u2013 Linda Naini",
+   "dates": 10,
+   "jsonld": 8,
+   "jsonld_samples": [
+    {
+     "name": "Your Best 2027! Vision Board + Intention Setting (In-Person)",
+     "start": "2027-01-31T12:30:00-05:00",
+     "url": "https://lindanaini.com/event/your-best-2027-vision-board-intention-setting-in-person/"
+    },
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-12-30T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-39/"
+    },
+    {
+     "name": "Monday Meditation &#038; Community \u2013 In Person in Takoma Park &#038; Online",
+     "start": "2026-12-28T19:00:00-05:00",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-29/"
+    },
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-12-23T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-38/"
+    },
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-12-16T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-37/"
+    }
+   ],
+   "hints": [
+    "https://lindanaini.com/feed/",
+    "https://lindanaini.com?ical=1",
+    "https://lindanaini.com/wp-json/tribe/events/v1/",
+    "webcal://lindanaini.com/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://lindanaini.com/upcomingevents/list/?ical=1",
+    "https://lindanaini.com/upcomingevents/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "http://lindanaini.com?post_type=tribe_events"
+    },
+    {
+     "text": "List",
+     "url": "https://lindanaini.com/upcomingevents/list/"
+    },
+    {
+     "text": "",
+     "url": "https://lindanaini.com/upcomingevents/list/?eventDisplay=past"
+    },
+    {
+     "text": "Monday Meditation & Community \u2013 In Person in Takoma Park & O",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-35/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-36/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-37/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-38/"
+    },
+    {
+     "text": "Monday Meditation & Community \u2013 In Person in Takoma Park & O",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-29/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-39/"
+    },
+    {
+     "text": "Your Best 2027! Vision Board + Intention Setting (In-Person)",
+     "url": "https://lindanaini.com/event/your-best-2027-vision-board-intention-setting-in-person/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Flindanaini.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://lindanaini.com/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://lindanaini.com/upcomingevents/list/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://lindanaini.com/upcomingevents/list/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "http://lindanaini.com?post_type=tribe_events",
+   "status": 200,
+   "final_url": "https://lindanaini.com/?post_type=tribe_events",
+   "title": "Events from November 30 \u2013 January 31, 2027 \u2013 Linda Naini",
+   "dates": 10,
+   "jsonld": 8,
+   "jsonld_samples": [
+    {
+     "name": "Your Best 2027! Vision Board + Intention Setting (In-Person)",
+     "start": "2027-01-31T12:30:00-05:00",
+     "url": "https://lindanaini.com/event/your-best-2027-vision-board-intention-setting-in-person/"
+    },
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-12-30T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-39/"
+    },
+    {
+     "name": "Monday Meditation &#038; Community \u2013 In Person in Takoma Park &#038; Online",
+     "start": "2026-12-28T19:00:00-05:00",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-29/"
+    },
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-12-23T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-38/"
+    },
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-12-16T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-37/"
+    }
+   ],
+   "hints": [
+    "https://lindanaini.com/feed/",
+    "https://lindanaini.com?ical=1",
+    "https://lindanaini.com/wp-json/tribe/events/v1/",
+    "webcal://lindanaini.com/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://lindanaini.com/upcomingevents/list/?ical=1",
+    "https://lindanaini.com/upcomingevents/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "http://lindanaini.com?post_type=tribe_events"
+    },
+    {
+     "text": "List",
+     "url": "https://lindanaini.com/upcomingevents/list/"
+    },
+    {
+     "text": "",
+     "url": "https://lindanaini.com/upcomingevents/list/?eventDisplay=past"
+    },
+    {
+     "text": "Monday Meditation & Community \u2013 In Person in Takoma Park & O",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-35/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-36/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-37/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-38/"
+    },
+    {
+     "text": "Monday Meditation & Community \u2013 In Person in Takoma Park & O",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-29/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-39/"
+    },
+    {
+     "text": "Your Best 2027! Vision Board + Intention Setting (In-Person)",
+     "url": "https://lindanaini.com/event/your-best-2027-vision-board-intention-setting-in-person/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Flindanaini.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://lindanaini.com/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://lindanaini.com/upcomingevents/list/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://lindanaini.com/upcomingevents/list/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://lindanaini.com",
+   "status": 200,
+   "final_url": "https://lindanaini.com/",
+   "title": "Events from November 30 \u2013 January 31, 2027 \u2013 Linda Naini",
+   "dates": 10,
+   "jsonld": 8,
+   "jsonld_samples": [
+    {
+     "name": "Your Best 2027! Vision Board + Intention Setting (In-Person)",
+     "start": "2027-01-31T12:30:00-05:00",
+     "url": "https://lindanaini.com/event/your-best-2027-vision-board-intention-setting-in-person/"
+    },
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-12-30T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-39/"
+    },
+    {
+     "name": "Monday Meditation &#038; Community \u2013 In Person in Takoma Park &#038; Online",
+     "start": "2026-12-28T19:00:00-05:00",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-29/"
+    },
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-12-23T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-38/"
+    },
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-12-16T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-37/"
+    }
+   ],
+   "hints": [
+    "https://lindanaini.com/feed/",
+    "https://lindanaini.com?ical=1",
+    "https://lindanaini.com/wp-json/tribe/events/v1/",
+    "webcal://lindanaini.com/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://lindanaini.com/upcomingevents/list/?ical=1",
+    "https://lindanaini.com/upcomingevents/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "http://lindanaini.com?post_type=tribe_events"
+    },
+    {
+     "text": "List",
+     "url": "https://lindanaini.com/upcomingevents/list/"
+    },
+    {
+     "text": "",
+     "url": "https://lindanaini.com/upcomingevents/list/?eventDisplay=past"
+    },
+    {
+     "text": "Monday Meditation & Community \u2013 In Person in Takoma Park & O",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-35/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-36/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-37/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-38/"
+    },
+    {
+     "text": "Monday Meditation & Community \u2013 In Person in Takoma Park & O",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-29/"
+    },
+    {
+     "text": "Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-39/"
+    },
+    {
+     "text": "Your Best 2027! Vision Board + Intention Setting (In-Person)",
+     "url": "https://lindanaini.com/event/your-best-2027-vision-board-intention-setting-in-person/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Flindanaini.com%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://lindanaini.com/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://lindanaini.com/upcomingevents/list/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://lindanaini.com/upcomingevents/list/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://lindanaini.com/event/comfortable-with-uncertainty-34/",
+   "status": 200,
+   "final_url": "https://lindanaini.com/event/comfortable-with-uncertainty-34/",
+   "title": "Comfortable With Uncertainty \u2013 Linda Naini",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-11-25T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-34/"
+    }
+   ],
+   "hints": [
+    "https://lindanaini.com/feed/",
+    "https://lindanaini.com?ical=1",
+    "https://lindanaini.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Flindanaini.com%2Fevent%2Fcomfortable-with-uncertainty-34%2F",
+    "https://lindanaini.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Flindanaini.com%2Fevent%2Fcomfortable-with-uncertainty-34%2F&format=xml",
+    "https://lindanaini.com/wp-json/wp/v2/tribe_events/3119",
+    "https://lindanaini.com/wp-json/tribe/events/v1/events/3119",
+    "webcal://lindanaini.com/event/comfortable-with-uncertainty-34/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "http://lindanaini.com?post_type=tribe_events"
+    },
+    {
+     "text": "\u00ab All Events",
+     "url": "https://lindanaini.com"
+    },
+    {
+     "text": "\u00ab  Comfortable With Uncertainty",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-33/"
+    },
+    {
+     "text": "Monday Meditation & Community \u2013 In Person in Takoma Park & O",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/"
+    },
+    {
+     "text": "Insight Meditation Community of Washington",
+     "url": "https://imcw.org/event/?eventId=1216"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261125T090000/20261125T094500&text=Comfortable%20With%20Uncertainty&details=%3Ch3%3E%3Cstrong%3EJoin+Zoom+meeting%3A%3C%2Fstrong%3E%3C%2Fh3%3E%3Ca+href%3D%22https%3A%2F%2Fzoom.us%2Fj%2F245059753%3Fpwd%3DSytUVmhTVSs4SDMrZXI5V1hXTHdPQT09%22%3Ehttps%3A%2F%2Fzoom.us%2Fj%2F245059753%3Fpwd%3DSytUVmhTVSs4SDMrZXI5V1hXTHdPQT09%3C%2Fa%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EMeeting+ID%3A%3C%2Fspan%3E+%3Ca+href%3D%22tel%3A245+059+753%22%3E245+059+753%3C%2Fa%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EPassword%3A+999278%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EOne+tap+mobile%3C%2Fspan%3E%3Ca+href%3D%22tel%3A%2B16468769923%2C%2C245059753%23%22%3E%2B16468769923%2C%2C245059753%23%3C%2Fa%3E+%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EUS+%28New+York%29%3C%2Fspan%3E%3Ca+href%3D%22tel%3A%2B13126266799%2C%2C245059753%23%22%3E%2B13126266799%2C%2C245059753%23%3C%2Fa%3E+%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EUS+%28Chicago%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EThis+is+an+%3Ca+href%3D%22https%3A%2F%2Fimcw.org%2Fevent%2F%3FeventId%3D1216%22%3EInsight+Meditation+Community+of+Washington%3C%2Fa%3E+drop-in+donation-based+class.+%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3ENo+registration+is+necessary.%C2%A0All+are+welcome.%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3E%22A+warrior+accepts+that+we+can+never+know+what+will+happen+to+us+next%3C%2Fspan%3E+%28View+Full+event+Description+Here%3A+https%3A%2F%2Flindanaini.com%2Fevent%2Fcomfortable-with-uncertainty-34%2F%29&trp=false&ctz=America/New_York&sprop=website:https://lindanaini.com"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://lindanaini.com/event/comfortable-with-uncertainty-34/?ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://lindanaini.com/event/comfortable-with-uncertainty-35/",
+   "status": 200,
+   "final_url": "https://lindanaini.com/event/comfortable-with-uncertainty-35/",
+   "title": "Comfortable With Uncertainty \u2013 Linda Naini",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Comfortable With Uncertainty",
+     "start": "2026-12-02T09:00:00-05:00",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-35/"
+    }
+   ],
+   "hints": [
+    "https://lindanaini.com/feed/",
+    "https://lindanaini.com?ical=1",
+    "https://lindanaini.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Flindanaini.com%2Fevent%2Fcomfortable-with-uncertainty-35%2F",
+    "https://lindanaini.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Flindanaini.com%2Fevent%2Fcomfortable-with-uncertainty-35%2F&format=xml",
+    "https://lindanaini.com/wp-json/wp/v2/tribe_events/3121",
+    "https://lindanaini.com/wp-json/tribe/events/v1/events/3121",
+    "webcal://lindanaini.com/event/comfortable-with-uncertainty-35/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "http://lindanaini.com?post_type=tribe_events"
+    },
+    {
+     "text": "\u00ab All Events",
+     "url": "https://lindanaini.com"
+    },
+    {
+     "text": "\u00ab  Monday Meditation & Community \u2013 In Person in Takoma Park ",
+     "url": "https://lindanaini.com/event/monday-meditation-community-in-person-in-takoma-park-online-28/"
+    },
+    {
+     "text": "Comfortable With Uncertainty  \u00bb",
+     "url": "https://lindanaini.com/event/comfortable-with-uncertainty-36/"
+    },
+    {
+     "text": "Insight Meditation Community of Washington",
+     "url": "https://imcw.org/event/?eventId=1216"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261202T090000/20261202T094500&text=Comfortable%20With%20Uncertainty&details=%3Ch3%3E%3Cstrong%3EJoin+Zoom+meeting%3A%3C%2Fstrong%3E%3C%2Fh3%3E%3Ca+href%3D%22https%3A%2F%2Fzoom.us%2Fj%2F245059753%3Fpwd%3DSytUVmhTVSs4SDMrZXI5V1hXTHdPQT09%22%3Ehttps%3A%2F%2Fzoom.us%2Fj%2F245059753%3Fpwd%3DSytUVmhTVSs4SDMrZXI5V1hXTHdPQT09%3C%2Fa%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EMeeting+ID%3A%3C%2Fspan%3E+%3Ca+href%3D%22tel%3A245+059+753%22%3E245+059+753%3C%2Fa%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EPassword%3A+999278%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EOne+tap+mobile%3C%2Fspan%3E%3Ca+href%3D%22tel%3A%2B16468769923%2C%2C245059753%23%22%3E%2B16468769923%2C%2C245059753%23%3C%2Fa%3E+%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EUS+%28New+York%29%3C%2Fspan%3E%3Ca+href%3D%22tel%3A%2B13126266799%2C%2C245059753%23%22%3E%2B13126266799%2C%2C245059753%23%3C%2Fa%3E+%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EUS+%28Chicago%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EThis+is+an+%3Ca+href%3D%22https%3A%2F%2Fimcw.org%2Fevent%2F%3FeventId%3D1216%22%3EInsight+Meditation+Community+of+Washington%3C%2Fa%3E+drop-in+donation-based+class.+%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3ENo+registration+is+necessary.%C2%A0All+are+welcome.%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3E%22A+warrior+accepts+that+we+can+never+know+what+will+happen+to+us+next%3C%2Fspan%3E+%28View+Full+event+Description+Here%3A+https%3A%2F%2Flindanaini.com%2Fevent%2Fcomfortable-with-uncertainty-35%2F%29&trp=false&ctz=America/New_York&sprop=website:https://lindanaini.com"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://lindanaini.com/event/comfortable-with-uncertainty-35/?ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://lindanaini.com/"
+}

@@ -1,0 +1,60 @@
+{
+ "row": "140",
+ "name": "Wat Thai Washington, D.C.",
+ "seed_url": "https://watthaidc.org/in-the-community/meditation-session",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:23Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131606b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://watthaidc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://watthaidc.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" class=\"stm-site-loader\" id=\"main_html\">\n<head>\n\t    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"profile\" href=\"http://gmpg.org/xfn/11\">\n    <link rel=\"pingback\" href=\"https://www.watthaidc.org/xmlrp"
+  },
+  {
+   "url": "https://watthaidc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" class=\"stm-site-loader\" id=\"main_html\">\n<head>\n\t    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"profile\" href=\"http://gmpg.org/xfn/11\">\n    <link rel=\"pingback\" href=\"https://www.watthaidc.org/xmlrp"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://watthaidc.org/in-the-community/meditation-session",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: watthaidc.org (Timeout while contacting DNS servers). See https://curl.se/libcurl/c/libcurl-error"
+  },
+  {
+   "url": "https://watthaidc.org/",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: watthaidc.org (DNS server returned general failure). See https://curl.se/libcurl/c/libcurl-errors"
+  }
+ ],
+ "best_page": "https://watthaidc.org/in-the-community/meditation-session"
+}

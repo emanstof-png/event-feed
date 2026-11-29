@@ -1,0 +1,47 @@
+{
+ "row": "132",
+ "name": "Van Hanh Meditation Center",
+ "seed_url": "https://van-hanh-meditation-center.com-place.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:18Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122959b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://van-hanh-meditation-center.lucky-three-seven.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://van-hanh-meditation-center.lucky-three-seven.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://van-hanh-meditation-center.lucky-three-seven.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" style=\"--color: #0BA6A2\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=0, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, shrink-to-fit=no, interactive-widget=resizes-content\">\n    <title>VAN HANH MEDITATION CEN"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://van-hanh-meditation-center.com-place.com",
+   "status": 200,
+   "final_url": "https://van-hanh-meditation-center.lucky-three-seven.com/",
+   "title": "VAN HANH MEDITATION CENTER - Buddhist temple in Centreville - Place All",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3109.194537287269!2d-77.4868225!3d38.8050956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b65cb130f557a3%3A0xadf0586fe8b77a9b!2sVan%20Hanh%20Meditation%20Center!5e0!3m2!1sen!2s!4v1735221440539!5m2!1sen!2s"
+   ],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://van-hanh-meditation-center.com-place.com"
+}

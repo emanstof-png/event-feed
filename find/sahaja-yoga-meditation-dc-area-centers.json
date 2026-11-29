@@ -1,0 +1,113 @@
+{
+ "row": "105",
+ "name": "Sahaja Yoga Meditation (DC-area centers)",
+ "seed_url": "https://sycenters.org/centers/United_States/Maryland/Washington_DC/1581",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:59Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 135400b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://sycenters.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://sycenters.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://sycenters.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\">\n\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\n  <title>Sahaja Yoga Meditation Centers, Programs &amp; Message of love - SYCenters.org</title>\n\n  <meta name=\"description\" content=\"Website provide latest inform"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://sycenters.org/centers/United_States/Maryland/Washington_DC/1581",
+   "status": 200,
+   "final_url": "https://sycenters.org/centers/United_States/Maryland/Washington_DC/1581",
+   "title": "Bethesda:Sahaja Yoga Meditation Center | Sahaja Yoga Meditation Center in Bethesda - SYCenters.org",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Sahaja Yoga Meditation Center at Bethesda, Washington_DC",
+     "start": "2026-11-28T16:00",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://sycenters.org/centers/United_States/Maryland/Washington_DC/1581",
+    "https://sycenters.org/hi/centers/United_States/Maryland/Washington_DC/1581",
+    "https://sycenters.org/mr/centers/United_States/Maryland/Washington_DC/1581",
+    "https://sycenters.org/es/centers/United_States/Maryland/Washington_DC/1581"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://sycenters.org/programs"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://sycenters.org/",
+   "status": 200,
+   "final_url": "https://sycenters.org/",
+   "title": "Sahaja Yoga Meditation Centers, Programs & Message of love - SYCenters.org",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://sycenters.org",
+    "https://sycenters.org/hi",
+    "https://sycenters.org/mr",
+    "https://sycenters.org/es"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://sycenters.org/programs"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://sycenters.org/programs",
+   "status": 200,
+   "final_url": "https://sycenters.org/programs",
+   "title": "Public Programs & Events - SYCenters.org",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://sycenters.org/programs",
+    "https://sycenters.org/hi/programs",
+    "https://sycenters.org/mr/programs",
+    "https://sycenters.org/es/programs"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Udupi Realization Tour 2027",
+     "url": "https://sycenters.org/programs/udupi-realization-tour-2027"
+    },
+    {
+     "text": "Garh Ganga Mela Realization Tour 2026",
+     "url": "https://sycenters.org/programs/garh-ganga-mela-realization-tour-2026"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://sycenters.org/centers/United_States/Maryland/Washington_DC/1581"
+}

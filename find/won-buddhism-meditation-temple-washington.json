@@ -1,0 +1,113 @@
+{
+ "row": "142",
+ "name": "Won Buddhism Meditation Temple (Washington)",
+ "seed_url": "https://washingtonwonbuddhism.org/calendar",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:25Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133444b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.washingtonwonbuddhism.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.washingtonwonbuddhism.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.washingtonwonbuddhism.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n  <meta name=\"format"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://washingtonwonbuddhism.org/calendar",
+   "status": 200,
+   "final_url": "https://www.washingtonwonbuddhism.org/calendar",
+   "title": "Temple Calendar | wonbuddhism",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Weekly Programs",
+     "url": "https://www.washingtonwonbuddhism.org/weekly-programs"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.washingtonwonbuddhism.org/",
+   "status": 200,
+   "final_url": "https://www.washingtonwonbuddhism.org/",
+   "title": "Home | wonbuddhism",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.washingtonwonbuddhism.org/blog-feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Weekly Programs",
+     "url": "https://www.washingtonwonbuddhism.org/weekly-programs"
+    },
+    {
+     "text": "Temple Calendar",
+     "url": "https://www.washingtonwonbuddhism.org/calendar"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.washingtonwonbuddhism.org/weekly-programs",
+   "status": 200,
+   "final_url": "https://www.washingtonwonbuddhism.org/weekly-programs",
+   "title": "Weekly Programs | wonbuddhism",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Temple Calendar",
+     "url": "https://www.washingtonwonbuddhism.org/calendar"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.washingtonwonbuddhism.org/calendar",
+   "status": 200,
+   "final_url": "https://www.washingtonwonbuddhism.org/calendar",
+   "title": "Temple Calendar | wonbuddhism",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Weekly Programs",
+     "url": "https://www.washingtonwonbuddhism.org/weekly-programs"
+    }
+   ],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://washingtonwonbuddhism.org/calendar"
+}

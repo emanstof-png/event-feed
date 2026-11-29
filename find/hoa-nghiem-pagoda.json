@@ -1,0 +1,58 @@
+{
+ "row": "49",
+ "name": "Hoa Nghiem Pagoda",
+ "seed_url": "https://hoanghiem.org/home/weekly-activities",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:24Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129630b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://hoanghiem.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://hoanghiem.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://hoanghiem.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hoanghiem.org/home/weekly-activities",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: hoanghiem.org (DNS server returned answer with no data). See https://curl.se/libcurl/c/libcurl-er"
+  },
+  {
+   "url": "https://hoanghiem.org/",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: hoanghiem.org (DNS server returned answer with no data). See https://curl.se/libcurl/c/libcurl-er"
+  }
+ ],
+ "best_page": "https://hoanghiem.org/home/weekly-activities"
+}

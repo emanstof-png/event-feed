@@ -1,0 +1,58 @@
+{
+ "row": "59",
+ "name": "Just Meditate",
+ "seed_url": "http://justmeditate.studio/schedule",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:30Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 120432b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "http://justmeditate.studio/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "http://justmeditate.studio/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "http://justmeditate.studio/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://justmeditate.studio/schedule",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: justmeditate.studio (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html fi"
+  },
+  {
+   "url": "http://justmeditate.studio/",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: justmeditate.studio (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html fi"
+  }
+ ],
+ "best_page": "http://justmeditate.studio/schedule"
+}

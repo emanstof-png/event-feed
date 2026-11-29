@@ -1,0 +1,61 @@
+{
+ "row": "73",
+ "name": "Meditation Events (Duncan Library group sits)",
+ "seed_url": "https://meditationevents.org/offerings",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:39Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 119495b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://meditationevents.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "\n"
+  },
+  {
+   "url": "https://meditationevents.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n"
+  },
+  {
+   "url": "https://meditationevents.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://meditationevents.org/offerings",
+   "status": 200,
+   "final_url": "https://meditationevents.org/offerings",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://meditationevents.org/",
+   "status": 200,
+   "final_url": "https://meditationevents.org/",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://meditationevents.org/offerings"
+}

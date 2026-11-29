@@ -1,0 +1,44 @@
+{
+ "row": "93",
+ "name": "Palpung DC Dharma Center",
+ "seed_url": "https://kagyudc.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:51Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121714b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://kagyudc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "CertificateVerifyError",
+   "events": 0
+  },
+  {
+   "url": "https://kagyudc.org/events/?ical=1",
+   "status": "CertificateVerifyError",
+   "events": 0
+  },
+  {
+   "url": "https://kagyudc.org/?ical=1",
+   "status": "CertificateVerifyError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://kagyudc.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "CertificateVerifyError: Failed to perform, curl: (60) SSL certificate OpenSSL verify result: self signed certificate (18). See https://curl.se/libcurl/c/libcurl"
+  }
+ ],
+ "best_page": "https://kagyudc.org"
+}

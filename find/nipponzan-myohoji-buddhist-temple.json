@@ -1,0 +1,59 @@
+{
+ "row": "87",
+ "name": "Nipponzan Myohoji Buddhist Temple",
+ "seed_url": "https://dmvbuddhism.org/mahayana_dc.html",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:48Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 136252b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://dmvbuddhism.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://dmvbuddhism.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://dmvbuddhism.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\ufeff<!DOCTYPE HTML>\r\n<html>\r\n\t<head>\r\n\t\t<script type=\"text/javascript\" src=\"js/jquery.js\"></script>\r\n\t\t<script type=\"text/javascript\" src=\"js/slider.js\"></script>\r\n\t\t<link href=\"css/slider.css\" rel=\"stylesheet\" type=\"text/css\" media=\"screen\">\r\n\t\t\r\n\t\t<script type=\"text/javascript\">  // This is the scrip"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://dmvbuddhism.org/mahayana_dc.html",
+   "status": 200,
+   "final_url": "https://dmvbuddhism.org/mahayana_dc.html",
+   "title": "DC Mahayana Organizations",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://dmvbuddhism.org/",
+   "status": 200,
+   "final_url": "https://dmvbuddhism.org/",
+   "title": "Buddhist Temples, Centers, Dharma Orgs",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://dmvbuddhism.org/mahayana_dc.html"
+}

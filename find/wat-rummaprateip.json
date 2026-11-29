@@ -1,0 +1,184 @@
+{
+ "row": "139",
+ "name": "Wat Rummaprateip",
+ "seed_url": "https://opensanghafoundation.org/newsite/user/wat-rummaprateip",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:22Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129557b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://opensanghafoundation.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://opensanghafoundation.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://opensanghafoundation.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html dir=\"ltr\" lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\" >\n<head><script data-no-optimize=\"1\">var litespeed_docref=sessionStorage.getItem(\"litespeed_docref\");litespeed_docref&&(Object.defineProperty(document,\"referrer\",{get:function(){return litespeed_docref}}),sessionStorage.rem"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://opensanghafoundation.org/newsite/user/wat-rummaprateip",
+   "status": 200,
+   "final_url": "https://opensanghafoundation.org/newsite/user/wat-rummaprateip/",
+   "title": "Wat Rummaprateip | Open Sangha Foundation",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://opensanghafoundation.org/newsite/feed/",
+    "https://opensanghafoundation.org/newsite/comments/feed/",
+    "https://opensanghafoundation.org/newsite/wp-json/wp/v2/pages/15925"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.5.1]",
+   "error": ""
+  },
+  {
+   "url": "https://opensanghafoundation.org/",
+   "status": 200,
+   "final_url": "https://opensanghafoundation.org/newsite/",
+   "title": "Open Sangha - Open Sangha Foundation",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://opensanghafoundation.org/newsite/feed/",
+    "https://opensanghafoundation.org/newsite/comments/feed/",
+    "https://opensanghafoundation.org/newsite/wp-json/wp/v2/pages/15191"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/1UPmW_EZdfU",
+    "https://www.google.com/maps/embed/v1/place?key=AIzaSyA-mN78pFCgX22X_B3CMDXhvXmzb-YgZw0&q=wat%20suan%20mokh&zoom=11",
+    "https://opensanghafoundation.org/newsite/wp-content/uploads/icons/nav-y.png"
+   ],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.5.1]",
+   "error": ""
+  },
+  {
+   "url": "https://opensanghafoundation.org/newsite/events/",
+   "status": 200,
+   "final_url": "https://opensanghafoundation.org/newsite/events/",
+   "title": "Events - Open Sangha Foundation",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://opensanghafoundation.org/newsite/feed/",
+    "https://opensanghafoundation.org/newsite/comments/feed/",
+    "https://opensanghafoundation.org/newsite/wp-json/wp/v2/pages/12748"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "11 \n Feb \n \n \n \n \n \n \n \n \n \n \n 11 \n Feb \n \n \n - \n 18 \n Feb \n",
+     "url": "https://opensanghafoundation.org/newsite/event/dipabhavan/"
+    },
+    {
+     "text": "Retreat",
+     "url": "https://opensanghafoundation.org/newsite/event-type/retreat/"
+    },
+    {
+     "text": "Weekly calls on Skype \n \n \n \n                               ",
+     "url": "https://opensanghafoundation.org/newsite/event/meeting-or-networking-event-weekly-calls-on-skype-and-discord/"
+    },
+    {
+     "text": "Meeting or Networking Event",
+     "url": "https://opensanghafoundation.org/newsite/event-type/meeting-or-networking-event/"
+    },
+    {
+     "text": "Weekly call on Discord \n \n \n \n                              ",
+     "url": "https://opensanghafoundation.org/newsite/event/weekly-call-on-discord/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/reviews/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/add-your-own-post/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/blog-list/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/groups/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/update4users/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/messageum/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/account/?um_action=edit"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/aboutitall/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/mission-statement/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/only-one-buddhism/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/dark-night-of-the-soul/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/teacher-training-2/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/ethics/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/legal-notice/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/5013c/"
+    },
+    {
+     "text": "",
+     "url": "https://opensanghafoundation.org/newsite/events/contact-us/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.5.1]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://opensanghafoundation.org/newsite/user/wat-rummaprateip"
+}

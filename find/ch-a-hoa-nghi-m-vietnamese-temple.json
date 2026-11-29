@@ -1,0 +1,58 @@
+{
+ "row": "23",
+ "name": "Ch\u00f9a Hoa Nghi\u00eam (Vietnamese Temple)",
+ "seed_url": "https://hoanghiem.org/home",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15166b); www.bing.com 0 hits (200, 135859b); lite.duckduckgo.com 0 hits (202, 15154b)",
+ "probes": [
+  {
+   "url": "https://hoanghiem.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://hoanghiem.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://hoanghiem.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hoanghiem.org/home",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: hoanghiem.org (DNS server returned answer with no data). See https://curl.se/libcurl/c/libcurl-er"
+  },
+  {
+   "url": "https://hoanghiem.org/",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: hoanghiem.org (DNS server returned answer with no data). See https://curl.se/libcurl/c/libcurl-er"
+  }
+ ],
+ "best_page": "https://hoanghiem.org/home"
+}

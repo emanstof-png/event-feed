@@ -1,0 +1,65 @@
+{
+ "row": "55",
+ "name": "Jivanmukta",
+ "seed_url": "https://jivanmukta.life/january-10-2026",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:28Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 120893b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://jivanmukta.life/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://jivanmukta.life/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://jivanmukta.life/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\" />\n\t<title>JIVANMUKTA &#8211; Heal and Evolve</title>\n<meta name='robots' content='max-image-preview:large'"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jivanmukta.life/january-10-2026",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  },
+  {
+   "url": "https://jivanmukta.life/",
+   "status": 200,
+   "final_url": "https://jivanmukta.life/",
+   "title": "JIVANMUKTA \u2013 Heal and Evolve",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://jivanmukta.life/feed/",
+    "https://jivanmukta.life/comments/feed/",
+    "https://jivanmukta.life/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fjivanmukta.life%2F",
+    "https://jivanmukta.life/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fjivanmukta.life%2F&format=xml",
+    "https://jivanmukta.life/wp-json/wp/v2/pages/22"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://jivanmukta.life/"
+}

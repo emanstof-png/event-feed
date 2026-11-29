@@ -1,0 +1,684 @@
+{
+ "row": "113",
+ "name": "St. Margaret's Episcopal Church (Centering Prayer)",
+ "seed_url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-11-25",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:05Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130342b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://stmargaretsdc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 10,
+   "head": "{\"events\":[{\"id\":10007505,\"global_id\":\"stmargaretsdc.org?id=10007505\",\"global_id_lineage\":[\"stmargaretsdc.org?id=10007505\"],\"author\":\"6\",\"status\":\"publish\",\"date\":\"2024-11-21 10:55:41\",\"date_utc\":\"2024-11-21 15:55:41\",\"modified\":\"2025-07-25 15:18:41\",\"modified_utc\":\"2025-07-25 19:18:41\",\"url\":\"https"
+  },
+  {
+   "url": "https://stmargaretsdc.org/events/?ical=1",
+   "status": 200,
+   "events": 30,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//St. Margaret&#039;s Episcopal Church - Washington D.C. - ECPv6.17.2//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:St. Margaret&#039;s Episcopal Church - Washington D.C.\r\nX-ORIGINAL-URL:https://stmargaretsdc.org\r\nX-WR-CALDESC:Events for St"
+  },
+  {
+   "url": "https://stmargaretsdc.org/?ical=1",
+   "status": 200,
+   "events": 30,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//St. Margaret&#039;s Episcopal Church - Washington D.C. - ECPv6.17.2//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:St. Margaret&#039;s Episcopal Church - Washington D.C.\r\nX-ORIGINAL-URL:https://stmargaretsdc.org\r\nX-WR-CALDESC:Events for St"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-11-25",
+   "status": 200,
+   "final_url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-11-25/",
+   "title": "Weekly Centering Prayer (Zoom only) - St. Margaret's Episcopal Church - Washington D.C.",
+   "dates": 5,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Weekly Centering Prayer (Zoom only)",
+     "start": "2026-11-25T07:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-11-25/"
+    }
+   ],
+   "hints": [
+    "https://stmargaretsdc.org/feed/",
+    "https://stmargaretsdc.org/comments/feed/",
+    "https://stmargaretsdc.org/events/?ical=1",
+    "https://stmargaretsdc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstmargaretsdc.org%2Fevent%2Fdaily-centering-prayer-zoom-only-2%2F2026-11-25%2F",
+    "https://stmargaretsdc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstmargaretsdc.org%2Fevent%2Fdaily-centering-prayer-zoom-only-2%2F2026-11-25%2F&format=xml",
+    "https://stmargaretsdc.org/wp-json/wp/v2/tribe_events/10011359",
+    "https://stmargaretsdc.org/wp-json/tribe/tickets/v1/",
+    "https://stmargaretsdc.org/wp-json/tribe/events/v1/events/10011359",
+    "webcal://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-11-25/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://stmargaretsdc.org/calendar/"
+    },
+    {
+     "text": "\u00ab All Events",
+     "url": "https://stmargaretsdc.org/events/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/series/daily-centering-prayer-zoom-only/"
+    },
+    {
+     "text": "\u00ab  Charlie\u2019s Place Bible Study Group",
+     "url": "https://stmargaretsdc.org/event/charlies-place-morning-prayer-bible-study-group-2022-08-03-2/2026-11-24/"
+    },
+    {
+     "text": "Mustard Seed Ministry  \u00bb",
+     "url": "https://stmargaretsdc.org/event/mustard-seed-ministry/2026-11-25/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261125T073000/20261125T080000&text=Weekly%20Centering%20Prayer%20%28Zoom%20only%29&details=%5Bvc_row+type%3D%22in_container%22+full_screen_row_position%3D%22middle%22+column_margin%3D%22default%22+column_direction%3D%22default%22+column_direction_tablet%3D%22default%22+column_direction_phone%3D%22default%22+scene_position%3D%22center%22+text_color%3D%22dark%22+text_align%3D%22left%22+row_border_radius%3D%22none%22+row_border_radius_applies%3D%22bg%22+row_position_desktop%3D%22default%22+row_position_tablet%3D%22inherit%22+row_position_phone%3D%22inherit%22+overflow%3D%22visible%22+overlay_strength%3D%220.3%22+gradient_direction%3D%22left_to_right%22+shape_divider_position%3D%22bottom%22+bg_image_animation%3D%22none%22%5D%5Bvc_column+column_padding%3D%22no-extra-padding%22+column_padding_tablet%3D%22inherit%22+column_padding_phone%3D%22inherit%22+column_padding_position%3D%22all%22+flex_gap_desktop%3D%2210px%22+column_element_direction_desktop%3D%22default%22+column_element_spacing%3D%22default%22+desktop_text_alignment%3D%22default%22+tablet_text_alignment%3D%22default%22+phone_text_alignment%3D%22default%22+background_color_opacity%3D%221%22+background_hover_color_opacity%3D%221%22+column_backdrop_filter%3D%22none%22+column_shadow%3D%22none%22+column_border_radius%3D%22none+%28View+Full+event+Description+Here%3A+https%3A%2F%2Fstmargaretsdc.org%2Fevent%2Fdaily-centering-prayer-zoom-only-2%2F2026-11-25%2F%29&trp=false&ctz=America/New_York&sprop=website:https://stmargaretsdc.org"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-11-25/?ical=1"
+    },
+    {
+     "text": "Formation",
+     "url": "https://stmargaretsdc.org/events/category/formation/"
+    },
+    {
+     "text": "Virtual Event",
+     "url": "https://stmargaretsdc.org/events/category/virtual-event/"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-02/"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-09/"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-16/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.185.0]",
+   "error": ""
+  },
+  {
+   "url": "https://stmargaretsdc.org/",
+   "status": 200,
+   "final_url": "https://stmargaretsdc.org/",
+   "title": "Welcome! St. Margaret's Episcopal Church - Washington D.C.",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://stmargaretsdc.org/feed/",
+    "https://stmargaretsdc.org/comments/feed/",
+    "https://stmargaretsdc.org/events/?ical=1",
+    "https://stmargaretsdc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstmargaretsdc.org%2F",
+    "https://stmargaretsdc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstmargaretsdc.org%2F&format=xml",
+    "https://stmargaretsdc.org/wp-json/wp/v2/pages/6072",
+    "https://stmargaretsdc.org/wp-json/tribe/tickets/v1/",
+    "https://stmargaretsdc.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://stmargaretsdc.org/calendar/"
+    },
+    {
+     "text": "Space Rentals and Life Events",
+     "url": "https://stmargaretsdc.org/wp-content/uploads/2021/08/Space-Use-Agreement-and-Fees.pdf"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.185.0]",
+   "error": ""
+  },
+  {
+   "url": "https://stmargaretsdc.org/calendar/",
+   "status": 200,
+   "final_url": "https://stmargaretsdc.org/calendar/",
+   "title": "Calendar - St. Margaret's Episcopal Church - Washington D.C.",
+   "dates": 11,
+   "jsonld": 9,
+   "jsonld_samples": [
+    {
+     "name": "Holy Eucharist",
+     "start": "2026-12-06T10:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/service-of-holy-eucharist/2026-12-06/"
+    },
+    {
+     "name": "Charlie&#8217;s Place",
+     "start": "2026-12-05T08:00:00-05:00",
+     "url": "https://stmargaretsdc.org/event/charlies-place-2/2026-12-05/"
+    },
+    {
+     "name": "Charlie&#8217;s Place",
+     "start": "2026-12-03T06:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/charlies-place-3/2026-12-03/"
+    },
+    {
+     "name": "Mustard Seed Ministry",
+     "start": "2026-12-02T17:00:00-05:00",
+     "url": "https://stmargaretsdc.org/event/mustard-seed-ministry/2026-12-02/"
+    },
+    {
+     "name": "Weekly Centering Prayer (Zoom only)",
+     "start": "2026-12-02T07:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-02/"
+    }
+   ],
+   "hints": [
+    "https://stmargaretsdc.org/feed/",
+    "https://stmargaretsdc.org/comments/feed/",
+    "https://stmargaretsdc.org/events/?ical=1",
+    "https://stmargaretsdc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstmargaretsdc.org%2Fcalendar%2F",
+    "https://stmargaretsdc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstmargaretsdc.org%2Fcalendar%2F&format=xml",
+    "https://stmargaretsdc.org/wp-json/wp/v2/pages/6115",
+    "https://stmargaretsdc.org/wp-json/tribe/tickets/v1/",
+    "https://stmargaretsdc.org/wp-json/tribe/events/v1/",
+    "webcal://stmargaretsdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://stmargaretsdc.org/events/list/?shortcode=b5e78f03&ical=1",
+    "https://stmargaretsdc.org/events/list/?shortcode=b5e78f03&outlook-ical=1#038;ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "List",
+     "url": "https://stmargaretsdc.org/events/list/?shortcode=b5e78f03"
+    },
+    {
+     "text": "Month",
+     "url": "https://stmargaretsdc.org/events/month/?shortcode=b5e78f03"
+    },
+    {
+     "text": "Day",
+     "url": "https://stmargaretsdc.org/events/today/?shortcode=b5e78f03"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/events/list/?pagename=calendar&shortcode=b5e78f03&eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/events/list/page/2/?shortcode=b5e78f03"
+    },
+    {
+     "text": "Today",
+     "url": "https://stmargaretsdc.org/events/list/?pagename=calendar&shortcode=b5e78f03"
+    },
+    {
+     "text": "Holy Eucharist",
+     "url": "https://stmargaretsdc.org/event/service-of-holy-eucharist/2026-11-29/"
+    },
+    {
+     "text": "Holy Eucharist",
+     "url": "https://stmargaretsdc.org/series/holy-eucharist/"
+    },
+    {
+     "text": "\u201cOn the Way\u201d Bible Study & Book Club",
+     "url": "https://stmargaretsdc.org/event/on-the-way-bible-study-book-club-2-2/2026-11-30/"
+    },
+    {
+     "text": "\u201cOn the Way\u201d Bible Study & Book Club",
+     "url": "https://stmargaretsdc.org/series/on-the-way-bible-study-book-club-2/"
+    },
+    {
+     "text": "Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/event/charlies-place-3/2026-12-01/"
+    },
+    {
+     "text": "Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/series/charlies-place-3/"
+    },
+    {
+     "text": "Charlie\u2019s Place Bible Study Group",
+     "url": "https://stmargaretsdc.org/event/charlies-place-morning-prayer-bible-study-group-2022-08-03-2/2026-12-01/"
+    },
+    {
+     "text": "Charlie\u2019s Place Morning Prayer & Bible Study Group",
+     "url": "https://stmargaretsdc.org/series/charlies-place-morning-prayer-bible-study-group-2/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-02/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/series/daily-centering-prayer-zoom-only/"
+    },
+    {
+     "text": "Mustard Seed Ministry",
+     "url": "https://stmargaretsdc.org/event/mustard-seed-ministry/2026-12-02/"
+    },
+    {
+     "text": "Mustard Seed Ministry",
+     "url": "https://stmargaretsdc.org/series/mustard-seed-ministry/"
+    },
+    {
+     "text": "Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/event/charlies-place-3/2026-12-03/"
+    },
+    {
+     "text": "Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/event/charlies-place-2/2026-12-05/"
+    },
+    {
+     "text": "Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/series/charlies-place-2/"
+    },
+    {
+     "text": "Holy Eucharist",
+     "url": "https://stmargaretsdc.org/event/service-of-holy-eucharist/2026-12-06/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fstmargaretsdc.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://stmargaretsdc.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://stmargaretsdc.org/events/list/?shortcode=b5e78f03&ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.185.0]",
+   "error": ""
+  },
+  {
+   "url": "https://stmargaretsdc.org/events/",
+   "status": 200,
+   "final_url": "https://stmargaretsdc.org/events/",
+   "title": "Events from September 12, 2021 \u2013 October 3, 2021 \u2013 St. Margaret's Episcopal Church \u2013 Washington D.C.",
+   "dates": 13,
+   "jsonld": 9,
+   "jsonld_samples": [
+    {
+     "name": "Holy Eucharist",
+     "start": "2026-12-06T10:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/service-of-holy-eucharist/2026-12-06/"
+    },
+    {
+     "name": "Charlie&#8217;s Place",
+     "start": "2026-12-05T08:00:00-05:00",
+     "url": "https://stmargaretsdc.org/event/charlies-place-2/2026-12-05/"
+    },
+    {
+     "name": "Charlie&#8217;s Place",
+     "start": "2026-12-03T06:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/charlies-place-3/2026-12-03/"
+    },
+    {
+     "name": "Mustard Seed Ministry",
+     "start": "2026-12-02T17:00:00-05:00",
+     "url": "https://stmargaretsdc.org/event/mustard-seed-ministry/2026-12-02/"
+    },
+    {
+     "name": "Weekly Centering Prayer (Zoom only)",
+     "start": "2026-12-02T07:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-02/"
+    }
+   ],
+   "hints": [
+    "https://stmargaretsdc.org/feed/",
+    "https://stmargaretsdc.org/comments/feed/",
+    "https://stmargaretsdc.org/events/?ical=1",
+    "https://stmargaretsdc.org/events/feed/",
+    "https://stmargaretsdc.org/wp-json/tribe/tickets/v1/",
+    "https://stmargaretsdc.org/wp-json/tribe/events/v1/",
+    "webcal://stmargaretsdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://stmargaretsdc.org/events/list/?ical=1",
+    "https://stmargaretsdc.org/events/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://stmargaretsdc.org/calendar/"
+    },
+    {
+     "text": "List",
+     "url": "https://stmargaretsdc.org/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://stmargaretsdc.org/events/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://stmargaretsdc.org/events/today/"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/events/list/?eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/events/list/page/2/"
+    },
+    {
+     "text": "Holy Eucharist",
+     "url": "https://stmargaretsdc.org/event/service-of-holy-eucharist/2026-11-29/"
+    },
+    {
+     "text": "Holy Eucharist",
+     "url": "https://stmargaretsdc.org/series/holy-eucharist/"
+    },
+    {
+     "text": "\u201cOn the Way\u201d Bible Study & Book Club",
+     "url": "https://stmargaretsdc.org/event/on-the-way-bible-study-book-club-2-2/2026-11-30/"
+    },
+    {
+     "text": "\u201cOn the Way\u201d Bible Study & Book Club",
+     "url": "https://stmargaretsdc.org/series/on-the-way-bible-study-book-club-2/"
+    },
+    {
+     "text": "Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/event/charlies-place-3/2026-12-01/"
+    },
+    {
+     "text": "Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/series/charlies-place-3/"
+    },
+    {
+     "text": "Charlie\u2019s Place Bible Study Group",
+     "url": "https://stmargaretsdc.org/event/charlies-place-morning-prayer-bible-study-group-2022-08-03-2/2026-12-01/"
+    },
+    {
+     "text": "Charlie\u2019s Place Morning Prayer & Bible Study Group",
+     "url": "https://stmargaretsdc.org/series/charlies-place-morning-prayer-bible-study-group-2/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-02/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/series/daily-centering-prayer-zoom-only/"
+    },
+    {
+     "text": "Mustard Seed Ministry",
+     "url": "https://stmargaretsdc.org/event/mustard-seed-ministry/2026-12-02/"
+    },
+    {
+     "text": "Mustard Seed Ministry",
+     "url": "https://stmargaretsdc.org/series/mustard-seed-ministry/"
+    },
+    {
+     "text": "Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/event/charlies-place-3/2026-12-03/"
+    },
+    {
+     "text": "Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/event/charlies-place-2/2026-12-05/"
+    },
+    {
+     "text": "Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/series/charlies-place-2/"
+    },
+    {
+     "text": "Holy Eucharist",
+     "url": "https://stmargaretsdc.org/event/service-of-holy-eucharist/2026-12-06/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fstmargaretsdc.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://stmargaretsdc.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://stmargaretsdc.org/events/list/?ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.185.0]",
+   "error": ""
+  },
+  {
+   "url": "https://stmargaretsdc.org/series/daily-centering-prayer-zoom-only/",
+   "status": 200,
+   "final_url": "https://stmargaretsdc.org/series/daily-centering-prayer-zoom-only/",
+   "title": "Weekly Centering Prayer (Zoom only) - St. Margaret's Episcopal Church - Washington D.C.",
+   "dates": 2,
+   "jsonld": 9,
+   "jsonld_samples": [
+    {
+     "name": "Weekly Centering Prayer (Zoom only)",
+     "start": "2027-01-27T07:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2027-01-27/"
+    },
+    {
+     "name": "Weekly Centering Prayer (Zoom only)",
+     "start": "2027-01-20T07:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2027-01-20/"
+    },
+    {
+     "name": "Weekly Centering Prayer (Zoom only)",
+     "start": "2027-01-13T07:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2027-01-13/"
+    },
+    {
+     "name": "Weekly Centering Prayer (Zoom only)",
+     "start": "2027-01-06T07:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2027-01-06/"
+    },
+    {
+     "name": "Weekly Centering Prayer (Zoom only)",
+     "start": "2026-12-30T07:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-30/"
+    }
+   ],
+   "hints": [
+    "https://stmargaretsdc.org/feed/",
+    "https://stmargaretsdc.org/comments/feed/",
+    "https://stmargaretsdc.org/events/?ical=1",
+    "https://stmargaretsdc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstmargaretsdc.org%2Fseries%2Fdaily-centering-prayer-zoom-only%2F",
+    "https://stmargaretsdc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstmargaretsdc.org%2Fseries%2Fdaily-centering-prayer-zoom-only%2F&format=xml",
+    "https://stmargaretsdc.org/wp-json/tribe/tickets/v1/",
+    "https://stmargaretsdc.org/wp-json/tribe/events/v1/",
+    "webcal://stmargaretsdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://stmargaretsdc.org/events/summary/?related_series=11164&ical=1",
+    "https://stmargaretsdc.org/events/summary/?related_series=11164&outlook-ical=1#038;ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://stmargaretsdc.org/calendar/"
+    },
+    {
+     "text": "List",
+     "url": "https://stmargaretsdc.org/events/list/?related_series=11164"
+    },
+    {
+     "text": "Month",
+     "url": "https://stmargaretsdc.org/events/month/?related_series=11164"
+    },
+    {
+     "text": "Day",
+     "url": "https://stmargaretsdc.org/events/today/?related_series=11164"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/events/summary/?related_series=11164&eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/events/summary/page/2/?related_series=11164"
+    },
+    {
+     "text": "Today",
+     "url": "https://stmargaretsdc.org/events/summary/?related_series=11164"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-02/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-09/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-16/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-23/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-12-30/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2027-01-06/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2027-01-13/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2027-01-20/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2027-01-27/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fstmargaretsdc.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://stmargaretsdc.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://stmargaretsdc.org/events/summary/?related_series=11164&ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://stmargaretsdc.org/events/summary/?related_series=11164&outlook-ical=1#038;ical=1"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/series/evening-prayer-lectio-divina-and-compline-in-person/"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/series/charlies-place-3/"
+    },
+    {
+     "text": "Space Rentals and Life Events",
+     "url": "https://stmargaretsdc.org/wp-content/uploads/2021/08/Space-Use-Agreement-and-Fees.pdf"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.185.0]",
+   "error": ""
+  },
+  {
+   "url": "https://stmargaretsdc.org/event/charlies-place-morning-prayer-bible-study-group-2022-08-03-2/2026-11-24/",
+   "status": 200,
+   "final_url": "https://stmargaretsdc.org/event/charlies-place-morning-prayer-bible-study-group-2022-08-03-2/2026-11-24/",
+   "title": "Charlie's Place Bible Study Group - St. Margaret's Episcopal Church - Washington D.C.",
+   "dates": 5,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Charlie&#8217;s Place Bible Study Group",
+     "start": "2026-11-24T07:30:00-05:00",
+     "url": "https://stmargaretsdc.org/event/charlies-place-morning-prayer-bible-study-group-2022-08-03-2/2026-11-24/"
+    }
+   ],
+   "hints": [
+    "https://stmargaretsdc.org/feed/",
+    "https://stmargaretsdc.org/comments/feed/",
+    "https://stmargaretsdc.org/events/?ical=1",
+    "https://stmargaretsdc.org/event/charlies-place-morning-prayer-bible-study-group-2022-08-03-2/2026-11-24/feed/",
+    "https://stmargaretsdc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstmargaretsdc.org%2Fevent%2Fcharlies-place-morning-prayer-bible-study-group-2022-08-03-2%2F2026-11-24%2F",
+    "https://stmargaretsdc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstmargaretsdc.org%2Fevent%2Fcharlies-place-morning-prayer-bible-study-group-2022-08-03-2%2F2026-11-24%2F&format=xml",
+    "https://stmargaretsdc.org/wp-json/wp/v2/tribe_events/10006565",
+    "https://stmargaretsdc.org/wp-json/tribe/tickets/v1/",
+    "https://stmargaretsdc.org/wp-json/tribe/events/v1/events/10006565",
+    "webcal://stmargaretsdc.org/event/charlies-place-morning-prayer-bible-study-group-2022-08-03-2/2026-11-24/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://stmargaretsdc.org/calendar/"
+    },
+    {
+     "text": "\u00ab All Events",
+     "url": "https://stmargaretsdc.org/events/"
+    },
+    {
+     "text": "Charlie\u2019s Place Morning Prayer & Bible Study Group",
+     "url": "https://stmargaretsdc.org/series/charlies-place-morning-prayer-bible-study-group-2/"
+    },
+    {
+     "text": "\u00ab  Charlie\u2019s Place",
+     "url": "https://stmargaretsdc.org/event/charlies-place-3/2026-11-24/"
+    },
+    {
+     "text": "Weekly Centering Prayer (Zoom only)  \u00bb",
+     "url": "https://stmargaretsdc.org/event/daily-centering-prayer-zoom-only-2/2026-11-25/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261124T073000/20261124T083000&text=Charlie%26%238217%3Bs%20Place%20Bible%20Study%20Group&details=Charlie%E2%80%99s+Place+offers+a+warm+and+calm+space+where+people+experiencing+homelessness+get+basic+needs+met+while+also+finding+the+resources+they+need+to+empower+themselves+and+better+their+lives.+Join+members+of+the+Charlie%27s+Place+weekly+prayer+and+Bible+study+group%2C+where+people+of+diverse+backgrounds+and+lived+experiences+are+brought+together+by+the+power+of+prayer+and+the+study+of+God%27s+Word.+For+details+on+how+to+get+involved%2C+email+%3Ca+href%3D%22mailto%3Aa.yonemura%40att.net%22%3EAnn+Yonemura%3C%2Fa%3E.&trp=false&ctz=America/Detroit&sprop=website:https://stmargaretsdc.org"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://stmargaretsdc.org/event/charlies-place-morning-prayer-bible-study-group-2022-08-03-2/2026-11-24/?ical=1"
+    },
+    {
+     "text": "Charlie's Place",
+     "url": "https://stmargaretsdc.org/events/category/charlies-place/"
+    },
+    {
+     "text": "Support Groups",
+     "url": "https://stmargaretsdc.org/events/category/support-groups/"
+    },
+    {
+     "text": "Worship",
+     "url": "https://stmargaretsdc.org/events/category/worship/"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/event/service-of-holy-eucharist/2026-11-29/"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/series/holy-eucharist/"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/event/charlies-place-3/2026-12-01/"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/series/charlies-place-3/"
+    },
+    {
+     "text": "",
+     "url": "https://stmargaretsdc.org/event/charlies-place-morning-prayer-bible-study-group-2022-08-03-2/2026-12-01/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.185.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://stmargaretsdc.org/events/"
+}

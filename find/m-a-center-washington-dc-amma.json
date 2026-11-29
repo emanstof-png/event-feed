@@ -1,0 +1,358 @@
+{
+ "row": "66",
+ "name": "M.A. Center Washington DC (Amma)",
+ "seed_url": "https://ammadc.org/centers-groups/north-america/washington-dc/events/weekly-satsang",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:35Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118637b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://na.amma.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://na.amma.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\" style=\"--color--primary-hue:202;--color--primary-saturation:79%;--color--primary-lightness:50\">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"description\" content=\"Amma programs, satsangs, retreats and events across North "
+  },
+  {
+   "url": "https://na.amma.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\" style=\"--color--primary-hue:202;--color--primary-saturation:79%;--color--primary-lightness:50\">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"description\" content=\"Amma \u2014 Mata Amritanandamayi \u2014 offers her embrace to all. D"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ammadc.org/centers-groups/north-america/washington-dc/events/weekly-satsang",
+   "status": 200,
+   "final_url": "https://na.amma.org/centers-groups/north-america-centers-groups",
+   "title": "North America Centers & Groups | Amma North America",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Amma Disciples in Americas",
+     "url": "https://na.amma.org/amma-disciple-schedule"
+    },
+    {
+     "text": "Sw Dayamritananda Puri - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/sw-dayamritananda-puri-schedule"
+    },
+    {
+     "text": "Sw Ambikamrita Prana - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/swamini-ambikamrita-prana-schedule"
+    },
+    {
+     "text": "Br. Ramanandamrita Chaitanya - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/br-ramanandamrita-chaitanya"
+    },
+    {
+     "text": "AYUDH - Youth",
+     "url": "https://na.amma.org/get-involved/ayudh-youth-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://na.amma.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://na.amma.org/s?k=programs"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://na.amma.org/",
+   "status": 200,
+   "final_url": "https://na.amma.org/",
+   "title": "Mata Amritanandamayi, also known as Amma | Amma North America",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Amma Disciples in Americas",
+     "url": "https://na.amma.org/amma-disciple-schedule"
+    },
+    {
+     "text": "Sw Dayamritananda Puri - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/sw-dayamritananda-puri-schedule"
+    },
+    {
+     "text": "Sw Ambikamrita Prana - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/swamini-ambikamrita-prana-schedule"
+    },
+    {
+     "text": "Br. Ramanandamrita Chaitanya - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/br-ramanandamrita-chaitanya"
+    },
+    {
+     "text": "AYUDH - Youth",
+     "url": "https://na.amma.org/get-involved/ayudh-youth-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://na.amma.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://na.amma.org/s?k=programs"
+    }
+   ],
+   "platform": "wordpress drupal",
+   "error": ""
+  },
+  {
+   "url": "https://na.amma.org/amma-disciple-schedule",
+   "status": 200,
+   "final_url": "https://na.amma.org/amma-disciple-schedule",
+   "title": "Amma Disciple Schedule | Amma North America",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Sw Dayamritananda Puri - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/sw-dayamritananda-puri-schedule"
+    },
+    {
+     "text": "Sw Ambikamrita Prana - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/swamini-ambikamrita-prana-schedule"
+    },
+    {
+     "text": "Br. Ramanandamrita Chaitanya - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/br-ramanandamrita-chaitanya"
+    },
+    {
+     "text": "AYUDH - Youth",
+     "url": "https://na.amma.org/get-involved/ayudh-youth-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://na.amma.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://na.amma.org/s?k=programs"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://na.amma.org/amma-disciple-schedule/sw-dayamritananda-puri-schedule",
+   "status": 200,
+   "final_url": "https://na.amma.org/amma-disciple-schedule/sw-dayamritananda-puri-schedule",
+   "title": "Sw Dayamritananda Puri Schedule | Amma North America",
+   "dates": 36,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Amma Disciples in Americas",
+     "url": "https://na.amma.org/amma-disciple-schedule"
+    },
+    {
+     "text": "Sw Ambikamrita Prana - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/swamini-ambikamrita-prana-schedule"
+    },
+    {
+     "text": "Br. Ramanandamrita Chaitanya - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/br-ramanandamrita-chaitanya"
+    },
+    {
+     "text": "AYUDH - Youth",
+     "url": "https://na.amma.org/get-involved/ayudh-youth-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://na.amma.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://na.amma.org/s?k=programs"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/pacific-northwest/events/satsang-swami-dayamritananda-puri"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/atlanta/events/ammas-birthday-celebration-swami-dayamritananda-puri"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/toronto/events/ammas-birthday-celebration-swami-dayamritananda-puri"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/san-ramon/events/saturday-satsang"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/san-ramon/events/vijayadashami-program-swamiji"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/los-angeles/events/navaratri-satsang-swami-dayamritananada-puri"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/new-mexico/events/ammas-birthday-celebration-swami-dayamritananda-puri"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/los-angeles/events/ammas-birthday-celebration-swami-dayamritananda"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/san-ramon/events/ammas-birthday-celebration-swamiji"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/los-angeles/events/guru-purnima-swami-dayamritananda-puri"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://na.amma.org/amma-disciple-schedule/swamini-ambikamrita-prana-schedule",
+   "status": 200,
+   "final_url": "https://na.amma.org/amma-disciple-schedule/swamini-ambikamrita-prana-schedule",
+   "title": "Swamini Ambikamrita Prana Schedule | Amma North America",
+   "dates": 45,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Amma Disciples in Americas",
+     "url": "https://na.amma.org/amma-disciple-schedule"
+    },
+    {
+     "text": "Sw Dayamritananda Puri - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/sw-dayamritananda-puri-schedule"
+    },
+    {
+     "text": "Br. Ramanandamrita Chaitanya - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/br-ramanandamrita-chaitanya"
+    },
+    {
+     "text": "AYUDH - Youth",
+     "url": "https://na.amma.org/get-involved/ayudh-youth-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://na.amma.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://na.amma.org/s?k=programs"
+    },
+    {
+     "text": "See Center Page",
+     "url": "https://na.amma.org/centers-groups/north-america/chicago/events/weekly-satsang"
+    },
+    {
+     "text": "See Center Page",
+     "url": "https://na.amma.org/groups/north-america/ma-center-chicago/events/silent-sunday-mornings-swamini"
+    },
+    {
+     "text": "See Center Page",
+     "url": "https://na.amma.org/centers-groups/north-america/chicago/events"
+    },
+    {
+     "text": "See Center Page",
+     "url": "https://na.amma.org/centers-groups/north-america/chicago/events?page=2"
+    },
+    {
+     "text": "See Center Page",
+     "url": "https://na.amma.org/centers-groups/north-america/chicago/events/silent-sunday-morning-meditation-and-archana"
+    },
+    {
+     "text": "See Center Page",
+     "url": "https://na.amma.org/centers-groups/north-america/chicago/events/diwali-satsang"
+    },
+    {
+     "text": "Amrita Bala Kendra Retreat",
+     "url": "https://na.amma.org/centers-groups/north-america/chicago/events/amrita-bala-kendra-retreat"
+    },
+    {
+     "text": "See Center Page",
+     "url": "https://na.amma.org/centers-groups/north-america/chicago/events/bhagavati-seva-puja-swamini"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://na.amma.org/amma-disciple-schedule/br-ramanandamrita-chaitanya",
+   "status": 200,
+   "final_url": "https://na.amma.org/amma-disciple-schedule/br-ramanandamrita-chaitanya",
+   "title": "Br. Ramanandamrita Chaitanya | Amma North America",
+   "dates": 48,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Amma Disciples in Americas",
+     "url": "https://na.amma.org/amma-disciple-schedule"
+    },
+    {
+     "text": "Sw Dayamritananda Puri - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/sw-dayamritananda-puri-schedule"
+    },
+    {
+     "text": "Sw Ambikamrita Prana - Schedule",
+     "url": "https://na.amma.org/amma-disciple-schedule/swamini-ambikamrita-prana-schedule"
+    },
+    {
+     "text": "AYUDH - Youth",
+     "url": "https://na.amma.org/get-involved/ayudh-youth-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://na.amma.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://na.amma.org/s?k=programs"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/atlanta/events/guru-purnima-satsang-br-ramanandamrita-chaitanya"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/new-york-new-jersey/events/guru-purnima-satsang"
+    },
+    {
+     "text": "Event Details",
+     "url": "https://na.amma.org/centers-groups/north-america/washington-dc/events/guru-purnima-br-ramanandamrita-chaitanya"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://na.amma.org/amma-disciple-schedule/br-ramanandamrita-chaitanya"
+}

@@ -1,0 +1,61 @@
+{
+ "row": "36",
+ "name": "Dhamma Hadaya",
+ "seed_url": "https://dhammahadaya.net/sathara-pohoya-calendar-2026",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:16Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118170b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.dhammahadaya.net/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"si\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"icon\" href=\"/images/Damma-Senasanaya-Logo.ico\" />\n    <title>Dhammahadaya Senasanaya</title>\n    <script>\n      // Applies any previously"
+  },
+  {
+   "url": "https://www.dhammahadaya.net/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"si\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"icon\" href=\"/images/Damma-Senasanaya-Logo.ico\" />\n    <title>Dhammahadaya Senasanaya</title>\n    <script>\n      // Applies any previously"
+  },
+  {
+   "url": "https://www.dhammahadaya.net/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"si\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <link rel=\"icon\" href=\"/images/Damma-Senasanaya-Logo.ico\" />\n    <title>Dhammahadaya Senasanaya</title>\n    <script>\n      // Applies any previously"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://dhammahadaya.net/sathara-pohoya-calendar-2026",
+   "status": 200,
+   "final_url": "https://www.dhammahadaya.net/sathara-pohoya-calendar-2026",
+   "title": "Dhammahadaya Senasanaya",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.dhammahadaya.net/",
+   "status": 200,
+   "final_url": "https://www.dhammahadaya.net/",
+   "title": "Dhammahadaya Senasanaya",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://dhammahadaya.net/sathara-pohoya-calendar-2026"
+}

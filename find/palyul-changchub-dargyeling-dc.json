@@ -1,0 +1,84 @@
+{
+ "row": "94",
+ "name": "Palyul Changchub Dargyeling DC",
+ "seed_url": "https://palyuldc.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:52Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134390b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://palyuldc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://palyuldc.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7 ]><html lang=\"en\" class=\"no-js ie6 \"><![endif]-->\n<!--[if IE 7 ]><html lang=\"en\" class=\"no-js ie7 \"> <![endif]-->\n<!--[if IE 8 ]><html lang=\"en\" class=\"no-js ie8 \"> <![endif]-->\n<!--[if IE 9 ]><html lang=\"en\" class=\"no-js ie9 \"><![endif]-->\n<!--[if (gt IE 9)|!(IE)]><!"
+  },
+  {
+   "url": "https://palyuldc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7 ]><html lang=\"en\" class=\"no-js ie6 \"><![endif]-->\n<!--[if IE 7 ]><html lang=\"en\" class=\"no-js ie7 \"> <![endif]-->\n<!--[if IE 8 ]><html lang=\"en\" class=\"no-js ie8 \"> <![endif]-->\n<!--[if IE 9 ]><html lang=\"en\" class=\"no-js ie9 \"><![endif]-->\n<!--[if (gt IE 9)|!(IE)]><!"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://palyuldc.org",
+   "status": 200,
+   "final_url": "https://palyuldc.org/",
+   "title": "Palyul DC Buddhism - Home",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.meetup.com/Mc-Donough-Meditation-Meetup/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://palyuldc.org/events"
+    },
+    {
+     "text": "Palyul Ottawa Schedule",
+     "url": "http://r20.rs6.net/tn.jsp?f=0015irH1jSgUBvHN2V8S1IlTCmr_FpBQfQgegNns27sJ0CjXm0GMZ_owTOMAVpxgbrL2O3HKfZhvAHBrWgFn84WAKsjf1sBAOu0g-KjZcjSydIw51uv4K4dF_Yh3obo6ibhP3ohgrj3KNLrJCKWAU6-f3yLhpEcvpHrEw5SEdHkIIpH-eXNC5Xp17A2vVTqdya32S4Gv67o6ng&c=bnd9QqQDopb4R6jYBxtf6NsuoRNZijStw2rF2aoXYdaIBecLyu806g&ch=qp34_krFNcN5AE8v_i5GWREICmpbmeiyxtoaDRNYE0wL4zXuc-h67Q"
+    }
+   ],
+   "platform": "wild apricot",
+   "error": ""
+  },
+  {
+   "url": "https://palyuldc.org/events",
+   "status": 200,
+   "final_url": "https://palyuldc.org/events",
+   "title": "Palyul DC Buddhism - Events",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://palyuldc.org/events"
+    },
+    {
+     "text": "schedule",
+     "url": "https://www.palyulnyc.org/npdc/npdc-is-open-on-weekends/"
+    },
+    {
+     "text": "here",
+     "url": "https://www.palri.org/calendar/practice-calendar/"
+    }
+   ],
+   "platform": "wild apricot",
+   "error": ""
+  }
+ ],
+ "best_page": "https://palyuldc.org"
+}

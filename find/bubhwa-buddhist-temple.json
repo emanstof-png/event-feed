@@ -1,0 +1,59 @@
+{
+ "row": "18",
+ "name": "Bubhwa Buddhist Temple",
+ "seed_url": "https://jokb.org/bbs/content.php?co_id=viewTemple&wr_id=8184",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:12Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15174b); www.bing.com 0 hits (200, 119489b); lite.duckduckgo.com 0 hits (202, 15186b)",
+ "probes": [
+  {
+   "url": "https://jokb.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://jokb.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://jokb.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"ko\">\n<head>\n<meta charset=\"utf-8\">\n<meta http-equiv=\"imagetoolbar\" content=\"no\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n<meta property=\"og:image\" content=\"/img/meta.jpg\">\n<title>Jogye Order of Korean Buddhism</title>\n<link rel=\"stylesheet\" href=\"https://jok"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jokb.org/bbs/content.php?co_id=viewTemple&wr_id=8184",
+   "status": 200,
+   "final_url": "https://jokb.org/bbs/content.php?co_id=viewTemple&wr_id=8184",
+   "title": "Jogye Order of Korean Buddhism",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://jokb.org/",
+   "status": 200,
+   "final_url": "https://jokb.org/",
+   "title": "Jogye Order of Korean Buddhism",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://jokb.org/"
+}

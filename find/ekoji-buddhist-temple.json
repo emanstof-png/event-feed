@@ -1,0 +1,73 @@
+{
+ "row": "42",
+ "name": "Ekoji Buddhist Temple",
+ "seed_url": "https://americanbuddhism.pages.wm.edu/ekoji-buddhist-temple-3",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:20Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130118b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://americanbuddhism.pages.wm.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://americanbuddhism.pages.wm.edu/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://americanbuddhism.pages.wm.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n\n<html class=\"no-js\" lang=\"en-US\">\n\n\t<head>\n\n\t\t<meta charset=\"UTF-8\">\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n\t\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\n\t\t<title>Buddhism in America &#8211; A site for RELG 214: Introduction to Buddhism</t"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://americanbuddhism.pages.wm.edu/ekoji-buddhist-temple-3",
+   "status": 200,
+   "final_url": "https://americanbuddhism.pages.wm.edu/ekoji-buddhist-temple-3/",
+   "title": "Ekoji Buddhist Temple \u2013 Buddhism in America",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://americanbuddhism.pages.wm.edu/feed/",
+    "https://americanbuddhism.pages.wm.edu/comments/feed/",
+    "https://americanbuddhism.pages.wm.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Famericanbuddhism.pages.wm.edu%2Fekoji-buddhist-temple-3%2F",
+    "https://americanbuddhism.pages.wm.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Famericanbuddhism.pages.wm.edu%2Fekoji-buddhist-temple-3%2F&format=xml",
+    "https://americanbuddhism.pages.wm.edu/wp-json/wp/v2/pages/7489"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://americanbuddhism.pages.wm.edu/",
+   "status": 200,
+   "final_url": "https://americanbuddhism.pages.wm.edu/",
+   "title": "Buddhism in America \u2013 A site for RELG 214: Introduction to Buddhism",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://americanbuddhism.pages.wm.edu/feed/",
+    "https://americanbuddhism.pages.wm.edu/comments/feed/",
+    "https://americanbuddhism.pages.wm.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Famericanbuddhism.pages.wm.edu%2F",
+    "https://americanbuddhism.pages.wm.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Famericanbuddhism.pages.wm.edu%2F&format=xml",
+    "https://americanbuddhism.pages.wm.edu/wp-json/wp/v2/pages/14"
+   ],
+   "iframes": [
+    "https://mapsengine.google.com/map/embed?mid=z6Fd18u_2dIw.kLNVnOBzdbjc"
+   ],
+   "event_links": [],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://americanbuddhism.pages.wm.edu/ekoji-buddhist-temple-3"
+}

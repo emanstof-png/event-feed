@@ -1,0 +1,115 @@
+{
+ "row": "126",
+ "name": "Transcendental Meditation Northern Virginia Center",
+ "seed_url": "https://us.tm.org/en-us/centers/northern-virginia",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132187b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://us.tm.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://us.tm.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html class=\"scroll-smooth\" lang=\"en-us\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width\"/><link rel=\"canonical\" href=\"https://www.tm.org/en-us/events/talk-intro-tm\"/><meta name=\"theme-color\" content=\"#F6EDE5\"/><title>Book a Free Intro Talk | TM </title>"
+  },
+  {
+   "url": "https://us.tm.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html class=\"scroll-smooth\" lang=\"en-us\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width\"/><link rel=\"canonical\" href=\"https://www.tm.org/en-us/\"/><meta name=\"theme-color\" content=\"#F9F7E9\"/><meta property=\"og:image\"/><meta name=\"twitter:card\" content=\"s"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://us.tm.org/en-us/centers/northern-virginia",
+   "status": 200,
+   "final_url": "https://us.tm.org/en-us/centers/northern-virginia",
+   "title": "Northern Virginia Meditation Center | TM",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Book TM course",
+     "url": "https://us.tm.org/events/course-tm?selected-center=northern-virginia%3Abethesda"
+    },
+    {
+     "text": "Book a TM course",
+     "url": "https://us.tm.org/en-us/events/course-tm"
+    },
+    {
+     "text": "Book a free info session",
+     "url": "https://us.tm.org/en-us/events/talk-intro-tm"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://us.tm.org/",
+   "status": 200,
+   "final_url": "https://us.tm.org/",
+   "title": "Transcendental Meditation Technique \u2013 Official Website",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://us.tm.org/events/course-tm?selected-center=northern-virginia%3Abethesda",
+   "status": 200,
+   "final_url": "https://us.tm.org/events/course-tm?selected-center=northern-virginia%3Abethesda",
+   "title": "Book a TM Course | TM",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://us.tm.org/en-us/events/course-tm",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 500: "
+  },
+  {
+   "url": "https://us.tm.org/en-us/events/talk-intro-tm",
+   "status": 200,
+   "final_url": "https://us.tm.org/en-us/events/talk-intro-tm",
+   "title": "Book a Free Intro Talk | TM",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://us.tm.org/en-us/centers/northern-virginia"
+}

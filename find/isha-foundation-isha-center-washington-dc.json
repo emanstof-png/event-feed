@@ -1,0 +1,207 @@
+{
+ "row": "53",
+ "name": "Isha Foundation (Isha Center Washington DC)",
+ "seed_url": "https://innerengineering.com/ieo-new/city/WashingtonDC",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:26Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118224b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://innerengineering.sadhguru.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://innerengineering.sadhguru.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://innerengineering.sadhguru.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/><title>Inner Engineering | Shambhavi Mahamudra Kriya | Offered by Sadhguru</title><meta content=\"Inner Engineering | Shambhavi Mahamudra Kriya | Offered by Sadhguru\" property=\"og:title\"/><meta name=\"twitter:title\" content=\"Inner Engineering"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://innerengineering.com/ieo-new/city/WashingtonDC",
+   "status": 200,
+   "final_url": "https://innerengineering.sadhguru.org/washingtondc",
+   "title": "Upcoming programs in Washington DC",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://innerengineering.sadhguru.org/washingtondc",
+    "https://innerengineering.sadhguru.org/fr/washingtondc",
+    "https://innerengineering.sadhguru.org/de/washingtondc",
+    "https://innerengineering.sadhguru.org/it/washingtondc",
+    "https://innerengineering.sadhguru.org/zh-cn/washingtondc",
+    "https://innerengineering.sadhguru.org/zh-tw/washingtondc",
+    "https://innerengineering.sadhguru.org/ru/washingtondc",
+    "https://innerengineering.sadhguru.org/es/washingtondc",
+    "https://innerengineering.sadhguru.org/hi/washingtondc",
+    "https://innerengineering.sadhguru.org/kn/washingtondc",
+    "https://innerengineering.sadhguru.org/ta/washingtondc",
+    "https://innerengineering.sadhguru.org/te/washingtondc",
+    "https://innerengineering.sadhguru.org/mr/washingtondc",
+    "https://innerengineering.sadhguru.org/ml/washingtondc"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "View Programs",
+     "url": "https://online.innerengineering.com/en/search?pgmTypeClassification=pgm&category=Beginner Programs > Inner Engineering&type=''"
+    },
+    {
+     "text": "Learn More",
+     "url": "https://online.innerengineering.com/en/program-details/yogasanas-cityprogram-10630-fairfax-virginia-us-dec-5-2026"
+    },
+    {
+     "text": "Register",
+     "url": "https://online.innerengineering.com/en/program-registration/10630"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://innerengineering.sadhguru.org/",
+   "status": 200,
+   "final_url": "https://isha.sadhguru.org/us/en/inner-engineering",
+   "title": "Inner Engineering | Shambhavi Mahamudra Kriya | Offered by Sadhguru",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Attend In Person",
+     "url": "https://isha.sadhguru.org/us/en/program-finder-us?type=ie"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://isha.sadhguru.org/us/en/program-finder-us?type=ie",
+   "status": 200,
+   "final_url": "https://isha.sadhguru.org/us/en/program-finder-us?type=ie",
+   "title": "Program Finder \u2013 Sadhguru & Isha Foundation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://isha.sadhguru.org/au/en/program-finder-us"
+    },
+    {
+     "text": "",
+     "url": "https://isha.sadhguru.org/ca/en/program-finder-us"
+    },
+    {
+     "text": "",
+     "url": "https://isha.sadhguru.org/in/en/program-finder-us"
+    },
+    {
+     "text": "",
+     "url": "https://isha.sadhguru.org/my/en/program-finder-us"
+    },
+    {
+     "text": "",
+     "url": "https://isha.sadhguru.org/sg/en/program-finder-us"
+    },
+    {
+     "text": "",
+     "url": "https://isha.sadhguru.org/eu/en/program-finder-us"
+    },
+    {
+     "text": "",
+     "url": "https://isha.sadhguru.org/global/en/program-finder-us"
+    },
+    {
+     "text": "Meet Sadhguru",
+     "url": "https://isha.sadhguru.org/us/en/sadhguru-schedule"
+    },
+    {
+     "text": "Beginner's Programs",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-for-beginners"
+    },
+    {
+     "text": "Hatha Yoga",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-for-beginners/hatha-yoga"
+    },
+    {
+     "text": "Isha Rejuvenation",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-for-beginners/isha-rejuvenation"
+    },
+    {
+     "text": "Isha Kriya",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-for-beginners/isha-kriya-meditation"
+    },
+    {
+     "text": "Chit Shakti",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-for-beginners/chit-shakthi-meditation"
+    },
+    {
+     "text": "Advanced Programs",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced"
+    },
+    {
+     "text": "Bhava Spandana",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/bhava-spandana?center=2"
+    },
+    {
+     "text": "Guru Pooja",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/guru-pooja"
+    },
+    {
+     "text": "Shoonya Meditation",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/shoonya-meditation"
+    },
+    {
+     "text": "Samyama",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/samyama"
+    },
+    {
+     "text": "Samyama Sadhana",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/yoga-program-advanced/samyama-sadhana"
+    },
+    {
+     "text": "Additional Programs",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/additional-programs"
+    },
+    {
+     "text": "Bhairavi Sadhana",
+     "url": "https://isha.sadhguru.org/us/en/yoga-meditation/additional-programs/bhairavi-sadhana"
+    },
+    {
+     "text": "Events",
+     "url": "https://isha.sadhguru.org/us/en/events"
+    },
+    {
+     "text": "Monthly Events",
+     "url": "https://isha.sadhguru.org/us/en/events/monthly"
+    },
+    {
+     "text": "Satsang",
+     "url": "https://isha.sadhguru.org/us/en/events/monthly/satsang"
+    },
+    {
+     "text": "Annual Events",
+     "url": "https://isha.sadhguru.org/us/en/events/annual"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://innerengineering.com/ieo-new/city/WashingtonDC"
+}

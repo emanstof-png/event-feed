@@ -1,0 +1,78 @@
+{
+ "row": "68",
+ "name": "Maryland Buddhist Vihara",
+ "seed_url": "https://marylandbuddhistvihara.org/practices-and-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:36Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122059b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.marylandbuddhistvihara.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.marylandbuddhistvihara.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.marylandbuddhistvihara.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://marylandbuddhistvihara.org/practices-and-events",
+   "status": 200,
+   "final_url": "https://www.marylandbuddhistvihara.org/practices-and-events",
+   "title": "Practices & Events | Discover Spiritual Growth - Join Us Today \u2014 Maryland Buddhist Vihara",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.marylandbuddhistvihara.org/",
+   "status": 200,
+   "final_url": "https://www.marylandbuddhistvihara.org/",
+   "title": "Maryland Buddhist Vihara | Join Our Practice Today",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Practices & Events",
+     "url": "https://www.marylandbuddhistvihara.org/practices-and-events"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.marylandbuddhistvihara.org/practices-and-events",
+   "status": 200,
+   "final_url": "https://www.marylandbuddhistvihara.org/practices-and-events",
+   "title": "Practices & Events | Discover Spiritual Growth - Join Us Today \u2014 Maryland Buddhist Vihara",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.marylandbuddhistvihara.org/"
+}

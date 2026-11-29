@@ -1,0 +1,334 @@
+{
+ "row": "29",
+ "name": "Crystal Ashram",
+ "seed_url": "https://crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:14Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15066b); www.bing.com 0 hits (200, 122177b); lite.duckduckgo.com 0 hits (202, 15146b)",
+ "probes": [
+  {
+   "url": "https://www.crystalashram.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.crystalashram.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.crystalashram.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333",
+   "status": 200,
+   "final_url": "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333",
+   "title": "Monthly Meditation in Fairfax VA  \u2014 Crystal Ashram",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Monthly Meditation in Fairfax VA  \u2014 Crystal Ashram",
+     "start": "2026-09-18T19:00:00-0400",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.crystalashram.com/calendar"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Monthly%20Meditation%20in%20Fairfax%20VA%20&dates=20260918T230000Z/20260919T010000Z&location=11023%20Main%20Street%2C%20Fairfax%2C%20VA%2C%2022030%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333?format=ical"
+    },
+    {
+     "text": "Previous \n Previous \n September 10 \n Crystal Ashram Meditati",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z"
+    },
+    {
+     "text": "Next \n Next \n October 4 \n Crystal Ashram Monthly Meditation ",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.crystalashram.com/",
+   "status": 200,
+   "final_url": "https://www.crystalashram.com/",
+   "title": "Crystal Ashram",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.crystalashram.com/calendar"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.crystalashram.com/calendar",
+   "status": 200,
+   "final_url": "https://www.crystalashram.com/calendar",
+   "title": "Calendar \u2014 Crystal Ashram",
+   "dates": 26,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs-g57rm?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z-mzbtx-e9tcg-7shsn?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs-g57rm-pjld6?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs-g57rm-98kxg?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z-mzbtx-e9tcg?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs?format=ical",
+    "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333-dya8y?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z-mzbtx?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2?format=ical",
+    "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7?format=ical",
+    "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2?format=ical",
+    "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-a2yzw?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-wzb3e?format=ical",
+    "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x?format=ical",
+    "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-8z3rx?format=ical",
+    "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va?format=ical",
+    "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs-g57rm"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Crystal%20Ashram%20Monthly%20Meditation%20in%20Burke%20&dates=20261207T000000Z/20261207T020000Z&location=10125%20Lakehaven%20Court%2C%20Burke%2C%20VA%2C%2022015%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs-g57rm?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z-mzbtx-e9tcg-7shsn"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Crystal%20Ashram%20Meditation%20In%20Annapolis%20&dates=20261211T000000Z/20261211T020000Z&location=351%20Dubois%20Road%2C%20Annapolis%2C%20MD%2C%2021401%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z-mzbtx-e9tcg-7shsn?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs-g57rm-pjld6"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Crystal%20Ashram%20Monthly%20Meditation%20in%20Burke%20&dates=20270104T000000Z/20270104T020000Z&location=10125%20Lakehaven%20Court%2C%20Burke%2C%20VA%2C%2022015%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs-g57rm-pjld6?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs-g57rm-98kxg"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Crystal%20Ashram%20Monthly%20Meditation%20in%20Burke%20&dates=20270115T000000Z/20270115T020000Z&location=10125%20Lakehaven%20Court%2C%20Burke%2C%20VA%2C%2022015%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs-g57rm-98kxg?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z-mzbtx-e9tcg"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Crystal%20Ashram%20Meditation%20In%20Annapolis%20&dates=20261113T000000Z/20261113T020000Z&location=351%20Dubois%20Road%2C%20Annapolis%2C%20MD%2C%2021401%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z-mzbtx-e9tcg?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Crystal%20Ashram%20Monthly%20Meditation%20in%20Burke%20&dates=20261102T000000Z/20261102T020000Z&location=10125%20Lakehaven%20Court%2C%20Burke%2C%20VA%2C%2022015%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2-3m9rs?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333-dya8y"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Monthly%20Meditation%20in%20Fairfax%20VA%20&dates=20261016T230000Z/20261017T010000Z&location=11023%20Main%20Street%2C%20Fairfax%2C%20VA%2C%2022030%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333-dya8y?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z-mzbtx"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Crystal%20Ashram%20Meditation%20In%20Annapolis%20&dates=20261008T230000Z/20261009T010000Z&location=351%20Dubois%20Road%2C%20Annapolis%2C%20MD%2C%2021401%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z-mzbtx?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333?format=ical",
+   "status": 200,
+   "final_url": "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333?format=ical",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z",
+   "status": 200,
+   "final_url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z",
+   "title": "Crystal Ashram Meditation In Annapolis  \u2014 Crystal Ashram",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Crystal Ashram Meditation In Annapolis  \u2014 Crystal Ashram",
+     "start": "2026-09-10T19:00:00-0400",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.crystalashram.com/calendar"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Crystal%20Ashram%20Meditation%20In%20Annapolis%20&dates=20260910T230000Z/20260911T010000Z&location=351%20Dubois%20Road%2C%20Annapolis%2C%20MD%2C%2021401%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z?format=ical"
+    },
+    {
+     "text": "Previous \n Previous \n September 6 \n Crystal Ashram Monthly M",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7"
+    },
+    {
+     "text": "Next \n Next \n September 18 \n Monthly Meditation in Fairfax V",
+     "url": "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2",
+   "status": 200,
+   "final_url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2",
+   "title": "Crystal Ashram Monthly Meditation in Burke  \u2014 Crystal Ashram",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Crystal Ashram Monthly Meditation in Burke  \u2014 Crystal Ashram",
+     "start": "2026-10-04T19:00:00-0400",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.crystalashram.com/calendar"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Crystal%20Ashram%20Monthly%20Meditation%20in%20Burke%20&dates=20261004T230000Z/20261005T010000Z&location=10125%20Lakehaven%20Court%2C%20Burke%2C%20VA%2C%2022015%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-monthly-meditation-in-burke-j5m9x-e7wb2-mezb7-8jac2?format=ical"
+    },
+    {
+     "text": "Previous \n Previous \n September 18 \n Monthly Meditation in F",
+     "url": "https://www.crystalashram.com/calendar/monthly-meditation-in-fairfax-va-cy9x2-ly2xb-xrwna-la333"
+    },
+    {
+     "text": "Next \n Next \n October 8 \n Crystal Ashram Meditation In Annap",
+     "url": "https://www.crystalashram.com/calendar/crystal-ashram-meditation-in-annapolis-fycw8-2laca-lwlm5-5xb5z-mzbtx"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.crystalashram.com/calendar"
+}

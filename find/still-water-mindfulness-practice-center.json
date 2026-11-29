@@ -1,0 +1,505 @@
+{
+ "row": "118",
+ "name": "Still Water Mindfulness Practice Center",
+ "seed_url": "https://stillwatermpc.org/events/calendar",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:08Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130727b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.stillwatermpc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.stillwatermpc.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en-US\" itemscope=\"itemscope\" itemtype=\"https://schema.org/WebPage\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name='robots' content"
+  },
+  {
+   "url": "https://www.stillwatermpc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en-US\" itemscope=\"itemscope\" itemtype=\"https://schema.org/WebPage\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name='robots' content"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://stillwatermpc.org/events/calendar",
+   "status": 200,
+   "final_url": "https://www.stillwatermpc.org/events/calendar/",
+   "title": "Calendar - Still Water Mindfulness Practice Center",
+   "dates": 46,
+   "jsonld": 32,
+   "jsonld_samples": [
+    {
+     "name": "Mindful Artmaking",
+     "start": "2026-12-05T12:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25417"
+    },
+    {
+     "name": "Sandy Spring Friends House Mindfulness Group",
+     "start": "2026-12-04T15:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=28858"
+    },
+    {
+     "name": "Silver Spring Thursday Evening Meditation",
+     "start": "2026-12-03T19:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=31035"
+    },
+    {
+     "name": "Still Water Kent Island",
+     "start": "2026-12-02T19:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=30241"
+    },
+    {
+     "name": "Gaithersburg Tuesday Practice Group",
+     "start": "2026-12-01T19:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25644"
+    }
+   ],
+   "hints": [
+    "https://www.stillwatermpc.org/feed/",
+    "https://www.stillwatermpc.org/comments/feed/",
+    "https://www.stillwatermpc.org/events/calendar/feed/",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2Fevents%2Fcalendar%2F",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2Fevents%2Fcalendar%2F&format=xml",
+    "https://www.stillwatermpc.org/wp-json/wp/v2/pages/66",
+    "https://www.google.com/calendar/render?cid=webcal://www.stillwatermpc.org/feed/my-calendar-google/",
+    "webcal://www.stillwatermpc.org/feed/my-calendar-google/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Practice & Events",
+     "url": "https://www.stillwatermpc.org/events/weekly-practice/"
+    },
+    {
+     "text": "Classes, Retreats & Events",
+     "url": "https://www.stillwatermpc.org/events/"
+    },
+    {
+     "text": "Weather Cancellation Policies",
+     "url": "https://www.stillwatermpc.org/events/still-water-weather-cancellation-policies/"
+    },
+    {
+     "text": "First Sunday Walking Meditation at the Woodend Nature Sanctu",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25480"
+    },
+    {
+     "text": "Columbia Sunday Evening Practice",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=32262"
+    },
+    {
+     "text": "Takoma Park Sunday Evening Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=30444"
+    },
+    {
+     "text": "Silver Spring Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=31810"
+    },
+    {
+     "text": "Friends in Different Places",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=29504"
+    },
+    {
+     "text": "Takoma Park Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=29976"
+    },
+    {
+     "text": "Gaithersburg Tuesday Practice Group",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25643"
+    },
+    {
+     "text": "Still Water 2026 Fall Practice Retreat at Blue Cliff Monaste",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=33037"
+    },
+    {
+     "text": "Silver Spring Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=32071"
+    },
+    {
+     "text": "Spanish-Speaking Online Practice",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=27475"
+    },
+    {
+     "text": "Still Water Kent Island",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=30237"
+    },
+    {
+     "text": "Takoma Park Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=30771"
+    },
+    {
+     "text": "Silver Spring Thursday Evening Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=31031"
+    },
+    {
+     "text": "Silver Spring Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=31291"
+    },
+    {
+     "text": "Sandy Spring Friends House Mindfulness Group",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=28854"
+    },
+    {
+     "text": "Mindful Artmaking",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25416"
+    },
+    {
+     "text": "Takoma Park Sunday Evening Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=30445"
+    },
+    {
+     "text": "Silver Spring Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=31811"
+    },
+    {
+     "text": "Friends in Different Places",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=29505"
+    },
+    {
+     "text": "Takoma Park Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=29977"
+    },
+    {
+     "text": "Gaithersburg Tuesday Practice Group",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25775"
+    },
+    {
+     "text": "Silver Spring Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=32072"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.stillwatermpc.org/",
+   "status": 200,
+   "final_url": "https://www.stillwatermpc.org/",
+   "title": "Home - Still Water Mindfulness Practice Center",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.stillwatermpc.org/feed/",
+    "https://www.stillwatermpc.org/comments/feed/",
+    "https://www.stillwatermpc.org/sample-page/feed/",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2F",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2F&format=xml",
+    "https://www.stillwatermpc.org/wp-json/wp/v2/pages/2"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Practice & Events",
+     "url": "https://www.stillwatermpc.org/events/weekly-practice/"
+    },
+    {
+     "text": "Classes, Retreats & Events",
+     "url": "https://www.stillwatermpc.org/events/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.stillwatermpc.org/events/calendar/"
+    },
+    {
+     "text": "Weather Cancellation Policies",
+     "url": "https://www.stillwatermpc.org/events/still-water-weather-cancellation-policies/"
+    },
+    {
+     "text": "Columbia Sunday Evening Practice",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=32239"
+    },
+    {
+     "text": "Takoma Park Sunday Evening Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=30448"
+    },
+    {
+     "text": "Silver Spring Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=31814"
+    },
+    {
+     "text": "Friends in Different Places",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=29508"
+    },
+    {
+     "text": "Takoma Park Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=29980"
+    },
+    {
+     "text": "Gaithersburg Tuesday Practice Group",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25644"
+    },
+    {
+     "text": "Transmission of the Five Mindfulness Trainings on Jan. 9, 20",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=33072"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.stillwatermpc.org/events/weekly-practice/",
+   "status": 200,
+   "final_url": "https://www.stillwatermpc.org/events/weekly-practice/",
+   "title": "Weekly Practice - Still Water Mindfulness Practice Center",
+   "dates": 17,
+   "jsonld": 7,
+   "jsonld_samples": [
+    {
+     "name": "Mindful Artmaking",
+     "start": "2026-12-05T12:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25417"
+    },
+    {
+     "name": "Sandy Spring Friends House Mindfulness Group",
+     "start": "2026-12-04T15:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=28858"
+    },
+    {
+     "name": "Silver Spring Thursday Evening Meditation",
+     "start": "2026-12-03T19:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=31035"
+    },
+    {
+     "name": "Still Water Kent Island",
+     "start": "2026-12-02T19:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=30241"
+    },
+    {
+     "name": "Gaithersburg Tuesday Practice Group",
+     "start": "2026-12-01T19:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25644"
+    }
+   ],
+   "hints": [
+    "https://www.stillwatermpc.org/feed/",
+    "https://www.stillwatermpc.org/comments/feed/",
+    "https://www.stillwatermpc.org/events/weekly-practice/feed/",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2Fevents%2Fweekly-practice%2F",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2Fevents%2Fweekly-practice%2F&format=xml",
+    "https://www.stillwatermpc.org/wp-json/wp/v2/pages/554",
+    "https://www.google.com/calendar/render?cid=webcal://www.stillwatermpc.org/feed/my-calendar-google/",
+    "webcal://www.stillwatermpc.org/feed/my-calendar-google/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Classes, Retreats & Events",
+     "url": "https://www.stillwatermpc.org/events/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.stillwatermpc.org/events/calendar/"
+    },
+    {
+     "text": "Weather Cancellation Policies",
+     "url": "https://www.stillwatermpc.org/events/still-water-weather-cancellation-policies/"
+    },
+    {
+     "text": "Columbia Sunday Evening Practice",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=32239"
+    },
+    {
+     "text": "Takoma Park Sunday Evening Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=30448"
+    },
+    {
+     "text": "Silver Spring Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=31814"
+    },
+    {
+     "text": "Friends in Different Places",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=29508"
+    },
+    {
+     "text": "Takoma Park Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=29980"
+    },
+    {
+     "text": "Gaithersburg Tuesday Practice Group",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25644"
+    },
+    {
+     "text": "Silver Spring Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=32075"
+    },
+    {
+     "text": "Spanish-Speaking Online Practice",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=27479"
+    },
+    {
+     "text": "Still Water Kent Island",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=30241"
+    },
+    {
+     "text": "Takoma Park Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=30775"
+    },
+    {
+     "text": "A Time to Study and Receive the Five Mindfulness Trainings, ",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=33078"
+    },
+    {
+     "text": "Silver Spring Thursday Evening Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=31035"
+    },
+    {
+     "text": "Silver Spring Morning Meditation",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=31295"
+    },
+    {
+     "text": "Sandy Spring Friends House Mindfulness Group",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=28858"
+    },
+    {
+     "text": "Mindful Artmaking",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25417"
+    },
+    {
+     "text": "Subscribe in  Google",
+     "url": "https://www.google.com/calendar/render?cid=webcal://www.stillwatermpc.org/feed/my-calendar-google/"
+    },
+    {
+     "text": "Subscribe in  iCal",
+     "url": "webcal://www.stillwatermpc.org/feed/my-calendar-google/"
+    },
+    {
+     "text": "Transmission of the Five Mindfulness Trainings on Jan. 9, 20",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=33072"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.stillwatermpc.org/events/",
+   "status": 200,
+   "final_url": "https://www.stillwatermpc.org/events/",
+   "title": "Classes, Retreats & Events - Still Water Mindfulness Practice Center",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.stillwatermpc.org/feed/",
+    "https://www.stillwatermpc.org/comments/feed/",
+    "https://www.stillwatermpc.org/events/feed/",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2Fevents%2F",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2Fevents%2F&format=xml",
+    "https://www.stillwatermpc.org/wp-json/wp/v2/pages/4"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Practice & Events",
+     "url": "https://www.stillwatermpc.org/events/weekly-practice/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.stillwatermpc.org/events/calendar/"
+    },
+    {
+     "text": "Weather Cancellation Policies",
+     "url": "https://www.stillwatermpc.org/events/still-water-weather-cancellation-policies/"
+    },
+    {
+     "text": "Sat 9 Jan",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=33072"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.stillwatermpc.org/events/still-water-weather-cancellation-policies/",
+   "status": 200,
+   "final_url": "https://www.stillwatermpc.org/events/still-water-weather-cancellation-policies/",
+   "title": "Weather Cancellation Policies - Still Water Mindfulness Practice Center",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.stillwatermpc.org/feed/",
+    "https://www.stillwatermpc.org/comments/feed/",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2Fevents%2Fstill-water-weather-cancellation-policies%2F",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2Fevents%2Fstill-water-weather-cancellation-policies%2F&format=xml",
+    "https://www.stillwatermpc.org/wp-json/wp/v2/pages/6326"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Practice & Events",
+     "url": "https://www.stillwatermpc.org/events/weekly-practice/"
+    },
+    {
+     "text": "Classes, Retreats & Events",
+     "url": "https://www.stillwatermpc.org/events/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.stillwatermpc.org/events/calendar/"
+    },
+    {
+     "text": "Montgomery County Schools",
+     "url": "http://www.montgomeryschoolsmd.org/calendar/"
+    },
+    {
+     "text": "Transmission of the Five Mindfulness Trainings on Jan. 9, 20",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=33072"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1]",
+   "error": ""
+  },
+  {
+   "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25480",
+   "status": 200,
+   "final_url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25480",
+   "title": "First Sunday Walking Meditation at the Woodend Nature Sanctuary \u00bb Sun, November 1, 2026 / Still Water Mindfulness Practi",
+   "dates": 5,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "First Sunday Walking Meditation at the Woodend Nature Sanctuary",
+     "start": "2026-11-01T09:00:00-04:00",
+     "url": "https://www.stillwatermpc.org/events/calendar/?mc_id=25480"
+    }
+   ],
+   "hints": [
+    "https://www.stillwatermpc.org/feed/",
+    "https://www.stillwatermpc.org/comments/feed/",
+    "https://www.stillwatermpc.org/events/calendar/feed/",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2Fevents%2Fcalendar%2F",
+    "https://www.stillwatermpc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stillwatermpc.org%2Fevents%2Fcalendar%2F&format=xml",
+    "https://www.stillwatermpc.org/wp-json/wp/v2/pages/66"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Practice & Events",
+     "url": "https://www.stillwatermpc.org/events/weekly-practice/"
+    },
+    {
+     "text": "Classes, Retreats & Events",
+     "url": "https://www.stillwatermpc.org/events/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://www.stillwatermpc.org/events/calendar/"
+    },
+    {
+     "text": "Weather Cancellation Policies",
+     "url": "https://www.stillwatermpc.org/events/still-water-weather-cancellation-policies/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://stillwatermpc.org/events/calendar"
+}

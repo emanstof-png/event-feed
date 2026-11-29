@@ -1,0 +1,64 @@
+{
+ "row": "135",
+ "name": "Virginia Bouddha Vihar",
+ "seed_url": "https://virginiabouddhavihar.org/events.html",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:19Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130851b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://virginiabouddhavihar.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://virginiabouddhavihar.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n  <meta charset=\"UTF-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n  <title>Virginia Bouddha Vihar - Events</title>\r\n  <meta name=\"description\" content=\"Upcoming events, meditation sessions, and Theravada Buddhist holidays a"
+  },
+  {
+   "url": "https://virginiabouddhavihar.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n  <meta charset=\"UTF-8\">\r\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n  <title>Virginia Bouddha Vihar - Home</title>\r\n  <meta name=\"description\" content=\"Virginia Bouddha Vihar \u2014 A Theravada Buddhist temple in Fort Belvoir, VA "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://virginiabouddhavihar.org/events.html",
+   "status": 200,
+   "final_url": "https://virginiabouddhavihar.org/events",
+   "title": "Virginia Bouddha Vihar - Events",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&bgcolor=%23EF6C00&title=Virgina%20Bouddha%20Vihar%20Events&src=YWQ4ZWFmODRiYzAwYjEyN2NkMDA3ZTA4ZmQ0MTdmNWU4MTIxMmE3Mjk4ZmMwYTRmM2ZlNjcwMTMwNTEwMWMzZkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=aHQzamxmYWFjNWxmZDYyNjN1bGZoNHRxbDhAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%23F09300&color=%23B39DDB"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&bgcolor=%23EF6C00&title=Virgina%20Bouddha%20Vihar%20Events&src=YWQ4ZWFmODRiYzAwYjEyN2NkMDA3ZTA4ZmQ0MTdmNWU4MTIxMmE3Mjk4ZmMwYTRmM2ZlNjcwMTMwNTEwMWMzZkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=aHQzamxmYWFjNWxmZDYyNjN1bGZoNHRxbDhAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&color=%23F09300&color=%23B39DDB"
+   ],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://virginiabouddhavihar.org/",
+   "status": 200,
+   "final_url": "https://virginiabouddhavihar.org/",
+   "title": "Virginia Bouddha Vihar - Home",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://virginiabouddhavihar.org/events.html"
+}

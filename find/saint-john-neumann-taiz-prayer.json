@@ -1,0 +1,149 @@
+{
+ "row": "106",
+ "name": "Saint John Neumann Taiz\u00e9 Prayer",
+ "seed_url": "https://saintjn.org/taize",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:00Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 119050b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://saintjn.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://saintjn.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://saintjn.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html >\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\"\n      class=\"\">\n<head>\n    <meta charset=\"utf-8\">\n    \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<script type=\"text/javascript\">\n    window._currentDevice = 'desktop';\n    window.Parameters = window.Parameters || {\n        HomeUrl: 'htt"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://saintjn.org/taize",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  },
+  {
+   "url": "https://saintjn.org/",
+   "status": 200,
+   "final_url": "https://www.saintjn.org/",
+   "title": "Home",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://bible.usccb.org/readings.rss?paged=1&paged=1"
+   ],
+   "iframes": [
+    "https://secure.accessacs.com/access/viewscheduler.aspx?sn=96614&cid=00000000-0000-0000-0000-000000000000&view=table"
+   ],
+   "event_links": [
+    {
+     "text": "Family Program",
+     "url": "https://www.saintjn.org/family-program"
+    },
+    {
+     "text": "Hypothermia Prevention Shelter",
+     "url": "https://www.saintjn.org/hypo"
+    },
+    {
+     "text": "ESOL Program",
+     "url": "https://www.saintjn.org/esol-program"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.saintjn.org/family-program",
+   "status": 200,
+   "final_url": "https://www.saintjn.org/family-program",
+   "title": "Family Program",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Hypothermia Prevention Shelter",
+     "url": "https://www.saintjn.org/hypo"
+    },
+    {
+     "text": "ESOL Program",
+     "url": "https://www.saintjn.org/esol-program"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.saintjn.org/hypo",
+   "status": 200,
+   "final_url": "https://www.saintjn.org/hypo",
+   "title": "Hypothermia Prevention Shelter",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Family Program",
+     "url": "https://www.saintjn.org/family-program"
+    },
+    {
+     "text": "ESOL Program",
+     "url": "https://www.saintjn.org/esol-program"
+    },
+    {
+     "text": "Fairfax County\u2019s Hypothermia Prevention Program",
+     "url": "https://www.fairfaxcounty.gov/homeless/hypothermia-prevention-program"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.saintjn.org/esol-program",
+   "status": 200,
+   "final_url": "https://www.saintjn.org/esol-program",
+   "title": "ESOL Program",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Family Program",
+     "url": "https://www.saintjn.org/family-program"
+    },
+    {
+     "text": "Hypothermia Prevention Shelter",
+     "url": "https://www.saintjn.org/hypo"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://saintjn.org/"
+}

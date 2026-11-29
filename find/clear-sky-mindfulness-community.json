@@ -1,0 +1,71 @@
+{
+ "row": "24",
+ "name": "Clear Sky Mindfulness Community",
+ "seed_url": "https://dandelion-retreats.com/community-offerings",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15174b); www.bing.com 0 hits (200, 119518b); lite.duckduckgo.com 0 hits (202, 15186b)",
+ "probes": [
+  {
+   "url": "https://dandelion-retreats.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://dandelion-retreats.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head >\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n<script>window._wca = window._wca || [];</script>\r"
+  },
+  {
+   "url": "https://dandelion-retreats.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head >\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n<script>window._wca = window._wca || [];</script>\r"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://dandelion-retreats.com/community-offerings",
+   "status": 200,
+   "final_url": "https://dandelion-retreats.com/community-offerings/",
+   "title": "Community Offerings Archives - Dandelion Retreats and Community Wellness",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://dandelion-retreats.com/feed/",
+    "https://dandelion-retreats.com/comments/feed/",
+    "https://dandelion-retreats.com/category/community-offerings/feed/",
+    "https://dandelion-retreats.com/wp-json/wp/v2/categories/75"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://dandelion-retreats.com/",
+   "status": 200,
+   "final_url": "https://dandelion-retreats.com/",
+   "title": "Dandelion Retreats and Community Wellness",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://dandelion-retreats.com/feed/",
+    "https://dandelion-retreats.com/comments/feed/",
+    "https://dandelion-retreats.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdandelion-retreats.com%2F",
+    "https://dandelion-retreats.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fdandelion-retreats.com%2F&format=xml",
+    "https://dandelion-retreats.com/wp-json/wp/v2/pages/5"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://dandelion-retreats.com/community-offerings"
+}

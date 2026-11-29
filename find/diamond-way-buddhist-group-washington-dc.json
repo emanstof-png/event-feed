@@ -1,0 +1,64 @@
+{
+ "row": "37",
+ "name": "Diamond Way Buddhist Group Washington, DC",
+ "seed_url": "https://diamondway.org/washington",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:16Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134561b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://diamondway.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://diamondway.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://diamondway.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\"\n        \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n  <title>Diamond Way Buddhism in United States and Canada - Events</title>\n  <meta http-equiv=\"content-type\" content=\"t"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://diamondway.org/washington",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://diamondway.org/",
+   "status": 200,
+   "final_url": "https://diamondway.org/",
+   "title": "Diamond Way Buddhism in United States and Canada - Events",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://diamondway.org/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://diamondway.org/"
+}

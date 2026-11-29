@@ -1,0 +1,97 @@
+{
+ "row": "123",
+ "name": "The Meditation Center at THEARC (TMC)",
+ "seed_url": "https://tmcthearc.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134990b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.davidlynchfoundation.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.davidlynchfoundation.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\n<html lang=\"en-US\" xmlns=\"http://www.w3.org/1999/xhtml\" dir=\"ltr\">\n<head>\n<meta charset=\"utf-8\" />\n<!-- Google Tag Manager -->\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].pus"
+  },
+  {
+   "url": "https://www.davidlynchfoundation.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" xmlns=\"http://www.w3.org/1999/xhtml\" dir=\"ltr\">\n<head>\n<meta charset=\"utf-8\" />\n    <!-- Fundraise Up: the new standard for online giving -->\n<script>(function(w,d,s,n,a){if(!w[n]){var l='call,catch,on,once,set,then,track,openCheckout'\n.split(','),i,o=function(n){r"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://tmcthearc.com",
+   "status": 200,
+   "final_url": "https://www.davidlynchfoundation.org/washington-dc.html",
+   "title": "Washington DC   | David Lynch Foundation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.davidlynchfoundation.org/upcoming-events.html"
+    },
+    {
+     "text": "View our TMC talks and events Calendar",
+     "url": "https://calendar.tm.org/tmc-thearc/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.davidlynchfoundation.org/",
+   "status": 200,
+   "final_url": "https://www.davidlynchfoundation.org/",
+   "title": "David Lynch Foundation | Transcendental Meditation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.davidlynchfoundation.org/upcoming-events.html"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.davidlynchfoundation.org/upcoming-events.html",
+   "status": 200,
+   "final_url": "https://www.davidlynchfoundation.org/upcoming-events.html",
+   "title": "Upcoming Events | David Lynch Foundation",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.davidlynchfoundation.org/upcoming-events.html"
+    },
+    {
+     "text": "Featured Past Events",
+     "url": "https://www.davidlynchfoundation.org/featured-past-events.html"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.davidlynchfoundation.org/upcoming-events.html"
+}

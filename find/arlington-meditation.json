@@ -1,0 +1,61 @@
+{
+ "row": "10",
+ "name": "Arlington Meditation",
+ "seed_url": "https://virginiameditation.org/schedule",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15152b); www.bing.com 0 hits (200, 132967b); lite.duckduckgo.com 0 hits (202, 15152b)",
+ "probes": [
+  {
+   "url": "https://virginiameditation.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://virginiameditation.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://virginiameditation.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "    <!doctype html>\n    <html lang=\"en-US\">\n\n    <head>\n        <meta charset=\"UTF-8\">\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n                    <link rel='stylesheet' href='https://virginiameditation.org/wp-content/plugins/breakdance/plugin/themeless/normalize"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://virginiameditation.org/schedule",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  },
+  {
+   "url": "https://virginiameditation.org/",
+   "status": 200,
+   "final_url": "https://virginiameditation.org/",
+   "title": "Arlington Meditation | Meditation Classes in Falls Church, VA",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://maps.google.com/maps?q=Arlington+Meditation%2C+5655+Columbia+Pike+Ste+200%2C+Falls+Church%2C+VA+22041&t=m&z=14&output=embed&iwloc=near"
+   ],
+   "event_links": [],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://virginiameditation.org/"
+}

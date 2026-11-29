@@ -1,0 +1,72 @@
+{
+ "row": "125",
+ "name": "Transcendental Meditation for Women Center \u2013 Rockville",
+ "seed_url": "https://tm-women.org/special-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 136164b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://tm-women.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://tm-women.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://tm-women.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n\n\t<!-- This site is optimized with the Yoast SEO plugin"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://tm-women.org/special-events",
+   "status": 200,
+   "final_url": "https://tm-women.org/special-events/",
+   "title": "Special Events - Transcendental Meditation (TM) For Women",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://tm-women.org/feed/",
+    "https://tm-women.org/comments/feed/",
+    "https://tm-women.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftm-women.org%2Fspecial-events%2F",
+    "https://tm-women.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftm-women.org%2Fspecial-events%2F&format=xml",
+    "https://tm-women.org/wp-json/wp/v2/pages/8909"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [WP Rocket 3.24.2]",
+   "error": ""
+  },
+  {
+   "url": "https://tm-women.org/",
+   "status": 200,
+   "final_url": "https://tm-women.org/",
+   "title": "TM Women- Transcendental Meditation (TM) For Women",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://tm-women.org/feed/",
+    "https://tm-women.org/comments/feed/",
+    "https://tm-women.org/sample-pag/feed/",
+    "https://tm-women.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftm-women.org%2F",
+    "https://tm-women.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ftm-women.org%2F&format=xml",
+    "https://tm-women.org/wp-json/wp/v2/pages/2"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [WP Rocket 3.24.2]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://tm-women.org/special-events"
+}

@@ -1,0 +1,45 @@
+{
+ "row": "137",
+ "name": "Washington Buddhist Vihara",
+ "seed_url": "http://www.buddhistvihara.com/",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:21Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134061b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "http://www.buddhistvihara.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "http://www.buddhistvihara.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "http://www.buddhistvihara.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<html>\n\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=windows-1252\">\n<title>Washington Buddhist Vihara Home Page</title>\n</head>\n\n<frameset framespacing=\"0\" border=\"0\" rows=\"199,*\" frameborder=\"0\">\n\t<frame name=\"header\" scrolling=\"no\" noresize target=\"main\" src=\"Home/HomeHeader."
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://www.buddhistvihara.com/",
+   "status": 200,
+   "final_url": "http://www.buddhistvihara.com/",
+   "title": "Washington Buddhist Vihara Home Page",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "http://www.buddhistvihara.com/"
+}

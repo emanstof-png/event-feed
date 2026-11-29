@@ -1,0 +1,147 @@
+{
+ "row": "70",
+ "name": "McLean Meditation Institute",
+ "seed_url": "https://mcleanmeditation.com/schedule",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:37Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118603b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://mcleanmeditation.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://mcleanmeditation.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://mcleanmeditation.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html dir=\"ltr\" lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=yes\">\n\n\t<title>McLean Meditation Institute &amp; the Meditation Teacher Academy</title>\n\n\t\t<!-- All in One S"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://mcleanmeditation.com/schedule",
+   "status": 200,
+   "final_url": "https://mcleanmeditation.com/schedule/",
+   "title": "Program Schedule - McLean Meditation Institute",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://mcleanmeditation.com/feed/",
+    "https://mcleanmeditation.com/comments/feed/",
+    "https://mcleanmeditation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmcleanmeditation.com%2Fschedule%2F",
+    "https://mcleanmeditation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmcleanmeditation.com%2Fschedule%2F&format=xml",
+    "https://mcleanmeditation.com/wp-json/wp/v2/pages/11018"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://mcleanmeditation.com/retreats/"
+    },
+    {
+     "text": "Hire Sarah to Speak at Your Retreat or Event",
+     "url": "https://mcleanmeditation.com/sarah-mclean-speaker/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.0.1]",
+   "error": ""
+  },
+  {
+   "url": "https://mcleanmeditation.com/",
+   "status": 200,
+   "final_url": "https://mcleanmeditation.com/",
+   "title": "McLean Meditation Institute & the Meditation Teacher Academy",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://mcleanmeditation.com/feed/",
+    "https://mcleanmeditation.com/comments/feed/",
+    "https://mcleanmeditation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmcleanmeditation.com%2F",
+    "https://mcleanmeditation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmcleanmeditation.com%2F&format=xml",
+    "https://mcleanmeditation.com/wp-json/wp/v2/pages/36"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://mcleanmeditation.com/retreats/"
+    },
+    {
+     "text": "Hire Sarah to Speak at Your Retreat or Event",
+     "url": "https://mcleanmeditation.com/sarah-mclean-speaker/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.0.1]",
+   "error": ""
+  },
+  {
+   "url": "https://mcleanmeditation.com/retreats/",
+   "status": 200,
+   "final_url": "https://mcleanmeditation.com/retreats/",
+   "title": "Meditation & Mindfulness Programs & Events - McLean Meditation Institute",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://mcleanmeditation.com/feed/",
+    "https://mcleanmeditation.com/comments/feed/",
+    "https://mcleanmeditation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmcleanmeditation.com%2Fretreats%2F",
+    "https://mcleanmeditation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmcleanmeditation.com%2Fretreats%2F&format=xml",
+    "https://mcleanmeditation.com/wp-json/wp/v2/pages/8823"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Hire Sarah to Speak at Your Retreat or Event",
+     "url": "https://mcleanmeditation.com/sarah-mclean-speaker/"
+    },
+    {
+     "text": "Register here",
+     "url": "https://sbflowyoga.as.me/schedule/e941a468/?appointmentTypeIds[]=93427883"
+    },
+    {
+     "text": "Register here",
+     "url": "https://sbflowyoga.as.me/schedule/e941a468/?appointmentTypeIds[]=95461171"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.0.1]",
+   "error": ""
+  },
+  {
+   "url": "https://mcleanmeditation.com/sarah-mclean-speaker/",
+   "status": 200,
+   "final_url": "https://mcleanmeditation.com/sarah-mclean-speaker/",
+   "title": "Hire Sarah McLean 30 years Experience for Your Next Event",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://mcleanmeditation.com/feed/",
+    "https://mcleanmeditation.com/comments/feed/",
+    "https://mcleanmeditation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmcleanmeditation.com%2Fsarah-mclean-speaker%2F",
+    "https://mcleanmeditation.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmcleanmeditation.com%2Fsarah-mclean-speaker%2F&format=xml",
+    "https://mcleanmeditation.com/wp-json/wp/v2/pages/9292"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://mcleanmeditation.com/retreats/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.0.1]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://mcleanmeditation.com/"
+}

@@ -1,0 +1,120 @@
+{
+ "row": "69",
+ "name": "McLean Baptist Church Taiz\u00e9 Service",
+ "seed_url": "https://mcleanbaptist.org/content.cfm?dd=4&event_id=797&mm=11&page_content=calendar_include.cfm&yy=2026",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:36Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 135046b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.mcleanbaptist.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.mcleanbaptist.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.mcleanbaptist.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\r\n\r\n<!doctype html>\r\n\r\n<html lang=\"en\" class=\"mcleanbaptist main-site \">\r\n\t<head>\r\n\t\t\r\n\r\n\r\n<meta charset=\"utf-8\">\r\n\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=10, user-scalable=yes\">\r\n\r\n<meta name=\"generator\" content=\"FaithConnector.com Ch"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://mcleanbaptist.org/content.cfm?dd=4&event_id=797&mm=11&page_content=calendar_include.cfm&yy=2026",
+   "status": 200,
+   "final_url": "https://www.mcleanbaptist.org/content.cfm?dd=4&event_id=797&mm=11&page_content=calendar_include.cfm&yy=2026",
+   "title": "Taiz\u00e9 Prayer Service",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.mcleanbaptist.org/calendar"
+    }
+   ],
+   "platform": " [FaithConnector.com Church Websites]",
+   "error": ""
+  },
+  {
+   "url": "https://www.mcleanbaptist.org/",
+   "status": 200,
+   "final_url": "https://www.mcleanbaptist.org/",
+   "title": "McLean Baptist Church | Home",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.mcleanbaptist.org/calendar"
+    },
+    {
+     "text": "Vimeo",
+     "url": "https://vimeo.com/event/1736985"
+    }
+   ],
+   "platform": " [FaithConnector.com Church Websites]",
+   "error": ""
+  },
+  {
+   "url": "https://www.mcleanbaptist.org/calendar",
+   "status": 200,
+   "final_url": "https://www.mcleanbaptist.org/calendar",
+   "title": "McLean Baptist Church | Calendar",
+   "dates": 29,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.mcleanbaptist.org/calendar_rss_feed.cfm?month=11&year=2026&category=All",
+    "webcal://www.mcleanbaptist.org/gencal.cfm?event_category=All&target=apple",
+    "webcal://www.mcleanbaptist.org/gencal.cfm?event_category=All"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.mcleanbaptist.org/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://www.mcleanbaptist.org/calendar_rss_feed.cfm?month=11&year=2026&category=All"
+    },
+    {
+     "text": "",
+     "url": "https://www.mcleanbaptist.org/calendar_printable_include.cfm?month=11&year=2026&calendar_event_category=All&cpm=visitor"
+    },
+    {
+     "text": "Add\u00a0to\u00a0Apple\u00a0Calendar",
+     "url": "webcal://www.mcleanbaptist.org/gencal.cfm?event_category=All&target=apple"
+    },
+    {
+     "text": "Add\u00a0to\u00a0Google\u00a0Calendar",
+     "url": "https://www.google.com/calendar/render?cid=http%3A%2F%2Fwww%2Emcleanbaptist%2Eorg%2Fgencal%2Ecfm%3Fevent%5Fcategory%3DAll"
+    },
+    {
+     "text": "Add\u00a0to\u00a0Outlook\u00a0Calendar",
+     "url": "webcal://www.mcleanbaptist.org/gencal.cfm?event_category=All"
+    },
+    {
+     "text": "Add\u00a0to\u00a0Other\u00a0Calendar",
+     "url": "https://www.mcleanbaptist.org/gencal.cfm?event_category=All"
+    }
+   ],
+   "platform": " [FaithConnector.com Church Websites]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.mcleanbaptist.org/calendar"
+}

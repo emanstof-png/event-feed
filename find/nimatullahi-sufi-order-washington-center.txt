@@ -1,0 +1,318 @@
+Nimatullahi Sufi Order - Washington Center
+best page: https://nimatullahi.org/majlis-online-streaming (status 200, 1 date strings, 0 JSON-LD events)
+fetched 2026-11-28 23:47Z
+
+Majlis Online Streaming | Nimatullahi Sufi Order
+Nimatullahi Sufi Order
+About Sufism
+Our Practices
+Nimatullahi Order
+Masters of the Path
+Explore Our Media
+Discourses
+Poetry
+Music
+Sufi Stories
+Sufi Symbolism
+Publications
+Live Streaming
+Visit A Center
+Sufis from the Nimatullahi Sufi Order gather twice weekly for meditation, reflection and celebration in Sufi centers around the world. 
+Join Us for a Live Session
+There will be no online session on December 10, 2026. Each center will arrange its own session locally.
+Which session would you like to experience?
+We meet every Thursday and Sunday evening, at the local times in the list below. Scroll through the list and click on a city with a session today. Five minutes before it begins, the control will activate — press ▶ Play to start.
+Languages: DE (German), EN (English), ES (Spanish), FA (Persian), FR (French), NL (Dutch), RU (Russian)
+City
+Country
+Local Start
+Languages
+Streaming?
+Sydney
+Australia
+7:00 PM
+EN / FA 
+Not today
+Australia/Sydney
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Tokyo
+Japan
+6:00 PM
+EN / FA 
+Not today
+Asia/Tokyo
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Jakarta
+Indonesia
+7:30 PM
+EN / FA 
+Not today
+Asia/Jakarta
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Tehran
+Iran
+6:00 PM
+EN / FA 
+Not today
+Asia/Tehran
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Baku
+Azerbaijan
+6:30 PM
+EN / FA 
+Not today
+Asia/Baku
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Dubai
+United Arab Emirates
+6:30 PM
+EN / FA 
+Not today
+Asia/Dubai
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Bangkok
+Thailand
+9:30 PM
+EN / FA 
+Not today
+Asia/Bangkok
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Tblisi
+Georgia
+6:30 PM
+EN / FA 
+Not today
+Asia/Tbilisi
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Stockholm
+Sweden
+5:00 PM
+EN / FA 
+Not today
+Europe/Stockholm
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-scandinavia.m3u
+Oslo
+Norway
+5:00 PM
+EN / FA 
+Not today
+Europe/Oslo
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-scandinavia.m3u
+Copenhagen
+Denmark
+5:00 PM
+EN / FA 
+Not today
+Europe/Copenhagen
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-scandinavia.m3u
+Manama
+Bahrain
+6:30 PM
+EN / FA 
+Not today
+Asia/Bahrain
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-manama.m3u
+Minsk
+Belarus
+7:30 PM
+RU / FA 
+Not today
+Europe/Minsk
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-russian.m3u
+Saint Petersburg
+Russia
+7:30 PM
+RU / FA 
+Not today
+Europe/Moscow
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-russian.m3u
+Sofia
+Bulgaria
+7:30 PM
+RU / FA 
+Not today
+Europe/Sofia
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-russian.m3u
+Moscow
+Russia
+7:30 PM
+RU / FA 
+Not today
+Europe/Moscow
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-russian.m3u
+Kiev
+Ukraine
+7:30 PM
+RU / FA 
+Not today
+Europe/Kiev
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-russian.m3u
+Cordoba
+Spain
+6:30 PM
+ES / FA 
+Not today
+Europe/Madrid
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-spanish.m3u
+Berlin
+Germany
+6:30 PM
+DE / EN / FA 
+Not today
+Europe/Berlin
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-vienna.m3u
+Madrid
+Spain
+6:30 PM
+ES / FA 
+Not today
+Europe/Madrid
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-spanish.m3u
+Vienna
+Austria
+6:30 PM
+DE / EN / FA 
+Not today
+Europe/Vienna
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-vienna.m3u
+Cologne
+Germany
+6:30 PM
+DE / EN / FA 
+Not today
+Europe/Berlin
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-german.m3u
+London
+United Kingdom
+6:30 PM
+EN / FA 
+Not today
+Europe/London
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Porto-Novo
+Benin
+6:30 PM
+FR / FA 
+Not today
+Africa/Porto-Novo
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-french.m3u
+Manchester
+United Kingdom
+6:30 PM
+EN / FA 
+Not today
+Europe/London
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Leiden
+Netherlands
+7:30 PM
+NL / FA 
+Not today
+Europe/Amsterdam
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-dutch.m3u
+Lyon
+France
+7:30 PM
+FR / FA 
+Not today
+Europe/Paris
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-french.m3u
+Geneva
+Switzerland
+7:30 PM
+FR / FA 
+Not today
+Europe/Zurich
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-french.m3u
+Bangui
+Central African Republic
+6:30 PM
+FR / FA 
+Not today
+Africa/Bangui
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-french.m3u
+Paris
+France
+7:30 PM
+FR / FA 
+Not today
+Europe/Paris
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-french.m3u
+Abidjan
+Ivory Coast
+6:30 PM
+FR / FA 
+Not today
+Africa/Abidjan
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-africa.m3u
+Ouagadougou
+Burkina Faso
+6:30 PM
+FR / FA 
+Not today
+Africa/Ouagadougou
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis-africa.m3u
+New York, N.Y.
+United States
+7:00 PM
+EN / FA 
+Not today
+America/New_York
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Detroit, MI
+United States
+7:00 PM
+EN / FA 
+Not today
+America/Detroit
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Toronto
+Canada
+7:00 PM
+EN / FA 
+Not today
+America/Toronto
+Thursday,Sunday
+http://ec2-18-205-128-222.compute-1.amazonaws.com/majlis.m3u
+Boston, MA
+United States
+7:00 PM
+EN / FA 
+Not today
+America/New_York
+Thursday,Sunday
+http://ec2-18-205-128-22

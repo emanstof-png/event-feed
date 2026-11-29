@@ -1,0 +1,59 @@
+{
+ "row": "30",
+ "name": "Dae Do Sah Rockville (Kwan Um Zen)",
+ "seed_url": "https://furnacemountainzen.org/in-person-retreats-2026.html",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:14Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15078b); www.bing.com 0 hits (200, 132816b); lite.duckduckgo.com 0 hits (202, 15164b)",
+ "probes": [
+  {
+   "url": "https://www.furnacemountainzen.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.furnacemountainzen.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.furnacemountainzen.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n\t<head>\n\t\t<title>Welcome to Furnace Mountain Zen Center!</title><meta property=\"og:site_name\" content=\"Furnace Mountain Zen Center\" />\n<meta property=\"og:title\" content=\"Welcome to Furnace Mountain Zen Center!\" />\n<meta property=\"og:description\" content=\"Homepage of "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://furnacemountainzen.org/in-person-retreats-2026.html",
+   "status": 200,
+   "final_url": "https://www.furnacemountainzen.org/in-person-retreats-2026.html",
+   "title": "in-person retreats 2026",
+   "dates": 13,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.furnacemountainzen.org/",
+   "status": 200,
+   "final_url": "https://www.furnacemountainzen.org/",
+   "title": "Welcome to Furnace Mountain Zen Center!",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://furnacemountainzen.org/in-person-retreats-2026.html"
+}

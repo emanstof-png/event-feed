@@ -1,0 +1,301 @@
+{
+ "row": "138",
+ "name": "Washington Mindfulness Community",
+ "seed_url": "https://mindfulnessdc.org/news-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:21Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129877b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.mindfulnessdc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.mindfulnessdc.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.mindfulnessdc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\" >\n  <head>\n\t  \n\t  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t  \n    <!-- This is Squarespace. --><!-- seahorse-helicon-wxrt -->\n<base href=\"\">\n<m"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://mindfulnessdc.org/news-events",
+   "status": 200,
+   "final_url": "https://www.mindfulnessdc.org/news-events",
+   "title": "News & Events \u2014 Washington Mindfulness Community",
+   "dates": 71,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.mindfulnessdc.org/news-events/2026/7/31/wmc-in-person-and-online-this-sunday-82?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/7/7/mindful-walk-kenilworth-gardens-sat-aug-1?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/7/3/wmc-in-person-and-online-sunday-july-5th?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/6/27/wmc-online-this-sunday-628?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/6/12/mwcqrr8k7jwjqliz56w7q8zwb9f500?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/6/6/wmc-in-person-and-online-this-sunday-67?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/5/28/0ngbecaavvljb7710zdp23jah4wkr8?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/5/24/wmc-online-sunday-may-24?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/5/17/wmc-in-person-and-online-sunday-may-17?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/5/10/sunday-may-10-wmc-online-our-actions-are-our-true-legacy?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/5/3/sunday-may-3-wmc-online-and-in-person?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/5/2/mindful-walk-saturday-may-2?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/4/26/online-dharma-talk-by-kaira-jewel-lingo-sunday-april-26?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/4/19/wmc-in-person-and-online-sunday-april-19?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/4/12/wmc-online-sunday-april-12?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/4/5/wmc-in-person-and-online-sunday-april-5?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/3/29/wmc-online-sunday-march-29?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/3/22/wmc-online-sunday-march-22-our-practice-in-wartime?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/3/15/wmc-in-person-and-online-sunday-march-15?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/3/8/wmc-online-sunday-march-8?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/3/4/wmc-spring-community-meeting-amp-elections-saturday-march-28?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/2/27/ftettttysti8bzwmzvmvw6ettn9kv0?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/2/22/ozqon4zoiunoud0iawg2ze4xgj916s?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/2/15/wmc-in-person-and-online-sunday-february-15?format=ical",
+    "https://www.mindfulnessdc.org/news-events/2026/2/11/welcoming-the-peace-walk-monks-as-they-enter-washington-dc?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/31/wmc-in-person-and-online-this-sunday-82"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=WMC%20in-person%20and%20online%20this%20Sunday%2C%208%2F2&dates=20260801T010000Z/20260801T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/31/wmc-in-person-and-online-this-sunday-82?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/7/mindful-walk-kenilworth-gardens-sat-aug-1"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Mindful%20Walk%20Kenilworth%20Gardens%20Sat.%20Aug.%201&dates=20260707T180000Z/20260707T190000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/7/mindful-walk-kenilworth-gardens-sat-aug-1?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/3/wmc-in-person-and-online-sunday-july-5th"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=WMC%20in-person%20and%20online%20Sunday%20July%205th&dates=20260703T210000Z/20260703T220000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/3/wmc-in-person-and-online-sunday-july-5th?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/6/27/wmc-online-this-sunday-628"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=WMC%20Online%20This%20Sunday%2C%206%2F28&dates=20260627T140000Z/20260627T150000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/6/27/wmc-online-this-sunday-628?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/6/12/mwcqrr8k7jwjqliz56w7q8zwb9f500"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=WMC%20online%20this%20Sunday%2C%206%2F14&dates=20260612T193000Z/20260612T203000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/6/12/mwcqrr8k7jwjqliz56w7q8zwb9f500?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/6/6/wmc-in-person-and-online-this-sunday-67"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=WMC%20in-person%20and%20online%20this%20Sunday%2C%206%2F7%20&dates=20260607T030000Z/20260607T040000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/6/6/wmc-in-person-and-online-this-sunday-67?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/5/28/0ngbecaavvljb7710zdp23jah4wkr8"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=WMC%20Online%2C%20Sunday%20May%2031&dates=20260531T223000Z/20260531T233000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/5/28/0ngbecaavvljb7710zdp23jah4wkr8?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/5/24/wmc-online-sunday-may-24"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=WMC%20Online%2C%20Sunday%20May%2024&dates=20260524T223000Z/20260524T233000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/5/24/wmc-online-sunday-may-24?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/5/17/wmc-in-person-and-online-sunday-may-17"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.mindfulnessdc.org/",
+   "status": 200,
+   "final_url": "https://www.mindfulnessdc.org/",
+   "title": "Washington Mindfulness Community",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News and Events",
+     "url": "https://www.mindfulnessdc.org/news-events"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.mindfulnessdc.org/news-events/2026/7/31/wmc-in-person-and-online-this-sunday-82",
+   "status": 200,
+   "final_url": "https://www.mindfulnessdc.org/news-events/2026/7/31/wmc-in-person-and-online-this-sunday-82",
+   "title": "WMC in-person and online this Sunday, 8/2 \u2014 Washington Mindfulness Community",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "WMC in-person and online this Sunday, 8/2 \u2014 Washington Mindfulness Community",
+     "start": "2026-07-31T21:00:00-0400",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.mindfulnessdc.org/news-events/2026/7/31/wmc-in-person-and-online-this-sunday-82?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News and Events",
+     "url": "https://www.mindfulnessdc.org/news-events"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=WMC%20in-person%20and%20online%20this%20Sunday%2C%208%2F2&dates=20260801T010000Z/20260801T020000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/31/wmc-in-person-and-online-this-sunday-82?format=ical"
+    },
+    {
+     "text": "Mindful Walk Kenilworth Gardens Sat. Aug. 1",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/7/mindful-walk-kenilworth-gardens-sat-aug-1"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.mindfulnessdc.org/news-events/2026/7/31/wmc-in-person-and-online-this-sunday-82?format=ical",
+   "status": 200,
+   "final_url": "https://www.mindfulnessdc.org/news-events/2026/7/31/wmc-in-person-and-online-this-sunday-82?format=ical",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.mindfulnessdc.org/news-events/2026/7/7/mindful-walk-kenilworth-gardens-sat-aug-1",
+   "status": 200,
+   "final_url": "https://www.mindfulnessdc.org/news-events/2026/7/7/mindful-walk-kenilworth-gardens-sat-aug-1",
+   "title": "Mindful Walk Kenilworth Gardens Sat. Aug. 1 \u2014 Washington Mindfulness Community",
+   "dates": 6,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Mindful Walk Kenilworth Gardens Sat. Aug. 1 \u2014 Washington Mindfulness Community",
+     "start": "2026-07-07T14:00:00-0400",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.mindfulnessdc.org/news-events/2026/7/7/mindful-walk-kenilworth-gardens-sat-aug-1?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News and Events",
+     "url": "https://www.mindfulnessdc.org/news-events"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Mindful%20Walk%20Kenilworth%20Gardens%20Sat.%20Aug.%201&dates=20260707T180000Z/20260707T190000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/7/mindful-walk-kenilworth-gardens-sat-aug-1?format=ical"
+    },
+    {
+     "text": "WMC in-person and online Sunday July 5th",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/3/wmc-in-person-and-online-sunday-july-5th"
+    },
+    {
+     "text": "WMC in-person and online this Sunday, 8/2",
+     "url": "https://www.mindfulnessdc.org/news-events/2026/7/31/wmc-in-person-and-online-this-sunday-82"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.mindfulnessdc.org/news-events/2026/7/7/mindful-walk-kenilworth-gardens-sat-aug-1?format=ical",
+   "status": 200,
+   "final_url": "https://www.mindfulnessdc.org/news-events/2026/7/7/mindful-walk-kenilworth-gardens-sat-aug-1?format=ical",
+   "title": "",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://mindfulnessdc.org/news-events"
+}

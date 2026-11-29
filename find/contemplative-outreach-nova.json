@@ -1,0 +1,87 @@
+{
+ "row": "27",
+ "name": "Contemplative Outreach NOVA",
+ "seed_url": "https://contemplativeoutreachnova.com/-2nd-saturdays-in-person-sjn",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15098b); www.bing.com 0 hits (200, 119856b); lite.duckduckgo.com 0 hits (202, 15178b)",
+ "probes": [
+  {
+   "url": "https://contemplativeoutreachnova.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://contemplativeoutreachnova.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://contemplativeoutreachnova.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html><head><link rel=\"preconnect\" href=\"https://fonts.gstatic.com/\" crossorigin=\"\"><link rel=\"preconnect\" href=\"https://components.mywebsitebuilder.com/\" crossorigin=\"\"><link rel=\"preconnect\" href=\"https://in-app.mywebsitebuilder.com/\" crossorigin=\"\"><meta name=\"viewport\" content=\"wi"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://contemplativeoutreachnova.com/-2nd-saturdays-in-person-sjn",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  },
+  {
+   "url": "https://contemplativeoutreachnova.com/",
+   "status": 200,
+   "final_url": "https://contemplativeoutreachnova.com/",
+   "title": "Home - Contemplative Outreach NOVA",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://contemplativeoutreachnova.com/-events"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://contemplativeoutreachnova.com/-events",
+   "status": 200,
+   "final_url": "https://contemplativeoutreachnova.com/-events",
+   "title": "Events - Contemplative Outreach NOVA",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://contemplativeoutreachnova.com/-events"
+    },
+    {
+     "text": "ONLINE CALENDAR",
+     "url": "https://www.contemplativeoutreach.org/events/?utm_source=Our+Community&utm_campaign=6fef7c7365-voice_dec2018_COPY_01&utm_medium=email&utm_term=0_b11e0b2045-6fef7c7365-310766220&mc_cid=6fef7c7365&mc_eid=be4faa0e67"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://contemplativeoutreachnova.com/-events"
+}

@@ -1,0 +1,485 @@
+{
+ "row": "2",
+ "name": "5AM Alexandria",
+ "seed_url": "https://5amalexandriava.com/events/evt_ujxnHqZs8h5q",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:09Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15146b); www.bing.com 0 hits (200, 133178b); lite.duckduckgo.com 0 hits (202, 15152b)",
+ "probes": [
+  {
+   "url": "https://5amalexandriava.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://5amalexandriava.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html data-dpl-id=\"dpl_GKsRoLFuRvFSerXwgFQT3K6DnVyw\" lang=\"en\" class=\"k7BVyq_variable _0bjUvq_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"/_next/static/immutable/chunks/0xznmkv4vxfzr.css\" data"
+  },
+  {
+   "url": "https://5amalexandriava.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html data-dpl-id=\"dpl_GKsRoLFuRvFSerXwgFQT3K6DnVyw\" lang=\"en\" class=\"k7BVyq_variable _0bjUvq_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"image\" href=\"/weather/twc-logo.png\"/><link rel=\"stylesheet\""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://5amalexandriava.com/events/evt_ujxnHqZs8h5q",
+   "status": 200,
+   "final_url": "https://5amalexandriava.com/events/evt_ujxnHqZs8h5q",
+   "title": "Learn Heart based Group Meditation on Sundays in MD \u00b7 5AM Alexandria",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Learn Heart based Group Meditation on Sundays in MD",
+     "start": "2026-11-29T13:00:00.000Z",
+     "url": "https://5amalexandriava.com/events/evt_ujxnHqZs8h5q"
+    }
+   ],
+   "hints": [
+    "https://www.meetup.com/dc-metro-learn-meditation-stress-management-and-self-growth/events/317354796/",
+    "https://www.meetup.com/dc-metro-learn-meditation-stress-management-and-self-growth/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://5amalexandriava.com/va/alexandria/events"
+    },
+    {
+     "text": "\u2190  Events tomorrow",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-11-29"
+    },
+    {
+     "text": "Promote",
+     "url": "https://5amalexandriava.com/va/alexandria/events/promotion?title=Learn+Heart+based+Group+Meditation+on+Sundays+in+MD&date=2026-11-29&url=https%3A%2F%2Fwww.meetup.com%2Fdc-metro-learn-meditation-stress-management-and-self-growth%2Fevents%2F317354796%2F&organizer=Learn+Meditation%2C+Stress+Management+%26+self-growth+-+DMV+area&website=https%3A%2F%2Fwww.meetup.com%2Fdc-metro-learn-meditation-stress-management-and-self-growth%2F"
+    },
+    {
+     "text": "The event\u2019s page  \u2197",
+     "url": "https://www.meetup.com/dc-metro-learn-meditation-stress-management-and-self-growth/events/317354796/"
+    },
+    {
+     "text": "Add to my calendar",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_ujxnHqZs8h5q/ics"
+    },
+    {
+     "text": "Comedy Walks\u00a9 Washington D.C.",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_MkwLARnSopkF"
+    },
+    {
+     "text": "Advent Musical Meditations: The Light Within the Darkness",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_XTdG8cqrYYFA"
+    },
+    {
+     "text": "Bubble Planet: An Immersive Experience (at Rhode Island Cent",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_9zDtjQeE1r65"
+    },
+    {
+     "text": "African American History Tour & Museum of AAHC Admission",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_AUHUtBhtb5Qi"
+    },
+    {
+     "text": "Arlington National Cemetery Guided Walking Tour",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_ftscK2qBA45u"
+    },
+    {
+     "text": "Embassy Row Walking Tour: International Intrigue & Millionai",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_fy1jaaQ4AdGf"
+    },
+    {
+     "text": "America's 250th Passport at Fairfax Museum and Visitor Cente",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_PEurT2V2biA1"
+    },
+    {
+     "text": "Walking Night-Time Ghost Tour of Washington DC",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_uYyrMNohuDN2"
+    },
+    {
+     "text": "EVENTS",
+     "url": "https://5amalexandriava.com/events/submit"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://5amalexandriava.com/",
+   "status": 200,
+   "final_url": "https://5amalexandriava.com/",
+   "title": "5AM Alexandria: Alexandria news, events and jobs",
+   "dates": 18,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://5amalexandriava.com/va/alexandria/events"
+    },
+    {
+     "text": "\ud83e\uddf8 Today All day Family & Kids Dr. Seuss' \"How the Grinch Sto",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_an5bSuTJGFVs"
+    },
+    {
+     "text": "\ud83d\uddfa\ufe0f Today All day Tours & Attractions Ghosts of Georgetown Ni",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_z7EDxNE3ebx7"
+    },
+    {
+     "text": "\ud83e\uddf8 Today All day Family & Kids Shop Arts Saturday at Glen Ech",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_TqYWv72xZhrx"
+    },
+    {
+     "text": "\ud83e\uddf8 Today All day Family & Kids Mrs. Claus' Christmas Traditio",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_W1Zn6R48jNmk"
+    },
+    {
+     "text": "\ud83c\udf7d\ufe0f Today All day Food & Drink Chocolate and Wine Pairing in ",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_dbnAjLtx9EDn"
+    },
+    {
+     "text": "\ud83e\uddf8 Today 6:30 p.m. Family & Kids Northern Virginia Ballet's T",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_y3atRwR2mKLm"
+    },
+    {
+     "text": "\ud83c\udfb6 Today 6:30 p.m. until  7:30 p.m. Music Candlelight: The Be",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_mxwcrQhr6g7R"
+    },
+    {
+     "text": "\ud83c\udf7d\ufe0f Today 6:30 p.m. until  8:30 p.m. Food & Drink Tagliatelle",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_QYNctdFcyBZu"
+    },
+    {
+     "text": "\ud83c\udf89 Today 7 p.m. Festivals & Holidays Kashi-Tara & The BGX Ban",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_iop3qasPq9H9"
+    },
+    {
+     "text": "\ud83c\udf89 Today 7 p.m. until  11 p.m. Festivals & Holidays \"Laughing",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_jh7p2HSm4F4H"
+    },
+    {
+     "text": "\ud83c\udfb6 Today 7 p.m. until  10 p.m. Music Acoustic Fall Music Fest",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_gb82pKXh4cbz"
+    },
+    {
+     "text": "\ud83c\udf78 Today 7 p.m. Nightlife Kostume Karaoke at Solly's Tavern S",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_4utTQADiBr2K"
+    },
+    {
+     "text": "\ud83d\udcbc Today 7 p.m. until  10 p.m. Business & Networking 100 Citi",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_GYbL9vyv3TDX"
+    },
+    {
+     "text": "\ud83c\udf7d\ufe0f Today 7 p.m. until  10 p.m. Food & Drink Cocktails + Conv",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_TzdwnmoQQsBZ"
+    },
+    {
+     "text": "\ud83e\udd1d Today 7 p.m. until  9 p.m. Community Foodies + New Friends",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_D59eHGuFZo2J"
+    },
+    {
+     "text": "\ud83c\udfb6 Today 7:30 p.m. Music John Denver: A Rocky Mountain High E",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_EUPCCS6ZG8Y6"
+    },
+    {
+     "text": "\ud83c\udfb6 Today 7:30 p.m. until  10:30 p.m. Music Saturday Evening J",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_McdeTSsWEKkE"
+    },
+    {
+     "text": "\ud83c\udf89 Today 7:30 p.m. Festivals & Holidays Canadian Brass George",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_7iaZjVoH5Uen"
+    },
+    {
+     "text": "\ud83c\udfb6 Today 8 p.m. Music Thanksgiving Sat at Techo Palma Techo P",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_g9C1LoStKBSL"
+    },
+    {
+     "text": "\ud83c\udf89 Today 9 p.m. Festivals & Holidays Halloween party One Bar ",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_txrfQbmUYKR6"
+    },
+    {
+     "text": "\ud83c\udf89 Today 9 p.m. Festivals & Holidays Ugly Sweater Party The R",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_1qiZzxJ2ix5w"
+    },
+    {
+     "text": "\ud83c\udf7d\ufe0f Today 9 p.m. Food & Drink Welcome to DC at After Hours at",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_9HtS1UBjT8Ei"
+    },
+    {
+     "text": "\ud83c\udfb6 Today 10 p.m. Music Afro Fusion Saturdays Pauz\u00e9 Free Detai",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_xQGKidzCktBh"
+    },
+    {
+     "text": "\ud83c\udfb6 Today 10 p.m. Music 'black Hause' DC Thanksgiving Weekend ",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_4SiTDo541vKB"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://5amalexandriava.com/va/alexandria/events",
+   "status": 200,
+   "final_url": "https://5amalexandriava.com/va/alexandria/events",
+   "title": "Things to do in Alexandria \u00b7 5AM Alexandria",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://5amalexandriava.com/va/alexandria/events"
+    },
+    {
+     "text": "Submit your event for free",
+     "url": "https://5amalexandriava.com/events/submit"
+    },
+    {
+     "text": "\ud83c\udf89 Today 10 a.m. until  2 p.m. Festivals & Holidays A Very Vi",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_NNeo55AhHVRC"
+    },
+    {
+     "text": "\ud83e\udd1d Today 10 a.m. until  5 p.m. Community It's a Beautiful Day",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_Zsjq6xE57DzT"
+    },
+    {
+     "text": "\ud83e\uddd8 Today 10 a.m. until  12 p.m. Health & Wellness Wellnest Fe",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_t2npCBKBHHC4"
+    },
+    {
+     "text": "\ud83d\udecd\ufe0f Today 12 p.m. until  4 p.m. Markets & Shopping Metaphysic",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_sxLAq7yxMMnU"
+    },
+    {
+     "text": "\ud83c\udfa8 Today 4 p.m. until  5:45 p.m. Arts & Culture Thanksgiving ",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_8pjMzyMvN1we"
+    },
+    {
+     "text": "\ud83c\udfb6 Tomorrow 8 p.m. Music Too Many Strikers The Fillmore - Sil",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_XFGsVXa52XEs"
+    },
+    {
+     "text": "\ud83d\udcda Mon., Nov. 30 5 p.m. until  8 p.m. Classes & Talks Holiday",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_VeQ2FzeyrB4K"
+    },
+    {
+     "text": "\ud83e\uddf8 Tues., Dec. 1 4:30 p.m. until  5:30 p.m. Family & Kids Cha",
+     "url": "https://5amalexandriava.com/va/alexandria/events/evt_Z8wRDmBaAotb"
+    },
+    {
+     "text": "Tmrw 29 717",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-11-29"
+    },
+    {
+     "text": "Mon 30 735",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-11-30"
+    },
+    {
+     "text": "Tue 1 1,002",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-01"
+    },
+    {
+     "text": "Wed 2 1,022",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-02"
+    },
+    {
+     "text": "Thu 3 1,035",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-03"
+    },
+    {
+     "text": "Fri 4 1,030",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-04"
+    },
+    {
+     "text": "Sat 5 1,537",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-05"
+    },
+    {
+     "text": "Sun 6 1,060",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-06"
+    },
+    {
+     "text": "Mon 7 834",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-07"
+    },
+    {
+     "text": "Tue 8 1,014",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-08"
+    },
+    {
+     "text": "Wed 9 1,012",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-09"
+    },
+    {
+     "text": "Thu 10 1,019",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-10"
+    },
+    {
+     "text": "Fri 11 984",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-11"
+    },
+    {
+     "text": "Sat 12 1,393",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-12"
+    },
+    {
+     "text": "Sun 13 973",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-13"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-11-29",
+   "status": 200,
+   "final_url": "https://5amalexandriava.com/va/alexandria/events?day=2026-11-29",
+   "title": "Things to do in Alexandria \u00b7 5AM Alexandria",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://5amalexandriava.com/va/alexandria/events"
+    },
+    {
+     "text": "Submit your event for free",
+     "url": "https://5amalexandriava.com/events/submit"
+    },
+    {
+     "text": "Tmrw 29 717",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-11-29"
+    },
+    {
+     "text": "Mon 30 735",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-11-30"
+    },
+    {
+     "text": "Tue 1 1,002",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-01"
+    },
+    {
+     "text": "Wed 2 1,022",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-02"
+    },
+    {
+     "text": "Thu 3 1,035",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-03"
+    },
+    {
+     "text": "Fri 4 1,030",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-04"
+    },
+    {
+     "text": "Sat 5 1,537",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-05"
+    },
+    {
+     "text": "Sun 6 1,060",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-06"
+    },
+    {
+     "text": "Mon 7 834",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-07"
+    },
+    {
+     "text": "Tue 8 1,014",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-08"
+    },
+    {
+     "text": "Wed 9 1,012",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-09"
+    },
+    {
+     "text": "Thu 10 1,019",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-10"
+    },
+    {
+     "text": "Fri 11 984",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-11"
+    },
+    {
+     "text": "Sat 12 1,393",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-12"
+    },
+    {
+     "text": "Sun 13 973",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-13"
+    },
+    {
+     "text": "Mon 14 780",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-14"
+    },
+    {
+     "text": "Tue 15 862",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-15"
+    },
+    {
+     "text": "Wed 16 919",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-16"
+    },
+    {
+     "text": "Thu 17 911",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-17"
+    },
+    {
+     "text": "Fri 18 823",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-18"
+    },
+    {
+     "text": "Sat 19 1,115",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-19"
+    },
+    {
+     "text": "Sun 20 531",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-20"
+    },
+    {
+     "text": "Mon 21 332",
+     "url": "https://5amalexandriava.com/va/alexandria/events?day=2026-12-21"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://5amalexandriava.com/va/alexandria/events/promotion?title=Learn+Heart+based+Group+Meditation+on+Sundays+in+MD&date=2026-11-29&url=https%3A%2F%2Fwww.meetup.com%2Fdc-metro-learn-meditation-stress-management-and-self-growth%2Fevents%2F317354796%2F&organizer=Learn+Meditation%2C+Stress+Management+%26+self-growth+-+DMV+area&website=https%3A%2F%2Fwww.meetup.com%2Fdc-metro-learn-meditation-stress-management-and-self-growth%2F",
+   "status": 200,
+   "final_url": "https://6amcity.com/va/alexandria/events/submit?title=Learn+Heart+based+Group+Meditation+on+Sundays+in+MD&date=2026-11-29&url=https%3A%2F%2Fwww.meetup.com%2Fdc-metro-learn-meditation-stress-management-and-self-growth%2Fevents%2F317354796%2F&organizer=Learn+Meditation%2C+Stress+Management+%26+self-growth+-+DMV+area&website=https%3A%2F%2Fwww.meetup.com%2Fdc-metro-learn-meditation-stress-management-and-self-growth%2F",
+   "title": "Submit your event for free | 5AM Alexandria",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://5amalexandriava.com/va/alexandria/events/evt_ujxnHqZs8h5q/ics",
+   "status": 200,
+   "final_url": "https://5amalexandriava.com/va/alexandria/events/evt_ujxnHqZs8h5q/ics",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://5amalexandriava.com/"
+}

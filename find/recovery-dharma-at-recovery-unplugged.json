@@ -1,0 +1,68 @@
+{
+ "row": "98",
+ "name": "Recovery Dharma at Recovery Unplugged",
+ "seed_url": "https://choicesihar.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:55Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133194b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.choicesihar.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.choicesihar.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.choicesihar.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n\n<head>\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <meta charset=\"utf-8\">\n    <link rel=\"stylesheet\" href=\"/themes/starter/assets/css/styles.css?f98ba2395ddeb130ad5b325415a586cf\" />\n    <title>CHOICES IN HEALING AND RECOVERY INC. "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://choicesihar.org",
+   "status": 200,
+   "final_url": "https://www.choicesihar.org/",
+   "title": "CHOICES IN HEALING AND RECOVERY INC. - HOME - .",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.choicesihar.org/calendar"
+    }
+   ],
+   "platform": " [Articulation - https://www.articulations]",
+   "error": ""
+  },
+  {
+   "url": "https://www.choicesihar.org/calendar",
+   "status": 200,
+   "final_url": "https://www.choicesihar.org/calendar",
+   "title": "CHOICES IN HEALING AND RECOVERY INC. - HOME - .",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=America%2FNew_York&src=ZWthc3NlbGljc3dAZ21haWwuY29t&color=%23039BE5"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=America%2FNew_York&src=ZWthc3NlbGljc3dAZ21haWwuY29t&color=%23039BE5"
+   ],
+   "event_links": [],
+   "platform": " [Articulation - https://www.articulations]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://choicesihar.org"
+}

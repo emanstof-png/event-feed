@@ -1,0 +1,129 @@
+{
+ "row": "80",
+ "name": "Mindfulness Practice Center of Fairfax",
+ "seed_url": "https://mpcf.org/r_practice_groups.html",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:43Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131157b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://mpcf.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://mpcf.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://mpcf.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.1//EN\" \"http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\">\r\n  <head>\r\n    <meta http-equiv=\"content-type\" content=\"application/xhtml+xml; charset=windows-1252\" />\r\n    <meta name=\"generator\" content=\"HTML T"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://mpcf.org/r_practice_groups.html",
+   "status": 200,
+   "final_url": "https://mpcf.org/r_practice_groups.html",
+   "title": "Mindfulness Practice Center of Fairfax - Local Mindfulness Practice\n      Groups",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "weekly \n                calendar",
+     "url": "https://mpcf.org/regular_sessions_online.html"
+    },
+    {
+     "text": "classes \n                & events",
+     "url": "https://mpcf.org/events_classes.html"
+    },
+    {
+     "text": "http://www.sunandmoonstudio.com/schedule.shtml",
+     "url": "http://www.sunandmoonstudio.com/schedule.shtml"
+    }
+   ],
+   "platform": " [HTML Tidy, see www.w3.org]",
+   "error": ""
+  },
+  {
+   "url": "https://mpcf.org/",
+   "status": 200,
+   "final_url": "https://mpcf.org/",
+   "title": "Mindfulness Practice Center of Fairfax - in the tradition of Thich\n      Nhat Hanh",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/OAthiz-lzPM"
+   ],
+   "event_links": [
+    {
+     "text": "weekly \n                calendar",
+     "url": "https://mpcf.org/regular_sessions_online.html"
+    },
+    {
+     "text": "classes \n                & events",
+     "url": "https://mpcf.org/events_classes.html"
+    }
+   ],
+   "platform": " [HTML Tidy, see www.w3.org]",
+   "error": ""
+  },
+  {
+   "url": "https://mpcf.org/regular_sessions_online.html",
+   "status": 200,
+   "final_url": "https://mpcf.org/regular_sessions_online.html",
+   "title": "Online Regular Sessions of Mindfulness Meditation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "weekly \n                calendar",
+     "url": "https://mpcf.org/regular_sessions_online.html"
+    },
+    {
+     "text": "classes \n                & events",
+     "url": "https://mpcf.org/events_classes.html"
+    }
+   ],
+   "platform": " [HTML Tidy, see www.w3.org]",
+   "error": ""
+  },
+  {
+   "url": "https://mpcf.org/events_classes.html",
+   "status": 200,
+   "final_url": "https://mpcf.org/events_classes.html",
+   "title": "Mindfulness Practice Center of Fairfax - Classes & Events",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "weekly \n                calendar",
+     "url": "https://mpcf.org/regular_sessions_online.html"
+    },
+    {
+     "text": "classes \n                & events",
+     "url": "https://mpcf.org/events_classes.html"
+    }
+   ],
+   "platform": " [HTML Tidy, see www.w3.org]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://mpcf.org/"
+}

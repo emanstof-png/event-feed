@@ -1,0 +1,83 @@
+{
+ "row": "131",
+ "name": "UUC Meditation Group (University Unitarian Church)",
+ "seed_url": "https://sites.google.com/site/uucmeditationgroup",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:17Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130420b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://sites.google.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://accounts.google.com/v3/signin/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><script data-id=\"_gd\" nonce=\"DrSVFRj2gR9oohrQ5O4XEQ\">window.WIZ_global_data = {\"AfY8Hf\":false,\"DndLYb\":\"\",\"Dpim"
+  },
+  {
+   "url": "https://sites.google.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://sites.google.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://accounts.google.com/v3/signin/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><script data-id=\"_gd\" nonce=\"0dyF4u72X4NFb3mrVaOufw\">window.WIZ_global_data = {\"AfY8Hf\":false,\"DndLYb\":\"\",\"Dpim"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://sites.google.com/site/uucmeditationgroup",
+   "status": 200,
+   "final_url": "https://sites.google.com/site/uucmeditationgroup",
+   "title": "UUC Meditation Group",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.gstatic.com/atari/embeds/bbbac824948cd11ec13ee1bf92d30354/intermediate-frame-minified.html"
+   ],
+   "event_links": [
+    {
+     "text": "UUC Meditation Group Calendar",
+     "url": "http://www.google.com/calendar/embed?src=4e3su33akf946tjcfd670779rg%40group.calendar.google.com&ctz=America/Los_Angeles"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://sites.google.com/",
+   "status": 200,
+   "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/&followup=https://sites.google.com/&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S622419093:1795911443102721",
+   "title": "Google Drive: Sign-in",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "http://www.google.com/calendar/embed?src=4e3su33akf946tjcfd670779rg%40group.calendar.google.com&ctz=America/Los_Angeles",
+   "status": 200,
+   "final_url": "https://calendar.google.com/calendar/embed?src=4e3su33akf946tjcfd670779rg@group.calendar.google.com&ctz=America/Los_Angeles",
+   "title": "UUC Meditation Group",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://calendar.google.com/calendar/embed"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://sites.google.com/site/uucmeditationgroup"
+}

@@ -1,0 +1,44 @@
+{
+ "row": "88",
+ "name": "Nova Prana",
+ "seed_url": "https://novaprana.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:48Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134682b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://novaprana.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://novaprana.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://novaprana.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://novaprana.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: novaprana.org (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html first fo"
+  }
+ ],
+ "best_page": "https://novaprana.org"
+}

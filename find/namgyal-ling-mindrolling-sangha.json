@@ -1,0 +1,49 @@
+{
+ "row": "84",
+ "name": "Namgyal Ling (Mindrolling sangha)",
+ "seed_url": "https://namgyal-ling.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:46Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131205b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://namgyal-ling.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://namgyal-ling.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://namgyal-ling.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html lang=\"en-US\"><head><meta charSet=\"utf-8\"/><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><title>Namgyal Ling</title><link rel=\"alternate\" type=\"application/atom+xml\" href=\"https://namgyal-ling.com/f.atom"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://namgyal-ling.com",
+   "status": 200,
+   "final_url": "https://namgyal-ling.com/",
+   "title": "Namgyal Ling",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://namgyal-ling.com/f.atom",
+    "https://namgyal-ling.com/f.json",
+    "https://namgyal-ling.com/f.rss"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": " [Starfield Technologies; Go Daddy Website]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://namgyal-ling.com"
+}

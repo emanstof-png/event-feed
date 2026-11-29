@@ -1,0 +1,59 @@
+{
+ "row": "92",
+ "name": "Or HaLev Meditation at Adas Israel",
+ "seed_url": "https://myshavua.com/cities/washington-dc",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:51Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122851b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://myshavua.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://myshavua.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://myshavua.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <meta name=\"description\" content=\"Events and services at your shul (synagogue or temple). Shabbat times and upcoming holidays too.\">\n  <meta name=\"theme-color\" co"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://myshavua.com/cities/washington-dc",
+   "status": 200,
+   "final_url": "https://myshavua.com/cities/washington-dc",
+   "title": "Jewish events in Washington this week \u00b7 Shavua",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://myshavua.com/",
+   "status": 200,
+   "final_url": "https://myshavua.com/",
+   "title": "Shavua - Your Jewish week",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://myshavua.com/cities/washington-dc"
+}

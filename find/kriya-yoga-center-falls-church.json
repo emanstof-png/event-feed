@@ -1,0 +1,251 @@
+{
+ "row": "61",
+ "name": "Kriya Yoga Center Falls Church",
+ "seed_url": "https://kriya.org/location-details/652/DE",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:31Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118544b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://kriya.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<div style=\"margin-left: 646px;margin-top: 100px;\"><b>ERROR 404: Sorry The Page not found.</b><br><br>Please <a href=\"https://kriya.org/\">click here</a> to go home page.</div>"
+  },
+  {
+   "url": "https://kriya.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<div style=\"margin-left: 646px;margin-top: 100px;\"><b>ERROR 404: Sorry The Page not found.</b><br><br>Please <a href=\"https://kriya.org/\">click here</a> to go home page.</div>"
+  },
+  {
+   "url": "https://kriya.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE HTML>\r\n<html>\r\n\r\n<head>\r\n   <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" />\r\n   <title>Kriya Yoga International</title>\r\n   <meta name=\"description\" content=\"Our goal is to create a spiritual environment of love, compassion, cooperation, and service for sincere spirit"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://kriya.org/location-details/652/DE",
+   "status": 200,
+   "final_url": "https://kriya.org/location-details/652/DE",
+   "title": "Falls Church, VA, USA, United States",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Veranstaltungen",
+     "url": "https://kriya.org/events/worldwide/recent/de"
+    },
+    {
+     "text": "Jul-30 to Aug-01, 2027: Initiation Program (Initiation)",
+     "url": "https://kriya.org/event-details/10448/de"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://kriya.org/",
+   "status": 200,
+   "final_url": "https://kriya.org/",
+   "title": "Kriya Yoga International",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://kriya.org/events/worldwide/recent/en"
+    },
+    {
+     "text": "Guruji's Programs",
+     "url": "https://kriya.org/guru/paramahamsa-prajnanananda/en"
+    },
+    {
+     "text": "",
+     "url": "https://kriya.org/event-details/9288/en"
+    },
+    {
+     "text": "",
+     "url": "https://kriya.org/event-details/9289/en"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://kriya.org/events/worldwide/recent/de",
+   "status": 200,
+   "final_url": "https://kriya.org/events/worldwide/recent/de",
+   "title": "Geplante Veranstaltungen",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Veranstaltungen",
+     "url": "https://kriya.org/events/worldwide/recent/de"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://kriya.org/event-details/10448/de",
+   "status": 200,
+   "final_url": "https://kriya.org/event-details/10448/de",
+   "title": "Initiation Program - Initiation",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Veranstaltungen",
+     "url": "https://kriya.org/events/worldwide/recent/de"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://kriya.org/events/worldwide/recent/en",
+   "status": 200,
+   "final_url": "https://kriya.org/events/worldwide/recent/en",
+   "title": "Upcoming events",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://kriya.org/events/worldwide/recent/en"
+    },
+    {
+     "text": "Guruji's Programs",
+     "url": "https://kriya.org/guru/paramahamsa-prajnanananda/en"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://kriya.org/guru/paramahamsa-prajnanananda/en",
+   "status": 200,
+   "final_url": "https://kriya.org/guru/paramahamsa-prajnanananda/en",
+   "title": "Our Lineage - Paramahamsa Prajnanananda - Kriya Yoga International",
+   "dates": 41,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://kriya.org/events/worldwide/recent/en"
+    },
+    {
+     "text": "Guruji's Programs",
+     "url": "https://kriya.org/guru/paramahamsa-prajnanananda/en"
+    },
+    {
+     "text": "Kriya Yoga Initiation in Chennai, Tamilnadu",
+     "url": "https://kriya.org/event-details/9286/en"
+    },
+    {
+     "text": "Sri Gurudev's Punyatithi Aradhana Celebration",
+     "url": "https://kriya.org/event-details/9459/en"
+    },
+    {
+     "text": "Kriya Yoga Retreat, Pune, Maharashtra",
+     "url": "https://kriya.org/event-details/9287/en"
+    },
+    {
+     "text": "Geetha Jnana Yajna in Pattamundai, Odisha",
+     "url": "https://kriya.org/event-details/9288/en"
+    },
+    {
+     "text": "Geetha Jnana Yajna, Kendrapara, Odisha",
+     "url": "https://kriya.org/event-details/9289/en"
+    },
+    {
+     "text": "Kriya Yoga Long Meditation",
+     "url": "https://kriya.org/event-details/9291/en"
+    },
+    {
+     "text": "State Level Geetha Chanting Competition, HH Gurukulam, Odish",
+     "url": "https://kriya.org/event-details/9290/en"
+    },
+    {
+     "text": "Kriya Yoga Long Meditation",
+     "url": "https://kriya.org/event-details/9292/en"
+    },
+    {
+     "text": "Retreat with Shri Guruji",
+     "url": "https://kriya.org/event-details/10388/en"
+    },
+    {
+     "text": "Retreat with Shri Guruji",
+     "url": "https://kriya.org/event-details/10393/en"
+    },
+    {
+     "text": "Dridha Bhumi Retreat with Shri Guruji",
+     "url": "https://kriya.org/event-details/10395/en"
+    },
+    {
+     "text": "Retreat with Shri Guruji",
+     "url": "https://kriya.org/event-details/10397/en"
+    },
+    {
+     "text": "Shri Gurudev's Birthday Seminar",
+     "url": "https://kriya.org/event-details/10401/en"
+    },
+    {
+     "text": "First & Higher Kriya Yoga Retreat, Kriya Yoga Centre Europe ",
+     "url": "https://kriya.org/event-details/10609/en"
+    },
+    {
+     "text": "Kriya Yoga Centrum Sterksel, Netherlands",
+     "url": "https://kriya.org/event-details/10610/en"
+    },
+    {
+     "text": "Foundation Day Seminar",
+     "url": "https://kriya.org/event-details/10494/en"
+    },
+    {
+     "text": "Temple of Compassion - Foundation Day Retreat",
+     "url": "https://kriya.org/event-details/10495/en"
+    },
+    {
+     "text": "Kriya Yoga Centre Europe - Tattendorf (near Vienna), Austria",
+     "url": "https://kriya.org/event-details/10613/en"
+    },
+    {
+     "text": "Kriya Yoga Centre Poland - Tluczan",
+     "url": "https://kriya.org/event-details/10612/en"
+    },
+    {
+     "text": "Ephesus (Izmir), Turkey - Retreat & Pilgrimage",
+     "url": "https://kriya.org/event-details/10614/en"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://kriya.org/guru/paramahamsa-prajnanananda/en"
+}

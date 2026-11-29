@@ -1,0 +1,70 @@
+{
+ "row": "141",
+ "name": "Weeping Cherry Sangha",
+ "seed_url": "https://ibcdc.wordpress.com/templescenters/2",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:24Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133382b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://ibcdc.wordpress.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://ibcdc.wordpress.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://ibcdc.wordpress.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\" />\n<title>\nInternational Buddhist Committee DC | Buddhism in the greater Washington DC area</title>\n<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\" />\n<link rel=\"stylesheet\" type=\"text/css\" media=\"all\" href=\"https://s2.wp.com/wp-conten"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ibcdc.wordpress.com/templescenters/2",
+   "status": 200,
+   "final_url": "https://ibcdc.wordpress.com/templescenters/2/",
+   "title": "Temples/Centers | International Buddhist Committee DC | Page 2",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ibcdc.wordpress.com/feed/",
+    "https://ibcdc.wordpress.com/comments/feed/",
+    "https://ibcdc.wordpress.com/templescenters/feed/",
+    "https://public-api.wordpress.com/oembed/?format=json&url=https%3A%2F%2Fibcdc.wordpress.com%2Ftemplescenters%2F&for=wpcom-auto-discovery",
+    "https://public-api.wordpress.com/oembed/?format=xml&url=https%3A%2F%2Fibcdc.wordpress.com%2Ftemplescenters%2F&for=wpcom-auto-discovery"
+   ],
+   "iframes": [
+    "https://widgets.wp.com/likes/master.html?ver=20261129#ver=20261129"
+   ],
+   "event_links": [],
+   "platform": "wordpress [WordPress.com]",
+   "error": ""
+  },
+  {
+   "url": "https://ibcdc.wordpress.com/",
+   "status": 200,
+   "final_url": "https://ibcdc.wordpress.com/",
+   "title": "International Buddhist Committee DC | Buddhism in the greater Washington DC area",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ibcdc.wordpress.com/feed/",
+    "https://ibcdc.wordpress.com/comments/feed/"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [WordPress.com]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://ibcdc.wordpress.com/"
+}

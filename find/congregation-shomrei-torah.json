@@ -1,0 +1,346 @@
+{
+ "row": "26",
+ "name": "Congregation Shomrei Torah",
+ "seed_url": "https://cstsr.org/hhd2026",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15176b); www.bing.com 0 hits (200, 134008b); lite.duckduckgo.com 0 hits (202, 15170b)",
+ "probes": [
+  {
+   "url": "https://www.cstsr.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.cstsr.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.cstsr.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\n<head>\n\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n        <meta name=\"description\" content=\"\" />\n    <meta name=\"keywords\" content=\"Home\" />\n    \n        <title>Congregation Shomrei Torah</title>\n    \n    \n  "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cstsr.org/hhd2026",
+   "status": 200,
+   "final_url": "https://www.cstsr.org/hhd2026",
+   "title": "High Holy Days 2026:5787 - Congregation Shomrei Torah",
+   "dates": 18,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Adult B'Mitzvah Program",
+     "url": "https://www.cstsr.org/adult_bmitzvah"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://www.cstsr.org/cultural-events"
+    },
+    {
+     "text": "B'Mitzvah Program",
+     "url": "https://www.cstsr.org/bnei_mitzvah"
+    },
+    {
+     "text": "Teen Programs",
+     "url": "https://www.cstsr.org/teenprograms"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/cal.php"
+    },
+    {
+     "text": "Selichot Service",
+     "url": "https://www.cstsr.org/event/selichot-service2.html"
+    },
+    {
+     "text": "Children's Service: Erev Rosh Hashanah",
+     "url": "https://www.cstsr.org/event/family-service-erev-rosh-hashanah1.html"
+    },
+    {
+     "text": "Erev Rosh Hashanah Service",
+     "url": "https://www.cstsr.org/event/erev-rosh-hashanah-service4.html"
+    },
+    {
+     "text": "Rosh Hashanah Morning Service",
+     "url": "https://www.cstsr.org/event/rosh-hashanah-morning-service2.html"
+    },
+    {
+     "text": "Tashlich Service at Lake Ralphine",
+     "url": "https://www.cstsr.org/event/tashlich-service-offsite4.html"
+    },
+    {
+     "text": "Rosh Hashanah 2nd Day Service & Potluck",
+     "url": "https://www.cstsr.org/event/rosh-hashanah-second-day-service--potluck1.html"
+    },
+    {
+     "text": "Cemetery Service at Santa Rosa Memorial Park",
+     "url": "https://www.cstsr.org/event/cemetery-service-offsite3.html"
+    },
+    {
+     "text": "Shabbat Shuvah Evening Service",
+     "url": "https://www.cstsr.org/event/shabbat-shuvah-service3.html"
+    },
+    {
+     "text": "Shabbat Shuvah Morning Service",
+     "url": "https://www.cstsr.org/event/shabbat-shuvah-morning-service2.html"
+    },
+    {
+     "text": "Children's\u00a0Service: Kol Nidre",
+     "url": "https://www.cstsr.org/event/family-service-kol-nidre1.html"
+    },
+    {
+     "text": "Kol Nidre Service",
+     "url": "https://www.cstsr.org/event/kol-nidre-service4.html"
+    },
+    {
+     "text": "Yom Kippur Morning Service",
+     "url": "https://www.cstsr.org/event/yom-kippur-morning-service2.html"
+    },
+    {
+     "text": "Yom Kippur Afternoon Services",
+     "url": "https://www.cstsr.org/event/yom-kippur-afternoon-services2.html"
+    },
+    {
+     "text": "Sukkot Shabbat Service & Oneg in the Sukkah",
+     "url": "https://www.cstsr.org/event/erev-sukkot-social1.html"
+    },
+    {
+     "text": "Shabbat Service followed by a Sukkot Potluck",
+     "url": "https://www.cstsr.org/event/sukkot-potluck.html"
+    },
+    {
+     "text": "Simchat Torah: A Celebration of Resilience and Recovery",
+     "url": "https://www.cstsr.org/event/simchat-torah-celebration4.html"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.cstsr.org/",
+   "status": 200,
+   "final_url": "https://www.cstsr.org/",
+   "title": "Congregation Shomrei Torah",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Adult B'Mitzvah Program",
+     "url": "https://www.cstsr.org/adult_bmitzvah"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://www.cstsr.org/cultural-events"
+    },
+    {
+     "text": "B'Mitzvah Program",
+     "url": "https://www.cstsr.org/bnei_mitzvah"
+    },
+    {
+     "text": "Teen Programs",
+     "url": "https://www.cstsr.org/teenprograms"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/cal.php"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.cstsr.org/calendar"
+    },
+    {
+     "text": "Hanukkah Shabbat with Shomrei Shirah",
+     "url": "https://www.cstsr.org/event/shabbat-hanukkah-with-shomrei-shirah-cst39s-choir.html"
+    },
+    {
+     "text": "CST Women's Retreat at Westerbeke Ranch",
+     "url": "https://www.cstsr.org/event/womens-retreat-2027"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.cstsr.org/adult_bmitzvah",
+   "status": 200,
+   "final_url": "https://www.cstsr.org/adult_bmitzvah",
+   "title": "Adult B'Mitzvah Cohort - Congregation Shomrei Torah",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Adult B'Mitzvah Program",
+     "url": "https://www.cstsr.org/adult_bmitzvah"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://www.cstsr.org/cultural-events"
+    },
+    {
+     "text": "B'Mitzvah Program",
+     "url": "https://www.cstsr.org/bnei_mitzvah"
+    },
+    {
+     "text": "Teen Programs",
+     "url": "https://www.cstsr.org/teenprograms"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/cal.php"
+    },
+    {
+     "text": "See class dates here",
+     "url": "https://www.cstsr.org/event/adult-bmitzvah-class-2028.html"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.cstsr.org/cultural-events",
+   "status": 200,
+   "final_url": "https://www.cstsr.org/cultural-events",
+   "title": "Cultural Events - Congregation Shomrei Torah",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://player.vimeo.com/video/891569371?h=555caa10a9",
+    "https://player.vimeo.com/video/810216626?h=f3a59a1d20",
+    "https://player.vimeo.com/video/692903732?h=92e1c8b8ec",
+    "https://player.vimeo.com/video/679829285?h=6a38f1417d"
+   ],
+   "event_links": [
+    {
+     "text": "Adult B'Mitzvah Program",
+     "url": "https://www.cstsr.org/adult_bmitzvah"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://www.cstsr.org/cultural-events"
+    },
+    {
+     "text": "B'Mitzvah Program",
+     "url": "https://www.cstsr.org/bnei_mitzvah"
+    },
+    {
+     "text": "Teen Programs",
+     "url": "https://www.cstsr.org/teenprograms"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/cal.php"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.cstsr.org/bnei_mitzvah",
+   "status": 200,
+   "final_url": "https://www.cstsr.org/bnei_mitzvah",
+   "title": "B'nei Mitzvah Program - Congregation Shomrei Torah",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Adult B'Mitzvah Program",
+     "url": "https://www.cstsr.org/adult_bmitzvah"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://www.cstsr.org/cultural-events"
+    },
+    {
+     "text": "B'Mitzvah Program",
+     "url": "https://www.cstsr.org/bnei_mitzvah"
+    },
+    {
+     "text": "Teen Programs",
+     "url": "https://www.cstsr.org/teenprograms"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/cal.php"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  },
+  {
+   "url": "https://www.cstsr.org/teenprograms",
+   "status": 200,
+   "final_url": "https://www.cstsr.org/teenprograms",
+   "title": "Teen Programs (8th -12th Grades) - Congregation Shomrei Torah",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Adult B'Mitzvah Program",
+     "url": "https://www.cstsr.org/adult_bmitzvah"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://www.cstsr.org/cultural-events"
+    },
+    {
+     "text": "B'Mitzvah Program",
+     "url": "https://www.cstsr.org/bnei_mitzvah"
+    },
+    {
+     "text": "Teen Programs",
+     "url": "https://www.cstsr.org/teenprograms"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/cal.php"
+    },
+    {
+     "text": "CALENDAR",
+     "url": "https://www.cstsr.org/calendar"
+    }
+   ],
+   "platform": "shulcloud",
+   "error": ""
+  }
+ ],
+ "best_page": "https://cstsr.org/hhd2026"
+}

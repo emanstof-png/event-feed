@@ -1,0 +1,70 @@
+{
+ "row": "134",
+ "name": "Vien An Buddhist Association",
+ "seed_url": "https://vienantemple.org/mc-locations/vien-an-temple",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:19Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 119538b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://vienantemple.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://vienantemple.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://vienantemple.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\r\n<html lang=\"en-US\">\r\n\t<head>\r\n\t\t<meta charset=\"UTF-8\" />\r\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\r\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\r\n\t\t<link rel=\"profile\" href=\"//gmpg.org/xfn/11\" />\r\n\t<meta name='robots' content='index, fo"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://vienantemple.org/mc-locations/vien-an-temple",
+   "status": 200,
+   "final_url": "https://vienantemple.org/mc-locations/vien-an-temple/",
+   "title": "Vien An Temple - Vien An Buddhist Asscociation",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://vienantemple.org/feed/",
+    "https://vienantemple.org/comments/feed/",
+    "https://vienantemple.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvienantemple.org%2Fmc-locations%2Fvien-an-temple%2F",
+    "https://vienantemple.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvienantemple.org%2Fmc-locations%2Fvien-an-temple%2F&format=xml"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress eventbrite [Give v4.20.0]",
+   "error": ""
+  },
+  {
+   "url": "https://vienantemple.org/",
+   "status": 200,
+   "final_url": "https://vienantemple.org/",
+   "title": "Trang Ch\u1ee7 - Vien An Buddhist Asscociation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://vienantemple.org/feed/",
+    "https://vienantemple.org/comments/feed/",
+    "https://vienantemple.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvienantemple.org%2F",
+    "https://vienantemple.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvienantemple.org%2F&format=xml",
+    "https://vienantemple.org/wp-json/wp/v2/pages/13"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress eventbrite [Give v4.20.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://vienantemple.org/mc-locations/vien-an-temple"
+}

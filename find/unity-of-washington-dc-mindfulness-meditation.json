@@ -1,0 +1,640 @@
+{
+ "row": "130",
+ "name": "Unity of Washington, DC (Mindfulness Meditation)",
+ "seed_url": "https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:16Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121223b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://unityofwashingtondc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 10,
+   "head": "{\"events\":[{\"id\":49032,\"global_id\":\"unityofwashingtondc.org?id=49032\",\"global_id_lineage\":[\"unityofwashingtondc.org?id=49032\"],\"author\":\"15\",\"status\":\"publish\",\"date\":\"2026-09-05 13:59:38\",\"date_utc\":\"2026-09-05 17:59:38\",\"modified\":\"2026-09-05 14:14:02\",\"modified_utc\":\"2026-09-05 18:14:02\",\"url\":\"h"
+  },
+  {
+   "url": "https://unityofwashingtondc.org/events/?ical=1",
+   "status": 200,
+   "events": 14,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Unity of Washington DC - ECPv6.18.0//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:Unity of Washington DC\r\nX-ORIGINAL-URL:https://unityofwashingtondc.org\r\nX-WR-CALDESC:Events for Unity of Washington DC\r\nREFRESH-INTERVAL;VALUE=DURATION:PT1H"
+  },
+  {
+   "url": "https://unityofwashingtondc.org/?ical=1",
+   "status": 200,
+   "events": 14,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Unity of Washington DC - ECPv6.18.0//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-WR-CALNAME:Unity of Washington DC\r\nX-ORIGINAL-URL:https://unityofwashingtondc.org\r\nX-WR-CALDESC:Events for Unity of Washington DC\r\nREFRESH-INTERVAL;VALUE=DURATION:PT1H"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026",
+   "status": 200,
+   "final_url": "https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026/",
+   "title": "Mindfulness Meditation ~ Dec 2026 \u2013 Unity of Washington DC",
+   "dates": 5,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Mindfulness Meditation ~ Dec 2026",
+     "start": "2026-12-19T10:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026/"
+    }
+   ],
+   "hints": [
+    "https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026/feed/",
+    "https://unityofwashingtondc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Funityofwashingtondc.org%2Four-event%2Fmindfulness-meditation-dec-2026%2F",
+    "https://unityofwashingtondc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Funityofwashingtondc.org%2Four-event%2Fmindfulness-meditation-dec-2026%2F&format=xml",
+    "https://unityofwashingtondc.org/wp-json/wp/v2/tribe_events/47580",
+    "https://unityofwashingtondc.org/wp-json/tribe/events/v1/events/47580",
+    "webcal://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "EVENT CALENDAR",
+     "url": "https://unityofwashingtondc.org/our-events/list/"
+    },
+    {
+     "text": "Classes & Events",
+     "url": "https://unityofwashingtondc.org/our-events/classes-at-unity/"
+    },
+    {
+     "text": "Speaker Guidelines and Requirements",
+     "url": "https://unityofwashingtondc.org/events/become-a-speaker/"
+    },
+    {
+     "text": "\u00ab All Events",
+     "url": "https://unityofwashingtondc.org/our-events/"
+    },
+    {
+     "text": "(See All)",
+     "url": "https://unityofwashingtondc.org/series/mindfulness-meditation/"
+    },
+    {
+     "text": "\u00ab  Divine Connections 12.16",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-12-16/"
+    },
+    {
+     "text": "Holiday Cheer for Seniors 2026  \u00bb",
+     "url": "https://unityofwashingtondc.org/our-event/holiday-cheer-for-seniors-2026/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20261219T100000/20261219T100000&text=Mindfulness%20Meditation%20~%20Dec%202026&details=%3Ch5%3E%3Cspan+style%3D%22color%3A+%23540d91%3B%22%3EEvery+Third+Saturday+of+the+Month+via+ZOOM+at+10am%3C%2Fspan%3E%3C%2Fh5%3E%3Ch6%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EMindfulness+practice+is+a+direct+path+towards+living+life+more+skillfully.+Mindfulness+is+a+means+of+being+present+and+aware+of+what+is+happening+within+one%E2%80%99s+own+body%2C+mind%2C+emotions+and+heart+to+achieve+a+greater+sense+of+inner+freedom+and+well-being.+%3C%2Fspan%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EIn+the+circle+we+work+with+tools+and+resources+that+will+assist+in+practicing+loving+awareness%2C+and+kindness+towards+yourself+and+others+as+well+as+establishing+the+meditation+practice+of+sitting+and+being+with+what+is.%3C%2Fspan%3E%3C%2Fh6%3E%3Ch6+style%3D%22text-align%3A+center%3B%22%3E%3Cspan+style%3D%22color%3A+%23000000%3B%22%3EUnity+of+Washington%2C+DC+invites+you+to+participate+in+our+Mindfulness+Meditation+every+3rd+Saturday+of+the+month.%3C%2Fspan%3E%3C%2Fh6%3E%3Ch6+style%3D%22text-align%3A+center%3B%22%3E%3Cspan+style%3D%22color%3A+%230000ff%3B%22%3ELet%27s+MEDITATE%21+%3Cspan+style%3D%22color%3A+%23800000%3B%22%3E%28%3Ca+style%3D%22color%3A+%23800000%3B%22+href%3D%22https%3C%2Fspan%3E%3C%2Fspan%3E%3C%2Fh6%3E+%28View+Full+event+Description+Here%3A+https%3A%2F%2Funityofwashingtondc.org%2Four-event%2Fmindfulness-meditation-dec-2026%2F%29&trp=false&ctz=America/New_York&sprop=website:https://unityofwashingtondc.org"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026/?ical=1"
+    },
+    {
+     "text": "DEC2026",
+     "url": "https://unityofwashingtondc.org/our-events/category/featured/dec2026/"
+    },
+    {
+     "text": "Featured",
+     "url": "https://unityofwashingtondc.org/our-events/category/featured/"
+    },
+    {
+     "text": "Recurring Events",
+     "url": "https://unityofwashingtondc.org/our-events/category/recurring-events/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/wednesday-morning-prayer-10-21/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/series/wednesday-morning-prayer/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-10-21/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/silent-unity-service-dec-2026/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/series/silent-unity-service/"
+    },
+    {
+     "text": "EVENTS",
+     "url": "https://unityofwashingtondc.org/events/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://unityofwashingtondc.org/",
+   "status": 200,
+   "final_url": "https://unityofwashingtondc.org/",
+   "title": "Unity of Washington DC \u2013 a positve path for spiritual living",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://unityofwashingtondc.org/sample-page/feed/",
+    "https://unityofwashingtondc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Funityofwashingtondc.org%2F",
+    "https://unityofwashingtondc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Funityofwashingtondc.org%2F&format=xml",
+    "https://unityofwashingtondc.org/wp-json/wp/v2/pages/2",
+    "https://unityofwashingtondc.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/CIxJCcNLWC8?showinfo=0"
+   ],
+   "event_links": [
+    {
+     "text": "EVENT CALENDAR",
+     "url": "https://unityofwashingtondc.org/our-events/list/"
+    },
+    {
+     "text": "Classes & Events",
+     "url": "https://unityofwashingtondc.org/our-events/classes-at-unity/"
+    },
+    {
+     "text": "Speaker Guidelines and Requirements",
+     "url": "https://unityofwashingtondc.org/events/become-a-speaker/"
+    },
+    {
+     "text": "More",
+     "url": "https://unityofwashingtondc.org/new-upcoming-events/"
+    },
+    {
+     "text": "More",
+     "url": "https://unityofwashingtondc.org/our-event/reiki-20th-anniversary/"
+    },
+    {
+     "text": "UPCOMING EVENTS",
+     "url": "https://unityofwashingtondc.org/events/classes-at-unity/"
+    },
+    {
+     "text": "Wednesday Morning Prayer 12.2",
+     "url": "https://unityofwashingtondc.org/our-event/wednesday-morning-prayer-10-21/"
+    },
+    {
+     "text": "Divine Connections 12.2",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-10-21/"
+    },
+    {
+     "text": "Silent Unity Service \u2013 DEC 2026",
+     "url": "https://unityofwashingtondc.org/our-event/silent-unity-service-dec-2026/"
+    },
+    {
+     "text": "EVENTS",
+     "url": "https://unityofwashingtondc.org/events/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://unityofwashingtondc.org/our-events/list/",
+   "status": 200,
+   "final_url": "https://unityofwashingtondc.org/our-events/list/",
+   "title": "Events from December 2 \u2013 December 23 \u2013 Unity of Washington DC",
+   "dates": 18,
+   "jsonld": 14,
+   "jsonld_samples": [
+    {
+     "name": "Divine Connections 12.23",
+     "start": "2026-12-23T15:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-12-23/"
+    },
+    {
+     "name": "Holiday Cheer for Seniors 2026",
+     "start": "2026-12-19T11:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/holiday-cheer-for-seniors-2026/"
+    },
+    {
+     "name": "Mindfulness Meditation ~ Dec 2026",
+     "start": "2026-12-19T10:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026/"
+    },
+    {
+     "name": "Divine Connections 12.16",
+     "start": "2026-12-16T15:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-12-16/"
+    },
+    {
+     "name": "&#8220;The Wonder of Christmas&#8221; A Holiday Concert",
+     "start": "2026-12-13T15:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/the-wonder-of-christmas-a-holiday-concert/"
+    }
+   ],
+   "hints": [
+    "https://unityofwashingtondc.org/our-events/feed/",
+    "https://unityofwashingtondc.org/wp-json/tribe/events/v1/",
+    "webcal://unityofwashingtondc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://unityofwashingtondc.org/our-events/list/?hide_subsequent_recurrences=1&ical=1",
+    "https://unityofwashingtondc.org/our-events/list/?hide_subsequent_recurrences=1&outlook-ical=1#038;ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Classes & Events",
+     "url": "https://unityofwashingtondc.org/our-events/classes-at-unity/"
+    },
+    {
+     "text": "Speaker Guidelines and Requirements",
+     "url": "https://unityofwashingtondc.org/events/become-a-speaker/"
+    },
+    {
+     "text": "List",
+     "url": "https://unityofwashingtondc.org/our-events/list/?hide_subsequent_recurrences=1"
+    },
+    {
+     "text": "Month",
+     "url": "https://unityofwashingtondc.org/our-events/month/?hide_subsequent_recurrences=1"
+    },
+    {
+     "text": "Day",
+     "url": "https://unityofwashingtondc.org/our-events/today/?hide_subsequent_recurrences=1"
+    },
+    {
+     "text": "Week",
+     "url": "https://unityofwashingtondc.org/our-events/week/?hide_subsequent_recurrences=1"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-events/list/?eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/wednesday-morning-prayer-10-21/"
+    },
+    {
+     "text": "Wednesday Morning Prayer",
+     "url": "https://unityofwashingtondc.org/series/wednesday-morning-prayer/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-10-21/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/silent-unity-service-dec-2026/"
+    },
+    {
+     "text": "Silent Unity Service",
+     "url": "https://unityofwashingtondc.org/series/silent-unity-service/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/holiday-decor/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/first-sunday-reiki-blessings-3-6/"
+    },
+    {
+     "text": "First Sunday Reiki Blessings",
+     "url": "https://unityofwashingtondc.org/series/first-sunday-reiki-blessings/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/reiki-20th-anniversary/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-10-28/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/the-stillness-circle-9-10-5/"
+    },
+    {
+     "text": "The Stillness Circle\u2026",
+     "url": "https://unityofwashingtondc.org/series/the-stillness-circle/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/adopt-a-family-christmas-program/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/the-wonder-of-christmas-a-holiday-concert/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-12-16/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026/"
+    },
+    {
+     "text": "Mindfulness Meditation",
+     "url": "https://unityofwashingtondc.org/series/mindfulness-meditation/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/holiday-cheer-for-seniors-2026/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://unityofwashingtondc.org/our-events/classes-at-unity/",
+   "status": 200,
+   "final_url": "https://unityofwashingtondc.org/events/classes-at-unity/",
+   "title": "Classes & Events \u2013 Unity of Washington DC",
+   "dates": 30,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://unityofwashingtondc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Funityofwashingtondc.org%2Fevents%2Fclasses-at-unity%2F",
+    "https://unityofwashingtondc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Funityofwashingtondc.org%2Fevents%2Fclasses-at-unity%2F&format=xml",
+    "https://unityofwashingtondc.org/wp-json/wp/v2/pages/1795",
+    "https://unityofwashingtondc.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/ujnK_2jTt6Y?showinfo=0"
+   ],
+   "event_links": [
+    {
+     "text": "EVENT CALENDAR",
+     "url": "https://unityofwashingtondc.org/our-events/list/"
+    },
+    {
+     "text": "Classes & Events",
+     "url": "https://unityofwashingtondc.org/our-events/classes-at-unity/"
+    },
+    {
+     "text": "Speaker Guidelines and Requirements",
+     "url": "https://unityofwashingtondc.org/events/become-a-speaker/"
+    },
+    {
+     "text": "Learn More \u00bb",
+     "url": "https://unityofwashingtondc.org/our-event/reiki-20th-anniversary/"
+    },
+    {
+     "text": "Learn More \u00bb",
+     "url": "https://unityofwashingtondc.org/our-event/the-wonder-of-christmas-a-holiday-concert/"
+    },
+    {
+     "text": "Learn More \u00bb",
+     "url": "https://unityofwashingtondc.org/our-event/adopt-a-family-christmas-program/"
+    },
+    {
+     "text": "Learn More \u00bb",
+     "url": "https://unityofwashingtondc.org/our-event/holiday-cheer-for-seniors-2026/"
+    },
+    {
+     "text": "Learn More \u00bb",
+     "url": "https://unityofwashingtondc.org/our-event/holiday-decor/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/wednesday-morning-prayer-10-21/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-10-21/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/silent-unity-service-dec-2026/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/first-sunday-reiki-blessings-3-6/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-10-28/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/the-stillness-circle-9-10-5/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/wednesday-morning-prayer-10-28/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-12-16/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/wednesday-morning-prayer-12-23/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-12-23/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/wednesday-morning-prayer-12-30/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/the-stillness-circle-9-10-6/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/mindfulness-meditation-january-2027/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/the-stillness-circle-9-10-7/"
+    },
+    {
+     "text": "EVENTS",
+     "url": "https://unityofwashingtondc.org/events/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://unityofwashingtondc.org/events/become-a-speaker/",
+   "status": 200,
+   "final_url": "https://unityofwashingtondc.org/events/become-a-speaker/",
+   "title": "Speaker Guidelines and Requirements \u2013 Unity of Washington DC",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://unityofwashingtondc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Funityofwashingtondc.org%2Fevents%2Fbecome-a-speaker%2F",
+    "https://unityofwashingtondc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Funityofwashingtondc.org%2Fevents%2Fbecome-a-speaker%2F&format=xml",
+    "https://unityofwashingtondc.org/wp-json/wp/v2/pages/1796",
+    "https://unityofwashingtondc.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "EVENT CALENDAR",
+     "url": "https://unityofwashingtondc.org/our-events/list/"
+    },
+    {
+     "text": "Classes & Events",
+     "url": "https://unityofwashingtondc.org/our-events/classes-at-unity/"
+    },
+    {
+     "text": "EVENTS",
+     "url": "https://unityofwashingtondc.org/events/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://unityofwashingtondc.org/our-events/",
+   "status": 200,
+   "final_url": "https://unityofwashingtondc.org/our-events/",
+   "title": "Events from December 2 \u2013 December 23 \u2013 Unity of Washington DC",
+   "dates": 18,
+   "jsonld": 14,
+   "jsonld_samples": [
+    {
+     "name": "Divine Connections 12.23",
+     "start": "2026-12-23T15:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-12-23/"
+    },
+    {
+     "name": "Holiday Cheer for Seniors 2026",
+     "start": "2026-12-19T11:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/holiday-cheer-for-seniors-2026/"
+    },
+    {
+     "name": "Mindfulness Meditation ~ Dec 2026",
+     "start": "2026-12-19T10:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026/"
+    },
+    {
+     "name": "Divine Connections 12.16",
+     "start": "2026-12-16T15:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-12-16/"
+    },
+    {
+     "name": "&#8220;The Wonder of Christmas&#8221; A Holiday Concert",
+     "start": "2026-12-13T15:00:00-05:00",
+     "url": "https://unityofwashingtondc.org/our-event/the-wonder-of-christmas-a-holiday-concert/"
+    }
+   ],
+   "hints": [
+    "https://unityofwashingtondc.org/our-events/feed/",
+    "https://unityofwashingtondc.org/wp-json/tribe/events/v1/",
+    "webcal://unityofwashingtondc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://unityofwashingtondc.org/our-events/list/?hide_subsequent_recurrences=1&ical=1",
+    "https://unityofwashingtondc.org/our-events/list/?hide_subsequent_recurrences=1&outlook-ical=1#038;ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "EVENT CALENDAR",
+     "url": "https://unityofwashingtondc.org/our-events/list/"
+    },
+    {
+     "text": "Classes & Events",
+     "url": "https://unityofwashingtondc.org/our-events/classes-at-unity/"
+    },
+    {
+     "text": "Speaker Guidelines and Requirements",
+     "url": "https://unityofwashingtondc.org/events/become-a-speaker/"
+    },
+    {
+     "text": "List",
+     "url": "https://unityofwashingtondc.org/our-events/list/?hide_subsequent_recurrences=1"
+    },
+    {
+     "text": "Month",
+     "url": "https://unityofwashingtondc.org/our-events/month/?hide_subsequent_recurrences=1"
+    },
+    {
+     "text": "Day",
+     "url": "https://unityofwashingtondc.org/our-events/today/?hide_subsequent_recurrences=1"
+    },
+    {
+     "text": "Week",
+     "url": "https://unityofwashingtondc.org/our-events/week/?hide_subsequent_recurrences=1"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-events/list/?eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/wednesday-morning-prayer-10-21/"
+    },
+    {
+     "text": "Wednesday Morning Prayer",
+     "url": "https://unityofwashingtondc.org/series/wednesday-morning-prayer/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-10-21/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/silent-unity-service-dec-2026/"
+    },
+    {
+     "text": "Silent Unity Service",
+     "url": "https://unityofwashingtondc.org/series/silent-unity-service/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/holiday-decor/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/first-sunday-reiki-blessings-3-6/"
+    },
+    {
+     "text": "First Sunday Reiki Blessings",
+     "url": "https://unityofwashingtondc.org/series/first-sunday-reiki-blessings/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/reiki-20th-anniversary/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-10-28/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/the-stillness-circle-9-10-5/"
+    },
+    {
+     "text": "The Stillness Circle\u2026",
+     "url": "https://unityofwashingtondc.org/series/the-stillness-circle/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/adopt-a-family-christmas-program/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/the-wonder-of-christmas-a-holiday-concert/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/divine-connections-12-16/"
+    },
+    {
+     "text": "",
+     "url": "https://unityofwashingtondc.org/our-event/mindfulness-meditation-dec-2026/"
+    },
+    {
+     "text": "Mindfulness Meditation",
+     "url": "https://unityofwashingtondc.org/series/mindfulness-meditation/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://unityofwashingtondc.org/our-events/list/"
+}

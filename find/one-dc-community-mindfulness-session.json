@@ -1,0 +1,58 @@
+{
+ "row": "91",
+ "name": "ONE DC Community Mindfulness Session",
+ "seed_url": "https://onedconline.org/community_mindfulness_session",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:50Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132163b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://onedconline.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://onedconline.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "https://onedconline.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://onedconline.org/community_mindfulness_session",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: onedconline.org (DNS server returned answer with no data). See https://curl.se/libcurl/c/libcurl-"
+  },
+  {
+   "url": "https://onedconline.org/",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: onedconline.org (DNS server returned answer with no data). See https://curl.se/libcurl/c/libcurl-"
+  }
+ ],
+ "best_page": "https://onedconline.org/community_mindfulness_session"
+}

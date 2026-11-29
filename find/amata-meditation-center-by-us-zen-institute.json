@@ -1,0 +1,106 @@
+{
+ "row": "8",
+ "name": "Amata Meditation Center by US Zen Institute",
+ "seed_url": "https://montgomerycountymd.galaxydigital.com/agency/detail?agency_id=188126",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:10Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15203b); www.bing.com 0 hits (200, 130633b); lite.duckduckgo.com 0 hits (202, 15198b)",
+ "probes": [
+  {
+   "url": "https://montgomerycountymd.galaxydigital.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7]>\t   <html class=\"no-js lt-ie9 lt-ie8 lt-ie7\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>\t\t   <html class=\"no-js lt-ie9 lt-ie8\"lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>\t\t   <html class=\"no-js lt-ie9\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!-->\n<html class=\"no-js\" "
+  },
+  {
+   "url": "https://montgomerycountymd.galaxydigital.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7]>\t   <html class=\"no-js lt-ie9 lt-ie8 lt-ie7\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>\t\t   <html class=\"no-js lt-ie9 lt-ie8\"lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>\t\t   <html class=\"no-js lt-ie9\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!-->\n<html class=\"no-js\" "
+  },
+  {
+   "url": "https://montgomerycountymd.galaxydigital.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7]>\t   <html class=\"no-js lt-ie9 lt-ie8 lt-ie7\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>\t\t   <html class=\"no-js lt-ie9 lt-ie8\"lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>\t\t   <html class=\"no-js lt-ie9\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!-->\n<html class=\"no-js\" "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://montgomerycountymd.galaxydigital.com/agency/detail?agency_id=188126",
+   "status": 200,
+   "final_url": "https://montgomerycountymd.galaxydigital.com/agency/detail?agency_id=188126",
+   "title": "Amata Meditation Center by US Zen Institute | Montgomery County Volunteer Center",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.google.com/maps/embed/v1/place?key=AIzaSyAVTgre64KF0rM6IinkQwN9fr_OgaqO-Z0&q=15511+Barnesville+Rd++Boyds+MD+20841&zoom=13"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://montgomerycountymd.galaxydigital.com/calendar/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://montgomerycountymd.galaxydigital.com/",
+   "status": 200,
+   "final_url": "https://montgomerycountymd.galaxydigital.com/",
+   "title": "Montgomery County Volunteer Center",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.google.com/maps/embed/v1/place?key=AIzaSyAVTgre64KF0rM6IinkQwN9fr_OgaqO-Z0&q=12900+Middlebrook+Road++Germantown++MD+20874&zoom=13"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://montgomerycountymd.galaxydigital.com/calendar/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://montgomerycountymd.galaxydigital.com/calendar/",
+   "status": 200,
+   "final_url": "https://montgomerycountymd.galaxydigital.com/calendar/",
+   "title": "Calendar | Montgomery County Volunteer Center",
+   "dates": 52,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://montgomerycountymd.galaxydigital.com/calendar/"
+    },
+    {
+     "text": "Cancel",
+     "url": "https://montgomerycountymd.galaxydigital.com/calendar/2026/11"
+    },
+    {
+     "text": "",
+     "url": "https://montgomerycountymd.galaxydigital.com/calendar/2026/10"
+    },
+    {
+     "text": "",
+     "url": "https://montgomerycountymd.galaxydigital.com/calendar/2026/12"
+    }
+   ],
+   "platform": "eventbrite",
+   "error": ""
+  }
+ ],
+ "best_page": "https://montgomerycountymd.galaxydigital.com/calendar/"
+}

@@ -1,0 +1,844 @@
+{
+ "row": "34",
+ "name": "DC Shambhala",
+ "seed_url": "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:15Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com ConnectionError; www.bing.com 0 hits (200, 117419b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://shambhala.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://shambhala.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://shambhala.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala",
+   "status": 200,
+   "final_url": "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/",
+   "title": "First Sunday of the month ongoing gathering for DC Shambhala | Shambhala",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "First Sunday of the month ongoing gathering for DC Shambhala",
+     "start": "2026-11-01T13:30:00-05:00",
+     "url": "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/"
+    }
+   ],
+   "hints": [
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/",
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?lang=es",
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?lang=fr",
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?lang=pt",
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?lang=it",
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?lang=de",
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?lang=nl",
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?lang=uk",
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?lang=ru",
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?lang=pl",
+    "https://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?lang=ka",
+    "https://shambhala.org/feed/",
+    "https://shambhala.org/comments/feed/",
+    "https://shambhala.org/events/?ical=1",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2Fevent%2F870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala%2F",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2Fevent%2F870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala%2F&format=xml",
+    "https://shambhala.org/wp-json/wp/v2/tribe_events/506636",
+    "https://shambhala.org/wp-json/tribe/events/v1/events/506636",
+    "webcal://shambhala.org/event/870778-first-sunday-of-the-month-ongoing-gathering-for-dc-shambhala/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Live Courses",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/"
+    },
+    {
+     "text": "Shambhala Sunday Gatherings",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/"
+    },
+    {
+     "text": "Sunday Gatherings Archive",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/"
+    },
+    {
+     "text": "Sunday Gatherings Podcast",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/"
+    },
+    {
+     "text": "Centre and Group Revenue Share Program",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/centre-and-group-revenue-share-program/"
+    },
+    {
+     "text": "Shambhala Training 2026 Calendar",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/shambhala-online-2025-course-calendar/"
+    },
+    {
+     "text": "Centre and Group Programs",
+     "url": "https://shambhala.org/events/"
+    },
+    {
+     "text": "Includes Introductory Meditation Instruction",
+     "url": "https://shambhala.org/events/category/includes-introductory-meditation-instruction/"
+    },
+    {
+     "text": "Introductory",
+     "url": "https://shambhala.org/events/category/introductory/"
+    },
+    {
+     "text": "Buddhist Studies",
+     "url": "https://shambhala.org/events/category/buddhist-studies/"
+    },
+    {
+     "text": "Contemplative Arts",
+     "url": "https://shambhala.org/events/category/contemplative-arts-disciplines-includes-nalanda-maitri-mudra/"
+    },
+    {
+     "text": "Health and Well-Being",
+     "url": "https://shambhala.org/events/category/health-well-being/"
+    },
+    {
+     "text": "Way of Shambhala",
+     "url": "https://shambhala.org/events/category/way-of-shambhala/"
+    },
+    {
+     "text": "Community Celebrations & Holidays",
+     "url": "https://shambhala.org/events/category/community-celebrations-holidays/"
+    },
+    {
+     "text": "Retreat Centre Programs",
+     "url": "https://shambhala.org/centres/practice-and-retreat-centres/"
+    },
+    {
+     "text": "Casa Werma Programs",
+     "url": "https://casawerma.shambhala.org/programs-casa-werma/"
+    },
+    {
+     "text": "Dechen Ch\u00f6ling Programs",
+     "url": "https://www.dechencholing.org/programs/all/"
+    },
+    {
+     "text": "Dorje Denma Ling Programs",
+     "url": "https://dorjedenmaling.org/programs/"
+    },
+    {
+     "text": "Dorje Khyung Dzong Programs",
+     "url": "https://dkd.shambhala.org/retreats/"
+    },
+    {
+     "text": "Drala Mountain Center Programs",
+     "url": "https://www.dralamountain.org/programs-retreats/"
+    },
+    {
+     "text": "Gampo Abbey Programs",
+     "url": "https://gampoabbey.org/residencies/"
+    },
+    {
+     "text": "Karm\u00ea Ch\u00f6ling Programs",
+     "url": "https://www.karmecholing.org/programs/"
+    },
+    {
+     "text": "Milk Lake Programs",
+     "url": "https://milklake.shambhala.org/programs/"
+    },
+    {
+     "text": "Sky Lake Programs",
+     "url": "https://skylake.shambhala.org/programs-listing/"
+    },
+    {
+     "text": "Sopa Ch\u00f6ling Programs",
+     "url": "https://gampoabbey.org/sopa-choling-three-year-retreat-center/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://shambhala.org/",
+   "status": 200,
+   "final_url": "https://shambhala.org/",
+   "title": "Welcome to Shambhala",
+   "dates": 13,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://shambhala.org/",
+    "https://shambhala.org/?lang=es",
+    "https://shambhala.org/?lang=fr",
+    "https://shambhala.org/?lang=pt",
+    "https://shambhala.org/?lang=it",
+    "https://shambhala.org/?lang=de",
+    "https://shambhala.org/?lang=nl",
+    "https://shambhala.org/?lang=uk",
+    "https://shambhala.org/?lang=ru",
+    "https://shambhala.org/?lang=pl",
+    "https://shambhala.org/?lang=ka",
+    "https://shambhala.org/feed/",
+    "https://shambhala.org/comments/feed/",
+    "https://shambhala.org/events/?ical=1",
+    "https://shambhala.org/shambhala/feed/",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2F",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2F&format=xml",
+    "https://shambhala.org/wp-json/wp/v2/pages/2",
+    "https://shambhala.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Live Courses",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/"
+    },
+    {
+     "text": "Shambhala Sunday Gatherings",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/"
+    },
+    {
+     "text": "Sunday Gatherings Archive",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/"
+    },
+    {
+     "text": "Sunday Gatherings Podcast",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/"
+    },
+    {
+     "text": "Centre and Group Revenue Share Program",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/centre-and-group-revenue-share-program/"
+    },
+    {
+     "text": "Shambhala Training 2026 Calendar",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/shambhala-online-2025-course-calendar/"
+    },
+    {
+     "text": "Centre and Group Programs",
+     "url": "https://shambhala.org/events/"
+    },
+    {
+     "text": "Includes Introductory Meditation Instruction",
+     "url": "https://shambhala.org/events/category/includes-introductory-meditation-instruction/"
+    },
+    {
+     "text": "Introductory",
+     "url": "https://shambhala.org/events/category/introductory/"
+    },
+    {
+     "text": "Buddhist Studies",
+     "url": "https://shambhala.org/events/category/buddhist-studies/"
+    },
+    {
+     "text": "Contemplative Arts",
+     "url": "https://shambhala.org/events/category/contemplative-arts-disciplines-includes-nalanda-maitri-mudra/"
+    },
+    {
+     "text": "Health and Well-Being",
+     "url": "https://shambhala.org/events/category/health-well-being/"
+    },
+    {
+     "text": "Way of Shambhala",
+     "url": "https://shambhala.org/events/category/way-of-shambhala/"
+    },
+    {
+     "text": "Community Celebrations & Holidays",
+     "url": "https://shambhala.org/events/category/community-celebrations-holidays/"
+    },
+    {
+     "text": "Retreat Centre Programs",
+     "url": "https://shambhala.org/centres/practice-and-retreat-centres/"
+    },
+    {
+     "text": "Casa Werma Programs",
+     "url": "https://casawerma.shambhala.org/programs-casa-werma/"
+    },
+    {
+     "text": "Dechen Ch\u00f6ling Programs",
+     "url": "https://www.dechencholing.org/programs/all/"
+    },
+    {
+     "text": "Dorje Denma Ling Programs",
+     "url": "https://dorjedenmaling.org/programs/"
+    },
+    {
+     "text": "Dorje Khyung Dzong Programs",
+     "url": "https://dkd.shambhala.org/retreats/"
+    },
+    {
+     "text": "Drala Mountain Center Programs",
+     "url": "https://www.dralamountain.org/programs-retreats/"
+    },
+    {
+     "text": "Gampo Abbey Programs",
+     "url": "https://gampoabbey.org/residencies/"
+    },
+    {
+     "text": "Karm\u00ea Ch\u00f6ling Programs",
+     "url": "https://www.karmecholing.org/programs/"
+    },
+    {
+     "text": "Milk Lake Programs",
+     "url": "https://milklake.shambhala.org/programs/"
+    },
+    {
+     "text": "Sky Lake Programs",
+     "url": "https://skylake.shambhala.org/programs-listing/"
+    },
+    {
+     "text": "Sopa Ch\u00f6ling Programs",
+     "url": "https://gampoabbey.org/sopa-choling-three-year-retreat-center/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/",
+   "status": 200,
+   "final_url": "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/",
+   "title": "Upcoming Live Courses | Shambhala",
+   "dates": 27,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/",
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/?lang=es",
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/?lang=fr",
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/?lang=pt",
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/?lang=it",
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/?lang=de",
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/?lang=nl",
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/?lang=uk",
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/?lang=ru",
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/?lang=pl",
+    "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/?lang=ka",
+    "https://shambhala.org/feed/",
+    "https://shambhala.org/comments/feed/",
+    "https://shambhala.org/events/?ical=1",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2Fcourses-retreats%2Fshambhala-online%2Fupcoming-live-courses%2F",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2Fcourses-retreats%2Fshambhala-online%2Fupcoming-live-courses%2F&format=xml",
+    "https://shambhala.org/wp-json/wp/v2/pages/166",
+    "https://shambhala.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Shambhala Sunday Gatherings",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/"
+    },
+    {
+     "text": "Sunday Gatherings Archive",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/"
+    },
+    {
+     "text": "Sunday Gatherings Podcast",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/"
+    },
+    {
+     "text": "Centre and Group Revenue Share Program",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/centre-and-group-revenue-share-program/"
+    },
+    {
+     "text": "Shambhala Training 2026 Calendar",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/shambhala-online-2025-course-calendar/"
+    },
+    {
+     "text": "Centre and Group Programs",
+     "url": "https://shambhala.org/events/"
+    },
+    {
+     "text": "Includes Introductory Meditation Instruction",
+     "url": "https://shambhala.org/events/category/includes-introductory-meditation-instruction/"
+    },
+    {
+     "text": "Introductory",
+     "url": "https://shambhala.org/events/category/introductory/"
+    },
+    {
+     "text": "Buddhist Studies",
+     "url": "https://shambhala.org/events/category/buddhist-studies/"
+    },
+    {
+     "text": "Contemplative Arts",
+     "url": "https://shambhala.org/events/category/contemplative-arts-disciplines-includes-nalanda-maitri-mudra/"
+    },
+    {
+     "text": "Health and Well-Being",
+     "url": "https://shambhala.org/events/category/health-well-being/"
+    },
+    {
+     "text": "Way of Shambhala",
+     "url": "https://shambhala.org/events/category/way-of-shambhala/"
+    },
+    {
+     "text": "Community Celebrations & Holidays",
+     "url": "https://shambhala.org/events/category/community-celebrations-holidays/"
+    },
+    {
+     "text": "Retreat Centre Programs",
+     "url": "https://shambhala.org/centres/practice-and-retreat-centres/"
+    },
+    {
+     "text": "Casa Werma Programs",
+     "url": "https://casawerma.shambhala.org/programs-casa-werma/"
+    },
+    {
+     "text": "Dechen Ch\u00f6ling Programs",
+     "url": "https://www.dechencholing.org/programs/all/"
+    },
+    {
+     "text": "Dorje Denma Ling Programs",
+     "url": "https://dorjedenmaling.org/programs/"
+    },
+    {
+     "text": "Dorje Khyung Dzong Programs",
+     "url": "https://dkd.shambhala.org/retreats/"
+    },
+    {
+     "text": "Drala Mountain Center Programs",
+     "url": "https://www.dralamountain.org/programs-retreats/"
+    },
+    {
+     "text": "Gampo Abbey Programs",
+     "url": "https://gampoabbey.org/residencies/"
+    },
+    {
+     "text": "Karm\u00ea Ch\u00f6ling Programs",
+     "url": "https://www.karmecholing.org/programs/"
+    },
+    {
+     "text": "Milk Lake Programs",
+     "url": "https://milklake.shambhala.org/programs/"
+    },
+    {
+     "text": "Sky Lake Programs",
+     "url": "https://skylake.shambhala.org/programs-listing/"
+    },
+    {
+     "text": "Sopa Ch\u00f6ling Programs",
+     "url": "https://gampoabbey.org/sopa-choling-three-year-retreat-center/"
+    },
+    {
+     "text": "Holidays and Special Events",
+     "url": "https://shambhala.org/about/shambhala-culture/#holidays-and-special-events"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/",
+   "status": 200,
+   "final_url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/",
+   "title": "Shambhala Sunday Gatherings Shambhala",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/?lang=es",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/?lang=fr",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/?lang=pt",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/?lang=it",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/?lang=de",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/?lang=nl",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/?lang=uk",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/?lang=ru",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/?lang=pl",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/?lang=ka",
+    "https://shambhala.org/feed/",
+    "https://shambhala.org/comments/feed/",
+    "https://shambhala.org/events/?ical=1",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2Fcourses-retreats%2Fshambhala-online%2Fsunday-gatherings%2F",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2Fcourses-retreats%2Fshambhala-online%2Fsunday-gatherings%2F&format=xml",
+    "https://shambhala.org/wp-json/wp/v2/pages/217786",
+    "https://shambhala.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Live Courses",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/"
+    },
+    {
+     "text": "Sunday Gatherings Archive",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/"
+    },
+    {
+     "text": "Sunday Gatherings Podcast",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/"
+    },
+    {
+     "text": "Centre and Group Revenue Share Program",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/centre-and-group-revenue-share-program/"
+    },
+    {
+     "text": "Shambhala Training 2026 Calendar",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/shambhala-online-2025-course-calendar/"
+    },
+    {
+     "text": "Centre and Group Programs",
+     "url": "https://shambhala.org/events/"
+    },
+    {
+     "text": "Includes Introductory Meditation Instruction",
+     "url": "https://shambhala.org/events/category/includes-introductory-meditation-instruction/"
+    },
+    {
+     "text": "Introductory",
+     "url": "https://shambhala.org/events/category/introductory/"
+    },
+    {
+     "text": "Buddhist Studies",
+     "url": "https://shambhala.org/events/category/buddhist-studies/"
+    },
+    {
+     "text": "Contemplative Arts",
+     "url": "https://shambhala.org/events/category/contemplative-arts-disciplines-includes-nalanda-maitri-mudra/"
+    },
+    {
+     "text": "Health and Well-Being",
+     "url": "https://shambhala.org/events/category/health-well-being/"
+    },
+    {
+     "text": "Way of Shambhala",
+     "url": "https://shambhala.org/events/category/way-of-shambhala/"
+    },
+    {
+     "text": "Community Celebrations & Holidays",
+     "url": "https://shambhala.org/events/category/community-celebrations-holidays/"
+    },
+    {
+     "text": "Retreat Centre Programs",
+     "url": "https://shambhala.org/centres/practice-and-retreat-centres/"
+    },
+    {
+     "text": "Casa Werma Programs",
+     "url": "https://casawerma.shambhala.org/programs-casa-werma/"
+    },
+    {
+     "text": "Dechen Ch\u00f6ling Programs",
+     "url": "https://www.dechencholing.org/programs/all/"
+    },
+    {
+     "text": "Dorje Denma Ling Programs",
+     "url": "https://dorjedenmaling.org/programs/"
+    },
+    {
+     "text": "Dorje Khyung Dzong Programs",
+     "url": "https://dkd.shambhala.org/retreats/"
+    },
+    {
+     "text": "Drala Mountain Center Programs",
+     "url": "https://www.dralamountain.org/programs-retreats/"
+    },
+    {
+     "text": "Gampo Abbey Programs",
+     "url": "https://gampoabbey.org/residencies/"
+    },
+    {
+     "text": "Karm\u00ea Ch\u00f6ling Programs",
+     "url": "https://www.karmecholing.org/programs/"
+    },
+    {
+     "text": "Milk Lake Programs",
+     "url": "https://milklake.shambhala.org/programs/"
+    },
+    {
+     "text": "Sky Lake Programs",
+     "url": "https://skylake.shambhala.org/programs-listing/"
+    },
+    {
+     "text": "Sopa Ch\u00f6ling Programs",
+     "url": "https://gampoabbey.org/sopa-choling-three-year-retreat-center/"
+    },
+    {
+     "text": "Holidays and Special Events",
+     "url": "https://shambhala.org/about/shambhala-culture/#holidays-and-special-events"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/",
+   "status": 200,
+   "final_url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/",
+   "title": "Shambhala Sunday Gatherings Archive | Shambhala",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/?lang=es",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/?lang=fr",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/?lang=pt",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/?lang=it",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/?lang=de",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/?lang=nl",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/?lang=uk",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/?lang=ru",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/?lang=pl",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/?lang=ka",
+    "https://shambhala.org/feed/",
+    "https://shambhala.org/comments/feed/",
+    "https://shambhala.org/events/?ical=1",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2Fcourses-retreats%2Fshambhala-online%2Fsunday-gatherings%2Fshambhala-sunday-gatherings-archive%2F",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2Fcourses-retreats%2Fshambhala-online%2Fsunday-gatherings%2Fshambhala-sunday-gatherings-archive%2F&format=xml",
+    "https://shambhala.org/wp-json/wp/v2/pages/197096",
+    "https://shambhala.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [
+    "https://vimeo.com/showcase/10171574/embed2"
+   ],
+   "event_links": [
+    {
+     "text": "Upcoming Live Courses",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/"
+    },
+    {
+     "text": "Shambhala Sunday Gatherings",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/"
+    },
+    {
+     "text": "Sunday Gatherings Podcast",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/"
+    },
+    {
+     "text": "Centre and Group Revenue Share Program",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/centre-and-group-revenue-share-program/"
+    },
+    {
+     "text": "Shambhala Training 2026 Calendar",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/shambhala-online-2025-course-calendar/"
+    },
+    {
+     "text": "Centre and Group Programs",
+     "url": "https://shambhala.org/events/"
+    },
+    {
+     "text": "Includes Introductory Meditation Instruction",
+     "url": "https://shambhala.org/events/category/includes-introductory-meditation-instruction/"
+    },
+    {
+     "text": "Introductory",
+     "url": "https://shambhala.org/events/category/introductory/"
+    },
+    {
+     "text": "Buddhist Studies",
+     "url": "https://shambhala.org/events/category/buddhist-studies/"
+    },
+    {
+     "text": "Contemplative Arts",
+     "url": "https://shambhala.org/events/category/contemplative-arts-disciplines-includes-nalanda-maitri-mudra/"
+    },
+    {
+     "text": "Health and Well-Being",
+     "url": "https://shambhala.org/events/category/health-well-being/"
+    },
+    {
+     "text": "Way of Shambhala",
+     "url": "https://shambhala.org/events/category/way-of-shambhala/"
+    },
+    {
+     "text": "Community Celebrations & Holidays",
+     "url": "https://shambhala.org/events/category/community-celebrations-holidays/"
+    },
+    {
+     "text": "Retreat Centre Programs",
+     "url": "https://shambhala.org/centres/practice-and-retreat-centres/"
+    },
+    {
+     "text": "Casa Werma Programs",
+     "url": "https://casawerma.shambhala.org/programs-casa-werma/"
+    },
+    {
+     "text": "Dechen Ch\u00f6ling Programs",
+     "url": "https://www.dechencholing.org/programs/all/"
+    },
+    {
+     "text": "Dorje Denma Ling Programs",
+     "url": "https://dorjedenmaling.org/programs/"
+    },
+    {
+     "text": "Dorje Khyung Dzong Programs",
+     "url": "https://dkd.shambhala.org/retreats/"
+    },
+    {
+     "text": "Drala Mountain Center Programs",
+     "url": "https://www.dralamountain.org/programs-retreats/"
+    },
+    {
+     "text": "Gampo Abbey Programs",
+     "url": "https://gampoabbey.org/residencies/"
+    },
+    {
+     "text": "Karm\u00ea Ch\u00f6ling Programs",
+     "url": "https://www.karmecholing.org/programs/"
+    },
+    {
+     "text": "Milk Lake Programs",
+     "url": "https://milklake.shambhala.org/programs/"
+    },
+    {
+     "text": "Sky Lake Programs",
+     "url": "https://skylake.shambhala.org/programs-listing/"
+    },
+    {
+     "text": "Sopa Ch\u00f6ling Programs",
+     "url": "https://gampoabbey.org/sopa-choling-three-year-retreat-center/"
+    },
+    {
+     "text": "Holidays and Special Events",
+     "url": "https://shambhala.org/about/shambhala-culture/#holidays-and-special-events"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/",
+   "status": 200,
+   "final_url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/",
+   "title": "Shambhala Sunday Gatherings Podcast | Shambhala",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/?lang=es",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/?lang=fr",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/?lang=pt",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/?lang=it",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/?lang=de",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/?lang=nl",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/?lang=uk",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/?lang=ru",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/?lang=pl",
+    "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-podcast/?lang=ka",
+    "https://shambhala.org/feed/",
+    "https://shambhala.org/comments/feed/",
+    "https://shambhala.org/events/?ical=1",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2Fcourses-retreats%2Fshambhala-online%2Fsunday-gatherings%2Fshambhala-sunday-gatherings-podcast%2F",
+    "https://shambhala.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fshambhala.org%2Fcourses-retreats%2Fshambhala-online%2Fsunday-gatherings%2Fshambhala-sunday-gatherings-podcast%2F&format=xml",
+    "https://shambhala.org/wp-json/wp/v2/pages/217798",
+    "https://shambhala.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Live Courses",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/"
+    },
+    {
+     "text": "Shambhala Sunday Gatherings",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/"
+    },
+    {
+     "text": "Sunday Gatherings Archive",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/sunday-gatherings/shambhala-sunday-gatherings-archive/"
+    },
+    {
+     "text": "Centre and Group Revenue Share Program",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/centre-and-group-revenue-share-program/"
+    },
+    {
+     "text": "Shambhala Training 2026 Calendar",
+     "url": "https://shambhala.org/courses-retreats/shambhala-online/shambhala-online-2025-course-calendar/"
+    },
+    {
+     "text": "Centre and Group Programs",
+     "url": "https://shambhala.org/events/"
+    },
+    {
+     "text": "Includes Introductory Meditation Instruction",
+     "url": "https://shambhala.org/events/category/includes-introductory-meditation-instruction/"
+    },
+    {
+     "text": "Introductory",
+     "url": "https://shambhala.org/events/category/introductory/"
+    },
+    {
+     "text": "Buddhist Studies",
+     "url": "https://shambhala.org/events/category/buddhist-studies/"
+    },
+    {
+     "text": "Contemplative Arts",
+     "url": "https://shambhala.org/events/category/contemplative-arts-disciplines-includes-nalanda-maitri-mudra/"
+    },
+    {
+     "text": "Health and Well-Being",
+     "url": "https://shambhala.org/events/category/health-well-being/"
+    },
+    {
+     "text": "Way of Shambhala",
+     "url": "https://shambhala.org/events/category/way-of-shambhala/"
+    },
+    {
+     "text": "Community Celebrations & Holidays",
+     "url": "https://shambhala.org/events/category/community-celebrations-holidays/"
+    },
+    {
+     "text": "Retreat Centre Programs",
+     "url": "https://shambhala.org/centres/practice-and-retreat-centres/"
+    },
+    {
+     "text": "Casa Werma Programs",
+     "url": "https://casawerma.shambhala.org/programs-casa-werma/"
+    },
+    {
+     "text": "Dechen Ch\u00f6ling Programs",
+     "url": "https://www.dechencholing.org/programs/all/"
+    },
+    {
+     "text": "Dorje Denma Ling Programs",
+     "url": "https://dorjedenmaling.org/programs/"
+    },
+    {
+     "text": "Dorje Khyung Dzong Programs",
+     "url": "https://dkd.shambhala.org/retreats/"
+    },
+    {
+     "text": "Drala Mountain Center Programs",
+     "url": "https://www.dralamountain.org/programs-retreats/"
+    },
+    {
+     "text": "Gampo Abbey Programs",
+     "url": "https://gampoabbey.org/residencies/"
+    },
+    {
+     "text": "Karm\u00ea Ch\u00f6ling Programs",
+     "url": "https://www.karmecholing.org/programs/"
+    },
+    {
+     "text": "Milk Lake Programs",
+     "url": "https://milklake.shambhala.org/programs/"
+    },
+    {
+     "text": "Sky Lake Programs",
+     "url": "https://skylake.shambhala.org/programs-listing/"
+    },
+    {
+     "text": "Sopa Ch\u00f6ling Programs",
+     "url": "https://gampoabbey.org/sopa-choling-three-year-retreat-center/"
+    },
+    {
+     "text": "Holidays and Special Events",
+     "url": "https://shambhala.org/about/shambhala-culture/#holidays-and-special-events"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://shambhala.org/courses-retreats/shambhala-online/upcoming-live-courses/"
+}

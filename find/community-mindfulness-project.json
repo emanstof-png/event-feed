@@ -1,0 +1,505 @@
+{
+ "row": "25",
+ "name": "Community Mindfulness Project",
+ "seed_url": "https://communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:13Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15188b); www.bing.com 0 hits (200, 129171b); lite.duckduckgo.com 0 hits (202, 15194b)",
+ "probes": [
+  {
+   "url": "https://www.communitymindfulnessproject.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.communitymindfulnessproject.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  },
+  {
+   "url": "https://www.communitymindfulnessproject.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb",
+   "status": 200,
+   "final_url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb",
+   "title": "Free & Open Zoom Meditation  \u2014 Community Mindfulness Project",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Free &amp; Open Zoom Meditation  \u2014 Community Mindfulness Project",
+     "start": "2026-01-03T08:00:00-0500",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Schedule",
+     "url": "https://www.communitymindfulnessproject.org/schedule"
+    },
+    {
+     "text": "Our Programs",
+     "url": "https://www.communitymindfulnessproject.org/programs"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Zoom%20Meditation%20&dates=20260103T130000Z/20260103T140000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb?format=ical"
+    },
+    {
+     "text": "Meditation",
+     "url": "https://www.communitymindfulnessproject.org/schedule?category=Meditation"
+    },
+    {
+     "text": "Online",
+     "url": "https://www.communitymindfulnessproject.org/schedule?category=Online"
+    },
+    {
+     "text": "meditation",
+     "url": "https://www.communitymindfulnessproject.org/schedule?tag=meditation"
+    },
+    {
+     "text": "mindfulness",
+     "url": "https://www.communitymindfulnessproject.org/schedule?tag=mindfulness"
+    },
+    {
+     "text": "Saturday Morning",
+     "url": "https://www.communitymindfulnessproject.org/schedule?tag=Saturday+Morning"
+    },
+    {
+     "text": "Zoom",
+     "url": "https://www.communitymindfulnessproject.org/schedule?tag=Zoom"
+    },
+    {
+     "text": "Guided Meditation",
+     "url": "https://www.communitymindfulnessproject.org/schedule?tag=Guided+Meditation"
+    },
+    {
+     "text": "Live meditation",
+     "url": "https://www.communitymindfulnessproject.org/schedule?tag=Live+meditation"
+    },
+    {
+     "text": "Previous \n Previous \n December 30 \n Free & Open Zoom Meditat",
+     "url": "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz"
+    },
+    {
+     "text": "Next \n Next \n January 4 \n Free & Open Zoom Meditation",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.communitymindfulnessproject.org/",
+   "status": 200,
+   "final_url": "https://www.communitymindfulnessproject.org/",
+   "title": "Community Mindfulness Project",
+   "dates": 42,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Schedule",
+     "url": "https://www.communitymindfulnessproject.org/schedule"
+    },
+    {
+     "text": "Our Programs",
+     "url": "https://www.communitymindfulnessproject.org/programs"
+    },
+    {
+     "text": "Nov \n 28",
+     "url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky"
+    },
+    {
+     "text": "Nov \n 29",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96"
+    },
+    {
+     "text": "Dec \n 1",
+     "url": "https://www.communitymindfulnessproject.org/schedule/mbpm48wnktjhz7x-dcw65-5hg38-rx7yk-eztcw-36k6a-fldwe-jbyam-kkgfk-9ck2p-ppp7s-88pj9-593s2-3sedm-e788p-g79ym-nwzss"
+    },
+    {
+     "text": "Dec \n 1",
+     "url": "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-5zn7b"
+    },
+    {
+     "text": "Dec \n 2",
+     "url": "https://www.communitymindfulnessproject.org/schedule/f3ezdk544jze8n8-t28jf-fcfp2-w6rwj-zrr47-cbrkb-lad5w-fd96h-5sksl-84w2w-dgtlh-d7en7-ykwxb-yjj88-lyylj-b7ces-58hlk-mz3xd-meypk-ldrjc-fg6pa-635x7"
+    },
+    {
+     "text": "Dec \n 5",
+     "url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-aaane"
+    },
+    {
+     "text": "Dec \n 6",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-cp4sg"
+    },
+    {
+     "text": "Dec \n 7",
+     "url": "https://www.communitymindfulnessproject.org/schedule/2025/10/7/norwalk-parents-reset-at-sunset-mjzbw-s3shb-9jeac-83dst-6mkzy-r4d8x-8xych-jgpjl-rm76w-jdlh2"
+    },
+    {
+     "text": "Dec \n 8",
+     "url": "https://www.communitymindfulnessproject.org/schedule/mbpm48wnktjhz7x-dcw65-5hg38-rx7yk-eztcw-36k6a-fldwe-jbyam-kkgfk-9ck2p-ppp7s-88pj9-593s2-3sedm-e788p-g79ym-5h6a4"
+    },
+    {
+     "text": "Dec \n 8",
+     "url": "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-6na9h"
+    },
+    {
+     "text": "Dec \n 9",
+     "url": "https://www.communitymindfulnessproject.org/schedule/f3ezdk544jze8n8-t28jf-fcfp2-w6rwj-zrr47-cbrkb-lad5w-fd96h-5sksl-84w2w-dgtlh-d7en7-ykwxb-yjj88-lyylj-b7ces-58hlk-mz3xd-meypk-ldrjc-fg6pa-chfch"
+    },
+    {
+     "text": "Dec \n 12",
+     "url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-haygp"
+    },
+    {
+     "text": "Dec \n 13",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-e46m4"
+    },
+    {
+     "text": "Dec \n 14",
+     "url": "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.communitymindfulnessproject.org/schedule",
+   "status": 200,
+   "final_url": "https://www.communitymindfulnessproject.org/schedule",
+   "title": "Schedule \u2014 Community Mindfulness Project",
+   "dates": 100,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/mbpm48wnktjhz7x-dcw65-5hg38-rx7yk-eztcw-36k6a-fldwe-jbyam-kkgfk-9ck2p-ppp7s-88pj9-593s2-3sedm-e788p-g79ym-nwzss?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-5zn7b?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/f3ezdk544jze8n8-t28jf-fcfp2-w6rwj-zrr47-cbrkb-lad5w-fd96h-5sksl-84w2w-dgtlh-d7en7-ykwxb-yjj88-lyylj-b7ces-58hlk-mz3xd-meypk-ldrjc-fg6pa-635x7?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-aaane?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-cp4sg?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2025/10/7/norwalk-parents-reset-at-sunset-mjzbw-s3shb-9jeac-83dst-6mkzy-r4d8x-8xych-jgpjl-rm76w-jdlh2?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/mbpm48wnktjhz7x-dcw65-5hg38-rx7yk-eztcw-36k6a-fldwe-jbyam-kkgfk-9ck2p-ppp7s-88pj9-593s2-3sedm-e788p-g79ym-5h6a4?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-6na9h?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/f3ezdk544jze8n8-t28jf-fcfp2-w6rwj-zrr47-cbrkb-lad5w-fd96h-5sksl-84w2w-dgtlh-d7en7-ykwxb-yjj88-lyylj-b7ces-58hlk-mz3xd-meypk-ldrjc-fg6pa-chfch?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-haygp?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-e46m4?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-sz8zp?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/mbpm48wnktjhz7x-dcw65-5hg38-rx7yk-eztcw-36k6a-fldwe-jbyam-kkgfk-9ck2p-ppp7s-88pj9-593s2-3sedm-e788p-g79ym-f2epc?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-yg8rf?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-da7am?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/f3ezdk544jze8n8-t28jf-fcfp2-w6rwj-zrr47-cbrkb-lad5w-fd96h-5sksl-84w2w-dgtlh-d7en7-ykwxb-yjj88-lyylj-b7ces-58hlk-mz3xd-meypk-ldrjc-fg6pa-jbz86?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-elawl?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-ahmdg?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-k62tt?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-c9dc9?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-jales?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-5jnth?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/mbpm48wnktjhz7x-dcw65-5hg38-rx7yk-eztcw-36k6a-fldwe-jbyam-kkgfk-9ck2p-ppp7s-88pj9-593s2-3sedm-e788p-g79ym-3hed4?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Our Programs",
+     "url": "https://www.communitymindfulnessproject.org/programs"
+    },
+    {
+     "text": "jump down to our FAQs",
+     "url": "https://www.communitymindfulnessproject.org/schedule#faq"
+    },
+    {
+     "text": "Join Online",
+     "url": "https://www.communitymindfulnessproject.org/schedule?category=Online"
+    },
+    {
+     "text": "Join In-Person",
+     "url": "https://www.communitymindfulnessproject.org/schedule?category=In-Person"
+    },
+    {
+     "text": "View All Upcoming",
+     "url": "https://www.communitymindfulnessproject.org/calendar"
+    },
+    {
+     "text": "Special Seasonal Events",
+     "url": "https://www.communitymindfulnessproject.org/schedule?tag=Special"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96"
+    },
+    {
+     "text": "Meditation",
+     "url": "https://www.communitymindfulnessproject.org/schedule?category=Meditation"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Zoom%20Meditation%20&dates=20261129T140000Z/20261129T150000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/mbpm48wnktjhz7x-dcw65-5hg38-rx7yk-eztcw-36k6a-fldwe-jbyam-kkgfk-9ck2p-ppp7s-88pj9-593s2-3sedm-e788p-g79ym-nwzss"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=In-Person%20Meditation%20Session%3A%20Ferguson%20Library%20&dates=20261201T170000Z/20261201T180000Z&location=1%20Public%20Library%20Plaza%2C%20Stamford%2C%20CT%2C%2006904%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/mbpm48wnktjhz7x-dcw65-5hg38-rx7yk-eztcw-36k6a-fldwe-jbyam-kkgfk-9ck2p-ppp7s-88pj9-593s2-3sedm-e788p-g79ym-nwzss?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-5zn7b"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Zoom%20Meditation%20&dates=20261202T005000Z/20261202T013000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-5zn7b?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/f3ezdk544jze8n8-t28jf-fcfp2-w6rwj-zrr47-cbrkb-lad5w-fd96h-5sksl-84w2w-dgtlh-d7en7-ykwxb-yjj88-lyylj-b7ces-58hlk-mz3xd-meypk-ldrjc-fg6pa-635x7"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Meditations%20at%20Norwalk%20Public%20Library%20&dates=20261202T163000Z/20261202T173000Z&location=1%20Belden%20Avenue%2C%20Norwalk%2C%20CT%2C%2006850%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/f3ezdk544jze8n8-t28jf-fcfp2-w6rwj-zrr47-cbrkb-lad5w-fd96h-5sksl-84w2w-dgtlh-d7en7-ykwxb-yjj88-lyylj-b7ces-58hlk-mz3xd-meypk-ldrjc-fg6pa-635x7?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-aaane"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Zoom%20Meditation%20&dates=20261205T130000Z/20261205T140000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-aaane?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-cp4sg"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Zoom%20Meditation%20&dates=20261206T140000Z/20261206T150000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-cp4sg?format=ical"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.communitymindfulnessproject.org/programs",
+   "status": 200,
+   "final_url": "https://www.communitymindfulnessproject.org/programs",
+   "title": "Mindfulness Programs for a Healthier Fairfield County \u2014 Community Mindfulness Project",
+   "dates": 36,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Schedule",
+     "url": "https://www.communitymindfulnessproject.org/schedule"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb?format=ical",
+   "status": 200,
+   "final_url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb?format=ical",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.communitymindfulnessproject.org/schedule?category=Meditation",
+   "status": 200,
+   "final_url": "https://www.communitymindfulnessproject.org/schedule?category=Meditation",
+   "title": "Schedule \u2014 Community Mindfulness Project",
+   "dates": 78,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-5zn7b?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-aaane?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-cp4sg?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2025/10/7/norwalk-parents-reset-at-sunset-mjzbw-s3shb-9jeac-83dst-6mkzy-r4d8x-8xych-jgpjl-rm76w-jdlh2?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-6na9h?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-haygp?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-e46m4?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-sz8zp?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-yg8rf?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-da7am?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-elawl?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-ahmdg?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-k62tt?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-c9dc9?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-jales?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-5jnth?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-n4ybj?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-khsrk?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-pnsdc?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-98y3b?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-6d778?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-cj5nl?format=ical",
+    "https://www.communitymindfulnessproject.org/schedule/2026/3/16/good-morning-spring-btyal-a3gde-mn5ah-6j5sr-rsyks-mxpdh-hmb8g-xyngg-5m63y-rtyy3-nrn79-98y3b-czsc2?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Our Programs",
+     "url": "https://www.communitymindfulnessproject.org/programs"
+    },
+    {
+     "text": "jump down to our FAQs",
+     "url": "https://www.communitymindfulnessproject.org/schedule#faq"
+    },
+    {
+     "text": "Join Online",
+     "url": "https://www.communitymindfulnessproject.org/schedule?category=Online"
+    },
+    {
+     "text": "Join In-Person",
+     "url": "https://www.communitymindfulnessproject.org/schedule?category=In-Person"
+    },
+    {
+     "text": "View All Upcoming",
+     "url": "https://www.communitymindfulnessproject.org/calendar"
+    },
+    {
+     "text": "Special Seasonal Events",
+     "url": "https://www.communitymindfulnessproject.org/schedule?tag=Special"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96"
+    },
+    {
+     "text": "Meditation",
+     "url": "https://www.communitymindfulnessproject.org/schedule?category=Meditation"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Zoom%20Meditation%20&dates=20261129T140000Z/20261129T150000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-5zn7b"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Zoom%20Meditation%20&dates=20261202T005000Z/20261202T013000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-5zn7b?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-aaane"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Zoom%20Meditation%20&dates=20261205T130000Z/20261205T140000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/rybt94tnf49xl75-djneb-zxj5e-gtkf2-heym9-hk25h-j3mj4-r5a82-rjmyr-wndjp-8hfga-s5rkb-kbzjf-zegbm-h2r7t-l2cy2-c4s4j-3dlf3-zglj3-x5ykl-cd7tc-4lk5k-796ga-bwz3p-7scss-hxrcz-y2bky-aaane?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-cp4sg"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Zoom%20Meditation%20&dates=20261206T140000Z/20261206T150000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/r2tmjj789lrbzab-25m3r-7zj43-swm6j-a5jra-lmtx4-h89ts-8xl3c-m7x9z-jey7t-fg4da-s5hj6-x6yg7-cw9bk-tbren-sn3zh-n7fn4-gaxn3-9c7jd-mexde-g366b-65r8k-x83xj-s2y36-6m2am-2yg96-cp4sg?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/2025/10/7/norwalk-parents-reset-at-sunset-mjzbw-s3shb-9jeac-83dst-6mkzy-r4d8x-8xych-jgpjl-rm76w-jdlh2"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Norwalk%20Parents%20-%20Reset%20at%20Sunset%20&dates=20261207T233000Z/20261208T003000Z&location=10%20Washington%20Street%20%2C%20Norwalk%2C%20CT%2006854"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/2025/10/7/norwalk-parents-reset-at-sunset-mjzbw-s3shb-9jeac-83dst-6mkzy-r4d8x-8xych-jgpjl-rm76w-jdlh2?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-6na9h"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20%26amp%3B%20Open%20Zoom%20Meditation%20&dates=20261209T005000Z/20261209T013000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.communitymindfulnessproject.org/schedule/l2frbjdayn5kh5a-jd72c-24fwz-m745z-d4z96-aypax-t9rg2-c8lpe-k66lk-5gje5-78bpw-2p9w9-fn99g-amrys-ylwst-wkyys-4la6e-tb3cx-wgzn6-wgbz2-2wdrl-6na9h?format=ical"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.communitymindfulnessproject.org/schedule"
+}

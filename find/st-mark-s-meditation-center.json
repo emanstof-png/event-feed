@@ -1,0 +1,142 @@
+{
+ "row": "114",
+ "name": "St. Mark's Meditation Center",
+ "seed_url": "https://stmarksyogadc.org/offerings/free-yoga-and-meditation",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:05Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121527b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.stmarksyogadc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.stmarksyogadc.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.stmarksyogadc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=no\">\n    <!-- The above 3 meta tags *must* come first in the head; any other head content"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://stmarksyogadc.org/offerings/free-yoga-and-meditation",
+   "status": 200,
+   "final_url": "https://www.stmarksyogadc.org/offerings/free-yoga-and-meditation",
+   "title": "Free Yoga and Meditation | St. Mark's Yoga Center DC",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Schedule",
+     "url": "https://www.stmarksyogadc.org/schedule"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.stmarksyogadc.org/",
+   "status": 200,
+   "final_url": "https://www.stmarksyogadc.org/",
+   "title": "St. Marks Yoga Center",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Schedule",
+     "url": "https://www.stmarksyogadc.org/schedule"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.stmarksyogadc.org/schedule",
+   "status": 200,
+   "final_url": "https://www.stmarksyogadc.org/schedule",
+   "title": "Schedule | St. Mark's Yoga Center DC",
+   "dates": 9,
+   "jsonld": 10,
+   "jsonld_samples": [
+    {
+     "name": "Sivananda-Inspired Hatha Yoga with Beatrix (Online Option) ",
+     "start": "2026-12-06T21:30:00",
+     "url": "https://www.stmarksyogadc.org/schedule/77555e47-6258-4baf-b4f5-ea958a95ac30_1796592600"
+    },
+    {
+     "name": "Vinyasa  IN-PERSON ONLY with Paul",
+     "start": "2026-12-05T15:00:00",
+     "url": "https://www.stmarksyogadc.org/schedule/e2de0dc2-39b2-4ec5-917a-982d6e50b0bd_1796482800"
+    },
+    {
+     "name": "Mindful Movement and Gentle Breath with Ai (Online option) ",
+     "start": "2026-12-04T17:15:00",
+     "url": "https://www.stmarksyogadc.org/schedule/4440db47-a8b1-46ef-916c-20b2ce743e3e_1796404500"
+    },
+    {
+     "name": "Vinyasa  IN-PERSON ONLY with Simone",
+     "start": "2026-12-03T23:15:00",
+     "url": "https://www.stmarksyogadc.org/schedule/859f4c8f-ef77-4771-9296-3da956135238_1796339700"
+    },
+    {
+     "name": "Gentle Hatha with Emma (Online Option) ",
+     "start": "2026-12-03T17:15:00",
+     "url": "https://www.stmarksyogadc.org/schedule/af1ebc30-8fde-4eaa-8788-df74e0866d62_1796318100"
+    }
+   ],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Sivananda-Inspired Hatha Yoga with Beatrix (Online Option)",
+     "url": "https://www.stmarksyogadc.org/schedule/77555e47-6258-4baf-b4f5-ea958a95ac30_1795987800"
+    },
+    {
+     "text": "Integral Hatha Yoga with Prajn\u0303a\u0304 (Online Option)",
+     "url": "https://www.stmarksyogadc.org/schedule/ce0aeb27-00b6-4a3d-968f-b0ecb600db0b_1796080500"
+    },
+    {
+     "text": "Gentle Hatha with Emma  (Online Option)",
+     "url": "https://www.stmarksyogadc.org/schedule/0aedfe95-701c-448b-84bc-b77b23c9207c_1796145300"
+    },
+    {
+     "text": "Non-Vinyasa Flow with Katie (Online Option)",
+     "url": "https://www.stmarksyogadc.org/schedule/cbbde736-71f1-4528-ac0d-3f53b273165b_1796166900"
+    },
+    {
+     "text": "Iyengar-Inspired Yoga With Terri (Online Option)",
+     "url": "https://www.stmarksyogadc.org/schedule/28cc9cf4-bfe6-48b3-9ed8-2aaec2202a58_1796253300"
+    },
+    {
+     "text": "Gentle Hatha with Emma (Online Option)",
+     "url": "https://www.stmarksyogadc.org/schedule/af1ebc30-8fde-4eaa-8788-df74e0866d62_1796318100"
+    },
+    {
+     "text": "Vinyasa  IN-PERSON ONLY with Simone",
+     "url": "https://www.stmarksyogadc.org/schedule/859f4c8f-ef77-4771-9296-3da956135238_1796339700"
+    },
+    {
+     "text": "Mindful Movement and Gentle Breath with Ai (Online option)",
+     "url": "https://www.stmarksyogadc.org/schedule/4440db47-a8b1-46ef-916c-20b2ce743e3e_1796404500"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.stmarksyogadc.org/schedule"
+}

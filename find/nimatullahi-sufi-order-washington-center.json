@@ -1,0 +1,71 @@
+{
+ "row": "86",
+ "name": "Nimatullahi Sufi Order - Washington Center",
+ "seed_url": "https://nimatullahi.org/majlis-online-streaming",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:47Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132951b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.nimatullahi.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.nimatullahi.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.nimatullahi.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><!-- Last Published: Sat Nov 28 2026 21:35:12 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain=\"www.nimatullahi.org\" data-wf-page=\"67dd7d10bf2a50124d9c3c14\" data-wf-site=\"67c35ca0caa4ef9806280ee9\" lang=\"en\"><head><meta charset=\"utf-8\"/><link href=\"https://cdn.prod.website"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://nimatullahi.org/majlis-online-streaming",
+   "status": 200,
+   "final_url": "https://www.nimatullahi.org/majlis-online-streaming",
+   "title": "Majlis Online Streaming | Nimatullahi Sufi Order",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.nimatullahi.org/majlis-online-streaming",
+    "https://www.nimatullahi.org/de/majlis-online-streaming"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "webflow",
+   "error": ""
+  },
+  {
+   "url": "https://www.nimatullahi.org/",
+   "status": 200,
+   "final_url": "https://www.nimatullahi.org/",
+   "title": "Home | Nimatullahi Sufi Order",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.nimatullahi.org/",
+    "https://www.nimatullahi.org/de"
+   ],
+   "iframes": [
+    "https://customer-weyz9owpd1jq2rxg.cloudflarestream.com/e0daf228987e61df527d79db6991e43a/iframe?poster=https%3A%2F%2Fcustomer-weyz9owpd1jq2rxg.cloudflarestream.com%2Fe0daf228987e61df527d79db6991e43a%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D1m29s%26height%3D600",
+    "https://customer-weyz9owpd1jq2rxg.cloudflarestream.com/822ce881290235148acdc0172091f020/iframe?poster=https%3A%2F%2Fcustomer-weyz9owpd1jq2rxg.cloudflarestream.com%2F822ce881290235148acdc0172091f020%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D13s%26height%3D600",
+    "https://customer-weyz9owpd1jq2rxg.cloudflarestream.com/9a05773c82b1200980bf31a0bb6b1d18/iframe?poster=https%3A%2F%2Fcustomer-weyz9owpd1jq2rxg.cloudflarestream.com%2F9a05773c82b1200980bf31a0bb6b1d18%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D1s%26height%3D600",
+    "https://customer-weyz9owpd1jq2rxg.cloudflarestream.com/25ddefb40f7fb303436364e93fc830df/iframe?poster=https%3A%2F%2Fcustomer-weyz9owpd1jq2rxg.cloudflarestream.com%2F25ddefb40f7fb303436364e93fc830df%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D5s%26height%3D600",
+    "https://customer-weyz9owpd1jq2rxg.cloudflarestream.com/07970b58d9ac87b4d47336409b8039b9/iframe?poster=https%3A%2F%2Fcustomer-weyz9owpd1jq2rxg.cloudflarestream.com%2F07970b58d9ac87b4d47336409b8039b9%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D4s%26height%3D600"
+   ],
+   "event_links": [],
+   "platform": "webflow",
+   "error": ""
+  }
+ ],
+ "best_page": "https://nimatullahi.org/majlis-online-streaming"
+}

@@ -1,0 +1,139 @@
+{
+ "row": "83",
+ "name": "Myosenji Buddhist Temple",
+ "seed_url": "https://nstmyosenji.org/calendar",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:45Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118797b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://nstmyosenji.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://nstmyosenji.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://nstmyosenji.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html dir=\"ltr\" lang=\"en-US\">\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<link href=\"https://nstmyosenji.org/wp-content/thesis/skins/classic-r/css.css?v=1741200430\" rel=\"stylesheet\" />\n<!-- Google tag (gtag.js) -->\r\n<script "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://nstmyosenji.org/calendar",
+   "status": 200,
+   "final_url": "https://nstmyosenji.org/calendar/",
+   "title": "",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://nstmyosenji.org/feed/",
+    "https://nstmyosenji.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnstmyosenji.org%2Fcalendar%2F",
+    "https://nstmyosenji.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnstmyosenji.org%2Fcalendar%2F&format=xml",
+    "https://nstmyosenji.org/wp-json/wp/v2/pages/20",
+    "https://calendar.google.com/calendar/embed?src=myosenjitemple%40gmail.com&ctz=America%2FNew_York"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?src=myosenjitemple%40gmail.com&ctz=America%2FNew_York",
+    "https://www.youtube.com/embed/T-flLeVS64E?feature=oembed",
+    "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7862.154075128456!2d-77.017475!3d39.023108!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7cf5c12886dc7%3A0xe7b9a492dae209a5!2sNichiren%20Shoshu%20Myosenji%20Buddhist%20Temple!5e1!3m2!1sen!2sus!4v1729707503254!5m2!1sen!2sus"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://nstmyosenji.org/calendar/"
+    },
+    {
+     "text": "December 2026 Temple calendar",
+     "url": "https://nstmyosenji.org/wp-content/uploads/2026/11/12-2026-Schedule-1.pdf"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://nstmyosenji.org/",
+   "status": 200,
+   "final_url": "https://nstmyosenji.org/",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://nstmyosenji.org/feed/",
+    "https://nstmyosenji.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnstmyosenji.org%2F",
+    "https://nstmyosenji.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnstmyosenji.org%2F&format=xml",
+    "https://nstmyosenji.org/wp-json/wp/v2/pages/11"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/cQvNbZSKzQ4?feature=oembed",
+    "https://www.youtube.com/embed/T-flLeVS64E?feature=oembed",
+    "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7862.154075128456!2d-77.017475!3d39.023108!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7cf5c12886dc7%3A0xe7b9a492dae209a5!2sNichiren%20Shoshu%20Myosenji%20Buddhist%20Temple!5e1!3m2!1sen!2sus!4v1729707503254!5m2!1sen!2sus"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://nstmyosenji.org/calendar/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://nstmyosenji.org/calendar/",
+   "status": 200,
+   "final_url": "https://nstmyosenji.org/calendar/",
+   "title": "",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://nstmyosenji.org/feed/",
+    "https://nstmyosenji.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnstmyosenji.org%2Fcalendar%2F",
+    "https://nstmyosenji.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnstmyosenji.org%2Fcalendar%2F&format=xml",
+    "https://nstmyosenji.org/wp-json/wp/v2/pages/20",
+    "https://calendar.google.com/calendar/embed?src=myosenjitemple%40gmail.com&ctz=America%2FNew_York"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?src=myosenjitemple%40gmail.com&ctz=America%2FNew_York",
+    "https://www.youtube.com/embed/T-flLeVS64E?feature=oembed",
+    "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7862.154075128456!2d-77.017475!3d39.023108!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b7cf5c12886dc7%3A0xe7b9a492dae209a5!2sNichiren%20Shoshu%20Myosenji%20Buddhist%20Temple!5e1!3m2!1sen!2sus!4v1729707503254!5m2!1sen!2sus"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://nstmyosenji.org/calendar/"
+    },
+    {
+     "text": "December 2026 Temple calendar",
+     "url": "https://nstmyosenji.org/wp-content/uploads/2026/11/12-2026-Schedule-1.pdf"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://nstmyosenji.org/wp-content/uploads/2026/11/12-2026-Schedule-1.pdf",
+   "status": 200,
+   "final_url": "https://nstmyosenji.org/wp-content/uploads/2026/11/12-2026-Schedule-1.pdf",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://nstmyosenji.org/calendar"
+}

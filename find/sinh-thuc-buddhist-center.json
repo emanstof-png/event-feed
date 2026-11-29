@@ -1,0 +1,66 @@
+{
+ "row": "110",
+ "name": "Sinh Thuc Buddhist Center",
+ "seed_url": "https://sinhthuc.org/khoatu/e_ctth2026.html",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:03Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133348b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://sinhthuc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://sinhthuc.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://sinhthuc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html PUBLIC \"-//w3c//dtd html 4.0 transitional//en\">\n<html><head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\r\n<meta name=\"description\" content=\"Vietnamese Buddhist Publisher offering DharmaBooks, Audio, Video from famous Zen Masters such as Thich Nhat Hanh, Thich "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://sinhthuc.org/khoatu/e_ctth2026.html",
+   "status": 200,
+   "final_url": "https://sinhthuc.org/khoatu/e_ctth2026.html",
+   "title": "2026 Retreat Program Schedule",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eventbrite.com/e/mindfulness-meditation-with-hai-nguyen-tickets-1983470402367?aff=odcleoeventsincollection"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "https://www.eventbrite.com/e/mindfulness-meditation-with-hai",
+     "url": "https://www.eventbrite.com/e/mindfulness-meditation-with-hai-nguyen-tickets-1983470402367?aff=odcleoeventsincollection"
+    }
+   ],
+   "platform": "eventbrite",
+   "error": ""
+  },
+  {
+   "url": "https://sinhthuc.org/",
+   "status": 200,
+   "final_url": "https://sinhthuc.org/",
+   "title": "Sinh Thuc Home Page",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://sinhthuc.org/khoatu/e_ctth2026.html"
+}

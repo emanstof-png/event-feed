@@ -1,0 +1,44 @@
+{
+ "row": "76",
+ "name": "Mid-Atlantic Vipassana Association",
+ "seed_url": "http://midatlantic.us.dhamma.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:41Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 119377b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "http://midatlantic.us.dhamma.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "http://midatlantic.us.dhamma.org/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "http://midatlantic.us.dhamma.org/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://midatlantic.us.dhamma.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: midatlantic.us.dhamma.org (DNS server returned answer with no data). See https://curl.se/libcurl/"
+  }
+ ],
+ "best_page": "http://midatlantic.us.dhamma.org"
+}

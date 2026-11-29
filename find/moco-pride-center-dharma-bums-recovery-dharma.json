@@ -1,0 +1,360 @@
+{
+ "row": "82",
+ "name": "MoCo Pride Center \u2013 Dharma Bums (Recovery Dharma)",
+ "seed_url": "https://mocopridefamily.org/events/dharma-bums-recovery-dharma-meeting-group-znewc-4z3jg-63alz-d2rzy-wp7fb-w9gz5-flmmw-f7cca",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:45Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129835b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.mocopridefamily.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.mocopridefamily.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  },
+  {
+   "url": "https://www.mocopridefamily.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://mocopridefamily.org/events/dharma-bums-recovery-dharma-meeting-group-znewc-4z3jg-63alz-d2rzy-wp7fb-w9gz5-flmmw-f7cca",
+   "status": 200,
+   "final_url": "https://www.mocopridefamily.org/events/dharma-bums-recovery-dharma-meeting-group-znewc-4z3jg-63alz-d2rzy-wp7fb-w9gz5-flmmw-f7cca",
+   "title": "Dharma Bums: Recovery Dharma meeting group \u2014 MoCo Pride Center",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Dharma Bums: Recovery Dharma meeting group \u2014 MoCo Pride Center",
+     "start": "2025-11-04T19:00:00-0500",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.mocopridefamily.org/events/dharma-bums-recovery-dharma-meeting-group-znewc-4z3jg-63alz-d2rzy-wp7fb-w9gz5-flmmw-f7cca?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Host a Program",
+     "url": "https://www.mocopridefamily.org/host"
+    },
+    {
+     "text": "Suggest a Program",
+     "url": "https://www.mocopridefamily.org/suggestions"
+    },
+    {
+     "text": "EVENTS",
+     "url": "https://www.mocopridefamily.org/events"
+    },
+    {
+     "text": "Folder: \n ORGS & PROGRAMS",
+     "url": "https://www.mocopridefamily.org/orgs-programs"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Dharma%20Bums%3A%20Recovery%20Dharma%20meeting%20group&dates=20251105T000000Z/20251105T010000Z&location=4805%20Edgemoor%20Lane%2C%20Bethesda%2C%20MD%2C%2020814%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mocopridefamily.org/events/dharma-bums-recovery-dharma-meeting-group-znewc-4z3jg-63alz-d2rzy-wp7fb-w9gz5-flmmw-f7cca?format=ical"
+    },
+    {
+     "text": "the program here",
+     "url": "https://recoverydharma.org/"
+    },
+    {
+     "text": "Previous \n Previous \n November 2 \n Board Game Night w/ Cente",
+     "url": "https://www.mocopridefamily.org/events/gfghled92vvbdlbvcp7xmwx62q3x9e-z3jfm-23mdl-lb8hz"
+    },
+    {
+     "text": "Next \n Next \n November 5 \n T4T Zoom Support Group",
+     "url": "https://www.mocopridefamily.org/events/t4t-support-wh9hb-etyb3-fccdr-l2eyp-jpy4c-72n7x-tbn4k-56esy-frt8f-3yax2-lzzmw-7bpj3-6bnyb-lh5ym-p4xs7-ept4f-hncyz-2zt4b"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.mocopridefamily.org/",
+   "status": 200,
+   "final_url": "https://www.mocopridefamily.org/",
+   "title": "Montgomery County Pride Family",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Host a Program",
+     "url": "https://www.mocopridefamily.org/host"
+    },
+    {
+     "text": "Suggest a Program",
+     "url": "https://www.mocopridefamily.org/suggestions"
+    },
+    {
+     "text": "EVENTS",
+     "url": "https://www.mocopridefamily.org/events"
+    },
+    {
+     "text": "Folder: \n ORGS & PROGRAMS",
+     "url": "https://www.mocopridefamily.org/orgs-programs"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.mocopridefamily.org/host",
+   "status": 200,
+   "final_url": "https://www.mocopridefamily.org/host",
+   "title": "Host Your Program at MoCo Pride Center! \u2014 MoCo Pride Center",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Suggest a Program",
+     "url": "https://www.mocopridefamily.org/suggestions"
+    },
+    {
+     "text": "EVENTS",
+     "url": "https://www.mocopridefamily.org/events"
+    },
+    {
+     "text": "Folder: \n ORGS & PROGRAMS",
+     "url": "https://www.mocopridefamily.org/orgs-programs"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.mocopridefamily.org/suggestions",
+   "status": 200,
+   "final_url": "https://www.mocopridefamily.org/suggestions",
+   "title": "Suggest a Program \u2014 MoCo Pride Center",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Host a Program",
+     "url": "https://www.mocopridefamily.org/host"
+    },
+    {
+     "text": "EVENTS",
+     "url": "https://www.mocopridefamily.org/events"
+    },
+    {
+     "text": "Folder: \n ORGS & PROGRAMS",
+     "url": "https://www.mocopridefamily.org/orgs-programs"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.mocopridefamily.org/events",
+   "status": 200,
+   "final_url": "https://www.mocopridefamily.org/events",
+   "title": "EVENTS \u2014 MoCo Pride Center",
+   "dates": 278,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.mocopridefamily.org/events/melanin-mondays-y9fc6-pambe-47hyf-genbd?format=ical",
+    "https://www.mocopridefamily.org/events/free-hivsti-testing-7ymkf-5ye54-s329d-rgpth-e9gcz-yxagd-3p45b-jnh5h-lmx8z-2zfaz-zy7em-bptbb-ppt6d-2hfxy-lx3b8-nrgdb-lcyha-e7dyh-lhpza-yykhj-6jd44-gekyd-gf6f2-f4wyb-bhefp-je3nn-llsfg-wt78c?format=ical",
+    "https://www.mocopridefamily.org/events/queer-dharma-edksn-hc9kz-fpew2-ce24j-gzk5h-h9ean?format=ical",
+    "https://www.mocopridefamily.org/events/trans-maryland-2026-policy-meetings-2gmwp-lh897-3tda9-mjk59-mc88g-36x8a-6sf6n-tl6e5-gf257?format=ical",
+    "https://www.mocopridefamily.org/events/bgfth2yfplgfzn7-6m2tr-hkfa7-mbj5l-2sk66-ldbss-cc526-s7etg-n8smf-56w6d-j7rfl-npp76?format=ical",
+    "https://www.mocopridefamily.org/events/3ewp78znjrkl9vhd35zslaijpkjs8m?format=ical",
+    "https://www.mocopridefamily.org/events/rea9m9sx8cd74rz-hat5s-3myrh-hb7ac-52596-f87kn-yj8ng-pjk9z-jc2d3-gjcxk-gxxtg-rl86b-9xf2a?format=ical",
+    "https://www.mocopridefamily.org/events/policy-pride-pastries-activism-workshop-and-drag-brunch?format=ical",
+    "https://www.mocopridefamily.org/events/queer-tango-collective-zgfy7?format=ical",
+    "https://www.mocopridefamily.org/events/trans-maryland-document-access-network-dan-clinic-dtk47?format=ical",
+    "https://www.mocopridefamily.org/events/maryland-transunity-support-group-45blf-t9eh6-emjrr-3r95l-m26j7-e5zxl-4mmrx-m39nj-43j2d-gmww5-kk5cb-cy48w-kd742?format=ical",
+    "https://www.mocopridefamily.org/events/gfghled92vvbdlbvcp7xmwx62q3x9e-z3jfm-23mdl-lb8hz-r4jfy-x8nc6-t5r7m-ezm54-shkhb-7lazf-etnay-r46dm-baaln-n7m5e-wbs7d-3y8xa-yymgb-tz7m6?format=ical",
+    "https://www.mocopridefamily.org/events/melanin-mondays-y9fc6-pambe-47hyf-genbd-z3jtg?format=ical",
+    "https://www.mocopridefamily.org/events/free-hivsti-testing-7ymkf-5ye54-s329d-rgpth-e9gcz-yxagd-3p45b-jnh5h-lmx8z-2zfaz-zy7em-bptbb-ppt6d-2hfxy-lx3b8-nrgdb-lcyha-e7dyh-lhpza-yykhj-6jd44-gekyd-gf6f2-f4wyb-bhefp-je3nn-llsfg-wt78c-an5ae?format=ical",
+    "https://www.mocopridefamily.org/events/free-yoga-class-dhbl4-6f5a9?format=ical",
+    "https://www.mocopridefamily.org/events/queer-dharma-edksn-hc9kz-fpew2-ce24j-gzk5h-h9ean-lzd7j?format=ical",
+    "https://www.mocopridefamily.org/events/bgfth2yfplgfzn7-6m2tr-hkfa7-mbj5l-2sk66-ldbss-cc526-s7etg-n8smf-56w6d-j7rfl-npp76-3hasr?format=ical",
+    "https://www.mocopridefamily.org/events/rea9m9sx8cd74rz-hat5s-3myrh-hb7ac-52596-f87kn-yj8ng-pjk9z-jc2d3-4bgxy?format=ical",
+    "https://www.mocopridefamily.org/events/melanin-mondays-y9fc6-pambe-47hyf-genbd-yddxk?format=ical",
+    "https://www.mocopridefamily.org/events/caregivers-of-trans-youth-support-group-4tabw-deh43-kr3db-5nm6m-6j7y8-k7xr3-gtc8l-gg7x2-yd9bn-363zz-tw7cz-k5tct-9psck-x9t5k-4wr44-emd4g-pw3gt-n2mkm-3ll3e-s8xp4-kzggj-ac3x7-7y4gh-8n5n6?format=ical",
+    "https://www.mocopridefamily.org/events/free-hivsti-testing-7ymkf-5ye54-s329d-rgpth-e9gcz-yxagd-3p45b-jnh5h-lmx8z-2zfaz-zy7em-bptbb-ppt6d-2hfxy-lx3b8-nrgdb-lcyha-e7dyh-lhpza-yykhj-6jd44-gekyd-gf6f2-f4wyb-bhefp-je3nn-llsfg-wt78c-an5ae-zmw6f?format=ical",
+    "https://www.mocopridefamily.org/events/queer-dharma-edksn-hc9kz-fpew2-ce24j-gzk5h-h9ean-lzd7j-pzbm7?format=ical",
+    "https://www.mocopridefamily.org/events/trans-maryland-2026-policy-meetings-2gmwp-lh897-3tda9-mjk59-mc88g-36x8a-6sf6n-tl6e5-gf257-ya9xp?format=ical",
+    "https://www.mocopridefamily.org/events/bgfth2yfplgfzn7-6m2tr-hkfa7-mbj5l-2sk66-ldbss-cc526-s7etg-n8smf-56w6d-j7rfl-npp76-3hasr-pe5ld?format=ical",
+    "https://www.mocopridefamily.org/events/virtual-training-marylands-commitment-to-veterans?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Host a Program",
+     "url": "https://www.mocopridefamily.org/host"
+    },
+    {
+     "text": "Suggest a Program",
+     "url": "https://www.mocopridefamily.org/suggestions"
+    },
+    {
+     "text": "Folder: \n ORGS & PROGRAMS",
+     "url": "https://www.mocopridefamily.org/orgs-programs"
+    },
+    {
+     "text": "",
+     "url": "https://www.mocopridefamily.org/events/melanin-mondays-y9fc6-pambe-47hyf-genbd"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Melanin%20Mondays&dates=20261130T230000Z/20261201T000000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mocopridefamily.org/events/melanin-mondays-y9fc6-pambe-47hyf-genbd?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mocopridefamily.org/events/free-hivsti-testing-7ymkf-5ye54-s329d-rgpth-e9gcz-yxagd-3p45b-jnh5h-lmx8z-2zfaz-zy7em-bptbb-ppt6d-2hfxy-lx3b8-nrgdb-lcyha-e7dyh-lhpza-yykhj-6jd44-gekyd-gf6f2-f4wyb-bhefp-je3nn-llsfg-wt78c"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Free%20HIV%2FSTI%20Testing&dates=20261201T170000Z/20261201T220000Z&location=4805%20Edgemoor%20Lane%2C%20Bethesda%2C%20MD%2C%2020814%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mocopridefamily.org/events/free-hivsti-testing-7ymkf-5ye54-s329d-rgpth-e9gcz-yxagd-3p45b-jnh5h-lmx8z-2zfaz-zy7em-bptbb-ppt6d-2hfxy-lx3b8-nrgdb-lcyha-e7dyh-lhpza-yykhj-6jd44-gekyd-gf6f2-f4wyb-bhefp-je3nn-llsfg-wt78c?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mocopridefamily.org/events/queer-dharma-edksn-hc9kz-fpew2-ce24j-gzk5h-h9ean"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Queer%20Dharma%3A%20weekly%20meditation%20group&dates=20261202T223000Z/20261203T000000Z&location=4805%20Edgemoor%20Lane%2C%20Bethesda%2C%20Maryland%2C%2020814%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mocopridefamily.org/events/queer-dharma-edksn-hc9kz-fpew2-ce24j-gzk5h-h9ean?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mocopridefamily.org/events/trans-maryland-2026-policy-meetings-2gmwp-lh897-3tda9-mjk59-mc88g-36x8a-6sf6n-tl6e5-gf257"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Trans%20Maryland%202026%20Policy%20Meetings&dates=20261202T230000Z/20261203T000000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mocopridefamily.org/events/trans-maryland-2026-policy-meetings-2gmwp-lh897-3tda9-mjk59-mc88g-36x8a-6sf6n-tl6e5-gf257?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mocopridefamily.org/events/bgfth2yfplgfzn7-6m2tr-hkfa7-mbj5l-2sk66-ldbss-cc526-s7etg-n8smf-56w6d-j7rfl-npp76"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=T4T%20Zoom%20Support%20Group&dates=20261202T233000Z/20261203T010000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mocopridefamily.org/events/bgfth2yfplgfzn7-6m2tr-hkfa7-mbj5l-2sk66-ldbss-cc526-s7etg-n8smf-56w6d-j7rfl-npp76?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mocopridefamily.org/events/3ewp78znjrkl9vhd35zslaijpkjs8m"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Resilience%20%26amp%3B%20Recovery%20Group&dates=20261203T230000Z/20261204T003000Z&location=4805%20Edgemoor%20Lane%2C%20Bethesda%2C%20Maryland%2C%2020814%2C%20United%20States"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mocopridefamily.org/events/3ewp78znjrkl9vhd35zslaijpkjs8m?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mocopridefamily.org/events/rea9m9sx8cd74rz-hat5s-3myrh-hb7ac-52596-f87kn-yj8ng-pjk9z-jc2d3-gjcxk-gxxtg-rl86b-9xf2a"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Hope%20%26amp%3B%20Support%20Circle&dates=20261204T000000Z/20261204T010000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.mocopridefamily.org/events/rea9m9sx8cd74rz-hat5s-3myrh-hb7ac-52596-f87kn-yj8ng-pjk9z-jc2d3-gjcxk-gxxtg-rl86b-9xf2a?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.mocopridefamily.org/events/policy-pride-pastries-activism-workshop-and-drag-brunch"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.mocopridefamily.org/orgs-programs",
+   "status": 200,
+   "final_url": "https://liveinyourtruth.org/inclusiveschools",
+   "title": "COALITION FOR INCLUSIVE SCHOOLS & COMMUNITIES \u2014 Live In Your Truth",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "EVENTS",
+     "url": "https://liveinyourtruth.org/events"
+    },
+    {
+     "text": "BOOK A BGMS PROGRAM",
+     "url": "https://liveinyourtruth.org/book-bgms"
+    },
+    {
+     "text": "PROGRAMS & OUTREACH COORDINATOR",
+     "url": "https://liveinyourtruth.org/joinus/programs-outreach-coordinator"
+    },
+    {
+     "text": "",
+     "url": "https://bsky.app/profile/liytprograms.bsky.social"
+    },
+    {
+     "text": "ECHO EVENT TOOLKIT",
+     "url": "https://charlotteswild.com/wp-content/uploads/Defending-Inclusive-Education-and-FReadom_.pdf"
+    },
+    {
+     "text": "JOIN US!",
+     "url": "https://liveinyourtruth.org/events/rallyprep"
+    },
+    {
+     "text": "LIYT PROGRAMS",
+     "url": "https://liveinyourtruth.org/liyt"
+    }
+   ],
+   "platform": "wordpress squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.mocopridefamily.org/events"
+}

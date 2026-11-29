@@ -1,0 +1,255 @@
+{
+ "row": "4",
+ "name": "Alexandria Friends Meeting at Woodlawn",
+ "seed_url": "https://woodlawnfriends.org/home/category/events/page/2",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:10Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15200b); www.bing.com 0 hits (200, 134858b); lite.duckduckgo.com 0 hits (202, 15230b)",
+ "probes": [
+  {
+   "url": "https://woodlawnfriends.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://woodlawnfriends.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://woodlawnfriends.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n\t\"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n<title>Alexandria Friends Meeting at Woodlawn</title>\n<meta http-equiv=\"content-type\" content=\"text/html; charset="
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://woodlawnfriends.org/home/category/events/page/2",
+   "status": 200,
+   "final_url": "https://woodlawnfriends.org/home/category/events/page/2/",
+   "title": "Events | Alexandria Friends Meeting at Woodlawn | Page 2",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://woodlawnfriends.org/home/feed/",
+    "https://woodlawnfriends.org/home/comments/feed/",
+    "https://woodlawnfriends.org/home/category/events/feed/",
+    "https://woodlawnfriends.org/home/wp-json/wp/v2/categories/6"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://woodlawnfriends.org/home/events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://woodlawnfriends.org/home/category/events/"
+    },
+    {
+     "text": "Sunday, 9/25: Reconnecting with Our Roots",
+     "url": "https://woodlawnfriends.org/home/events/2022/sunday-9-25-reconnecting-with-our-roots/"
+    },
+    {
+     "text": "3",
+     "url": "https://woodlawnfriends.org/home/category/events/page/3/"
+    },
+    {
+     "text": "17",
+     "url": "https://woodlawnfriends.org/home/category/events/page/17/"
+    },
+    {
+     "text": "Sunday, 1 February: Meetinghouse Closed",
+     "url": "https://woodlawnfriends.org/home/events/2026/2-1-meetinghouse-inaccessible/"
+    }
+   ],
+   "platform": "wordpress [WordPress 6.9.12]",
+   "error": ""
+  },
+  {
+   "url": "https://woodlawnfriends.org/",
+   "status": 200,
+   "final_url": "https://woodlawnfriends.org/",
+   "title": "Alexandria Friends Meeting at Woodlawn",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://woodlawnfriends.org/home/events/",
+   "status": 200,
+   "final_url": "https://woodlawnfriends.org/home/events/",
+   "title": "Events | Alexandria Friends Meeting at Woodlawn",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://woodlawnfriends.org/home/feed/",
+    "https://woodlawnfriends.org/home/comments/feed/",
+    "https://woodlawnfriends.org/home/events/feed/",
+    "https://woodlawnfriends.org/home/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwoodlawnfriends.org%2Fhome%2Fevents%2F",
+    "https://woodlawnfriends.org/home/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwoodlawnfriends.org%2Fhome%2Fevents%2F&format=xml",
+    "https://woodlawnfriends.org/home/wp-json/wp/v2/pages/6",
+    "https://calendar.google.com/calendar/embed?src=alexandriafriends36%40gmail.com&ctz=America%2FNew_York"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?src=alexandriafriends36%40gmail.com&ctz=America%2FNew_York"
+   ],
+   "event_links": [
+    {
+     "text": "Sunday, 1 February: Meetinghouse Closed",
+     "url": "https://woodlawnfriends.org/home/events/2026/2-1-meetinghouse-inaccessible/"
+    },
+    {
+     "text": "Sunday, 9/25: Reconnecting with Our Roots",
+     "url": "https://woodlawnfriends.org/home/events/2022/sunday-9-25-reconnecting-with-our-roots/"
+    }
+   ],
+   "platform": "wordpress [WordPress 6.9.12]",
+   "error": ""
+  },
+  {
+   "url": "https://woodlawnfriends.org/home/category/events/",
+   "status": 200,
+   "final_url": "https://woodlawnfriends.org/home/category/events/",
+   "title": "Events | Alexandria Friends Meeting at Woodlawn",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://woodlawnfriends.org/home/feed/",
+    "https://woodlawnfriends.org/home/comments/feed/",
+    "https://woodlawnfriends.org/home/category/events/feed/",
+    "https://woodlawnfriends.org/home/wp-json/wp/v2/categories/6"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://woodlawnfriends.org/home/events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://woodlawnfriends.org/home/category/events/"
+    },
+    {
+     "text": "Sunday, 1 February: Meetinghouse Closed",
+     "url": "https://woodlawnfriends.org/home/events/2026/2-1-meetinghouse-inaccessible/"
+    },
+    {
+     "text": "2",
+     "url": "https://woodlawnfriends.org/home/category/events/page/2/"
+    },
+    {
+     "text": "17",
+     "url": "https://woodlawnfriends.org/home/category/events/page/17/"
+    },
+    {
+     "text": "Sunday, 9/25: Reconnecting with Our Roots",
+     "url": "https://woodlawnfriends.org/home/events/2022/sunday-9-25-reconnecting-with-our-roots/"
+    }
+   ],
+   "platform": "wordpress [WordPress 6.9.12]",
+   "error": ""
+  },
+  {
+   "url": "https://woodlawnfriends.org/home/events/2022/sunday-9-25-reconnecting-with-our-roots/",
+   "status": 200,
+   "final_url": "https://woodlawnfriends.org/home/events/2022/sunday-9-25-reconnecting-with-our-roots/",
+   "title": "Sunday, 9/25: Reconnecting with Our Roots | Alexandria Friends Meeting at Woodlawn",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://woodlawnfriends.org/home/feed/",
+    "https://woodlawnfriends.org/home/comments/feed/",
+    "https://woodlawnfriends.org/home/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwoodlawnfriends.org%2Fhome%2Fevents%2F2022%2Fsunday-9-25-reconnecting-with-our-roots%2F",
+    "https://woodlawnfriends.org/home/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwoodlawnfriends.org%2Fhome%2Fevents%2F2022%2Fsunday-9-25-reconnecting-with-our-roots%2F&format=xml",
+    "https://woodlawnfriends.org/home/wp-json/wp/v2/posts/544"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://woodlawnfriends.org/home/events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://woodlawnfriends.org/home/category/events/"
+    },
+    {
+     "text": "Previous Post Silent Night: Candlelit Worship on Christmas E",
+     "url": "https://woodlawnfriends.org/home/events/2021/silent-night-candlelit-worship-on-christmas-eve/"
+    },
+    {
+     "text": "Sunday, 1 February: Meetinghouse Closed",
+     "url": "https://woodlawnfriends.org/home/events/2026/2-1-meetinghouse-inaccessible/"
+    }
+   ],
+   "platform": "wordpress [WordPress 6.9.12]",
+   "error": ""
+  },
+  {
+   "url": "https://woodlawnfriends.org/home/category/events/page/3/",
+   "status": 200,
+   "final_url": "https://woodlawnfriends.org/home/category/events/page/3/",
+   "title": "Events | Alexandria Friends Meeting at Woodlawn | Page 3",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://woodlawnfriends.org/home/feed/",
+    "https://woodlawnfriends.org/home/comments/feed/",
+    "https://woodlawnfriends.org/home/category/events/feed/",
+    "https://woodlawnfriends.org/home/wp-json/wp/v2/categories/6"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://woodlawnfriends.org/home/events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://woodlawnfriends.org/home/category/events/"
+    },
+    {
+     "text": "Silent Night: Candlelit Worship on Christmas Eve",
+     "url": "https://woodlawnfriends.org/home/events/2021/silent-night-candlelit-worship-on-christmas-eve/"
+    },
+    {
+     "text": "\u2190 Previous",
+     "url": "https://woodlawnfriends.org/home/category/events/page/2/"
+    },
+    {
+     "text": "4",
+     "url": "https://woodlawnfriends.org/home/category/events/page/4/"
+    },
+    {
+     "text": "17",
+     "url": "https://woodlawnfriends.org/home/category/events/page/17/"
+    },
+    {
+     "text": "Sunday, 1 February: Meetinghouse Closed",
+     "url": "https://woodlawnfriends.org/home/events/2026/2-1-meetinghouse-inaccessible/"
+    },
+    {
+     "text": "Sunday, 9/25: Reconnecting with Our Roots",
+     "url": "https://woodlawnfriends.org/home/events/2022/sunday-9-25-reconnecting-with-our-roots/"
+    }
+   ],
+   "platform": "wordpress [WordPress 6.9.12]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://woodlawnfriends.org/home/category/events/"
+}

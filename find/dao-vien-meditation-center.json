@@ -1,0 +1,44 @@
+{
+ "row": "32",
+ "name": "Dao Vien Meditation Center",
+ "seed_url": "http://daovientemple.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:14Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15090b); www.bing.com 0 hits (200, 135694b); lite.duckduckgo.com 0 hits (202, 15176b)",
+ "probes": [
+  {
+   "url": "http://daovientemple.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "http://daovientemple.com/events/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  },
+  {
+   "url": "http://daovientemple.com/?ical=1",
+   "status": "DNSError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://daovientemple.com",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "DNSError: Failed to perform, curl: (6) Could not resolve host: daovientemple.com (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html firs"
+  }
+ ],
+ "best_page": "http://daovientemple.com"
+}

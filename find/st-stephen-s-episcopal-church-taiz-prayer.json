@@ -1,0 +1,265 @@
+{
+ "row": "117",
+ "name": "St. Stephen's Episcopal Church Taiz\u00e9 Prayer",
+ "seed_url": "https://ststephens.com/event/taize",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:08Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133402b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://ststephens.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://ststephens.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n\t<link rel=\"profile\" href=\"http://gmpg.org/xfn/11\">\n\t<title>Events &#8211; St. Stephen&#039;s Episcopal Church</title>\n<meta name='robots' conten"
+  },
+  {
+   "url": "https://ststephens.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n\t<link rel=\"profile\" href=\"http://gmpg.org/xfn/11\">\n\t<title>St. Stephen&#039;s Episcopal Church</title>\n<meta name='robots' content='noindex, nof"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ststephens.com/event/taize",
+   "status": 200,
+   "final_url": "https://ststephens.com/event/taize/",
+   "title": "Taiz\u00e9 Prayer Service \u2013 St. Stephen's Episcopal Church",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ststephens.com/feed/",
+    "https://ststephens.com/comments/feed/",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2Fevent%2Ftaize%2F",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2Fevent%2Ftaize%2F&format=xml",
+    "https://ststephens.com/wp-json/wp/v2/event/6944"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "All  Events",
+     "url": "https://ststephens.com/events/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://ststephens.com/calendar/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://ststephens.com/",
+   "status": 200,
+   "final_url": "https://ststephens.com/",
+   "title": "St. Stephen's Episcopal Church",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ststephens.com/feed/",
+    "https://ststephens.com/comments/feed/",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2F",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2F&format=xml",
+    "https://ststephens.com/wp-json/wp/v2/pages/6"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "All  Events",
+     "url": "https://ststephens.com/events/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://ststephens.com/calendar/"
+    },
+    {
+     "text": "Nov 29",
+     "url": "https://ststephens.com/event/reflections-monasticism/"
+    },
+    {
+     "text": "Nov 29",
+     "url": "https://ststephens.com/event/advent-wreath/"
+    },
+    {
+     "text": "Nov 29",
+     "url": "https://ststephens.com/event/fnk-11-29/"
+    },
+    {
+     "text": "More Events +",
+     "url": "https://ststephens.com/events"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://ststephens.com/events/",
+   "status": 200,
+   "final_url": "https://ststephens.com/events/",
+   "title": "Events \u2013 St. Stephen's Episcopal Church",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ststephens.com/feed/",
+    "https://ststephens.com/comments/feed/",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2Fevents%2F",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2Fevents%2F&format=xml",
+    "https://ststephens.com/wp-json/wp/v2/pages/1024"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://ststephens.com/calendar/"
+    },
+    {
+     "text": "Nov 29",
+     "url": "https://ststephens.com/event/reflections-monasticism/"
+    },
+    {
+     "text": "Nov 29",
+     "url": "https://ststephens.com/event/advent-wreath/"
+    },
+    {
+     "text": "Nov 29",
+     "url": "https://ststephens.com/event/fnk-11-29/"
+    },
+    {
+     "text": "Nov 30",
+     "url": "https://ststephens.com/event/women-certain-age/"
+    },
+    {
+     "text": "Dec 4",
+     "url": "https://ststephens.com/event/senior-luncheon/"
+    },
+    {
+     "text": "Dec 6",
+     "url": "https://ststephens.com/event/forum-12-6-2026/"
+    },
+    {
+     "text": "Dec 6",
+     "url": "https://ststephens.com/event/st-nicholas/"
+    },
+    {
+     "text": "Dec 7",
+     "url": "https://ststephens.com/event/crafting/"
+    },
+    {
+     "text": "Dec 11",
+     "url": "https://ststephens.com/event/lessons-carols/"
+    },
+    {
+     "text": "Dec 12",
+     "url": "https://ststephens.com/event/women-12-12-2026/"
+    },
+    {
+     "text": "2",
+     "url": "https://ststephens.com/events/page/2/"
+    },
+    {
+     "text": "3",
+     "url": "https://ststephens.com/events/page/3/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://ststephens.com/calendar/",
+   "status": 200,
+   "final_url": "https://ststephens.com/calendar/",
+   "title": "Calendar \u2013 St. Stephen's Episcopal Church",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ststephens.com/feed/",
+    "https://ststephens.com/comments/feed/",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2Fcalendar%2F",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2Fcalendar%2F&format=xml",
+    "https://ststephens.com/wp-json/wp/v2/pages/563",
+    "https://calendar.google.com/calendar/embed?src=ststephens.com_4ebi3uf1b8fv4mts9i83ibjabc%40group.calendar.google.com&ctz=America%2FChicago"
+   ],
+   "iframes": [
+    "https://calendar.google.com/calendar/embed?src=ststephens.com_4ebi3uf1b8fv4mts9i83ibjabc%40group.calendar.google.com&ctz=America%2FChicago"
+   ],
+   "event_links": [
+    {
+     "text": "All  Events",
+     "url": "https://ststephens.com/events/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://ststephens.com/event/reflections-monasticism/",
+   "status": 200,
+   "final_url": "https://ststephens.com/event/reflections-monasticism/",
+   "title": "Reflections on Monastic Life \u2013 St. Stephen's Episcopal Church",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ststephens.com/feed/",
+    "https://ststephens.com/comments/feed/",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2Fevent%2Freflections-monasticism%2F",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2Fevent%2Freflections-monasticism%2F&format=xml",
+    "https://ststephens.com/wp-json/wp/v2/event/9481"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "All  Events",
+     "url": "https://ststephens.com/events/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://ststephens.com/calendar/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://ststephens.com/event/advent-wreath/",
+   "status": 200,
+   "final_url": "https://ststephens.com/event/advent-wreath/",
+   "title": "Advent Wreath Making \u2013 St. Stephen's Episcopal Church",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ststephens.com/feed/",
+    "https://ststephens.com/comments/feed/",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2Fevent%2Fadvent-wreath%2F",
+    "https://ststephens.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fststephens.com%2Fevent%2Fadvent-wreath%2F&format=xml",
+    "https://ststephens.com/wp-json/wp/v2/event/3282"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "All  Events",
+     "url": "https://ststephens.com/events/"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://ststephens.com/calendar/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://ststephens.com/events/"
+}

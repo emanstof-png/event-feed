@@ -1,0 +1,371 @@
+{
+ "row": "14",
+ "name": "Bethesda Friends Meeting",
+ "seed_url": "https://bethesdafriends.org/bulletin-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15208b); www.bing.com 0 hits (200, 121305b); lite.duckduckgo.com 0 hits (202, 15172b)",
+ "probes": [
+  {
+   "url": "https://bethesdafriends.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://bethesdafriends.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7 ]><html lang=\"en\" class=\"no-js ie6 \"><![endif]-->\n<!--[if IE 7 ]><html lang=\"en\" class=\"no-js ie7 \"> <![endif]-->\n<!--[if IE 8 ]><html lang=\"en\" class=\"no-js ie8 \"> <![endif]-->\n<!--[if IE 9 ]><html lang=\"en\" class=\"no-js ie9 \"><![endif]-->\n<!--[if (gt IE 9)|!(IE)]><!"
+  },
+  {
+   "url": "https://bethesdafriends.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<!--[if lt IE 7 ]><html lang=\"en\" class=\"no-js ie6 \"><![endif]-->\n<!--[if IE 7 ]><html lang=\"en\" class=\"no-js ie7 \"> <![endif]-->\n<!--[if IE 8 ]><html lang=\"en\" class=\"no-js ie8 \"> <![endif]-->\n<!--[if IE 9 ]><html lang=\"en\" class=\"no-js ie9 \"><![endif]-->\n<!--[if (gt IE 9)|!(IE)]><!"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bethesdafriends.org/bulletin-events",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  },
+  {
+   "url": "https://bethesdafriends.org/",
+   "status": 200,
+   "final_url": "https://bethesdafriends.org/",
+   "title": "Bethesda Friends Meeting - Home",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/mAb9b_vbgXQ?si=Pqiexn8M-4hJnhqy"
+   ],
+   "event_links": [
+    {
+     "text": "Events Calendar (month in advance)",
+     "url": "https://bethesdafriends.org/events"
+    },
+    {
+     "text": "Weekly, Monthly, Yearly Events",
+     "url": "https://bethesdafriends.org/weekly-bulletin-events"
+    },
+    {
+     "text": "Sunday Schedule",
+     "url": "https://bethesdafriends.org/Sunday-Schedule"
+    },
+    {
+     "text": "K-8: Youth Program",
+     "url": "https://bethesdafriends.org/Religious-Education-K-8"
+    },
+    {
+     "text": "Youth Program Activities",
+     "url": "https://bethesdafriends.org/FDS-activities"
+    },
+    {
+     "text": "Adult Programs",
+     "url": "https://bethesdafriends.org/Adult-Religious-Education-Programs"
+    },
+    {
+     "text": "Calendar-Events-List Serv",
+     "url": "https://bethesdafriends.org/Calendar-Events-Listserv"
+    },
+    {
+     "text": "Worship for Newcomers",
+     "url": "https://www.fgcquaker.org/fgcresources/new-quaker-hub/events-for-newcomers/"
+    },
+    {
+     "text": "Meeting for Worship + Youth/Child Care",
+     "url": "https://bethesdafriends.org/event-6652355"
+    },
+    {
+     "text": "Coordinating Gathering (hybrid)",
+     "url": "https://bethesdafriends.org/event-6652277"
+    },
+    {
+     "text": "Think Like a Stoic: Ancient Wisdom for Today\u2019s World (sessio",
+     "url": "https://bethesdafriends.org/event-6799150"
+    },
+    {
+     "text": "Mid-week Meeting for Worship",
+     "url": "https://bethesdafriends.org/event-6830529"
+    }
+   ],
+   "platform": "wild apricot",
+   "error": ""
+  },
+  {
+   "url": "https://bethesdafriends.org/events",
+   "status": 200,
+   "final_url": "https://bethesdafriends.org/events",
+   "title": "Bethesda Friends Meeting - Events Calendar (month in advance)",
+   "dates": 2635,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://bethesdafriends.org/events/RSS"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events Calendar (month in advance)",
+     "url": "https://bethesdafriends.org/events"
+    },
+    {
+     "text": "Weekly, Monthly, Yearly Events",
+     "url": "https://bethesdafriends.org/weekly-bulletin-events"
+    },
+    {
+     "text": "Sunday Schedule",
+     "url": "https://bethesdafriends.org/Sunday-Schedule"
+    },
+    {
+     "text": "K-8: Youth Program",
+     "url": "https://bethesdafriends.org/Religious-Education-K-8"
+    },
+    {
+     "text": "Youth Program Activities",
+     "url": "https://bethesdafriends.org/FDS-activities"
+    },
+    {
+     "text": "Adult Programs",
+     "url": "https://bethesdafriends.org/Adult-Religious-Education-Programs"
+    },
+    {
+     "text": "Calendar-Events-List Serv",
+     "url": "https://bethesdafriends.org/Calendar-Events-Listserv"
+    },
+    {
+     "text": "Switch to Calendar View",
+     "url": "https://bethesdafriends.org/events?EventViewMode=1&EventListViewMode=2"
+    },
+    {
+     "text": "Quaker Book Group",
+     "url": "https://bethesdafriends.org/event-6702710"
+    },
+    {
+     "text": "Think Like a Stoic: Ancient Wisdom for Today\u2019s World",
+     "url": "https://bethesdafriends.org/event-6799150"
+    },
+    {
+     "text": "Meeting for Worship + Youth/Child Care",
+     "url": "https://bethesdafriends.org/event-6652355"
+    },
+    {
+     "text": "Coordinating Gathering (hybrid)",
+     "url": "https://bethesdafriends.org/event-6652277"
+    },
+    {
+     "text": "Mid-week Meeting for Worship",
+     "url": "https://bethesdafriends.org/event-6830529"
+    },
+    {
+     "text": "Meeting for Worship with a Concern for Business",
+     "url": "https://bethesdafriends.org/event-6652281"
+    },
+    {
+     "text": "Meeting for Worship + FDS + Child Care",
+     "url": "https://bethesdafriends.org/event-6652345"
+    },
+    {
+     "text": "Getting to Know You",
+     "url": "https://bethesdafriends.org/event-6880945"
+    },
+    {
+     "text": "Mid-week Meeting for Worship",
+     "url": "https://bethesdafriends.org/event-6830530"
+    },
+    {
+     "text": "Meeting for Worship + Youth/Child Care",
+     "url": "https://bethesdafriends.org/event-6652356"
+    },
+    {
+     "text": "BFM Christmas Pageant & Celebration",
+     "url": "https://bethesdafriends.org/event-6714879"
+    },
+    {
+     "text": "Candlelight Worship",
+     "url": "https://bethesdafriends.org/event-6714878"
+    },
+    {
+     "text": "Mid-week Meeting for Worship",
+     "url": "https://bethesdafriends.org/event-6830531"
+    },
+    {
+     "text": "Meeting for Worship + Youth/Child Care",
+     "url": "https://bethesdafriends.org/event-6652347"
+    },
+    {
+     "text": "Mid-week Meeting for Worship",
+     "url": "https://bethesdafriends.org/event-6830532"
+    },
+    {
+     "text": "Meeting for Worship + Youth/Child Care",
+     "url": "https://bethesdafriends.org/event-6652357"
+    },
+    {
+     "text": "Coordinating Gathering (hybrid)",
+     "url": "https://bethesdafriends.org/event-6652278"
+    }
+   ],
+   "platform": "wild apricot",
+   "error": ""
+  },
+  {
+   "url": "https://bethesdafriends.org/weekly-bulletin-events",
+   "status": 200,
+   "final_url": "https://bethesdafriends.org/weekly-bulletin-events",
+   "title": "Bethesda Friends Meeting - Weekly, Monthly, Yearly Events",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events Calendar (month in advance)",
+     "url": "https://bethesdafriends.org/events"
+    },
+    {
+     "text": "Weekly, Monthly, Yearly Events",
+     "url": "https://bethesdafriends.org/weekly-bulletin-events"
+    },
+    {
+     "text": "Sunday Schedule",
+     "url": "https://bethesdafriends.org/Sunday-Schedule"
+    },
+    {
+     "text": "K-8: Youth Program",
+     "url": "https://bethesdafriends.org/Religious-Education-K-8"
+    },
+    {
+     "text": "Youth Program Activities",
+     "url": "https://bethesdafriends.org/FDS-activities"
+    },
+    {
+     "text": "Adult Programs",
+     "url": "https://bethesdafriends.org/Adult-Religious-Education-Programs"
+    },
+    {
+     "text": "Calendar-Events-List Serv",
+     "url": "https://bethesdafriends.org/Calendar-Events-Listserv"
+    },
+    {
+     "text": "Events Calendar",
+     "url": "https://bethesdafriends.org/events?EventViewMode=1&EventListViewMode=2"
+    }
+   ],
+   "platform": "wild apricot",
+   "error": ""
+  },
+  {
+   "url": "https://bethesdafriends.org/Sunday-Schedule",
+   "status": 200,
+   "final_url": "https://bethesdafriends.org/Sunday-Schedule",
+   "title": "Bethesda Friends Meeting - Sunday Schedule",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events Calendar (month in advance)",
+     "url": "https://bethesdafriends.org/events"
+    },
+    {
+     "text": "Weekly, Monthly, Yearly Events",
+     "url": "https://bethesdafriends.org/weekly-bulletin-events"
+    },
+    {
+     "text": "Sunday Schedule",
+     "url": "https://bethesdafriends.org/Sunday-Schedule"
+    },
+    {
+     "text": "K-8: Youth Program",
+     "url": "https://bethesdafriends.org/Religious-Education-K-8"
+    },
+    {
+     "text": "Youth Program Activities",
+     "url": "https://bethesdafriends.org/FDS-activities"
+    },
+    {
+     "text": "Adult Programs",
+     "url": "https://bethesdafriends.org/Adult-Religious-Education-Programs"
+    },
+    {
+     "text": "Calendar-Events-List Serv",
+     "url": "https://bethesdafriends.org/Calendar-Events-Listserv"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://bethesdafriends.org/Calendar"
+    }
+   ],
+   "platform": "wild apricot",
+   "error": ""
+  },
+  {
+   "url": "https://bethesdafriends.org/Religious-Education-K-8",
+   "status": 200,
+   "final_url": "https://bethesdafriends.org/Religious-Education-K-8",
+   "title": "Bethesda Friends Meeting - K-8: Youth Program",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/_zIlBSnFcT0"
+   ],
+   "event_links": [
+    {
+     "text": "Events Calendar (month in advance)",
+     "url": "https://bethesdafriends.org/events"
+    },
+    {
+     "text": "Weekly, Monthly, Yearly Events",
+     "url": "https://bethesdafriends.org/weekly-bulletin-events"
+    },
+    {
+     "text": "Sunday Schedule",
+     "url": "https://bethesdafriends.org/Sunday-Schedule"
+    },
+    {
+     "text": "K-8: Youth Program",
+     "url": "https://bethesdafriends.org/Religious-Education-K-8"
+    },
+    {
+     "text": "Youth Program Activities",
+     "url": "https://bethesdafriends.org/FDS-activities"
+    },
+    {
+     "text": "Adult Programs",
+     "url": "https://bethesdafriends.org/Adult-Religious-Education-Programs"
+    },
+    {
+     "text": "Calendar-Events-List Serv",
+     "url": "https://bethesdafriends.org/Calendar-Events-Listserv"
+    },
+    {
+     "text": "Youth Safety Policy\u00a0and the Youth Program Procedural Manual",
+     "url": "https://bethesdafriends.org/Children#safety"
+    }
+   ],
+   "platform": "wild apricot",
+   "error": ""
+  }
+ ],
+ "best_page": "https://bethesdafriends.org/events"
+}

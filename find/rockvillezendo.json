@@ -1,0 +1,71 @@
+{
+ "row": "103",
+ "name": "RockvilleZendo",
+ "seed_url": "https://rockvillezendo.wordpress.com/saturday-morning-meditation-at-the-rockville-zendo",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:58Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131761b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://rockvillezendo.wordpress.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://rockvillezendo.wordpress.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://rockvillezendo.wordpress.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<link rel=\"profile\" href=\"http://gmpg.org/xfn/11\">\n\n<title>RockvilleZendo &#8211; Zen practice/instruction in Rockville MD</title>\n<meta name='robots' content='max-imag"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://rockvillezendo.wordpress.com/saturday-morning-meditation-at-the-rockville-zendo",
+   "status": 200,
+   "final_url": "https://rockvillezendo.wordpress.com/saturday-morning-meditation-at-the-rockville-zendo/",
+   "title": "Saturday Morning Meditation \u2013 RockvilleZendo",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://rockvillezendo.wordpress.com/feed/",
+    "https://rockvillezendo.wordpress.com/comments/feed/",
+    "https://public-api.wordpress.com/oembed/?format=json&url=https%3A%2F%2Frockvillezendo.wordpress.com%2Fsaturday-morning-meditation-at-the-rockville-zendo%2F&for=wpcom-auto-discovery",
+    "https://public-api.wordpress.com/oembed/?format=xml&url=https%3A%2F%2Frockvillezendo.wordpress.com%2Fsaturday-morning-meditation-at-the-rockville-zendo%2F&for=wpcom-auto-discovery"
+   ],
+   "iframes": [
+    "https://widgets.wp.com/likes/master.html?ver=20261128#ver=20261128"
+   ],
+   "event_links": [],
+   "platform": "wordpress [WordPress.com]",
+   "error": ""
+  },
+  {
+   "url": "https://rockvillezendo.wordpress.com/",
+   "status": 200,
+   "final_url": "https://rockvillezendo.wordpress.com/",
+   "title": "RockvilleZendo \u2013 Zen practice/instruction in Rockville MD",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://rockvillezendo.wordpress.com/feed/",
+    "https://rockvillezendo.wordpress.com/comments/feed/",
+    "https://public-api.wordpress.com/oembed/?format=json&url=https%3A%2F%2Frockvillezendo.wordpress.com%2F&for=wpcom-auto-discovery",
+    "https://public-api.wordpress.com/oembed/?format=xml&url=https%3A%2F%2Frockvillezendo.wordpress.com%2F&for=wpcom-auto-discovery"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [WordPress.com]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://rockvillezendo.wordpress.com/saturday-morning-meditation-at-the-rockville-zendo"
+}

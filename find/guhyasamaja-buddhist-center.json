@@ -1,0 +1,268 @@
+{
+ "row": "45",
+ "name": "Guhyasamaja Buddhist Center",
+ "seed_url": "http://guhyasamaja.org/index.php/classes-events/calendar",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:21Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 120890b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "http://guhyasamaja.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "http://guhyasamaja.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "http://guhyasamaja.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://guhyasamaja.org/index.php/classes-events/calendar",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  },
+  {
+   "url": "http://guhyasamaja.org/",
+   "status": 200,
+   "final_url": "https://www.guhyasamaja.org/",
+   "title": "Guhyasamaja Buddhist Center",
+   "dates": 46,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.guhyasamaja.org/calendar"
+    },
+    {
+     "text": "Folder: \n Classes & Events",
+     "url": "https://www.guhyasamaja.org/classes-events"
+    },
+    {
+     "text": "Dec \n 1",
+     "url": "https://www.guhyasamaja.org/events-schedule/introduction-to-discovering-buddhism-db-hmy5b-awkbf-mzzlb-d4kej-alr9z-54nz8-cjw29-ewlpl-j79le"
+    },
+    {
+     "text": "Dec \n 3",
+     "url": "https://www.guhyasamaja.org/events-schedule/3yykykgmmw6m8m7-fxg5w-7dnas-849yn-c66ff-p9ert-btmw3-t3cd5-nntzk-6bmnc-bcsa3-cdr5b-bza9d-xayfh-2rakr-t5ebh-ktw7j-l8ddh"
+    },
+    {
+     "text": "Dec \n 5",
+     "url": "https://www.guhyasamaja.org/events-schedule/ornament-for-clear-realization-m6bsj-d6j2p-95g27-l5aw4-wbke7-lpyml-4azee-yd9dw-wxpl5-9xr4h-h27fl-axzzp-6d6cy-bw5ct-tnyfz-nyx4n-7pclc-lx5ba-efanj-6lbjf-dj4ec-bwrcn-sey5r-w5ykd-s24cr-9rp3r"
+    },
+    {
+     "text": "Dec \n 5",
+     "url": "https://www.guhyasamaja.org/events-schedule/lama-tsongkhapa-day"
+    },
+    {
+     "text": "Dec \n 8",
+     "url": "https://www.guhyasamaja.org/events-schedule/introduction-to-discovering-buddhism-db-hmy5b-awkbf-mzzlb-d4kej-alr9z-54nz8-cjw29-ewlpl-j79le-w8pyc"
+    },
+    {
+     "text": "Dec \n 10",
+     "url": "https://www.guhyasamaja.org/events-schedule/3yykykgmmw6m8m7-fxg5w-7dnas-849yn-c66ff-p9ert-btmw3-t3cd5-nntzk-6bmnc-bcsa3-cdr5b-bza9d-xayfh-2rakr-t5ebh-ktw7j-l8ddh-4l5hw"
+    },
+    {
+     "text": "Dec \n 13",
+     "url": "https://www.guhyasamaja.org/events-schedule/introduction-to-buddhism-1-p2spk-w98ey-p7l42-43y54-azy5l-knp6r"
+    },
+    {
+     "text": "Dec \n 17",
+     "url": "https://www.guhyasamaja.org/events-schedule/3yykykgmmw6m8m7-fxg5w-7dnas-849yn-c66ff-p9ert-btmw3-t3cd5-nntzk-6bmnc-bcsa3-cdr5b-bza9d-xayfh-2rakr-t5ebh-ktw7j-l8ddh-4l5hw-49j5z"
+    },
+    {
+     "text": "Dec \n 19",
+     "url": "https://www.guhyasamaja.org/events-schedule/ornament-for-clear-realization-m6bsj-d6j2p-95g27-l5aw4-wbke7-lpyml-4azee-yd9dw-wxpl5-9xr4h-h27fl-axzzp-6d6cy-bw5ct-tnyfz-nyx4n-7pclc-4f3cf-jaceh-4tzdl-kmt5k-93n63-b5tx6-mmmtr-yw3wc-b9yh3"
+    },
+    {
+     "text": "Dec \n 20",
+     "url": "https://www.guhyasamaja.org/events-schedule/introduction-to-buddhism-1-p2spk-w98ey-p7l42-43y54-azy5l-knp6r-phb5h"
+    },
+    {
+     "text": "Dec \n 24",
+     "url": "https://www.guhyasamaja.org/events-schedule/3yykykgmmw6m8m7-fxg5w-7dnas-849yn-c66ff-p9ert-btmw3-t3cd5-nntzk-6bmnc-bcsa3-cdr5b-bza9d-xayfh-2rakr-t5ebh-ktw7j-l8ddh-4l5hw-49j5z-fm35b"
+    },
+    {
+     "text": "Jan \n 2",
+     "url": "https://www.guhyasamaja.org/events-schedule/vajrayogini-day-practice-session"
+    },
+    {
+     "text": "Jan \n 23",
+     "url": "https://www.guhyasamaja.org/events-schedule/geshe-sherab"
+    },
+    {
+     "text": "Jan \n 24",
+     "url": "https://www.guhyasamaja.org/events-schedule/geshe-sherab-f3wlf"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.guhyasamaja.org/calendar",
+   "status": 200,
+   "final_url": "https://www.guhyasamaja.org/calendar",
+   "title": "Calendar | Join Our Dharna Community Today \u2014 Guhyasamaja Buddhist Center",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Folder: \n Classes & Events",
+     "url": "https://www.guhyasamaja.org/classes-events"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.guhyasamaja.org/classes-events",
+   "status": 200,
+   "final_url": "https://www.guhyasamaja.org/introductory-classes",
+   "title": "Introductory classes | Begin Your Practice Today \u2014 Guhyasamaja Buddhist Center",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.guhyasamaja.org/calendar"
+    },
+    {
+     "text": "Folder: \n Classes & Events",
+     "url": "https://www.guhyasamaja.org/classes-events"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.guhyasamaja.org/events-schedule/introduction-to-discovering-buddhism-db-hmy5b-awkbf-mzzlb-d4kej-alr9z-54nz8-cjw29-ewlpl-j79le",
+   "status": 200,
+   "final_url": "https://www.guhyasamaja.org/events-schedule/introduction-to-discovering-buddhism-db-hmy5b-awkbf-mzzlb-d4kej-alr9z-54nz8-cjw29-ewlpl-j79le",
+   "title": "DB2 - How to Meditate \u2014 Guhyasamaja Buddhist Center",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "DB2 - How to Meditate \u2014 Guhyasamaja Buddhist Center",
+     "start": "2026-12-01T19:00:00-0500",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.guhyasamaja.org/events-schedule/introduction-to-discovering-buddhism-db-hmy5b-awkbf-mzzlb-d4kej-alr9z-54nz8-cjw29-ewlpl-j79le?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.guhyasamaja.org/calendar"
+    },
+    {
+     "text": "Folder: \n Classes & Events",
+     "url": "https://www.guhyasamaja.org/classes-events"
+    },
+    {
+     "text": "Back to All Events",
+     "url": "https://www.guhyasamaja.org/events-schedule"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=DB2%20-%20How%20to%20Meditate&dates=20261202T000000Z/20261202T013000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.guhyasamaja.org/events-schedule/introduction-to-discovering-buddhism-db-hmy5b-awkbf-mzzlb-d4kej-alr9z-54nz8-cjw29-ewlpl-j79le?format=ical"
+    },
+    {
+     "text": "Previous \n Previous \n November 26 \n North American Community",
+     "url": "https://www.guhyasamaja.org/events-schedule/3yykykgmmw6m8m7-fxg5w-7dnas-849yn-c66ff-p9ert-btmw3-t3cd5-nntzk-6bmnc-bcsa3-cdr5b-bza9d-xayfh-2rakr-t5ebh-ktw7j"
+    },
+    {
+     "text": "Next \n Next \n December 3 \n North American Community Prayers",
+     "url": "https://www.guhyasamaja.org/events-schedule/3yykykgmmw6m8m7-fxg5w-7dnas-849yn-c66ff-p9ert-btmw3-t3cd5-nntzk-6bmnc-bcsa3-cdr5b-bza9d-xayfh-2rakr-t5ebh-ktw7j-l8ddh"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.guhyasamaja.org/events-schedule/3yykykgmmw6m8m7-fxg5w-7dnas-849yn-c66ff-p9ert-btmw3-t3cd5-nntzk-6bmnc-bcsa3-cdr5b-bza9d-xayfh-2rakr-t5ebh-ktw7j-l8ddh",
+   "status": 200,
+   "final_url": "https://www.guhyasamaja.org/events-schedule/3yykykgmmw6m8m7-fxg5w-7dnas-849yn-c66ff-p9ert-btmw3-t3cd5-nntzk-6bmnc-bcsa3-cdr5b-bza9d-xayfh-2rakr-t5ebh-ktw7j-l8ddh",
+   "title": "North American Community Prayers  \u2014 Guhyasamaja Buddhist Center",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "North American Community Prayers  \u2014 Guhyasamaja Buddhist Center",
+     "start": "2026-12-03T11:00:00-0500",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.guhyasamaja.org/events-schedule/3yykykgmmw6m8m7-fxg5w-7dnas-849yn-c66ff-p9ert-btmw3-t3cd5-nntzk-6bmnc-bcsa3-cdr5b-bza9d-xayfh-2rakr-t5ebh-ktw7j-l8ddh?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.guhyasamaja.org/calendar"
+    },
+    {
+     "text": "Folder: \n Classes & Events",
+     "url": "https://www.guhyasamaja.org/classes-events"
+    },
+    {
+     "text": "Back to All Events",
+     "url": "https://www.guhyasamaja.org/events-schedule"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=North%20American%20Community%20Prayers%20&dates=20261203T160000Z/20261203T164500Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.guhyasamaja.org/events-schedule/3yykykgmmw6m8m7-fxg5w-7dnas-849yn-c66ff-p9ert-btmw3-t3cd5-nntzk-6bmnc-bcsa3-cdr5b-bza9d-xayfh-2rakr-t5ebh-ktw7j-l8ddh?format=ical"
+    },
+    {
+     "text": "Previous \n Previous \n December 1 \n DB2 - How to Meditate",
+     "url": "https://www.guhyasamaja.org/events-schedule/introduction-to-discovering-buddhism-db-hmy5b-awkbf-mzzlb-d4kej-alr9z-54nz8-cjw29-ewlpl-j79le"
+    },
+    {
+     "text": "Next \n Next \n December 5 \n Shantideva\u2019s Guide to the Bodhisa",
+     "url": "https://www.guhyasamaja.org/events-schedule/ornament-for-clear-realization-m6bsj-d6j2p-95g27-l5aw4-wbke7-lpyml-4azee-yd9dw-wxpl5-9xr4h-h27fl-axzzp-6d6cy-bw5ct-tnyfz-nyx4n-7pclc-lx5ba-efanj-6lbjf-dj4ec-bwrcn-sey5r-w5ykd-s24cr-9rp3r"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "http://guhyasamaja.org/"
+}

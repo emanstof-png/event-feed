@@ -1,0 +1,76 @@
+{
+ "row": "71",
+ "name": "Meditation Center of D.C. (Middle Way)",
+ "seed_url": "https://meditationdc.org/calendar",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:38Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129877b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.franklinkseastfalls.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.franklinkseastfalls.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.franklinkseastfalls.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html>\n<head>\n    <meta charset=\"utf-8\">\n    <title>Site is created successfully! </title>\n    <style>\n        .container {\n            width: 60%;\n            margin: 10% auto 0;\n            background-color: #f0f0f0;\n            padding: 2% 5%;\n            border-radius: 10px\n     "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://meditationdc.org/calendar",
+   "status": 200,
+   "final_url": "https://www.franklinkseastfalls.com/gallery/",
+   "title": "Kumpulan Slot Gacor Yang Sedang Ramai Dimainkan Member Dewi11 Malam Ini",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://creativecdn.com/tags/v1-booking?type=iframe&id=pr__offer_368808&id=pr__uid_00697481ac37b506dd9641b95b298e2a83_1769241600&id=pr__custom_type_Stays&id=pr__custom_lang_en&id=pr__custom_country_kh&id=pr__custom_genius_0&id=pr__custom_destination_to-Medan%2C%20North%20Sumatra%2C%20Indonesia&id=pr__custom_adults_2&id=pr__custom_children_-1&id=pr__custom_rooms_1&id=pr__custom_date_2026-01-24&id=pr__custom_returndate_2026-01-27&id=pr__custom_hotelscore_0&id=pr__custom_aid_397594&id=pr__custom_destid_368808&id=pr__custom_desttype_hotel&id=pr__custom_rtbhc_undefined&id=pr__lid_yLwItsYEHyRklnAB9gzC&su=https%3A%2F%2Fwww.booking.com%2Fhotel%2Fid%2Fsantika-premiere-dyandra-medan.html&sr=&ts=1769243090475",
+    "https://insight.adsrvr.org/track/cei?advertiser_id=iswcy2p&cookie_sync=1&upv=3.0.0&upid=skt925a&ref=https://www.franklinkseastfalls.com/gallery/?aid=397594&label=gog235jc-10CAEoggI46AdIM1gDaHiIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Aq2D0ssGwAIB0gIkMzk1ZTJkOWEtNmJiNy00NmM0LWE0NTktY2M0MzJjYTk0MDk32AIB4AIB&sid=41676555ce261f9654b84668672e7afa&all_sr_blocks=36880808_388172970_2_1_0_102771&checkin=2026-01-24&checkout=2026-01-27&dest_id=-2687472&dest_type=city&dist=0&group_adults=2&group_children=0&hapos=1&highlighted_blocks=36880808_388172970_2_1_0_102771&hpos=1&matching_block_id=36880808_388172970_2_1_0_102771&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&sr_pri_blocks=36880808_388172970_2_1_0_102771_265000000&srepoch=1769243087&srpvid=42cc3b25855a03a2&type=total&ucfs=1&",
+    "https://secure.booking.com/general.html?aid=397594&label=gog235jc-10CAEoggI46AdIM1gDaHiIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Aq2D0ssGwAIB0gIkMzk1ZTJkOWEtNmJiNy00NmM0LWE0NTktY2M0MzJjYTk0MDk32AIB4AIB&sid=41676555ce261f9654b84668672e7afa&srpvid=42cc3b25855a03a2&;tmpl=preload_assets"
+   ],
+   "event_links": [
+    {
+     "text": "Genius loyalty program",
+     "url": "https://www.booking.com/genius.html?label=gog235jc-10CAEoggI46AdIM1gDaHiIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Aq2D0ssGwAIB0gIkMzk1ZTJkOWEtNmJiNy00NmM0LWE0NTktY2M0MzJjYTk0MDk32AIB4AIB&aid=397594&sid=493a1263e69faed952be5af5e70fc80b"
+    },
+    {
+     "text": "Booking.com for Travel Agents",
+     "url": "https://www.booking.com/affiliate-program/v2/index.html?label=gog235jc-10CAEoggI46AdIM1gDaHiIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Aq2D0ssGwAIB0gIkMzk1ZTJkOWEtNmJiNy00NmM0LWE0NTktY2M0MzJjYTk0MDk32AIB4AIB&aid=397594&sid=493a1263e69faed952be5af5e70fc80b&utm_campaign=booking-footer&utm_content=travel-agents-link&utm_medium=referral&utm_source=booking.com"
+    },
+    {
+     "text": "Become an affiliate",
+     "url": "https://www.booking.com/affiliate-program/v2/index.html?label=gog235jc-10CAEoggI46AdIM1gDaHiIAQGYATO4ARfIAQzYAQPoAQH4AQGIAgGoAgG4Aq2D0ssGwAIB0gIkMzk1ZTJkOWEtNmJiNy00NmM0LWE0NTktY2M0MzJjYTk0MDk32AIB4AIB&aid=397594&sid=493a1263e69faed952be5af5e70fc80b&utm_campaign=booking-footer&utm_content=become-an-affiliate-link&utm_medium=referral&utm_source=booking.com"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.franklinkseastfalls.com/",
+   "status": 200,
+   "final_url": "https://www.franklinkseastfalls.com/",
+   "title": "Site is created successfully!",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://meditationdc.org/calendar"
+}

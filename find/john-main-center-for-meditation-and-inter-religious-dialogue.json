@@ -1,0 +1,44 @@
+{
+ "row": "56",
+ "name": "John Main Center for Meditation and Inter-religious Dialogue",
+ "seed_url": "http://johnmaincenter.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:28Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131488b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "http://johnmaincenter.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "http://johnmaincenter.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "http://johnmaincenter.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://johnmaincenter.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  }
+ ],
+ "best_page": "http://johnmaincenter.org"
+}
