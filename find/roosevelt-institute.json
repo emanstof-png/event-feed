@@ -1,0 +1,374 @@
+{
+ "row": "85",
+ "name": "Roosevelt Institute",
+ "seed_url": "https://rooseveltinstitute.org/event",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:51Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133965b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://rooseveltinstitute.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://rooseveltinstitute.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html class=\"no-js institute\"\nlang=\"en-US\"  >\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"google\" value=\"notranslate\">\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg."
+  },
+  {
+   "url": "https://rooseveltinstitute.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html class=\"no-js institute\"\nlang=\"en-US\"  >\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"google\" value=\"notranslate\">\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://rooseveltinstitute.org/event",
+   "status": 200,
+   "final_url": "https://rooseveltinstitute.org/event/",
+   "title": "Events Archive - Roosevelt Institute",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://rooseveltinstitute.org/roosevelt-society/programs/"
+    },
+    {
+     "text": "Trainings and Events",
+     "url": "https://rooseveltinstitute.org/roosevelt-society/trainings-and-events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://rooseveltinstitute.org/events/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://rooseveltinstitute.org/past-events/"
+    },
+    {
+     "text": "Distinguished Public Service Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-distinguished-public-service-awards/"
+    },
+    {
+     "text": "Four Freedoms Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-four-freedoms-awards/"
+    },
+    {
+     "text": "From Election Victories to a Bold  Economic Agenda",
+     "url": "https://rooseveltinstitute.org/event/from-election-victories-to-a-bold-economic-agenda/"
+    },
+    {
+     "text": "Roosevelt Institute Book Club presents: Why Carbon Taxes Fai",
+     "url": "https://rooseveltinstitute.org/event/roosevelt-institute-book-club-presents-why-carbon-taxes-failed-by-daniel-driscoll/"
+    },
+    {
+     "text": "Taking Account: The Fed as a  Democratic Institution",
+     "url": "https://rooseveltinstitute.org/event/taking-account-the-fed-as-a-democratic-institution/"
+    },
+    {
+     "text": "Roosevelt Institute Book Club presents: Disposable Workers b",
+     "url": "https://rooseveltinstitute.org/event/roosevelt-institute-book-club-presents-disposable-workers-by-paul-osterman/"
+    },
+    {
+     "text": "2026 Roosevelt Network Fall  Policy Summit",
+     "url": "https://rooseveltinstitute.org/event/2026-fall-policy-summit/"
+    },
+    {
+     "text": "Whose Code Is It Anyway? Tax Reform as  Democracy Reform",
+     "url": "https://rooseveltinstitute.org/event/whose-code-is-it-anyway-tax-reform-as-democracy-reform/"
+    },
+    {
+     "text": "A Conversation About the Future of Social  Security Revenue",
+     "url": "https://rooseveltinstitute.org/event/a-conversation-about-the-future-of-social-security-revenue/"
+    },
+    {
+     "text": "Roosevelt Institute Book Club presents: The Wage Standard by",
+     "url": "https://rooseveltinstitute.org/event/roosevelt-institute-book-club-presents-the-wage-standard-by-arindrajit-dube/"
+    },
+    {
+     "text": "What Social Security\u2019s Shortfall Is Really Telling Us About ",
+     "url": "https://rooseveltinstitute.org/event/what-social-securitys-shortfall-is-really-telling-us-about-the-economy/"
+    },
+    {
+     "text": "Roosevelt Institute Book Club presents: Cleanup on Aisle Fiv",
+     "url": "https://rooseveltinstitute.org/event/roosevelt-institute-book-club-presents-cleanup-on-aisle-five-by-ann-larson/"
+    },
+    {
+     "text": "Page 2",
+     "url": "https://rooseveltinstitute.org/past-events/?sf_paged=2"
+    },
+    {
+     "text": "Page 3",
+     "url": "https://rooseveltinstitute.org/past-events/?sf_paged=3"
+    },
+    {
+     "text": "Page 4",
+     "url": "https://rooseveltinstitute.org/past-events/?sf_paged=4"
+    },
+    {
+     "text": "Page 8",
+     "url": "https://rooseveltinstitute.org/past-events/?sf_paged=8"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://rooseveltinstitute.org/",
+   "status": 200,
+   "final_url": "https://rooseveltinstitute.org/",
+   "title": "The Roosevelt Institute",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://rooseveltinstitute.org/roosevelt-society/programs/"
+    },
+    {
+     "text": "Trainings and Events",
+     "url": "https://rooseveltinstitute.org/roosevelt-society/trainings-and-events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://rooseveltinstitute.org/events/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://rooseveltinstitute.org/past-events/"
+    },
+    {
+     "text": "Distinguished Public Service Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-distinguished-public-service-awards/"
+    },
+    {
+     "text": "Four Freedoms Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-four-freedoms-awards/"
+    },
+    {
+     "text": "(Opens in a new window) \n\t\t\t\t\t\tRoosevelt Network",
+     "url": "https://rooseveltinstitute.org/program/roosevelt-network/"
+    },
+    {
+     "text": "(Opens in a new window) \n\t\t\t\t\t\tWorker Power and Economic Sec",
+     "url": "https://rooseveltinstitute.org/program/worker-power-and-economic-security/"
+    },
+    {
+     "text": "(Opens in a new window) \n\t\t\t\t\t\tInstitutional",
+     "url": "https://rooseveltinstitute.org/program/institutional/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://rooseveltinstitute.org/roosevelt-society/programs/",
+   "status": 200,
+   "final_url": "https://rooseveltinstitute.org/roosevelt-society/programs/",
+   "title": "Programs - Roosevelt Institute",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Trainings and Events",
+     "url": "https://rooseveltinstitute.org/roosevelt-society/trainings-and-events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://rooseveltinstitute.org/events/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://rooseveltinstitute.org/past-events/"
+    },
+    {
+     "text": "Distinguished Public Service Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-distinguished-public-service-awards/"
+    },
+    {
+     "text": "Four Freedoms Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-four-freedoms-awards/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://rooseveltinstitute.org/roosevelt-society/trainings-and-events/",
+   "status": 200,
+   "final_url": "https://rooseveltinstitute.org/roosevelt-society/trainings-and-events/",
+   "title": "Trainings and Events - Roosevelt Institute",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://rooseveltinstitute.org/roosevelt-society/programs/"
+    },
+    {
+     "text": "Events",
+     "url": "https://rooseveltinstitute.org/events/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://rooseveltinstitute.org/past-events/"
+    },
+    {
+     "text": "Distinguished Public Service Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-distinguished-public-service-awards/"
+    },
+    {
+     "text": "Four Freedoms Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-four-freedoms-awards/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://rooseveltinstitute.org/events/",
+   "status": 200,
+   "final_url": "https://rooseveltinstitute.org/events/",
+   "title": "Events - Roosevelt Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://rooseveltinstitute.org/roosevelt-society/programs/"
+    },
+    {
+     "text": "Trainings and Events",
+     "url": "https://rooseveltinstitute.org/roosevelt-society/trainings-and-events/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://rooseveltinstitute.org/past-events/"
+    },
+    {
+     "text": "Distinguished Public Service Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-distinguished-public-service-awards/"
+    },
+    {
+     "text": "Four Freedoms Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-four-freedoms-awards/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://rooseveltinstitute.org/past-events/",
+   "status": 200,
+   "final_url": "https://rooseveltinstitute.org/past-events/",
+   "title": "Past Events - Roosevelt Institute",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://rooseveltinstitute.org/roosevelt-society/programs/"
+    },
+    {
+     "text": "Trainings and Events",
+     "url": "https://rooseveltinstitute.org/roosevelt-society/trainings-and-events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://rooseveltinstitute.org/events/"
+    },
+    {
+     "text": "Distinguished Public Service Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-distinguished-public-service-awards/"
+    },
+    {
+     "text": "Four Freedoms Awards",
+     "url": "https://rooseveltinstitute.org/events/franklin-d-roosevelt-four-freedoms-awards/"
+    },
+    {
+     "text": "From Election Victories to a Bold  Economic Agenda",
+     "url": "https://rooseveltinstitute.org/event/from-election-victories-to-a-bold-economic-agenda/"
+    },
+    {
+     "text": "Roosevelt Institute Book Club presents: Why Carbon Taxes Fai",
+     "url": "https://rooseveltinstitute.org/event/roosevelt-institute-book-club-presents-why-carbon-taxes-failed-by-daniel-driscoll/"
+    },
+    {
+     "text": "Taking Account: The Fed as a  Democratic Institution",
+     "url": "https://rooseveltinstitute.org/event/taking-account-the-fed-as-a-democratic-institution/"
+    },
+    {
+     "text": "Roosevelt Institute Book Club presents: Disposable Workers b",
+     "url": "https://rooseveltinstitute.org/event/roosevelt-institute-book-club-presents-disposable-workers-by-paul-osterman/"
+    },
+    {
+     "text": "2026 Roosevelt Network Fall  Policy Summit",
+     "url": "https://rooseveltinstitute.org/event/2026-fall-policy-summit/"
+    },
+    {
+     "text": "Whose Code Is It Anyway? Tax Reform as  Democracy Reform",
+     "url": "https://rooseveltinstitute.org/event/whose-code-is-it-anyway-tax-reform-as-democracy-reform/"
+    },
+    {
+     "text": "A Conversation About the Future of Social  Security Revenue",
+     "url": "https://rooseveltinstitute.org/event/a-conversation-about-the-future-of-social-security-revenue/"
+    },
+    {
+     "text": "Roosevelt Institute Book Club presents: The Wage Standard by",
+     "url": "https://rooseveltinstitute.org/event/roosevelt-institute-book-club-presents-the-wage-standard-by-arindrajit-dube/"
+    },
+    {
+     "text": "What Social Security\u2019s Shortfall Is Really Telling Us About ",
+     "url": "https://rooseveltinstitute.org/event/what-social-securitys-shortfall-is-really-telling-us-about-the-economy/"
+    },
+    {
+     "text": "Roosevelt Institute Book Club presents: Cleanup on Aisle Fiv",
+     "url": "https://rooseveltinstitute.org/event/roosevelt-institute-book-club-presents-cleanup-on-aisle-five-by-ann-larson/"
+    },
+    {
+     "text": "Page 2",
+     "url": "https://rooseveltinstitute.org/past-events/?sf_paged=2"
+    },
+    {
+     "text": "Page 3",
+     "url": "https://rooseveltinstitute.org/past-events/?sf_paged=3"
+    },
+    {
+     "text": "Page 4",
+     "url": "https://rooseveltinstitute.org/past-events/?sf_paged=4"
+    },
+    {
+     "text": "Page 8",
+     "url": "https://rooseveltinstitute.org/past-events/?sf_paged=8"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://rooseveltinstitute.org/event"
+}

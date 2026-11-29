@@ -1,0 +1,171 @@
+{
+ "row": "113",
+ "name": "Gupta-Klinsky India Institute (JHU)",
+ "seed_url": "https://indiainstitute.jhu.edu/events-2025",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:09Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 124905b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://indiainstitute.jhu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://indiainstitute.jhu.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en\">\n\t<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n\t<meta name=\"mobile-web-app-capable\" content=\"yes\">\n\n\t\n\t\n\n\t<link rel=\"apple-touch-icon\" sizes"
+  },
+  {
+   "url": "https://indiainstitute.jhu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en\">\n\t<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n\t<meta name=\"mobile-web-app-capable\" content=\"yes\">\n\n\t\n\t\n\n\t<link rel=\"apple-touch-icon\" sizes"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://indiainstitute.jhu.edu/events-2025",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  },
+  {
+   "url": "https://indiainstitute.jhu.edu/",
+   "status": 200,
+   "final_url": "https://indiainstitute.jhu.edu/",
+   "title": "Gupta-Klinsky India Institute at Johns Hopkins University",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://indiainstitute.jhu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Findiainstitute.jhu.edu%2F",
+    "https://indiainstitute.jhu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Findiainstitute.jhu.edu%2F&format=xml",
+    "https://indiainstitute.jhu.edu/wp-json/wp/v2/pages/246"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Breakthrough Research Grants Program",
+     "url": "https://indiainstitute.jhu.edu/our-initiatives/breakthrough-research-grants-program/"
+    },
+    {
+     "text": "Events",
+     "url": "https://indiainstitute.jhu.edu/events/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://indiainstitute.jhu.edu/past-events/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://indiainstitute.jhu.edu/our-initiatives/breakthrough-research-grants-program/",
+   "status": 200,
+   "final_url": "https://indiainstitute.jhu.edu/our-initiatives/breakthrough-research-grants-program/",
+   "title": "Breakthrough Research Grants Program - Gupta-Klinsky India Institute at Johns Hopkins University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://indiainstitute.jhu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Findiainstitute.jhu.edu%2Four-initiatives%2Fbreakthrough-research-grants-program%2F",
+    "https://indiainstitute.jhu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Findiainstitute.jhu.edu%2Four-initiatives%2Fbreakthrough-research-grants-program%2F&format=xml",
+    "https://indiainstitute.jhu.edu/wp-json/wp/v2/pages/3670"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/S7oB7T4M350?si=9cTcIS3-Z8XNug7s"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://indiainstitute.jhu.edu/events/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://indiainstitute.jhu.edu/past-events/"
+    },
+    {
+     "text": "Eligibility Requirements",
+     "url": "https://indiainstitute.jhu.edu/our-initiatives/breakthrough-research-grants-program/eligibility-requirements/"
+    },
+    {
+     "text": "Project Timelines & Reporting Requirements",
+     "url": "https://indiainstitute.jhu.edu/our-initiatives/breakthrough-research-grants-program/full-proposal-requirements/"
+    },
+    {
+     "text": "Research Domains & Thematic Areas",
+     "url": "https://indiainstitute.jhu.edu/our-initiatives/breakthrough-research-grants-program/research-domains/"
+    },
+    {
+     "text": "Application Process & Review Criteria",
+     "url": "https://indiainstitute.jhu.edu/our-initiatives/breakthrough-research-grants-program/application-review-criteria/"
+    },
+    {
+     "text": "Funding Duration & Restrictions",
+     "url": "https://indiainstitute.jhu.edu/our-initiatives/breakthrough-research-grants-program/funding/"
+    },
+    {
+     "text": "Past Breakthrough Grant Cycles",
+     "url": "https://indiainstitute.jhu.edu/our-initiatives/breakthrough-research-grants-program/past-breakthrough-grant-cycles/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://indiainstitute.jhu.edu/events/",
+   "status": 200,
+   "final_url": "https://indiainstitute.jhu.edu/events/",
+   "title": "Events - Gupta-Klinsky India Institute at Johns Hopkins University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://indiainstitute.jhu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Findiainstitute.jhu.edu%2Fevents%2F",
+    "https://indiainstitute.jhu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Findiainstitute.jhu.edu%2Fevents%2F&format=xml",
+    "https://indiainstitute.jhu.edu/wp-json/wp/v2/pages/7074"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Breakthrough Research Grants Program",
+     "url": "https://indiainstitute.jhu.edu/our-initiatives/breakthrough-research-grants-program/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://indiainstitute.jhu.edu/past-events/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://indiainstitute.jhu.edu/past-events/",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://indiainstitute.jhu.edu/"
+}

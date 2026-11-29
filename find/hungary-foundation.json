@@ -1,0 +1,269 @@
+{
+ "row": "154",
+ "name": "Hungary Foundation",
+ "seed_url": "https://hungaryfoundation.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:37Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118352b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.hungaryfoundation.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.hungaryfoundation.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t<link rel=\"pingback\" href=\"https://www.hungaryfoundation.org/xmlrpc.php\" />\n\n\t<script type=\"text/javascript\">\n\t\tdocument.documentElement.className = 'js';\n\t</script>\n\t\n\t<link r"
+  },
+  {
+   "url": "https://www.hungaryfoundation.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t<link rel=\"pingback\" href=\"https://www.hungaryfoundation.org/xmlrpc.php\" />\n\n\t<script type=\"text/javascript\">\n\t\tdocument.documentElement.className = 'js';\n\t</script>\n\t\n\t<link r"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hungaryfoundation.org",
+   "status": 200,
+   "final_url": "https://www.hungaryfoundation.org/",
+   "title": "Home - Hungary Foundation",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.hungaryfoundation.org/feed/",
+    "https://www.hungaryfoundation.org/comments/feed/",
+    "https://www.hungaryfoundation.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.hungaryfoundation.org%2F",
+    "https://www.hungaryfoundation.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.hungaryfoundation.org%2F&format=xml",
+    "https://www.hungaryfoundation.org/wp-json/wp/v2/pages/4083"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/Hr7J5ywALDE?feature=oembed",
+    "https://www.youtube.com/embed/eGD5M75Zx9w?feature=oembed",
+    "https://signup.e2ma.net/signup/1817711/1775177/"
+   ],
+   "event_links": [
+    {
+     "text": "GRANTS",
+     "url": "https://www.hungaryfoundation.org/programs-projects/funding-policy/"
+    },
+    {
+     "text": "Young Hungarian Leaders Program",
+     "url": "https://www.hungaryfoundation.org/initiatives/young-hungarian-leaders-program/"
+    },
+    {
+     "text": "Budapest Fellowship Program",
+     "url": "https://www.hungaryfoundation.org/budapest-fellowship-program/"
+    },
+    {
+     "text": "Alumni Programs",
+     "url": "https://www.hungaryfoundation.org/category/alumni-programs/"
+    },
+    {
+     "text": "",
+     "url": "https://www.hungaryfoundation.org/landing-a-fulfilling-job-and-making-friends-for-life-alumni-interview-series-with-ilona-schumicky/"
+    },
+    {
+     "text": "",
+     "url": "https://www.hungaryfoundation.org/i-would-like-to-continue-to-make-a-difference-alumni-series-interview-with-csilla-abran/"
+    },
+    {
+     "text": "",
+     "url": "https://www.hungaryfoundation.org/introducing-levente-szekely-post-graduate-visiting-research-fellow/"
+    }
+   ],
+   "platform": "wordpress [Divi Child for HF v.1.0.0]",
+   "error": ""
+  },
+  {
+   "url": "https://www.hungaryfoundation.org/programs-projects/funding-policy/",
+   "status": 200,
+   "final_url": "https://www.hungaryfoundation.org/programs-projects/funding-policy/",
+   "title": "Funding policy - Hungary Foundation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.hungaryfoundation.org/feed/",
+    "https://www.hungaryfoundation.org/comments/feed/",
+    "https://www.hungaryfoundation.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.hungaryfoundation.org%2Fprograms-projects%2Ffunding-policy%2F",
+    "https://www.hungaryfoundation.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.hungaryfoundation.org%2Fprograms-projects%2Ffunding-policy%2F&format=xml",
+    "https://www.hungaryfoundation.org/wp-json/wp/v2/pages/93"
+   ],
+   "iframes": [
+    "https://signup.e2ma.net/signup/1817711/1775177/"
+   ],
+   "event_links": [
+    {
+     "text": "Young Hungarian Leaders Program",
+     "url": "https://www.hungaryfoundation.org/initiatives/young-hungarian-leaders-program/"
+    },
+    {
+     "text": "Budapest Fellowship Program",
+     "url": "https://www.hungaryfoundation.org/budapest-fellowship-program/"
+    },
+    {
+     "text": "Alumni Programs",
+     "url": "https://www.hungaryfoundation.org/category/alumni-programs/"
+    },
+    {
+     "text": "initiate and start new programs",
+     "url": "https://www.hungaryfoundation.org/initiatives/"
+    }
+   ],
+   "platform": "wordpress [Divi Child for HF v.1.0.0]",
+   "error": ""
+  },
+  {
+   "url": "https://www.hungaryfoundation.org/initiatives/young-hungarian-leaders-program/",
+   "status": 200,
+   "final_url": "https://www.hungaryfoundation.org/initiatives/young-hungarian-leaders-program/",
+   "title": "Young Hungarian Leaders Program - Hungary Foundation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.hungaryfoundation.org/feed/",
+    "https://www.hungaryfoundation.org/comments/feed/",
+    "https://www.hungaryfoundation.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.hungaryfoundation.org%2Finitiatives%2Fyoung-hungarian-leaders-program%2F",
+    "https://www.hungaryfoundation.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.hungaryfoundation.org%2Finitiatives%2Fyoung-hungarian-leaders-program%2F&format=xml",
+    "https://www.hungaryfoundation.org/wp-json/wp/v2/pages/1331"
+   ],
+   "iframes": [
+    "https://signup.e2ma.net/signup/1817711/1775177/"
+   ],
+   "event_links": [
+    {
+     "text": "GRANTS",
+     "url": "https://www.hungaryfoundation.org/programs-projects/funding-policy/"
+    },
+    {
+     "text": "Budapest Fellowship Program",
+     "url": "https://www.hungaryfoundation.org/budapest-fellowship-program/"
+    },
+    {
+     "text": "Alumni Programs",
+     "url": "https://www.hungaryfoundation.org/category/alumni-programs/"
+    },
+    {
+     "text": "2017 Young Hungarian Leaders Program",
+     "url": "https://www.hungaryfoundation.org/hif-inaugural-yhlp/"
+    },
+    {
+     "text": "2018 Young Hungarian Leaders Program",
+     "url": "https://www.hungaryfoundation.org/yhlp018/"
+    },
+    {
+     "text": "2019 Young Hungarian Leaders Program",
+     "url": "https://www.hungaryfoundation.org/yhlp-2019-recap/"
+    },
+    {
+     "text": "2021 Young Hungarian Leaders Program.",
+     "url": "https://www.hungaryfoundation.org/young-hungarian-leaders-program-2021-fall-recap/"
+    }
+   ],
+   "platform": "wordpress [Divi Child for HF v.1.0.0]",
+   "error": ""
+  },
+  {
+   "url": "https://www.hungaryfoundation.org/budapest-fellowship-program/",
+   "status": 200,
+   "final_url": "https://www.hungaryfoundation.org/budapest-fellowship-program/",
+   "title": "Budapest Fellowship Program - Hungary Foundation",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.hungaryfoundation.org/feed/",
+    "https://www.hungaryfoundation.org/comments/feed/",
+    "https://www.hungaryfoundation.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.hungaryfoundation.org%2Fbudapest-fellowship-program%2F",
+    "https://www.hungaryfoundation.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.hungaryfoundation.org%2Fbudapest-fellowship-program%2F&format=xml",
+    "https://www.hungaryfoundation.org/wp-json/wp/v2/pages/27783",
+    "https://thefederalist.com/2022/03/10/western-leaders-who-cry-undemocratic-and-authoritarian-should-look-in-the-mirror/?utm_source=rss&utm_medium=rss&utm_campaign=western-leaders-who-cry-undemocratic-and-authoritarian-should-look-in-the-mirror&utm_term=2022-03-10"
+   ],
+   "iframes": [
+    "https://signup.e2ma.net/signup/1817711/1775177/"
+   ],
+   "event_links": [
+    {
+     "text": "GRANTS",
+     "url": "https://www.hungaryfoundation.org/programs-projects/funding-policy/"
+    },
+    {
+     "text": "Young Hungarian Leaders Program",
+     "url": "https://www.hungaryfoundation.org/initiatives/young-hungarian-leaders-program/"
+    },
+    {
+     "text": "Alumni Programs",
+     "url": "https://www.hungaryfoundation.org/category/alumni-programs/"
+    },
+    {
+     "text": "Click here for the current application page.",
+     "url": "https://www.hungaryfoundation.org/call-for-applications-budapest-fellowship-program-2024-2025/"
+    },
+    {
+     "text": "",
+     "url": "https://www.hungaryfoundation.org/budapest-fellowship-program-discover-transylvania/"
+    },
+    {
+     "text": "",
+     "url": "https://www.hungaryfoundation.org/meet-daniel-whitehead-budapest-fellowship-program-participant/"
+    },
+    {
+     "text": "\u2018We are exiting the world where a single superpower calls th",
+     "url": "https://www.hungaryfoundation.org/budapest-fellowship-program/\u2018We%20are exiting the world where a single superpower calls the shots\u2019 \u2013 Interview with Abishur Prakash"
+    },
+    {
+     "text": "Nationalism and The Core Idea of Americanism",
+     "url": "https://www.hungaryfoundation.org/budapest-fellowship-program/Nationalism%20and The Core Idea of Americanism"
+    }
+   ],
+   "platform": "wordpress [Divi Child for HF v.1.0.0]",
+   "error": ""
+  },
+  {
+   "url": "https://www.hungaryfoundation.org/category/alumni-programs/",
+   "status": 200,
+   "final_url": "https://www.hungaryfoundation.org/category/alumni-programs/",
+   "title": "Alumni Programs - Hungary Foundation",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.hungaryfoundation.org/feed/",
+    "https://www.hungaryfoundation.org/comments/feed/",
+    "https://www.hungaryfoundation.org/category/alumni-programs/feed/",
+    "https://www.hungaryfoundation.org/wp-json/wp/v2/categories/35"
+   ],
+   "iframes": [
+    "https://signup.e2ma.net/signup/1817711/1775177/"
+   ],
+   "event_links": [
+    {
+     "text": "GRANTS",
+     "url": "https://www.hungaryfoundation.org/programs-projects/funding-policy/"
+    },
+    {
+     "text": "Young Hungarian Leaders Program",
+     "url": "https://www.hungaryfoundation.org/initiatives/young-hungarian-leaders-program/"
+    },
+    {
+     "text": "Budapest Fellowship Program",
+     "url": "https://www.hungaryfoundation.org/budapest-fellowship-program/"
+    },
+    {
+     "text": "\u00ab Older Entries",
+     "url": "https://www.hungaryfoundation.org/category/alumni-programs/page/2/?et_blog"
+    }
+   ],
+   "platform": "wordpress [Divi Child for HF v.1.0.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://hungaryfoundation.org"
+}

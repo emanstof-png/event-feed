@@ -1,0 +1,211 @@
+{
+ "row": "126",
+ "name": "Council on Strategic Risks",
+ "seed_url": "https://councilonstrategicrisks.org/category/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:18Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 120080b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://councilonstrategicrisks.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://councilonstrategicrisks.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://councilonstrategicrisks.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html dir=\"ltr\" lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<script type=\"text/javascript\">\n  WebFontConfig = {\"google\":{\"families\":[\"Poppins:b:latin,latin-ext\",\"Roboto:r,i,b,bi"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://councilonstrategicrisks.org/category/events",
+   "status": 200,
+   "final_url": "https://councilonstrategicrisks.org/category/events/",
+   "title": "CSR Events - The Council on Strategic Risks",
+   "dates": 15,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://councilonstrategicrisks.org/wp-json/wp/v2/categories/682682071",
+    "https://councilonstrategicrisks.org/category/events/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://councilonstrategicrisks.org/2026/10/15/event-charging-forward-electric-vehicles-as-defense-technology/"
+    },
+    {
+     "text": "",
+     "url": "https://councilonstrategicrisks.org/2026/10/06/event-recap-csr-at-ny-climate-week-and-unga-2026/"
+    },
+    {
+     "text": "",
+     "url": "https://councilonstrategicrisks.org/2026/10/02/event-climate-intervention-at-high-latitudes-a-security-simulation/"
+    },
+    {
+     "text": "",
+     "url": "https://councilonstrategicrisks.org/2026/08/24/event-weathering-extremes-a-toolkit-for-information-resilience-amid-disaster/"
+    },
+    {
+     "text": "",
+     "url": "https://councilonstrategicrisks.org/2026/08/18/bombing-is-not-verification-the-limits-of-strikes-on-irans-nuclear-program/"
+    },
+    {
+     "text": "",
+     "url": "https://councilonstrategicrisks.org/2026/08/06/event-summary-congressional-aixbio-interactive-scenario-discussion/"
+    },
+    {
+     "text": "",
+     "url": "https://councilonstrategicrisks.org/2026/07/24/event-the-new-fire-age-securing-america-against-worsening-wildfires/"
+    },
+    {
+     "text": "3",
+     "url": "https://councilonstrategicrisks.org/category/events/page/3/"
+    },
+    {
+     "text": "8",
+     "url": "https://councilonstrategicrisks.org/category/events/page/8/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://councilonstrategicrisks.org/",
+   "status": 200,
+   "final_url": "https://councilonstrategicrisks.org/",
+   "title": "The Council on Strategic Risks - Anticipating, Analyzing, and Addressing Systemic Risks",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://councilonstrategicrisks.org/feed/podcast/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Center for Climate and Security",
+     "url": "https://councilonstrategicrisks.org/programs/ccs"
+    },
+    {
+     "text": "Converging Risks Lab",
+     "url": "https://councilonstrategicrisks.org/programs/theconvergingriskslab/"
+    },
+    {
+     "text": "CSR Events",
+     "url": "https://councilonstrategicrisks.org/category/events/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://councilonstrategicrisks.org/2026/10/15/event-charging-forward-electric-vehicles-as-defense-technology/",
+   "status": 200,
+   "final_url": "https://councilonstrategicrisks.org/2026/10/15/event-charging-forward-electric-vehicles-as-defense-technology/",
+   "title": "Event: Charging Forward: Electric Vehicles as Defense Technology - The Council on Strategic Risks",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://councilonstrategicrisks.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcouncilonstrategicrisks.org%2F2026%2F10%2F15%2Fevent-charging-forward-electric-vehicles-as-defense-technology%2F",
+    "https://councilonstrategicrisks.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcouncilonstrategicrisks.org%2F2026%2F10%2F15%2Fevent-charging-forward-electric-vehicles-as-defense-technology%2F&format=xml",
+    "https://councilonstrategicrisks.org/wp-json/wp/v2/posts/28631"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "CSR Events",
+     "url": "https://councilonstrategicrisks.org/category/events/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://councilonstrategicrisks.org/2026/10/06/event-recap-csr-at-ny-climate-week-and-unga-2026/",
+   "status": 200,
+   "final_url": "https://councilonstrategicrisks.org/2026/10/06/event-recap-csr-at-ny-climate-week-and-unga-2026/",
+   "title": "Event Recap: CSR at NY Climate Week and UNGA 2026 - The Council on Strategic Risks",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://councilonstrategicrisks.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcouncilonstrategicrisks.org%2F2026%2F10%2F06%2Fevent-recap-csr-at-ny-climate-week-and-unga-2026%2F",
+    "https://councilonstrategicrisks.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcouncilonstrategicrisks.org%2F2026%2F10%2F06%2Fevent-recap-csr-at-ny-climate-week-and-unga-2026%2F&format=xml",
+    "https://councilonstrategicrisks.org/wp-json/wp/v2/posts/28585"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "CSR Events",
+     "url": "https://councilonstrategicrisks.org/category/events/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://councilonstrategicrisks.org/2026/10/02/event-climate-intervention-at-high-latitudes-a-security-simulation/",
+   "status": 200,
+   "final_url": "https://councilonstrategicrisks.org/2026/10/02/event-climate-intervention-at-high-latitudes-a-security-simulation/",
+   "title": "Event: Climate Intervention at High Latitudes: A Security Simulation - The Council on Strategic Risks",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://councilonstrategicrisks.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcouncilonstrategicrisks.org%2F2026%2F10%2F02%2Fevent-climate-intervention-at-high-latitudes-a-security-simulation%2F",
+    "https://councilonstrategicrisks.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcouncilonstrategicrisks.org%2F2026%2F10%2F02%2Fevent-climate-intervention-at-high-latitudes-a-security-simulation%2F&format=xml",
+    "https://councilonstrategicrisks.org/wp-json/wp/v2/posts/28557",
+    "https://luma.com/eje5slq4"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "CSR Events",
+     "url": "https://councilonstrategicrisks.org/category/events/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  },
+  {
+   "url": "https://councilonstrategicrisks.org/2026/08/24/event-weathering-extremes-a-toolkit-for-information-resilience-amid-disaster/",
+   "status": 200,
+   "final_url": "https://councilonstrategicrisks.org/2026/08/24/event-weathering-extremes-a-toolkit-for-information-resilience-amid-disaster/",
+   "title": "Event: Weathering Extremes: A Toolkit for Information Resilience Amid Disaster - The Council on Strategic Risks",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://councilonstrategicrisks.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcouncilonstrategicrisks.org%2F2026%2F08%2F24%2Fevent-weathering-extremes-a-toolkit-for-information-resilience-amid-disaster%2F",
+    "https://councilonstrategicrisks.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcouncilonstrategicrisks.org%2F2026%2F08%2F24%2Fevent-weathering-extremes-a-toolkit-for-information-resilience-amid-disaster%2F&format=xml",
+    "https://councilonstrategicrisks.org/wp-json/wp/v2/posts/28207"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "CSR Events",
+     "url": "https://councilonstrategicrisks.org/category/events/"
+    },
+    {
+     "text": "We\u2019re Hiring: Program and Community Manager for the Center f",
+     "url": "https://councilonstrategicrisks.org/2026/08/26/were-hiring-program-and-community-manager-for-the-center-for-climate-and-security/"
+    }
+   ],
+   "platform": "wordpress [All in One SEO (AIOSEO) 5.0.6.1]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://councilonstrategicrisks.org/category/events"
+}

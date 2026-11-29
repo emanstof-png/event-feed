@@ -1,0 +1,61 @@
+{
+ "row": "151",
+ "name": "Sasakawa Peace Foundation USA",
+ "seed_url": "https://spfusa.org/all-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:35Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 115525b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://spfusa.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fwp-json%2Ftribe%2Fevents%2Fv1%2Fevents%3Fper_page%3D10&y=ipc:3.42.157.126:1795912503.870\"></meta></head></html>"
+  },
+  {
+   "url": "https://spfusa.org/events/?ical=1",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fevents%2F%3Fical%3D1&y=ipc:3.42.157.126:1795912503.978\"></meta></head></html>"
+  },
+  {
+   "url": "https://spfusa.org/?ical=1",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2F%3Fical%3D1&y=ipc:3.42.157.126:1795912504.090\"></meta></head></html>"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://spfusa.org/all-events",
+   "status": 202,
+   "final_url": "https://spfusa.org/all-events",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://spfusa.org/",
+   "status": 202,
+   "final_url": "https://spfusa.org/",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://spfusa.org/all-events"
+}

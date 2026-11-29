@@ -1,0 +1,298 @@
+{
+ "row": "144",
+ "name": "GW Space Policy Institute",
+ "seed_url": "https://spi.elliott.gwu.edu/category/event",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:30Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 120659b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://spi.elliott.gwu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://spi.elliott.gwu.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n\n\n<!--[if IE 8]>\n<html class=\"ie ie8 no-js\" lang=\"en-US\" prefix=\"og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#\">\n<![endif]-->\n\n<!--[if !(IE 8)]><!-->\n<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#\" class=\"no-js\">\n<!--<![endif]-->\n<head>\n\n\n<meta charset"
+  },
+  {
+   "url": "https://spi.elliott.gwu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n\n\n<!--[if IE 8]>\n<html class=\"ie ie8 no-js\" lang=\"en-US\" prefix=\"og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#\">\n<![endif]-->\n\n<!--[if !(IE 8)]><!-->\n<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#\" class=\"no-js\">\n<!--<![endif]-->\n<head>\n\n\n<meta charset"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://spi.elliott.gwu.edu/category/event",
+   "status": 200,
+   "final_url": "https://spi.elliott.gwu.edu/category/event/",
+   "title": "Event \u2013 Space Policy Institute",
+   "dates": 51,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "http://microformats.org/profile/hatom",
+    "https://spi.elliott.gwu.edu/feed/",
+    "https://spi.elliott.gwu.edu/comments/feed/",
+    "https://spi.elliott.gwu.edu/category/event/feed/",
+    "https://spi.elliott.gwu.edu/wp-json/wp/v2/categories/12",
+    "https://www.eventbrite.com/e/science-for-a-new-era-of-exploration-the-path-from-the-moon-to-mars-tickets-1983085997602?aff=oddtdtcreator",
+    "https://www.eventbrite.com/e/emerging-challenges-and-opportunities-for-civil-and-commercial-uses-of-gps-tickets-1321984333729?aff=oddtdtcreator"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/UnIxrfU0ktg?feature=oembed",
+    "https://www.youtube.com/embed/cdDcVBFM68U?list=PLdtBS04eosP91EwRayXzEX3pc-J28g_Ql",
+    "https://www.youtube.com/embed/3T4vv5OJgYg?feature=oembed",
+    "https://www.youtube.com/embed/jWqkCBpmFYc?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "Master\u2019s Program",
+     "url": "https://spi.elliott.gwu.edu/academics/masters-program/"
+    },
+    {
+     "text": "Certificate Program",
+     "url": "https://spi.elliott.gwu.edu/academics/masters-program/certificate-program/"
+    },
+    {
+     "text": "Events",
+     "url": "https://spi.elliott.gwu.edu/events/"
+    },
+    {
+     "text": "",
+     "url": "https://spi.elliott.gwu.edu/files/2026/07/GWU-CSPS-Cyber-Space-Event-Program-July-17.pdf"
+    },
+    {
+     "text": "Event",
+     "url": "https://spi.elliott.gwu.edu/category/event/"
+    },
+    {
+     "text": "",
+     "url": "https://spi.elliott.gwu.edu/files/2026/03/USRA-Program-March-26-2026-as-of-6-March-2026.pdf"
+    },
+    {
+     "text": "LINK",
+     "url": "https://www.eventbrite.com/e/science-for-a-new-era-of-exploration-the-path-from-the-moon-to-mars-tickets-1983085997602?aff=oddtdtcreator"
+    },
+    {
+     "text": "[Event] Space Law Across Borders:Comparative Frameworks in t",
+     "url": "https://spi.elliott.gwu.edu/2025/08/15/event-space-law-across-borderscomparative-frameworks-in-the-united-states-india-japan-and-south-korea/"
+    },
+    {
+     "text": "HERE",
+     "url": "https://spi.elliott.gwu.edu/files/2025/08/EVENT_ESIA-Space-Law-Across-Borders-Sep4_2025rev1.pdf"
+    },
+    {
+     "text": "[Recording Posted] Book Launch Event (July 15, 10:30am-1:00p",
+     "url": "https://spi.elliott.gwu.edu/2025/07/29/book-launch-event-july-15-1030am-100pm-contested-space-ensuring-effective-u-s-national-security-space-capabilities-in-an-increasingly-contested-environment/"
+    },
+    {
+     "text": "",
+     "url": "https://spi.elliott.gwu.edu/files/2025/04/GPS-Event-Program-as-of-23-May-2025.pdf"
+    },
+    {
+     "text": "here",
+     "url": "https://www.eventbrite.com/e/emerging-challenges-and-opportunities-for-civil-and-commercial-uses-of-gps-tickets-1321984333729?aff=oddtdtcreator"
+    },
+    {
+     "text": "",
+     "url": "https://spi.elliott.gwu.edu/files/2025/02/USRA-Program-2025-as-of-18-MAR-2025-copy.pdf"
+    },
+    {
+     "text": "Page  2",
+     "url": "https://spi.elliott.gwu.edu/category/event/page/2/"
+    },
+    {
+     "text": "Page  10",
+     "url": "https://spi.elliott.gwu.edu/category/event/page/10/"
+    }
+   ],
+   "platform": "wordpress eventbrite [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://spi.elliott.gwu.edu/",
+   "status": 200,
+   "final_url": "https://spi.elliott.gwu.edu/",
+   "title": "Space Policy Institute \u2013 At the Elliott School of International Affairs",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "http://microformats.org/profile/hatom",
+    "https://spi.elliott.gwu.edu/feed/",
+    "https://spi.elliott.gwu.edu/comments/feed/",
+    "https://spi.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fspi.elliott.gwu.edu%2F",
+    "https://spi.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fspi.elliott.gwu.edu%2F&format=xml",
+    "https://spi.elliott.gwu.edu/wp-json/wp/v2/pages/136"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Master\u2019s Program",
+     "url": "https://spi.elliott.gwu.edu/academics/masters-program/"
+    },
+    {
+     "text": "Certificate Program",
+     "url": "https://spi.elliott.gwu.edu/academics/masters-program/certificate-program/"
+    },
+    {
+     "text": "Events",
+     "url": "https://spi.elliott.gwu.edu/events/"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://spi.elliott.gwu.edu/academics/masters-program/",
+   "status": 200,
+   "final_url": "https://spi.elliott.gwu.edu/academics/masters-program/",
+   "title": "Master\u2019s Program \u2013 Space Policy Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "http://microformats.org/profile/hatom",
+    "https://spi.elliott.gwu.edu/feed/",
+    "https://spi.elliott.gwu.edu/comments/feed/",
+    "https://spi.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fspi.elliott.gwu.edu%2Facademics%2Fmasters-program%2F",
+    "https://spi.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fspi.elliott.gwu.edu%2Facademics%2Fmasters-program%2F&format=xml",
+    "https://spi.elliott.gwu.edu/wp-json/wp/v2/pages/39"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Certificate Program",
+     "url": "https://spi.elliott.gwu.edu/academics/masters-program/certificate-program/"
+    },
+    {
+     "text": "Events",
+     "url": "https://spi.elliott.gwu.edu/events/"
+    },
+    {
+     "text": "Elliott School",
+     "url": "https://elliott.gwu.edu/international-science-and-technology-policy-program-study#Concentration"
+    },
+    {
+     "text": "GW Bulletin",
+     "url": "http://bulletin.gwu.edu/international-affairs/graduate-programs/ma-international-science-technology-policy/#requirementstext"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://spi.elliott.gwu.edu/academics/masters-program/certificate-program/",
+   "status": 200,
+   "final_url": "https://spi.elliott.gwu.edu/academics/masters-program/certificate-program/",
+   "title": "Certificate Program \u2013 Space Policy Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "http://microformats.org/profile/hatom",
+    "https://spi.elliott.gwu.edu/feed/",
+    "https://spi.elliott.gwu.edu/comments/feed/",
+    "https://spi.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fspi.elliott.gwu.edu%2Facademics%2Fmasters-program%2Fcertificate-program%2F",
+    "https://spi.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fspi.elliott.gwu.edu%2Facademics%2Fmasters-program%2Fcertificate-program%2F&format=xml",
+    "https://spi.elliott.gwu.edu/wp-json/wp/v2/pages/1087"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Master\u2019s Program",
+     "url": "https://spi.elliott.gwu.edu/academics/masters-program/"
+    },
+    {
+     "text": "Events",
+     "url": "https://spi.elliott.gwu.edu/events/"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://spi.elliott.gwu.edu/events/",
+   "status": 200,
+   "final_url": "https://spi.elliott.gwu.edu/events/",
+   "title": "Events \u2013 Space Policy Institute",
+   "dates": 69,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "http://microformats.org/profile/hatom",
+    "https://spi.elliott.gwu.edu/feed/",
+    "https://spi.elliott.gwu.edu/comments/feed/",
+    "https://spi.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fspi.elliott.gwu.edu%2Fevents%2F",
+    "https://spi.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fspi.elliott.gwu.edu%2Fevents%2F&format=xml",
+    "https://spi.elliott.gwu.edu/wp-json/wp/v2/pages/8"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Master\u2019s Program",
+     "url": "https://spi.elliott.gwu.edu/academics/masters-program/"
+    },
+    {
+     "text": "Certificate Program",
+     "url": "https://spi.elliott.gwu.edu/academics/masters-program/certificate-program/"
+    },
+    {
+     "text": "July 15, 2025 - Book Launch: Contested Space",
+     "url": "https://spi.elliott.gwu.edu/2025/07/02/book-launch-event-july-15-1030am-100pm-contested-space-ensuring-effective-u-s-national-security-space-capabilities-in-an-increasingly-contested-environment/"
+    },
+    {
+     "text": "Sep 4, 2025 - Space Law Across Borders: Comparative Framewor",
+     "url": "https://spi.elliott.gwu.edu/2025/08/15/event-space-law-across-borderscomparative-frameworks-in-the-united-states-india-japan-and-south-korea/"
+    },
+    {
+     "text": "March 7, 2024 - New Perspectives on China's Approach to Emer",
+     "url": "https://spi.elliott.gwu.edu/events/new-perspectives-on-chinas-approach-to-emerging-technologies"
+    },
+    {
+     "text": "May 16, 2023 - SPI Non Resident Scholar Deganit Paikowsky Fe",
+     "url": "https://spi.elliott.gwu.edu/2023/04/27/spi-non-resident-scholar-deganit-paikowsky-featured-at-prague-security-studies-institute-event/"
+    },
+    {
+     "text": "China and Strategic Stability in Space: Pathways to Peace in",
+     "url": "https://www.usip.org/events/china-and-strategic-stability-space"
+    },
+    {
+     "text": "NASA History Program Office Virtual WebEx Symposium: NASA an",
+     "url": "https://spi.elliott.gwu.edu/2021/03/17/2119"
+    },
+    {
+     "text": "Shaping S&T Policy: US & International Perspectives",
+     "url": "https://spi.elliott.gwu.edu/events/shaping-st-policy-us-international-perspectives"
+    },
+    {
+     "text": "Emerging Issues in Space Governance",
+     "url": "https://spi.elliott.gwu.edu/2020/02/10/emerging-issues-in-space-governance-sgac-space-cooperation-and-diplomacy-series/"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://spi.elliott.gwu.edu/files/2026/07/GWU-CSPS-Cyber-Space-Event-Program-July-17.pdf",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "Timeout: Failed to perform, curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html fir"
+  }
+ ],
+ "best_page": "https://spi.elliott.gwu.edu/events/"
+}

@@ -1,0 +1,733 @@
+{
+ "row": "133",
+ "name": "Washington Institute for Business Government and Society (GWU)",
+ "seed_url": "https://business.gwu.edu/events-calendar",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:22Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 120001b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://business.gwu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://business.gwu.edu/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://business.gwu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioc"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://business.gwu.edu/events-calendar",
+   "status": 200,
+   "final_url": "https://business.gwu.edu/event-calendar",
+   "title": "Upcoming Events Calendar | GW School of Business",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Academic Programs",
+     "url": "https://business.gwu.edu/academics"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/academics/graduate"
+    },
+    {
+     "text": "Doctoral Programs",
+     "url": "https://business.gwu.edu/academics/doctoral"
+    },
+    {
+     "text": "Online Programs",
+     "url": "https://business.gwu.edu/academics/online"
+    },
+    {
+     "text": "Global & Experiential Education",
+     "url": "https://business.gwu.edu/academics/programs/international"
+    },
+    {
+     "text": "The 4+1 Program",
+     "url": "https://business.gwu.edu/four-plus-one"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/admissions/undergraduate"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/admissions/graduate"
+    },
+    {
+     "text": "Graduate Admissions Events",
+     "url": "https://business.gwu.edu/admissions/graduate-events"
+    },
+    {
+     "text": "Student Program Offerings",
+     "url": "https://business.gwu.edu/career-center/student-program-offerings"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://business.gwu.edu/news-events"
+    },
+    {
+     "text": "Accountancy",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsaccy"
+    },
+    {
+     "text": "Business",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsb"
+    },
+    {
+     "text": "Business Analytics",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-business-analytics"
+    },
+    {
+     "text": "Entrepreneurship and Innovation",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsenin"
+    },
+    {
+     "text": "Information Systems",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-information-systems"
+    },
+    {
+     "text": "Undergraduate Study Abroad Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad"
+    },
+    {
+     "text": "Global Bachelor's Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/global-bachelor"
+    },
+    {
+     "text": "ACE (America, China, Europe) Triple Degree Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/ace"
+    },
+    {
+     "text": "Online MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-mba"
+    },
+    {
+     "text": "Global MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/global-mba"
+    },
+    {
+     "text": "Flex MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/flex-mba"
+    },
+    {
+     "text": "Online Healthcare MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-healthcare-mba"
+    },
+    {
+     "text": "MBA + Graduate Certificate",
+     "url": "https://business.gwu.edu/academics/programs/mba/mba-plus-graduate-certificate"
+    }
+   ],
+   "platform": "drupal localist [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://business.gwu.edu/",
+   "status": 200,
+   "final_url": "https://business.gwu.edu/",
+   "title": "GW School of Business | The George Washington University",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://business.gwu.edu/media/oembed?url=https%3A//player.vimeo.com/video/991850504%3Fautoplay%3D1%26loop%3D1%26muted%3D1%26byline%3D0%26portrait%3D0%26title%3D0%26controls%3Dfalse&max_width=1600&max_height=900&type=remote_video&provider=vimeo&view_mode=default&hash=jFEDSnf4LI1NmlkxFggwWb3aNtjNQph5vbMzsbj8cA0",
+    "https://business.gwu.edu/media/oembed?url=https%3A//player.vimeo.com/video/945923695/33d545d09a&max_width=1600&max_height=900&type=remote_video&provider=vimeo&view_mode=original&hash=C-YPQ9f97JFsemY2YDB148t1vYPK5ytonzUwd5vfxsk",
+    "https://business.gwu.edu/media/oembed?url=https%3A//youtu.be/4lxDX7xz29M%3Fsi%3Dnvn0WmSdt3QkeaD6&max_width=1600&max_height=900&type=remote_video&provider=youtube&view_mode=default&hash=l43YaWljiFOKtkOpcTlcaFpOaWEVC8SzYz9Kbi_DhrE",
+    "https://business.gwu.edu/media/oembed?url=https%3A//www.youtube.com/watch%3Fv%3DBbTsr9A5BXI&max_width=1600&max_height=900&type=remote_video&provider=youtube&view_mode=default&hash=AOfTTaPBgYHwnvlepdrLQ-8O0qEk2gyviA75_kQ1duw"
+   ],
+   "event_links": [
+    {
+     "text": "Academic Programs",
+     "url": "https://business.gwu.edu/academics"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/academics/graduate"
+    },
+    {
+     "text": "Doctoral Programs",
+     "url": "https://business.gwu.edu/academics/doctoral"
+    },
+    {
+     "text": "Online Programs",
+     "url": "https://business.gwu.edu/academics/online"
+    },
+    {
+     "text": "Global & Experiential Education",
+     "url": "https://business.gwu.edu/academics/programs/international"
+    },
+    {
+     "text": "The 4+1 Program",
+     "url": "https://business.gwu.edu/four-plus-one"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/admissions/undergraduate"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/admissions/graduate"
+    },
+    {
+     "text": "Graduate Admissions Events",
+     "url": "https://business.gwu.edu/admissions/graduate-events"
+    },
+    {
+     "text": "Student Program Offerings",
+     "url": "https://business.gwu.edu/career-center/student-program-offerings"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://business.gwu.edu/news-events"
+    },
+    {
+     "text": "Events",
+     "url": "https://business.gwu.edu/event-calendar"
+    },
+    {
+     "text": "Accountancy",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsaccy"
+    },
+    {
+     "text": "Business",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsb"
+    },
+    {
+     "text": "Business Analytics",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-business-analytics"
+    },
+    {
+     "text": "Entrepreneurship and Innovation",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsenin"
+    },
+    {
+     "text": "Information Systems",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-information-systems"
+    },
+    {
+     "text": "Undergraduate Study Abroad Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad"
+    },
+    {
+     "text": "Global Bachelor's Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/global-bachelor"
+    },
+    {
+     "text": "ACE (America, China, Europe) Triple Degree Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/ace"
+    },
+    {
+     "text": "Online MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-mba"
+    },
+    {
+     "text": "Global MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/global-mba"
+    },
+    {
+     "text": "Flex MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/flex-mba"
+    },
+    {
+     "text": "Online Healthcare MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-healthcare-mba"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://business.gwu.edu/academics",
+   "status": 200,
+   "final_url": "https://business.gwu.edu/academics",
+   "title": "Academic Programs | GW School of Business",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://business.gwu.edu/media/oembed?url=https%3A//youtu.be/4lxDX7xz29M%3Fsi%3Dnvn0WmSdt3QkeaD6&max_width=1600&max_height=900&type=remote_video&provider=youtube&view_mode=default&hash=l43YaWljiFOKtkOpcTlcaFpOaWEVC8SzYz9Kbi_DhrE"
+   ],
+   "event_links": [
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/academics/graduate"
+    },
+    {
+     "text": "Doctoral Programs",
+     "url": "https://business.gwu.edu/academics/doctoral"
+    },
+    {
+     "text": "Online Programs",
+     "url": "https://business.gwu.edu/academics/online"
+    },
+    {
+     "text": "Global & Experiential Education",
+     "url": "https://business.gwu.edu/academics/programs/international"
+    },
+    {
+     "text": "The 4+1 Program",
+     "url": "https://business.gwu.edu/four-plus-one"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/admissions/undergraduate"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/admissions/graduate"
+    },
+    {
+     "text": "Graduate Admissions Events",
+     "url": "https://business.gwu.edu/admissions/graduate-events"
+    },
+    {
+     "text": "Student Program Offerings",
+     "url": "https://business.gwu.edu/career-center/student-program-offerings"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://business.gwu.edu/news-events"
+    },
+    {
+     "text": "Events",
+     "url": "https://business.gwu.edu/event-calendar"
+    },
+    {
+     "text": "Accountancy",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsaccy"
+    },
+    {
+     "text": "Business",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsb"
+    },
+    {
+     "text": "Business Analytics",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-business-analytics"
+    },
+    {
+     "text": "Entrepreneurship and Innovation",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsenin"
+    },
+    {
+     "text": "Information Systems",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-information-systems"
+    },
+    {
+     "text": "Undergraduate Study Abroad Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad"
+    },
+    {
+     "text": "Global Bachelor's Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/global-bachelor"
+    },
+    {
+     "text": "ACE (America, China, Europe) Triple Degree Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/ace"
+    },
+    {
+     "text": "Online MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-mba"
+    },
+    {
+     "text": "Global MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/global-mba"
+    },
+    {
+     "text": "Flex MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/flex-mba"
+    },
+    {
+     "text": "Online Healthcare MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-healthcare-mba"
+    },
+    {
+     "text": "MBA + Graduate Certificate",
+     "url": "https://business.gwu.edu/academics/programs/mba/mba-plus-graduate-certificate"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://business.gwu.edu/academics/undergraduate",
+   "status": 200,
+   "final_url": "https://business.gwu.edu/academics/undergraduate",
+   "title": "Undergraduate Academic Programs | GW School of Business",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://business.gwu.edu/media/oembed?url=https%3A//www.youtube.com/watch%3Fv%3Dfn9x3VzQqmM&max_width=1600&max_height=900&type=remote_video&provider=youtube&view_mode=default&hash=XCPFAVPOoHZzAalccbqyVH3iAILFhIr6-Rm2vovy25Q"
+   ],
+   "event_links": [
+    {
+     "text": "Academic Programs",
+     "url": "https://business.gwu.edu/academics"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/academics/graduate"
+    },
+    {
+     "text": "Doctoral Programs",
+     "url": "https://business.gwu.edu/academics/doctoral"
+    },
+    {
+     "text": "Online Programs",
+     "url": "https://business.gwu.edu/academics/online"
+    },
+    {
+     "text": "Global & Experiential Education",
+     "url": "https://business.gwu.edu/academics/programs/international"
+    },
+    {
+     "text": "The 4+1 Program",
+     "url": "https://business.gwu.edu/four-plus-one"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/admissions/undergraduate"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/admissions/graduate"
+    },
+    {
+     "text": "Graduate Admissions Events",
+     "url": "https://business.gwu.edu/admissions/graduate-events"
+    },
+    {
+     "text": "Student Program Offerings",
+     "url": "https://business.gwu.edu/career-center/student-program-offerings"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://business.gwu.edu/news-events"
+    },
+    {
+     "text": "Events",
+     "url": "https://business.gwu.edu/event-calendar"
+    },
+    {
+     "text": "Accountancy",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsaccy"
+    },
+    {
+     "text": "Business",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsb"
+    },
+    {
+     "text": "Business Analytics",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-business-analytics"
+    },
+    {
+     "text": "Entrepreneurship and Innovation",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsenin"
+    },
+    {
+     "text": "Information Systems",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-information-systems"
+    },
+    {
+     "text": "Undergraduate Study Abroad Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad"
+    },
+    {
+     "text": "Global Bachelor's Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/global-bachelor"
+    },
+    {
+     "text": "ACE (America, China, Europe) Triple Degree Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/ace"
+    },
+    {
+     "text": "Online MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-mba"
+    },
+    {
+     "text": "Global MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/global-mba"
+    },
+    {
+     "text": "Flex MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/flex-mba"
+    },
+    {
+     "text": "Online Healthcare MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-healthcare-mba"
+    },
+    {
+     "text": "MBA + Graduate Certificate",
+     "url": "https://business.gwu.edu/academics/programs/mba/mba-plus-graduate-certificate"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://business.gwu.edu/academics/graduate",
+   "status": 200,
+   "final_url": "https://business.gwu.edu/academics/graduate",
+   "title": "Graduate Academic Programs | GW School of Business | The George Washington University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://business.gwu.edu/media/oembed?url=https%3A//www.youtube.com/watch%3Fv%3Dcs6qHXwObpA&max_width=1600&max_height=900&type=remote_video&provider=youtube&view_mode=default&hash=fDFbkW3DEp-5Z0jTKcvotYjeSrJlEDKGGYaNEfKAWvs",
+    "https://business.gwu.edu/media/oembed?url=https%3A//youtu.be/Tqf7rCEnTN4%3Fsi%3DeEUI1A16vtCRI1pL&max_width=1600&max_height=900&type=remote_video&provider=youtube&view_mode=default&hash=kIvwHr3qEX7LiPbK6DucInxe2V4IPdO-DC7oEtmMznI"
+   ],
+   "event_links": [
+    {
+     "text": "Academic Programs",
+     "url": "https://business.gwu.edu/academics"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate"
+    },
+    {
+     "text": "Doctoral Programs",
+     "url": "https://business.gwu.edu/academics/doctoral"
+    },
+    {
+     "text": "Online Programs",
+     "url": "https://business.gwu.edu/academics/online"
+    },
+    {
+     "text": "Global & Experiential Education",
+     "url": "https://business.gwu.edu/academics/programs/international"
+    },
+    {
+     "text": "The 4+1 Program",
+     "url": "https://business.gwu.edu/four-plus-one"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/admissions/undergraduate"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/admissions/graduate"
+    },
+    {
+     "text": "Graduate Admissions Events",
+     "url": "https://business.gwu.edu/admissions/graduate-events"
+    },
+    {
+     "text": "Student Program Offerings",
+     "url": "https://business.gwu.edu/career-center/student-program-offerings"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://business.gwu.edu/news-events"
+    },
+    {
+     "text": "Events",
+     "url": "https://business.gwu.edu/event-calendar"
+    },
+    {
+     "text": "Accountancy",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsaccy"
+    },
+    {
+     "text": "Business",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsb"
+    },
+    {
+     "text": "Business Analytics",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-business-analytics"
+    },
+    {
+     "text": "Entrepreneurship and Innovation",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsenin"
+    },
+    {
+     "text": "Information Systems",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-information-systems"
+    },
+    {
+     "text": "Undergraduate Study Abroad Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad"
+    },
+    {
+     "text": "Global Bachelor's Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/global-bachelor"
+    },
+    {
+     "text": "ACE (America, China, Europe) Triple Degree Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/ace"
+    },
+    {
+     "text": "Online MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-mba"
+    },
+    {
+     "text": "Global MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/global-mba"
+    },
+    {
+     "text": "Flex MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/flex-mba"
+    },
+    {
+     "text": "Online Healthcare MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-healthcare-mba"
+    },
+    {
+     "text": "MBA + Graduate Certificate",
+     "url": "https://business.gwu.edu/academics/programs/mba/mba-plus-graduate-certificate"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://business.gwu.edu/academics/doctoral",
+   "status": 200,
+   "final_url": "https://business.gwu.edu/academics/doctoral",
+   "title": "Doctoral Academic Programs | GW School of Business | The George Washington University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Academic Programs",
+     "url": "https://business.gwu.edu/academics"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/academics/graduate"
+    },
+    {
+     "text": "Online Programs",
+     "url": "https://business.gwu.edu/academics/online"
+    },
+    {
+     "text": "Global & Experiential Education",
+     "url": "https://business.gwu.edu/academics/programs/international"
+    },
+    {
+     "text": "The 4+1 Program",
+     "url": "https://business.gwu.edu/four-plus-one"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://business.gwu.edu/admissions/undergraduate"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://business.gwu.edu/admissions/graduate"
+    },
+    {
+     "text": "Graduate Admissions Events",
+     "url": "https://business.gwu.edu/admissions/graduate-events"
+    },
+    {
+     "text": "Student Program Offerings",
+     "url": "https://business.gwu.edu/career-center/student-program-offerings"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://business.gwu.edu/news-events"
+    },
+    {
+     "text": "Events",
+     "url": "https://business.gwu.edu/event-calendar"
+    },
+    {
+     "text": "Accountancy",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsaccy"
+    },
+    {
+     "text": "Business",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsb"
+    },
+    {
+     "text": "Business Analytics",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-business-analytics"
+    },
+    {
+     "text": "Entrepreneurship and Innovation",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bsenin"
+    },
+    {
+     "text": "Information Systems",
+     "url": "https://business.gwu.edu/academics/programs/undergraduate/bs-information-systems"
+    },
+    {
+     "text": "Undergraduate Study Abroad Programs",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad"
+    },
+    {
+     "text": "Global Bachelor's Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/global-bachelor"
+    },
+    {
+     "text": "ACE (America, China, Europe) Triple Degree Program",
+     "url": "https://business.gwu.edu/academics/undergraduate/study-abroad/ace"
+    },
+    {
+     "text": "Online MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-mba"
+    },
+    {
+     "text": "Global MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/global-mba"
+    },
+    {
+     "text": "Flex MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/flex-mba"
+    },
+    {
+     "text": "Online Healthcare MBA",
+     "url": "https://business.gwu.edu/academics/programs/mba/online-healthcare-mba"
+    },
+    {
+     "text": "MBA + Graduate Certificate",
+     "url": "https://business.gwu.edu/academics/programs/mba/mba-plus-graduate-certificate"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://business.gwu.edu/"
+}

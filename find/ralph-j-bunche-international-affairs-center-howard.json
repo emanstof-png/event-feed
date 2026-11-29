@@ -1,0 +1,539 @@
+{
+ "row": "134",
+ "name": "Ralph J. Bunche International Affairs Center (Howard)",
+ "seed_url": "https://global.howard.edu/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:23Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 135606b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://global.howard.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "{\"events\":[],\"rest_url\":\"https:\\/\\/global.howard.edu\\/wp-json\\/tribe\\/events\\/v1\\/events\\/?page=1&per_page=10&start_date=2026-11-28 00:00:00&end_date=2028-11-29 23:59:59&status=publish\",\"total\":0,\"total_pages\":0}"
+  },
+  {
+   "url": "https://global.howard.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  },
+  {
+   "url": "https://global.howard.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://global.howard.edu/events",
+   "status": 200,
+   "final_url": "https://global.howard.edu/events/",
+   "title": "Upcoming Events",
+   "dates": 3,
+   "jsonld": 3,
+   "jsonld_samples": [
+    {
+     "name": "HBCUs and the Advancement of Black Communities in the Americas",
+     "start": "2026-03-26T15:00:00-04:00",
+     "url": "https://global.howard.edu/event/hbcus-and-the-advancement-of-black-communities-in-the-americas/"
+    },
+    {
+     "name": "Global Futures Collaborative &#8211; First Anniversary Indaba",
+     "start": "2026-04-09T13:00:00-04:00",
+     "url": "https://global.howard.edu/event/global-futures-collaborative-first-anniversary-indaba/"
+    },
+    {
+     "name": "Global Futures Collaborative &#8211; Community Network Launch Indaba",
+     "start": "2026-09-16T15:00:00-04:00",
+     "url": "https://global.howard.edu/event/global-futures-collaborative-communitynetwork-indaba/"
+    }
+   ],
+   "hints": [
+    "https://global.howard.edu/feed/",
+    "https://global.howard.edu/comments/feed/",
+    "https://global.howard.edu/events/?ical=1",
+    "https://global.howard.edu/events/feed/",
+    "https://global.howard.edu/wp-json/tribe/tickets/v1/",
+    "https://global.howard.edu/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "RBC Events",
+     "url": "https://global.howard.edu/events/"
+    },
+    {
+     "text": "Study Abroad Programs",
+     "url": "https://global.howard.edu/study-abroad/program-partners/"
+    },
+    {
+     "text": "Study Abroad Workshops & Events",
+     "url": "https://global.howard.edu/post-study-abroad-resources-3/"
+    },
+    {
+     "text": "Fellowship Programs",
+     "url": "https://global.howard.edu/ralph-j-bunche/fellowship/"
+    },
+    {
+     "text": "Rangel International Affairs Program (Graduate)",
+     "url": "http://www.rangelprogram.org/"
+    },
+    {
+     "text": "Rangel Summer Enrichment Program (Undergraduate)",
+     "url": "http://www.rangelprogram.org/summer-enrichment-program/"
+    },
+    {
+     "text": "Pickering Fellowship Program (Graduate)",
+     "url": "https://pickeringfellowship.org/"
+    },
+    {
+     "text": "Faculty Led Program Development",
+     "url": "https://global.howard.edu/faculty-led/"
+    },
+    {
+     "text": "Publications",
+     "url": "https://global.howard.edu/calendar/"
+    },
+    {
+     "text": "List",
+     "url": "https://global.howard.edu/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://global.howard.edu/events/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://global.howard.edu/events/today/"
+    },
+    {
+     "text": "",
+     "url": "https://global.howard.edu/events/list/?eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://global.howard.edu/event/global-futures-collaborative-communitynetwork-indaba/"
+    },
+    {
+     "text": "",
+     "url": "https://global.howard.edu/event/global-futures-collaborative-first-anniversary-indaba/"
+    },
+    {
+     "text": "",
+     "url": "https://global.howard.edu/event/hbcus-and-the-advancement-of-black-communities-in-the-americas/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://global.howard.edu/",
+   "status": 200,
+   "final_url": "https://global.howard.edu/",
+   "title": "| Howard University International Programs",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://global.howard.edu/feed/",
+    "https://global.howard.edu/comments/feed/",
+    "https://global.howard.edu/events/?ical=1",
+    "https://global.howard.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobal.howard.edu%2F",
+    "https://global.howard.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobal.howard.edu%2F&format=xml",
+    "https://global.howard.edu/wp-json/wp/v2/pages/2326",
+    "https://global.howard.edu/wp-json/tribe/tickets/v1/",
+    "https://global.howard.edu/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "RBC Events",
+     "url": "https://global.howard.edu/events/"
+    },
+    {
+     "text": "Study Abroad Programs",
+     "url": "https://global.howard.edu/study-abroad/program-partners/"
+    },
+    {
+     "text": "Study Abroad Workshops & Events",
+     "url": "https://global.howard.edu/post-study-abroad-resources-3/"
+    },
+    {
+     "text": "Fellowship Programs",
+     "url": "https://global.howard.edu/ralph-j-bunche/fellowship/"
+    },
+    {
+     "text": "Rangel International Affairs Program (Graduate)",
+     "url": "http://www.rangelprogram.org/"
+    },
+    {
+     "text": "Rangel Summer Enrichment Program (Undergraduate)",
+     "url": "http://www.rangelprogram.org/summer-enrichment-program/"
+    },
+    {
+     "text": "Pickering Fellowship Program (Graduate)",
+     "url": "https://pickeringfellowship.org/"
+    },
+    {
+     "text": "Faculty Led Program Development",
+     "url": "https://global.howard.edu/faculty-led/"
+    },
+    {
+     "text": "Publications",
+     "url": "https://global.howard.edu/calendar/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://global.howard.edu/events/",
+   "status": 200,
+   "final_url": "https://global.howard.edu/events/",
+   "title": "Upcoming Events",
+   "dates": 3,
+   "jsonld": 3,
+   "jsonld_samples": [
+    {
+     "name": "HBCUs and the Advancement of Black Communities in the Americas",
+     "start": "2026-03-26T15:00:00-04:00",
+     "url": "https://global.howard.edu/event/hbcus-and-the-advancement-of-black-communities-in-the-americas/"
+    },
+    {
+     "name": "Global Futures Collaborative &#8211; First Anniversary Indaba",
+     "start": "2026-04-09T13:00:00-04:00",
+     "url": "https://global.howard.edu/event/global-futures-collaborative-first-anniversary-indaba/"
+    },
+    {
+     "name": "Global Futures Collaborative &#8211; Community Network Launch Indaba",
+     "start": "2026-09-16T15:00:00-04:00",
+     "url": "https://global.howard.edu/event/global-futures-collaborative-communitynetwork-indaba/"
+    }
+   ],
+   "hints": [
+    "https://global.howard.edu/feed/",
+    "https://global.howard.edu/comments/feed/",
+    "https://global.howard.edu/events/?ical=1",
+    "https://global.howard.edu/events/feed/",
+    "https://global.howard.edu/wp-json/tribe/tickets/v1/",
+    "https://global.howard.edu/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "RBC Events",
+     "url": "https://global.howard.edu/events/"
+    },
+    {
+     "text": "Study Abroad Programs",
+     "url": "https://global.howard.edu/study-abroad/program-partners/"
+    },
+    {
+     "text": "Study Abroad Workshops & Events",
+     "url": "https://global.howard.edu/post-study-abroad-resources-3/"
+    },
+    {
+     "text": "Fellowship Programs",
+     "url": "https://global.howard.edu/ralph-j-bunche/fellowship/"
+    },
+    {
+     "text": "Rangel International Affairs Program (Graduate)",
+     "url": "http://www.rangelprogram.org/"
+    },
+    {
+     "text": "Rangel Summer Enrichment Program (Undergraduate)",
+     "url": "http://www.rangelprogram.org/summer-enrichment-program/"
+    },
+    {
+     "text": "Pickering Fellowship Program (Graduate)",
+     "url": "https://pickeringfellowship.org/"
+    },
+    {
+     "text": "Faculty Led Program Development",
+     "url": "https://global.howard.edu/faculty-led/"
+    },
+    {
+     "text": "Publications",
+     "url": "https://global.howard.edu/calendar/"
+    },
+    {
+     "text": "List",
+     "url": "https://global.howard.edu/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://global.howard.edu/events/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://global.howard.edu/events/today/"
+    },
+    {
+     "text": "",
+     "url": "https://global.howard.edu/events/list/?eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://global.howard.edu/event/global-futures-collaborative-communitynetwork-indaba/"
+    },
+    {
+     "text": "",
+     "url": "https://global.howard.edu/event/global-futures-collaborative-first-anniversary-indaba/"
+    },
+    {
+     "text": "",
+     "url": "https://global.howard.edu/event/hbcus-and-the-advancement-of-black-communities-in-the-americas/"
+    }
+   ],
+   "platform": "wordpress tribe-events [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://global.howard.edu/study-abroad/program-partners/",
+   "status": 200,
+   "final_url": "https://global.howard.edu/study-abroad/program-partners/",
+   "title": "Study Abroad Programs Through Our Partners |",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://global.howard.edu/feed/",
+    "https://global.howard.edu/comments/feed/",
+    "https://global.howard.edu/events/?ical=1",
+    "https://global.howard.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobal.howard.edu%2Fstudy-abroad%2Fprogram-partners%2F",
+    "https://global.howard.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobal.howard.edu%2Fstudy-abroad%2Fprogram-partners%2F&format=xml",
+    "https://global.howard.edu/wp-json/wp/v2/pages/2640",
+    "https://global.howard.edu/wp-json/tribe/tickets/v1/",
+    "https://global.howard.edu/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/kP3NWj2Gs_M?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "RBC Events",
+     "url": "https://global.howard.edu/events/"
+    },
+    {
+     "text": "Study Abroad Workshops & Events",
+     "url": "https://global.howard.edu/post-study-abroad-resources-3/"
+    },
+    {
+     "text": "Fellowship Programs",
+     "url": "https://global.howard.edu/ralph-j-bunche/fellowship/"
+    },
+    {
+     "text": "Rangel International Affairs Program (Graduate)",
+     "url": "http://www.rangelprogram.org/"
+    },
+    {
+     "text": "Rangel Summer Enrichment Program (Undergraduate)",
+     "url": "http://www.rangelprogram.org/summer-enrichment-program/"
+    },
+    {
+     "text": "Pickering Fellowship Program (Graduate)",
+     "url": "https://pickeringfellowship.org/"
+    },
+    {
+     "text": "Faculty Led Program Development",
+     "url": "https://global.howard.edu/faculty-led/"
+    },
+    {
+     "text": "Publications",
+     "url": "https://global.howard.edu/calendar/"
+    },
+    {
+     "text": "",
+     "url": "https://umabroad.umn.edu/nonuofm/programs"
+    },
+    {
+     "text": "Social Sciences and Humanities",
+     "url": "https://www.ciee.org/go-abroad/college-study-abroad/programs/netherlands/amsterdam/social-sciences-humanities"
+    },
+    {
+     "text": "Study in Rabat",
+     "url": "https://www.iesabroad.org/programs/rabat-study-rabat"
+    },
+    {
+     "text": "Health, Culture and Development",
+     "url": "https://www.iesabroad.org/programs/cape-town-health-culture-development"
+    },
+    {
+     "text": "CET Brazil Study Abroad",
+     "url": "https://cetacademicprograms.com/college-study-abroad/programs/brazil/cet-brazil/"
+    },
+    {
+     "text": "CET Jordan Study Abroad",
+     "url": "https://cetacademicprograms.com/college-study-abroad/programs/jordan/cet-jordan/"
+    },
+    {
+     "text": "CET Colombia Study Abroad",
+     "url": "https://cetacademicprograms.com/college-study-abroad/programs/colombia/race-ethnicity-colombia/"
+    },
+    {
+     "text": "Study Abroad Athens",
+     "url": "https://www.aifsabroad.com/programs/study-abroad-athens-semester/"
+    },
+    {
+     "text": "Health, Culture & Developmen",
+     "url": "https://www.iesabroad.org/programs/cape-town-health-culture-development#about-destination"
+    },
+    {
+     "text": "Study in Milan",
+     "url": "https://search.isepstudyabroad.org/Program/Detail/a1449898-aeb2-4904-b463-b8ffec19fdb1?HomeUniversityId=90f4f176-5e75-4e3b-9163-c3a09b388aa2&CampusId=9df905c3-7b38-4826-905a-b8523d17144c&ProgramTypeId=2&ActivityId=0&ProgramScheduleIds=940f6a3d6f2d43ebae87e95bf4a845ce"
+    },
+    {
+     "text": "Study in Malta",
+     "url": "https://search.isepstudyabroad.org/Program/Detail/68c43c34-cc30-4dd3-a402-47edce105f19?ProgramTypeId=2"
+    },
+    {
+     "text": "Study in Japan",
+     "url": "https://search.isepstudyabroad.org/Program/Detail/26561867-f2ce-4b3e-b0cc-22d73bd92abc?_ga=2.53538668.590095283.1667829945-599453653.1652888209"
+    },
+    {
+     "text": "Arts & Culture",
+     "url": "https://www.iesabroad.org/programs/barcelona-arts-culture#academics"
+    },
+    {
+     "text": "Arts, Architecture and Design",
+     "url": "https://www.ciee.org/go-abroad/college-study-abroad/programs/italy/florence/arts-architecture-and-design"
+    },
+    {
+     "text": "Film & Media Studies",
+     "url": "https://www.iesabroad.org/programs/rome-film-media-studies#about-destination"
+    },
+    {
+     "text": "Study in Greece",
+     "url": "https://search.isepstudyabroad.org/Program/Detail/d0de6160-ee6a-4747-a976-1787c864a752?ProgramTypeId=2"
+    },
+    {
+     "text": "Film Studies",
+     "url": "https://www.ciee.org/go-abroad/college-study-abroad/programs/czech-republic/prague/film-studies"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://global.howard.edu/post-study-abroad-resources-3/",
+   "status": 200,
+   "final_url": "https://global.howard.edu/post-study-abroad-resources-3/",
+   "title": "HU Study Abroad Events & Advising Calendar: AY Fall 2026 \u2013 Spring 2027 |",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://global.howard.edu/feed/",
+    "https://global.howard.edu/comments/feed/",
+    "https://global.howard.edu/events/?ical=1",
+    "https://global.howard.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobal.howard.edu%2Fpost-study-abroad-resources-3%2F",
+    "https://global.howard.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobal.howard.edu%2Fpost-study-abroad-resources-3%2F&format=xml",
+    "https://global.howard.edu/wp-json/wp/v2/pages/2721",
+    "https://global.howard.edu/wp-json/tribe/tickets/v1/",
+    "https://global.howard.edu/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "RBC Events",
+     "url": "https://global.howard.edu/events/"
+    },
+    {
+     "text": "Study Abroad Programs",
+     "url": "https://global.howard.edu/study-abroad/program-partners/"
+    },
+    {
+     "text": "Fellowship Programs",
+     "url": "https://global.howard.edu/ralph-j-bunche/fellowship/"
+    },
+    {
+     "text": "Rangel International Affairs Program (Graduate)",
+     "url": "http://www.rangelprogram.org/"
+    },
+    {
+     "text": "Rangel Summer Enrichment Program (Undergraduate)",
+     "url": "http://www.rangelprogram.org/summer-enrichment-program/"
+    },
+    {
+     "text": "Pickering Fellowship Program (Graduate)",
+     "url": "https://pickeringfellowship.org/"
+    },
+    {
+     "text": "Faculty Led Program Development",
+     "url": "https://global.howard.edu/faculty-led/"
+    },
+    {
+     "text": "Publications",
+     "url": "https://global.howard.edu/calendar/"
+    },
+    {
+     "text": "SCHEDULE AN ADVISING APPOINTMENT",
+     "url": "https://bookings.cloud.microsoft/book/HowardUniversityStudyAbroad@howardu.onmicrosoft.com/?ismsaljsauthenabled"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://global.howard.edu/ralph-j-bunche/fellowship/",
+   "status": 200,
+   "final_url": "https://global.howard.edu/ralph-j-bunche/fellowship/",
+   "title": "Fellowships |",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://global.howard.edu/feed/",
+    "https://global.howard.edu/comments/feed/",
+    "https://global.howard.edu/events/?ical=1",
+    "https://global.howard.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobal.howard.edu%2Fralph-j-bunche%2Ffellowship%2F",
+    "https://global.howard.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobal.howard.edu%2Fralph-j-bunche%2Ffellowship%2F&format=xml",
+    "https://global.howard.edu/wp-json/wp/v2/pages/2785",
+    "https://global.howard.edu/wp-json/tribe/tickets/v1/",
+    "https://global.howard.edu/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "RBC Events",
+     "url": "https://global.howard.edu/events/"
+    },
+    {
+     "text": "Study Abroad Programs",
+     "url": "https://global.howard.edu/study-abroad/program-partners/"
+    },
+    {
+     "text": "Study Abroad Workshops & Events",
+     "url": "https://global.howard.edu/post-study-abroad-resources-3/"
+    },
+    {
+     "text": "Rangel International Affairs Program (Graduate)",
+     "url": "http://www.rangelprogram.org/"
+    },
+    {
+     "text": "Rangel Summer Enrichment Program (Undergraduate)",
+     "url": "http://www.rangelprogram.org/summer-enrichment-program/"
+    },
+    {
+     "text": "Pickering Fellowship Program (Graduate)",
+     "url": "https://pickeringfellowship.org/"
+    },
+    {
+     "text": "Faculty Led Program Development",
+     "url": "https://global.howard.edu/faculty-led/"
+    },
+    {
+     "text": "Publications",
+     "url": "https://global.howard.edu/calendar/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://global.howard.edu/events"
+}

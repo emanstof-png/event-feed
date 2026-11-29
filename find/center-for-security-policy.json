@@ -1,0 +1,64 @@
+{
+ "row": "167",
+ "name": "Center for Security Policy",
+ "seed_url": "http://centerforsecuritypolicy.org/about-us/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:45Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134532b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://centerforsecuritypolicy.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://centerforsecuritypolicy.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en-US\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n  \n<!-- Author Meta Tags by Molongui Authorship, visit: https://wordpress.org/plugins/molongui-authorship/"
+  },
+  {
+   "url": "https://centerforsecuritypolicy.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en-US\">\n\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n  \n<!-- Author Meta Tags by Molongui Authorship, visit: https://wordpress.org/plugins/molongui-authorship/"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://centerforsecuritypolicy.org/about-us/events",
+   "status": 200,
+   "final_url": "https://centerforsecuritypolicy.org/about-us/events/",
+   "title": "Events - Center for Security Policy",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://centerforsecuritypolicy.org/feed/"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [Elementor 4.4.2; features: additional_cu]",
+   "error": ""
+  },
+  {
+   "url": "https://centerforsecuritypolicy.org/",
+   "status": 200,
+   "final_url": "https://centerforsecuritypolicy.org/",
+   "title": "Secure Freedom - Center for Security Policy",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://centerforsecuritypolicy.org/feed/"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress [Elementor 4.4.2; features: additional_cu]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://centerforsecuritypolicy.org/"
+}

@@ -1,0 +1,235 @@
+American Action Forum
+best page: https://americanactionforum.org (status 200, 11 date strings, 0 JSON-LD events)
+fetched 2026-11-28 23:10Z
+
+
+The American Action Forum
+Donate
+Subscribe
+Thank You!
+The Daily Dish
+Serving economic news and views every morning.
+The Week in Regulation
+Weekly analysis of newly proposed and final rules, including their cost.
+U6 Fix
+Analysis on the underemployment number in the monthly jobs report.
+Weekly Checkup
+Weekly analysis of what’s happening in health care.
+The Shipment
+Explains and analyzes the biggest news in international trade.
+Subscribe By Topic
+Budget
+Housing
+Economy
+Immigration
+Education
+Labor
+Energy & Environment
+Regulation
+Health Care
+Technology & Innovation
+Financial Services
+Trade
+At least one search term must be present.
+The Daily Dish
+Research
+Press
+About AAF
+Events
+Experts
+The Daily Dish
+Research
+Press
+About AAF
+Events
+Experts
+At least one search term must be present.
+Latest
+The Daily Dish
+Housing
+Douglas Holtz-Eakin
+November 25, 2026
+Insight
+Inflation Reduction Act IPAY 2028 Maximum Fair Prices Have Been Published
+Michael Baker
+November 24, 2026
+The Daily Dish
+Who Does Jensen Huang Work For?
+Douglas Holtz-Eakin
+November 24, 2026
+Multimedia
+AAF Exchange — Ep. 203: A Potential Government Shutdown, an Uncertain Fed Meeting, and Possible Permitting Reform
+Douglas Holtz-Eakin, Shuting Pomerleau
+November 23, 2026
+Week in Regulation
+Big Week for Burden Cuts
+Dan Goldbeck
+November 23, 2026
+Insight
+The DoorDash and Instacart Delivery Consolidation
+Fred Ashton, Urvi Panjwani
+November 23, 2026
+Insight
+Tracker: The Federal Reserve’s Balance Sheet Assets
+Thomas Kingsley
+November 23, 2026
+The Daily Dish
+Permitting Reform
+Douglas Holtz-Eakin
+November 23, 2026
+Insight
+Looking Ahead to Regulatory Policy in the 120th Congress
+Dan Goldbeck
+November 20, 2026
+Weekly Checkup
+The U.S. Loses Its Measles Elimination Status
+Michael Baker
+November 20, 2026
+View All Research
+Featured
+Projects
+RegRodeo
+AAF’s Regulation Rodeo lets you dive through federal regulations data in a simple, sharable way. 
+The AAF Exchange Podcasts
+You wondered. We explained. AAF experts provide clear, data-driven insight into today’s economic and domestic policy issues. 
+Congressional Review Act Tracker for the 119th Congress
+Stay on top of which Biden regulations Congress is trying to repeal with AAF’s Congressional Review Act (CRA) Tracker.
+Explore By Issue
+Budget
+Economy
+Health Care
+Financial Services
+Technology & Innovation
+Regulation
+Debt
+Energy and Environment
+Housing
+Immigration
+Labor
+Taxes
+Trade
+More
+Explore By Expert
+Fred Ashton
+Director of Competition Policy
+Fred Ashton is the Director of Competition Policy at the American Action Forum.
+Michael Baker
+Director of Health Care Policy
+Michael Baker is the Director of Health Care Policy at the American Action Forum
+Emmet Bowling
+Labor Policy Analyst
+Emmet Bowling is the Labor Policy Analyst at the American Action Forum.
+Dan Goldbeck
+Director of Regulatory Policy
+Dan Goldbeck is the Director of Regulatory Policy at the American Action Forum.
+Jordan Haring
+Director of Fiscal Policy
+Jordan Haring is the Director of Fiscal Policy at the American Action Forum
+Douglas Holtz-Eakin
+President
+Douglas Holtz-Eakin is the President of the American Action Forum.
+Jacob Jensen
+Director of Trade Policy
+Jacob Jensen is the Director of Trade Policy at the American Action Forum.
+Thomas Kingsley
+Director of Financial Services Policy
+Thomas Kingsley is the Director of Financial Services Policy at the American Action Forum.
+Nick Krosse
+Technology and Innovation Policy Director
+Nick Krosse is the Director of Technology and Innovation Policy
+Jack Leimann
+Health Care Policy Analyst
+Jack Leimann is a Health Care Policy Analyst at the American Action Forum.
+Nicolas Montenegro
+Health Care Policy Analyst
+Nicolas Montenegro is a Health Care Policy Analyst at the American Action Forum.
+Miles Pollard
+Quantitative Policy Analyst
+Miles Pollard is a Quantitative Policy Analyst at the American Action Forum.
+Shuting Pomerleau
+Director of Energy and Environmental Policy
+Shuting Pomerleau is the Director of Energy and Environmental Policy at the American Action Forum
+×
+Donate
+The Daily Dish
+Careers
+Internships
+Contact Us
+Get the Daily Dish
+*
+Submit
+Δ
+Privacy Policy
+The American Action Forum is a 21st century center-right policy institute providing actionable research and analysis to solve America’s most pressing policy challenges.
+Economic Indicators: Topline Numbers
+×
+Consumer Price Index
+September 2026
+M/M Change:
++0.6%
+Y/Y Change:
++3.7%
+Measures the change in prices of all goods and services purchased for consumption by urban households.
+Bureau of Labor Statistics
+Core Consumer Price Index
+September 2026
+M/M Change:
++0.3%
+Y/Y Change:
++2.6%
+Consumer Price Index excluding food and energy.
+Bureau of Labor Statistics
+Core Personal Consumption Expenditures Price Index
+September 2026
+M/M Change:
++0.3%
+Y/Y Change:
++3.1%
+A measure of prices paid for goods and services excluding food and energy; the Federal Reserve’s preferred measure of inflation.
+Bureau of Economic Analysis
+Producer Price Index
+September 2026
+M/M Change:
++1.3%
+Y/Y Change:
++6.3%
+Measures the change in selling prices received by domestic producers of goods and services.
+Bureau of Labor Statistics
+Initial Jobless Claims
+Week ending October 31, 2026
+189,000
+Change:
+-6,000
+4-week Moving Average:
+194,750
+Weekly unemployment insurance claims reported by each state’s unemployment insurance program offices. 
+U.S. Department of Labor
+ISM Services Index
+October 2026
+Index:
+54.5
+Change:
+-0.4
+A level above 50 indicates expansion
+Institute for Supply Management
+ISM Manufacturing Index
+October 2026
+Index:
+55.5
+Change:
++1.0
+A level above 50 indicates expansion
+Institute for Supply Management
+Consumer Sentiment
+October 2026
+Index:
+48.0
+Change:
+-0.1
+The core questions cover three broad areas of consumer sentiment: personal finances, business conditions, and buying conditions.
+University of Michigan
+ADP Employment:
+October 2026
+Change in U.S. Private Employment:
++86,000
+Measures change in private-sector employment using ADP payroll data covering more than half a million 

@@ -1,0 +1,90 @@
+{
+ "row": "139",
+ "name": "Washington Center for Technology Policy Inclusion",
+ "seed_url": "https://washingtech.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:26Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134491b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.washingtech.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.washingtech.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n  <meta name=\"format"
+  },
+  {
+   "url": "https://www.washingtech.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  \n  <meta charset='utf-8'>\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" id=\"wixDesktopViewport\" />\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"generator\" content=\"Wix.com Website Builder\"/>\n\n  <link rel=\"icon"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://washingtech.org/events",
+   "status": 200,
+   "final_url": "https://www.washingtech.org/events",
+   "title": "Events | WashingTech",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eventbrite.com/e/washingtech-tech-converge-2020-registration-99772125112"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Details",
+     "url": "https://www.washingtech.org/event-details/ai-future-will-artificial-intelligence-empower-or-destroy-our-communities"
+    }
+   ],
+   "platform": "wix eventbrite [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.washingtech.org/",
+   "status": 200,
+   "final_url": "https://www.washingtech.org/",
+   "title": "Tech Policy, Privacy Rights, Information Accuracy | WashingTech | United States",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.washingtech.org/",
+    "https://www.washingtech.org/blog-feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  },
+  {
+   "url": "https://www.washingtech.org/event-details/ai-future-will-artificial-intelligence-empower-or-destroy-our-communities",
+   "status": 200,
+   "final_url": "https://www.washingtech.org/event-details/ai-future-will-artificial-intelligence-empower-or-destroy-our-communities",
+   "title": "AI Future: Will Artificial Intelligence Empower or Destroy Our Communities? | WashingTech",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "AI Future: Will Artificial Intelligence Empower or Destroy Our Communities?",
+     "start": "2019-09-12T08:30:00-04:00",
+     "url": null
+    }
+   ],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wix [Wix.com Website Builder]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.washingtech.org/event-details/ai-future-will-artificial-intelligence-empower-or-destroy-our-communities"
+}

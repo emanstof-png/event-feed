@@ -1,0 +1,249 @@
+{
+ "row": "17",
+ "name": "Brennan Center for Justice",
+ "seed_url": "https://brennancenter.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15176b); www.bing.com 0 hits (200, 133355b); lite.duckduckgo.com 0 hits (202, 15170b)",
+ "probes": [
+  {
+   "url": "https://www.brennancenter.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.brennancenter.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <script>var timeout = 3000; !function(h,i,d,e){var t,n=h.createElement(\"style\");n.id=e,n.innerHTML=\"body{opacity:0}\",h.head.appendChild(n),t=d,i.rmfk=function(){var t=h.getElementById(e);t&&t.parentNode.removeCh"
+  },
+  {
+   "url": "https://www.brennancenter.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <script>var timeout = 3000; !function(h,i,d,e){var t,n=h.createElement(\"style\");n.id=e,n.innerHTML=\"body{opacity:0}\",h.head.appendChild(n),t=d,i.rmfk=function(){var t=h.getElementById(e);t&&t.parentNode.removeCh"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://brennancenter.org",
+   "status": 200,
+   "final_url": "https://www.brennancenter.org/",
+   "title": "Brennan Center for Justice",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.brennancenter.org/es"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Attend an Event",
+     "url": "https://www.brennancenter.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.brennancenter.org/about/programs"
+    },
+    {
+     "text": "Corruption",
+     "url": "https://www.brennancenter.org/series/corruption-america"
+    },
+    {
+     "text": "Watch",
+     "url": "https://www.brennancenter.org/events/how-we-can-fix-americas-corruption-problem"
+    },
+    {
+     "text": "Image",
+     "url": "https://www.brennancenter.org/series/solutions-stronger-democracy"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.brennancenter.org/events",
+   "status": 200,
+   "final_url": "https://www.brennancenter.org/events",
+   "title": "Attend an Event | Brennan Center for Justice",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.brennancenter.org/es/eventos"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.brennancenter.org/about/programs"
+    },
+    {
+     "text": "",
+     "url": "https://www.brennancenter.org/events/decoding-midterms"
+    },
+    {
+     "text": "",
+     "url": "https://www.brennancenter.org/events/reimagining-voting-rights-america"
+    },
+    {
+     "text": "",
+     "url": "https://www.brennancenter.org/events/supreme-courts-backward-march-voting-rights"
+    },
+    {
+     "text": "",
+     "url": "https://www.brennancenter.org/events/reading-past-historians-and-lawyers-dialogue"
+    },
+    {
+     "text": "",
+     "url": "https://www.brennancenter.org/events/congress-constitution-and-unchecked-supreme-court"
+    },
+    {
+     "text": "",
+     "url": "https://www.brennancenter.org/events/lost-founder"
+    },
+    {
+     "text": "",
+     "url": "https://www.brennancenter.org/events/understanding-us-constitution-melissa-murray"
+    },
+    {
+     "text": "",
+     "url": "https://www.brennancenter.org/events/ending-era-political-corruption"
+    },
+    {
+     "text": "",
+     "url": "https://www.brennancenter.org/events/us-constitution-melissa-murray"
+    },
+    {
+     "text": "",
+     "url": "https://www.brennancenter.org/events/age-new-media-v-spehar"
+    },
+    {
+     "text": "Page\n               2",
+     "url": "https://www.brennancenter.org/events?page=1"
+    },
+    {
+     "text": "Page\n               3",
+     "url": "https://www.brennancenter.org/events?page=2"
+    },
+    {
+     "text": "Page\n               4",
+     "url": "https://www.brennancenter.org/events?page=3"
+    },
+    {
+     "text": "Page\n               5",
+     "url": "https://www.brennancenter.org/events?page=4"
+    },
+    {
+     "text": "Page\n               6",
+     "url": "https://www.brennancenter.org/events?page=5"
+    },
+    {
+     "text": "Page\n               7",
+     "url": "https://www.brennancenter.org/events?page=6"
+    },
+    {
+     "text": "Page\n               8",
+     "url": "https://www.brennancenter.org/events?page=7"
+    },
+    {
+     "text": "Page\n               9",
+     "url": "https://www.brennancenter.org/events?page=8"
+    },
+    {
+     "text": "Last",
+     "url": "https://www.brennancenter.org/events?page=20"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.brennancenter.org/about/programs",
+   "status": 200,
+   "final_url": "https://www.brennancenter.org/about/programs",
+   "title": "Programs | Brennan Center for Justice",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.brennancenter.org/es/quienes-somos/programas"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Attend an Event",
+     "url": "https://www.brennancenter.org/events"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.brennancenter.org/series/corruption-america",
+   "status": 200,
+   "final_url": "https://www.brennancenter.org/series/corruption-america",
+   "title": "Corruption in America | Brennan Center for Justice",
+   "dates": 20,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.brennancenter.org/es/series/corrupcion-estados-unidos-amenaza-democracia-danos-consecuencias"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Attend an Event",
+     "url": "https://www.brennancenter.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.brennancenter.org/about/programs"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.brennancenter.org/events/how-we-can-fix-americas-corruption-problem",
+   "status": 200,
+   "final_url": "https://www.brennancenter.org/events/how-we-can-fix-americas-corruption-problem",
+   "title": "How We Can Fix America\u2019s Corruption Problem | Brennan Center for Justice",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "How We Can Fix America\u2019s Corruption Problem",
+     "start": "2026-01-21T15:00:00-05:00",
+     "url": "https://www.brennancenter.org/events/how-we-can-fix-americas-corruption-problem"
+    }
+   ],
+   "hints": [
+    "https://www.brennancenter.org/es/node/12038"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/d2Z4j6n-zhA?si=FVb56kl6vHd_nG4x"
+   ],
+   "event_links": [
+    {
+     "text": "Attend an Event",
+     "url": "https://www.brennancenter.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.brennancenter.org/about/programs"
+    },
+    {
+     "text": "See All Upcoming Events",
+     "url": "https://www.brennancenter.org/upcoming-events"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.brennancenter.org/series/corruption-america"
+}

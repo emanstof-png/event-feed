@@ -1,0 +1,150 @@
+{
+ "row": "66",
+ "name": "Middle East Forum",
+ "seed_url": "https://events.meforum.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:38Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 120860b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://events.meforum.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://events.meforum.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://events.meforum.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\"><link rel=\"preload\" href=\"/assets/fonts/newsreader-600.woff2\" as=\"font\" type=\"font/woff2\" crossorigin data-fxa><link rel=\"preload\" href=\"/assets/fonts/garamond-400.woff2\" as=\"font\" type=\"font/woff2\" crossorigin data-fxa>\n<meta name=\"viewp"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://events.meforum.org",
+   "status": 200,
+   "final_url": "https://events.meforum.org/",
+   "title": "MEF Event Library",
+   "dates": 940,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "How Events Are Counted",
+     "url": "https://events.meforum.org/method/"
+    },
+    {
+     "text": "Iran Must Surrender Nuclear Program Before Sanctions Relief ",
+     "url": "https://events.meforum.org/v/xpinba13aua/"
+    },
+    {
+     "text": "Israel Strikes Iran's Nuclear Program and Leaders",
+     "url": "https://events.meforum.org/v/adbo49ztvyc/"
+    },
+    {
+     "text": "The State of Iran's Nuclear Program with Richard Goldberg",
+     "url": "https://events.meforum.org/v/tojyhp0fhty/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://events.meforum.org/method/",
+   "status": 200,
+   "final_url": "https://events.meforum.org/method/",
+   "title": "How Events Are Counted | MEF Event Library",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "MEF Event Library Current Site Forum events and webinars, wi",
+     "url": "https://events.meforum.org/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://events.meforum.org/v/xpinba13aua/",
+   "status": 200,
+   "final_url": "https://events.meforum.org/v/xpinba13aua/",
+   "title": "Iran Must Surrender Nuclear Program Before Sanctions Relief | Jim Hanson on Fox News | MEF Event Library",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "MEF Event Library Current Site Forum events and webinars, wi",
+     "url": "https://events.meforum.org/"
+    },
+    {
+     "text": "How Events Are Counted",
+     "url": "https://events.meforum.org/method/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://events.meforum.org/v/adbo49ztvyc/",
+   "status": 200,
+   "final_url": "https://events.meforum.org/v/adbo49ztvyc/",
+   "title": "Israel Strikes Iran's Nuclear Program and Leaders | MEF Event Library",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "MEF Event Library Current Site Forum events and webinars, wi",
+     "url": "https://events.meforum.org/"
+    },
+    {
+     "text": "How Events Are Counted",
+     "url": "https://events.meforum.org/method/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://events.meforum.org/v/tojyhp0fhty/",
+   "status": 200,
+   "final_url": "https://events.meforum.org/v/tojyhp0fhty/",
+   "title": "The State of Iran's Nuclear Program with Richard Goldberg | MEF Event Library",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "MEF Event Library Current Site Forum events and webinars, wi",
+     "url": "https://events.meforum.org/"
+    },
+    {
+     "text": "How Events Are Counted",
+     "url": "https://events.meforum.org/method/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://events.meforum.org"
+}

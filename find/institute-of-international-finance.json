@@ -1,0 +1,512 @@
+{
+ "row": "57",
+ "name": "Institute of International Finance",
+ "seed_url": "https://iif.com/events/upcoming-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:33Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121335b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.iif.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.iif.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\r\n<html  lang=\"en-US\" dir=\"ltr\">\r\n<head id=\"Head\"><meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta property=\"og:image\" content=\"https://www.iif.com/Portals/0/IIF_logo_card_blue.png\" />\n<meta name=\"MJ12"
+  },
+  {
+   "url": "https://www.iif.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\r\n<html  lang=\"en-US\" dir=\"ltr\">\r\n<head id=\"Head\"><meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\">\n<meta property=\"og:image\" content=\"https://www.iif.com/Portals/0/IIF_logo_card_blue.png\" />\n<meta name=\"MJ12"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://iif.com/events/upcoming-events",
+   "status": 200,
+   "final_url": "https://www.iif.com/events/upcoming-events",
+   "title": "Upcoming Events | IIF",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://player.vimeo.com/video/1195733871?h=ef6963b5bc&badge=0&autopause=0&player_id=0&app_id=58479"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.iif.com/Events/Upcoming-Events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.iif.com/Events/Past-Events"
+    },
+    {
+     "text": "Events FAQs",
+     "url": "https://www.iif.com/Events/Events-FAQs"
+    },
+    {
+     "text": "Event Series",
+     "url": "https://www.iif.com/Events/Event-Series"
+    },
+    {
+     "text": "please click here.",
+     "url": "https://www.iif.com/Events/Past-Speakers"
+    },
+    {
+     "text": "Online IIF Global AI Update",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/e6bce225-8307-f111-8406-000d3a9ea5eb"
+    },
+    {
+     "text": "Event Series",
+     "url": "https://www.iif.com/Events/Event-Series-Landing/eventid/a9121e82-dd02-f111-8406-000d3a169e10"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={e6bce225-8307-f111-8406-000d3a9ea5eb}"
+    },
+    {
+     "text": "Online 2026 IIF International Accounting and Reporting Forum",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/ffff1472-d6bd-f111-aaad-7c1e52153900"
+    },
+    {
+     "text": "Online IIF Global Debt Monitor Funding the Global Spending E",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/058f9877-d5ec-f011-8543-7c1e524825fc"
+    },
+    {
+     "text": "Event Series",
+     "url": "https://www.iif.com/Events/Event-Series-Landing/eventid/0a190ad5-a0d6-f011-8544-6045bdd8b8a4"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={058f9877-d5ec-f011-8543-7c1e524825fc}"
+    },
+    {
+     "text": "In-Person IIF-Fitch Ratings Global Debt Roundtable Funding t",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/58ba0ebb-d3e1-f111-84e8-000d3a8c24c4"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Single?meetingid=58ba0ebb-d3e1-f111-84e8-000d3a8c24c4"
+    },
+    {
+     "text": "Online Capital Flows Report",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/172d60b0-2ef6-f011-8406-7c1e520d25b4"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={172d60b0-2ef6-f011-8406-7c1e520d25b4}"
+    },
+    {
+     "text": "Online IIF Talking Policy: ECB Supervision Accountability an",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/f535f8e0-14e5-f111-84e8-3833c5e141fc"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={f535f8e0-14e5-f111-84e8-3833c5e141fc}"
+    },
+    {
+     "text": "In-Person 2027 Davos Breakfast Dialogues The Always-On Econo",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/342a3376-f1e4-f111-84e8-7ced8d1880e2"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={342a3376-f1e4-f111-84e8-7ced8d1880e2}"
+    },
+    {
+     "text": "In-Person 2027 IIF European Summit",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/c4a3f3b2-07b1-f111-aaac-000d3a9ea530"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Single?meetingid=c4a3f3b2-07b1-f111-aaac-000d3a9ea530"
+    },
+    {
+     "text": "In-Person 2027 IIF Australia Forum",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/32cc425f-08b1-f111-aaac-000d3a9ea530"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={32cc425f-08b1-f111-aaac-000d3a9ea530}"
+    },
+    {
+     "text": "In-Person IIF Global Outlook Forum",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/79ae2ece-08b1-f111-aaac-000d3a9ea530"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.iif.com/",
+   "status": 200,
+   "final_url": "https://www.iif.com/",
+   "title": "Institute of International Finance | IIF",
+   "dates": 13,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://player.vimeo.com/video/1027058505?h=3300a2e503&badge=0&autopause=0&player_id=0&app_id=58479"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.iif.com/Events/Upcoming-Events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.iif.com/Events/Past-Events"
+    },
+    {
+     "text": "Events FAQs",
+     "url": "https://www.iif.com/Events/Events-FAQs"
+    },
+    {
+     "text": "Event Series",
+     "url": "https://www.iif.com/Events/Event-Series"
+    },
+    {
+     "text": "Event Spotlight IIF Global AI Update  December 3, 2026 Onlin",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/e6bce225-8307-f111-8406-000d3a9ea5eb"
+    },
+    {
+     "text": "2026 IIF International Accounting and Reporting Forum",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/ffff1472-d6bd-f111-aaad-7c1e52153900"
+    },
+    {
+     "text": "IIF Global Debt Monitor Funding the Global Spending Extravag",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/058f9877-d5ec-f011-8543-7c1e524825fc"
+    },
+    {
+     "text": "IIF-Fitch Ratings Global Debt Roundtable Funding the Global ",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/58ba0ebb-d3e1-f111-84e8-000d3a8c24c4"
+    },
+    {
+     "text": "Capital Flows Report",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/172d60b0-2ef6-f011-8406-7c1e520d25b4"
+    },
+    {
+     "text": "View all Events",
+     "url": "https://www.iif.com/Events"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.iif.com/Events/Upcoming-Events",
+   "status": 200,
+   "final_url": "https://www.iif.com/Events/Upcoming-Events",
+   "title": "Upcoming Events | IIF",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://player.vimeo.com/video/1195733871?h=ef6963b5bc&badge=0&autopause=0&player_id=0&app_id=58479"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.iif.com/Events/Upcoming-Events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.iif.com/Events/Past-Events"
+    },
+    {
+     "text": "Events FAQs",
+     "url": "https://www.iif.com/Events/Events-FAQs"
+    },
+    {
+     "text": "Event Series",
+     "url": "https://www.iif.com/Events/Event-Series"
+    },
+    {
+     "text": "please click here.",
+     "url": "https://www.iif.com/Events/Past-Speakers"
+    },
+    {
+     "text": "Online IIF Global AI Update",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/e6bce225-8307-f111-8406-000d3a9ea5eb"
+    },
+    {
+     "text": "Event Series",
+     "url": "https://www.iif.com/Events/Event-Series-Landing/eventid/a9121e82-dd02-f111-8406-000d3a169e10"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={e6bce225-8307-f111-8406-000d3a9ea5eb}"
+    },
+    {
+     "text": "Online 2026 IIF International Accounting and Reporting Forum",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/ffff1472-d6bd-f111-aaad-7c1e52153900"
+    },
+    {
+     "text": "Online IIF Global Debt Monitor Funding the Global Spending E",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/058f9877-d5ec-f011-8543-7c1e524825fc"
+    },
+    {
+     "text": "Event Series",
+     "url": "https://www.iif.com/Events/Event-Series-Landing/eventid/0a190ad5-a0d6-f011-8544-6045bdd8b8a4"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={058f9877-d5ec-f011-8543-7c1e524825fc}"
+    },
+    {
+     "text": "In-Person IIF-Fitch Ratings Global Debt Roundtable Funding t",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/58ba0ebb-d3e1-f111-84e8-000d3a8c24c4"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Single?meetingid=58ba0ebb-d3e1-f111-84e8-000d3a8c24c4"
+    },
+    {
+     "text": "Online Capital Flows Report",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/172d60b0-2ef6-f011-8406-7c1e520d25b4"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={172d60b0-2ef6-f011-8406-7c1e520d25b4}"
+    },
+    {
+     "text": "Online IIF Talking Policy: ECB Supervision Accountability an",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/f535f8e0-14e5-f111-84e8-3833c5e141fc"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={f535f8e0-14e5-f111-84e8-3833c5e141fc}"
+    },
+    {
+     "text": "In-Person 2027 Davos Breakfast Dialogues The Always-On Econo",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/342a3376-f1e4-f111-84e8-7ced8d1880e2"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={342a3376-f1e4-f111-84e8-7ced8d1880e2}"
+    },
+    {
+     "text": "In-Person 2027 IIF European Summit",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/c4a3f3b2-07b1-f111-aaac-000d3a9ea530"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Single?meetingid=c4a3f3b2-07b1-f111-aaac-000d3a9ea530"
+    },
+    {
+     "text": "In-Person 2027 IIF Australia Forum",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/32cc425f-08b1-f111-aaac-000d3a9ea530"
+    },
+    {
+     "text": "Register Now",
+     "url": "https://portal.iif.com/Events/Meeting-Registration?meetingid={32cc425f-08b1-f111-aaac-000d3a9ea530}"
+    },
+    {
+     "text": "In-Person IIF Global Outlook Forum",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/79ae2ece-08b1-f111-aaac-000d3a9ea530"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.iif.com/Events/Past-Events",
+   "status": 200,
+   "final_url": "https://www.iif.com/Events/Past-Events",
+   "title": "Past Events | IIF",
+   "dates": 21,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.iif.com/Events/Upcoming-Events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.iif.com/Events/Past-Events"
+    },
+    {
+     "text": "Events FAQs",
+     "url": "https://www.iif.com/Events/Events-FAQs"
+    },
+    {
+     "text": "Event Series",
+     "url": "https://www.iif.com/Events/Event-Series"
+    },
+    {
+     "text": "",
+     "url": "https://www.iif.com/Portals/0/Files/Event%20Files/2026_IIF_Annual_Membership_Meeting_Marketing_Summary.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.iif.com/Portals/0/Files/Event%20Files/2026 IIF Global Outlook Forum - Marketing Summary.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.iif.com/Portals/0/Files/Event%20Files/2026 IIF European Summit - Marketing Summary.pdf"
+    },
+    {
+     "text": "In-Person 2026 IIF-EBF-ASD | Financing Our Security Boosting",
+     "url": "https://www.iif.com/Events/2026_EBFASD/meetingid/3caf019e-d2c0-f111-aaaf-000d3a9ea5eb"
+    },
+    {
+     "text": "Online 2026 IIF Nigeria and Kenya Investor Trip",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/f6c7ddc7-53d1-f111-a059-3833c5e141fc"
+    },
+    {
+     "text": "In-Person The Adaptation Imperative: A $1.1 Trillion Opportu",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/fcfcb6b8-a3e2-f111-84e8-0022481f3e64"
+    },
+    {
+     "text": "In-Person Financing the Clean Energy Transition",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/967d00dd-f3e1-f111-84e8-7ced8d1880e2"
+    },
+    {
+     "text": "In-Person Climate Policy Architecture Aligning Frameworks an",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/5ae571ae-f3e1-f111-84e8-7ced8d1880e2"
+    },
+    {
+     "text": "In-Person Mobilizing Private Capital for Climate Action",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/118ccd7a-f3e1-f111-84e8-7ced8d1880e2"
+    },
+    {
+     "text": "In-Person The Resilience Dividend: Investing in the New Stra",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/14260332-e4e1-f111-84e8-7ced8d1880e2"
+    },
+    {
+     "text": "Online 2026 IIF-EY Global Annual Survey Report on AI Use in ",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/86c29378-13c9-f111-a05a-00224827cd6a"
+    },
+    {
+     "text": "In-Person IIF Asia Insurance Risk Dialogue",
+     "url": "https://www.iif.com/Events/2026_ASIA_CRO/meetingid/44ceb142-47a6-f111-b8dd-000d3a9ea530"
+    },
+    {
+     "text": "Online The Geopolitical Ledger: Live U.S. Midterm Elections ",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/b3264ac9-5bd1-f111-a059-7ced8ddd891e"
+    },
+    {
+     "text": "In-Person 2026 IIF European Banking Regulation and Supervisi",
+     "url": "https://www.iif.com/Events/2026_EBRS/meetingid/cf570c5f-a91c-f111-8341-7c1e5216950e"
+    },
+    {
+     "text": "Online 2026 IIF Seminar on the Middle East",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/6cde8061-3dd2-f111-a059-0022481f3e64"
+    },
+    {
+     "text": "In-Person Promoting Stability: Risk Oversight for an Interco",
+     "url": "https://www.iif.com/Events/2026_MSCI/meetingid/c134753e-77b7-f111-aaab-7c1e520a6660"
+    },
+    {
+     "text": "Online IIF Talking Policy: Starling\u2019s Report on the Failure ",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/7ab193df-e2c0-f111-aaad-000d3a9a03eb"
+    },
+    {
+     "text": "Online Latin America and the Caribbean Debt Vulnerabilities,",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/93a911d6-589a-f111-b8db-6045bdd92570"
+    },
+    {
+     "text": "In-Person IIF Defence Finance Forum",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/e3d04d6f-a98a-f111-ab10-000d3a9ea530"
+    },
+    {
+     "text": "In-Person India's Next Decade: From Growth Leader to Global ",
+     "url": "https://www.iif.com/Events/Meeting/meetingid/6fa147f1-aab6-f111-aaac-000d3a9ea530"
+    },
+    {
+     "text": "In-Person IIF Agentic Commerce Roundtable",
+     "url": "https://www.iif.com/Events/2026_ACRT/meetingid/23e680a7-1890-f111-8077-000d3a9ea530"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.iif.com/Events/Events-FAQs",
+   "status": 200,
+   "final_url": "https://www.iif.com/Events/Events-FAQs",
+   "title": "Event FAQ's | IIF",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.iif.com/Events/Upcoming-Events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.iif.com/Events/Past-Events"
+    },
+    {
+     "text": "Events FAQs",
+     "url": "https://www.iif.com/Events/Events-FAQs"
+    },
+    {
+     "text": "Event Series",
+     "url": "https://www.iif.com/Events/Event-Series"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.iif.com/Events/Event-Series",
+   "status": 200,
+   "final_url": "https://www.iif.com/Events/Event-Series",
+   "title": "Event Series | IIF",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.iif.com/Events/Upcoming-Events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.iif.com/Events/Past-Events"
+    },
+    {
+     "text": "Events FAQs",
+     "url": "https://www.iif.com/Events/Events-FAQs"
+    },
+    {
+     "text": "Event Series",
+     "url": "https://www.iif.com/Events/Event-Series"
+    },
+    {
+     "text": "",
+     "url": "https://www.iif.com/Events/Event-Series-Landing/eventid/a9121e82-dd02-f111-8406-000d3a169e10"
+    },
+    {
+     "text": "",
+     "url": "https://www.iif.com/Events/Event-Series-Landing/eventid/0a190ad5-a0d6-f011-8544-6045bdd8b8a4"
+    },
+    {
+     "text": "Sponsor an Event",
+     "url": "https://www.iif.com/cdn-cgi/l/email-protection#7c0f0c13120f130e0f14150c3c15151a521f1311"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.iif.com/Events/Past-Events"
+}

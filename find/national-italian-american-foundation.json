@@ -1,0 +1,61 @@
+{
+ "row": "156",
+ "name": "National Italian American Foundation",
+ "seed_url": "https://niaf.org/events/upcoming-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:38Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133055b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://niaf.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 307,
+   "events": 0,
+   "head": "\t        <html><title>You are being redirected...</title>\n\t\t<noscript>Javascript is required. Please enable javascript before you are allowed to see this page.</noscript>\n\t\t<script>var s={},u,c,U,r,i,l=0,a,e=eval,w=String.fromCharCode,sucuri_cloudproxy_js='',S='dT1TdHJpbmcuZnJvbUNoYXJDb2RlKDEwMikgKy"
+  },
+  {
+   "url": "https://niaf.org/events/?ical=1",
+   "status": 307,
+   "events": 0,
+   "head": "\t        <html><title>You are being redirected...</title>\n\t\t<noscript>Javascript is required. Please enable javascript before you are allowed to see this page.</noscript>\n\t\t<script>var s={},u,c,U,r,i,l=0,a,e=eval,w=String.fromCharCode,sucuri_cloudproxy_js='',S='dT1TdHJpbmcuZnJvbUNoYXJDb2RlKDEwMikgKy"
+  },
+  {
+   "url": "https://niaf.org/?ical=1",
+   "status": 307,
+   "events": 0,
+   "head": "\t        <html><title>You are being redirected...</title>\n\t\t<noscript>Javascript is required. Please enable javascript before you are allowed to see this page.</noscript>\n\t\t<script>var s={},u,c,U,r,i,l=0,a,e=eval,w=String.fromCharCode,sucuri_cloudproxy_js='',S='dT1TdHJpbmcuZnJvbUNoYXJDb2RlKDEwMikgKy"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://niaf.org/events/upcoming-events",
+   "status": 307,
+   "final_url": "https://niaf.org/events/upcoming-events",
+   "title": "You are being redirected...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://niaf.org/",
+   "status": 307,
+   "final_url": "https://niaf.org/",
+   "title": "You are being redirected...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://niaf.org/events/upcoming-events"
+}

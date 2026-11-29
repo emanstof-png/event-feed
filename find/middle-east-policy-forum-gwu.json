@@ -1,0 +1,523 @@
+{
+ "row": "67",
+ "name": "Middle East Policy Forum (GWU)",
+ "seed_url": "https://calendar.gwu.edu/elliott/calendar/2",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:39Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121199b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://calendar.gwu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://calendar.gwu.edu/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://calendar.gwu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "  <!doctype html>\n<!--[if lt IE 7 ]> <html class=\"no-js ie6\" lang=\"en\"> <![endif]-->\n<!--[if IE 7 ]>    <html class=\"no-js ie7\" lang=\"en\"> <![endif]-->\n<!--[if IE 8 ]>    <html class=\"no-js ie8\" lang=\"en\"> <![endif]-->\n<!--[if (gte IE 9)|!(IE)]><!--> <html class=\"no-js\" lang=\"en\"> <!--<![endif]-->\n\n"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://calendar.gwu.edu/elliott/calendar/2",
+   "status": 200,
+   "final_url": "https://calendar.gwu.edu/elliott/calendar/2",
+   "title": "Elliott School of International Affairs  Events  on November 28, 2026 - May 27, 2027 - GW Calendar",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://gwtoday.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.google.com/calendar/render?cid=http%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar.ics",
+    "webcal://calendar.gwu.edu/elliott/calendar.ics",
+    "http://www.gwu.edu?utm_medium=link&utm_campaign=localist&utm_source=gwu",
+    "https://campusadvisories.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=campus-advisories",
+    "https://compliance.gwu.edu/equal-opportunity-nondiscrimination-anti-harassment-and-non-retaliation?utm_medium=link&utm_campaign=localist&utm_source=EEO-nondiscrimination-policy",
+    "https://www.gwu.edu/privacy-notice?utm_medium=link&utm_campaign=localist&utm_source=privacy-notice",
+    "https://www.gwu.edu/contact-gw?utm_medium=link&utm_campaign=localist&utm_source=contact-gw",
+    "https://accessibility.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=accessibility",
+    "https://www.gwu.edu/terms-use?utm_medium=link&utm_campaign=localist&utm_source=terms-use",
+    "https://www.gwu.edu/copyright?utm_medium=link&utm_campaign=localist&utm_source=copyright",
+    "https://accessibility.gwu.edu/report-barrier-accessibility?utm_medium=link&utm_campaign=utm_campaign=localist&utm_source=accessibility-feedback"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "About the Calendar",
+     "url": "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility"
+    },
+    {
+     "text": "May 28",
+     "url": "https://calendar.gwu.edu/elliott/calendar/six_months/2026/5/28"
+    },
+    {
+     "text": "May 28",
+     "url": "https://calendar.gwu.edu/elliott/calendar/six_months/2027/5/28"
+    },
+    {
+     "text": "Save to Google Calendar",
+     "url": "https://calendar.google.com/calendar/render?cid=http%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar.ics"
+    },
+    {
+     "text": "Save to iCal",
+     "url": "webcal://calendar.gwu.edu/elliott/calendar.ics"
+    },
+    {
+     "text": "Save to RSS",
+     "url": "https://calendar.gwu.edu/elliott/calendar.xml"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/elliott/calendar"
+    }
+   ],
+   "platform": "localist",
+   "error": ""
+  },
+  {
+   "url": "https://calendar.gwu.edu/",
+   "status": 200,
+   "final_url": "https://calendar.gwu.edu/",
+   "title": "Events Calendar - GW Calendar",
+   "dates": 33,
+   "jsonld": 30,
+   "jsonld_samples": [
+    {
+     "name": "Thanksgiving Break (no classes)",
+     "start": "2026-11-28",
+     "url": "https://calendar.gwu.edu/event/thanksgiving-break-no-classes"
+    },
+    {
+     "name": "Common Ground Micro-Grant Application",
+     "start": "2026-11-28T08:00:00-05:00",
+     "url": "https://calendar.gwu.edu/event/common-ground-micro-grant-application"
+    },
+    {
+     "name": "South Hillsides (Clark/Cole): DIY Ornament Decorating",
+     "start": "2026-11-28T08:00:00-05:00",
+     "url": "https://calendar.gwu.edu/event/south-hillsides-clarkcole-diy-ornament-decorating"
+    },
+    {
+     "name": "Research & Enrichment! Science with Your Dog",
+     "start": "2026-11-28T10:00:00-05:00",
+     "url": "https://calendar.gwu.edu/event/research-enrichment-science-with-your-dog"
+    },
+    {
+     "name": "Org Help Office Hours",
+     "start": "2026-11-28T11:00:00-05:00",
+     "url": "https://calendar.gwu.edu/event/org-help-office-hours"
+    }
+   ],
+   "hints": [
+    "https://www.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://gwtoday.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.google.com/calendar/render?cid=http%3A%2F%2Fcalendar.gwu.edu%2Fcalendar%2F1.ics",
+    "webcal://calendar.gwu.edu/calendar/1.ics",
+    "https://www.eventbrite.com/e/reimagining-the-canon-african-art-display-and-interpretation-tickets-2001603286311?aff=oddtdtcreator&keep_tld=true",
+    "https://www.eventbrite.com/e/2002459924539?aff=oddtdtcreator",
+    "http://www.gwu.edu?utm_medium=link&utm_campaign=localist&utm_source=gwu",
+    "https://campusadvisories.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=campus-advisories",
+    "https://compliance.gwu.edu/equal-opportunity-nondiscrimination-anti-harassment-and-non-retaliation?utm_medium=link&utm_campaign=localist&utm_source=EEO-nondiscrimination-policy",
+    "https://www.gwu.edu/privacy-notice?utm_medium=link&utm_campaign=localist&utm_source=privacy-notice",
+    "https://www.gwu.edu/contact-gw?utm_medium=link&utm_campaign=localist&utm_source=contact-gw",
+    "https://accessibility.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=accessibility",
+    "https://www.gwu.edu/terms-use?utm_medium=link&utm_campaign=localist&utm_source=terms-use",
+    "https://www.gwu.edu/copyright?utm_medium=link&utm_campaign=localist&utm_source=copyright",
+    "https://accessibility.gwu.edu/report-barrier-accessibility?utm_medium=link&utm_campaign=utm_campaign=localist&utm_source=accessibility-feedback"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "About the Calendar",
+     "url": "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/doggie-destress-at-vstc-26"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/48356577501722/confirm?instance_id=54248940443101&return=https%3A%2F%2Fcalendar.gwu.edu%2F"
+    },
+    {
+     "text": "Save to Google Calendar",
+     "url": "https://calendar.google.com/calendar/render?cid=http%3A%2F%2Fcalendar.gwu.edu%2Fcalendar%2F1.ics"
+    },
+    {
+     "text": "Save to iCal",
+     "url": "webcal://calendar.gwu.edu/calendar/1.ics"
+    },
+    {
+     "text": "Save to RSS",
+     "url": "https://calendar.gwu.edu/calendar/1.xml"
+    },
+    {
+     "text": "All Events",
+     "url": "https://calendar.gwu.edu/calendar"
+    },
+    {
+     "text": "event submission form",
+     "url": "https://calendar.gwu.edu/event/create"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/thanksgiving-break-no-classes"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/49339422808750/confirm?instance_id=53568485745158&return=https%3A%2F%2Fcalendar.gwu.edu%2F"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/common-ground-micro-grant-application"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54503140395866/confirm?instance_id=54503140622188&return=https%3A%2F%2Fcalendar.gwu.edu%2F"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/south-hillsides-clarkcole-diy-ornament-decorating"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54503142777924/confirm?instance_id=54503142853710&return=https%3A%2F%2Fcalendar.gwu.edu%2F"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/research-enrichment-science-with-your-dog"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54348302992735/confirm?instance_id=54348303024499&return=https%3A%2F%2Fcalendar.gwu.edu%2F"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/org-help-office-hours"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/53635711142028/confirm?instance_id=53635712406774&return=https%3A%2F%2Fcalendar.gwu.edu%2F"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/practice-2341"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54043289418142/confirm?instance_id=54043289419167&return=https%3A%2F%2Fcalendar.gwu.edu%2F"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/fall-2026-acaps-recruitment"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54211267785379/confirm?instance_id=54335114756451&return=https%3A%2F%2Fcalendar.gwu.edu%2F"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/george-washington-university-womens-basketball-vs-saint-francis"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/53768434802956/confirm?instance_id=53768434802957&return=https%3A%2F%2Fcalendar.gwu.edu%2F"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/womens-basketball-vs-saint-francis"
+    }
+   ],
+   "platform": "eventbrite localist",
+   "error": ""
+  },
+  {
+   "url": "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+   "status": 200,
+   "final_url": "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+   "title": "About the GW Events Calendar - GW Calendar",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://gwtoday.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.gwu.edu/auth/shib_login?previous_url=https%3A%2F%2Fcalendar.gwu.edu%2Fabout%3Futm_source%3Dutilitynav%26utm_medium%3Daudience-students%26utm_campaign%3Dlocalist-utility",
+    "http://www.gwu.edu?utm_medium=link&utm_campaign=localist&utm_source=gwu",
+    "https://campusadvisories.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=campus-advisories",
+    "https://compliance.gwu.edu/equal-opportunity-nondiscrimination-anti-harassment-and-non-retaliation?utm_medium=link&utm_campaign=localist&utm_source=EEO-nondiscrimination-policy",
+    "https://www.gwu.edu/privacy-notice?utm_medium=link&utm_campaign=localist&utm_source=privacy-notice",
+    "https://www.gwu.edu/contact-gw?utm_medium=link&utm_campaign=localist&utm_source=contact-gw",
+    "https://accessibility.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=accessibility",
+    "https://www.gwu.edu/terms-use?utm_medium=link&utm_campaign=localist&utm_source=terms-use",
+    "https://www.gwu.edu/copyright?utm_medium=link&utm_campaign=localist&utm_source=copyright",
+    "https://accessibility.gwu.edu/report-barrier-accessibility?utm_medium=link&utm_campaign=utm_campaign=localist&utm_source=accessibility-feedback"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "About the Calendar",
+     "url": "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility"
+    },
+    {
+     "text": "upcoming training dates and support options",
+     "url": "https://creativeservices.gwu.edu/training-support"
+    },
+    {
+     "text": "request administrator access",
+     "url": "https://communications.gwu.edu/request-calendar-administrator-access"
+    },
+    {
+     "text": "submit feedback",
+     "url": "https://communications.gwu.edu/gw-events-calendar-feedback"
+    },
+    {
+     "text": "GW Events and Venues website",
+     "url": "https://events-venues.gwu.edu/"
+    }
+   ],
+   "platform": "localist",
+   "error": ""
+  },
+  {
+   "url": "https://calendar.gwu.edu/elliott/calendar/six_months/2026/5/28",
+   "status": 200,
+   "final_url": "https://calendar.gwu.edu/elliott/calendar/six_months/2026/5/28",
+   "title": "Elliott School of International Affairs  Events  on May 28 - November 27, 2026 - GW Calendar",
+   "dates": 46,
+   "jsonld": 21,
+   "jsonld_samples": [
+    {
+     "name": "GW New York Reception with Elliott School Dean Alyssa Ayres (New York&sbquo; NY)",
+     "start": "2026-06-04T18:00:00-04:00",
+     "url": "https://calendar.gwu.edu/event/gw-new-york-reception-with-elliott-school-dean-alyssa-ayres-new-yorksbquo-ny-1802"
+    },
+    {
+     "name": "Fiscal Policy Forum - The Role of Fiscal Policy During Global Economic Crises",
+     "start": "2026-06-08T20:00:00-04:00",
+     "url": "https://calendar.gwu.edu/event/fiscal-policy-forum-the-role-of-fiscal-policy-during-global-economic-crises"
+    },
+    {
+     "name": "How the Global South Views Russia",
+     "start": "2026-06-10T09:00:00-04:00",
+     "url": "https://calendar.gwu.edu/event/how-the-global-south-views-russia"
+    },
+    {
+     "name": "Launch of The Four Seas Initiative",
+     "start": "2026-06-11T10:00:00-04:00",
+     "url": "https://calendar.gwu.edu/event/launch-of-the-four-seas-initiative"
+    },
+    {
+     "name": "GSEHD 2026 Pride Forum",
+     "start": "2026-06-16T17:00:00-04:00",
+     "url": "https://calendar.gwu.edu/event/gsehd-2026-pride-forum"
+    }
+   ],
+   "hints": [
+    "https://www.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://gwtoday.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.google.com/calendar/render?cid=http%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar.ics",
+    "webcal://calendar.gwu.edu/elliott/calendar.ics",
+    "https://www.eventbrite.com/e/fpf-webinar-the-role-of-fiscal-policy-during-global-economic-crises-tickets-1986921132594?aff=oddtdtcreator",
+    "https://www.eventbrite.com/e/launch-of-the-four-seas-initiative-tickets-1990582493824?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=wsa&aff=ebdsshwebmobile",
+    "https://www.eventbrite.com/e/america-asia-whats-in-a-name-redux-tickets-1998911670616?aff=oddtdtcreator",
+    "http://www.gwu.edu?utm_medium=link&utm_campaign=localist&utm_source=gwu",
+    "https://campusadvisories.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=campus-advisories",
+    "https://compliance.gwu.edu/equal-opportunity-nondiscrimination-anti-harassment-and-non-retaliation?utm_medium=link&utm_campaign=localist&utm_source=EEO-nondiscrimination-policy",
+    "https://www.gwu.edu/privacy-notice?utm_medium=link&utm_campaign=localist&utm_source=privacy-notice",
+    "https://www.gwu.edu/contact-gw?utm_medium=link&utm_campaign=localist&utm_source=contact-gw",
+    "https://accessibility.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=accessibility",
+    "https://www.gwu.edu/terms-use?utm_medium=link&utm_campaign=localist&utm_source=terms-use",
+    "https://www.gwu.edu/copyright?utm_medium=link&utm_campaign=localist&utm_source=copyright",
+    "https://accessibility.gwu.edu/report-barrier-accessibility?utm_medium=link&utm_campaign=utm_campaign=localist&utm_source=accessibility-feedback"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "About the Calendar",
+     "url": "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility"
+    },
+    {
+     "text": "Nov 28",
+     "url": "https://calendar.gwu.edu/elliott/calendar/six_months/2025/11/28"
+    },
+    {
+     "text": "Nov 28",
+     "url": "https://calendar.gwu.edu/elliott/calendar/six_months/2026/11/28"
+    },
+    {
+     "text": "Save to Google Calendar",
+     "url": "https://calendar.google.com/calendar/render?cid=http%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar.ics"
+    },
+    {
+     "text": "Save to iCal",
+     "url": "webcal://calendar.gwu.edu/elliott/calendar.ics"
+    },
+    {
+     "text": "Save to RSS",
+     "url": "https://calendar.gwu.edu/elliott/calendar.xml"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/gw-new-york-reception-with-elliott-school-dean-alyssa-ayres-new-yorksbquo-ny-1802"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/52565257471957/confirm?instance_id=52565257471958&return=https%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar%2Fsix_months%2F2026%2F5%2F28"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/fiscal-policy-forum-the-role-of-fiscal-policy-during-global-economic-crises"
+    },
+    {
+     "text": "Register",
+     "url": "https://www.eventbrite.com/e/fpf-webinar-the-role-of-fiscal-policy-during-global-economic-crises-tickets-1986921132594?aff=oddtdtcreator"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/53055402284507/confirm?instance_id=53055402284508&return=https%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar%2Fsix_months%2F2026%2F5%2F28"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/how-the-global-south-views-russia"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/53018729285182/confirm?instance_id=53018729286207&return=https%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar%2Fsix_months%2F2026%2F5%2F28"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/launch-of-the-four-seas-initiative"
+    },
+    {
+     "text": "Register",
+     "url": "https://www.eventbrite.com/e/launch-of-the-four-seas-initiative-tickets-1990582493824?utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-term=listing&utm-source=wsa&aff=ebdsshwebmobile"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/53057349105027/confirm?instance_id=53057349106052&return=https%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar%2Fsix_months%2F2026%2F5%2F28"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/gsehd-2026-pride-forum"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/53054143911669/confirm?instance_id=53054143912694&return=https%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar%2Fsix_months%2F2026%2F5%2F28"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/film-screening-and-discussion-on-tibetan-cinema-daughter-of-the-light"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/53135376273122/confirm?instance_id=53135376275171&return=https%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar%2Fsix_months%2F2026%2F5%2F28"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/apsia-online-grad-school-fair"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/53390784681174/confirm?instance_id=53390784682199&return=https%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar%2Fsix_months%2F2026%2F5%2F28"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/elliott-school-of-international-affairs-in-person-information-session-845"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/53480605022124/confirm?instance_id=53480605023149&return=https%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar%2Fsix_months%2F2026%2F5%2F28"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/gw-los-angeles-reception-with-elliott-school-dean-alyssa-ayres-los-angelessbquo-ca"
+    }
+   ],
+   "platform": "eventbrite localist",
+   "error": ""
+  },
+  {
+   "url": "https://calendar.gwu.edu/elliott/calendar/six_months/2027/5/28",
+   "status": 200,
+   "final_url": "https://calendar.gwu.edu/elliott/calendar/six_months/2027/5/28",
+   "title": "Elliott School of International Affairs  Events  on May 28 - November 27, 2027 - GW Calendar",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://gwtoday.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.google.com/calendar/render?cid=http%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar.ics",
+    "webcal://calendar.gwu.edu/elliott/calendar.ics",
+    "http://www.gwu.edu?utm_medium=link&utm_campaign=localist&utm_source=gwu",
+    "https://campusadvisories.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=campus-advisories",
+    "https://compliance.gwu.edu/equal-opportunity-nondiscrimination-anti-harassment-and-non-retaliation?utm_medium=link&utm_campaign=localist&utm_source=EEO-nondiscrimination-policy",
+    "https://www.gwu.edu/privacy-notice?utm_medium=link&utm_campaign=localist&utm_source=privacy-notice",
+    "https://www.gwu.edu/contact-gw?utm_medium=link&utm_campaign=localist&utm_source=contact-gw",
+    "https://accessibility.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=accessibility",
+    "https://www.gwu.edu/terms-use?utm_medium=link&utm_campaign=localist&utm_source=terms-use",
+    "https://www.gwu.edu/copyright?utm_medium=link&utm_campaign=localist&utm_source=copyright",
+    "https://accessibility.gwu.edu/report-barrier-accessibility?utm_medium=link&utm_campaign=utm_campaign=localist&utm_source=accessibility-feedback"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "About the Calendar",
+     "url": "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility"
+    },
+    {
+     "text": "Nov 28",
+     "url": "https://calendar.gwu.edu/elliott/calendar/six_months/2026/11/28"
+    },
+    {
+     "text": "Nov 28",
+     "url": "https://calendar.gwu.edu/elliott/calendar/six_months/2027/11/28"
+    },
+    {
+     "text": "Save to Google Calendar",
+     "url": "https://calendar.google.com/calendar/render?cid=http%3A%2F%2Fcalendar.gwu.edu%2Felliott%2Fcalendar.ics"
+    },
+    {
+     "text": "Save to iCal",
+     "url": "webcal://calendar.gwu.edu/elliott/calendar.ics"
+    },
+    {
+     "text": "Save to RSS",
+     "url": "https://calendar.gwu.edu/elliott/calendar.xml"
+    }
+   ],
+   "platform": "localist",
+   "error": ""
+  },
+  {
+   "url": "webcal://calendar.gwu.edu/elliott/calendar.ics",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "InvalidSchema: Failed to perform, curl: (1) Protocol \"webcal\" not supported. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  }
+ ],
+ "best_page": "https://calendar.gwu.edu/"
+}

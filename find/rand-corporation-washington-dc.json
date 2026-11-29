@@ -1,0 +1,166 @@
+{
+ "row": "83",
+ "name": "RAND Corporation (Washington DC)",
+ "seed_url": "https://rand.org/events.xml",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:50Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132701b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.rand.org:443/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.rand.org:443/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html prefix=\"og: http://ogp.me/ns#\" class=\"no-js\" lang=\"en\">\n  \n\n\n\n<head>\n  <meta name=\"viewport\" content=\"width=device-width\">\n  <title>Events | RAND</title>\n  <script src=\"https://assets.adobedtm.com/7b44bfa5332b3eae1bfbb635a10267e767a4284f/satelliteLib-ba20fb485110a0c5418b54627a4"
+  },
+  {
+   "url": "https://www.rand.org:443/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html prefix=\"og: http://ogp.me/ns#\" class=\"no-js\" lang=\"en\">\n  \n\n\n\n<head>\n  <meta name=\"viewport\" content=\"width=device-width\">\n  <title>RAND Provides Objective Research Services and Public Policy Analysis | RAND</title>\n  <script src=\"https://assets.adobedtm.com/7b44bfa5332b3eae1bf"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://rand.org/events.xml",
+   "status": 200,
+   "final_url": "https://www.rand.org:443/events.xml",
+   "title": "RAND: Events",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.rand.org/events.html",
+    "https://www.rand.org/events/2026/12/veteran-homelessness-assistance.html",
+    "https://www.rand.org/events/2026/11/healing-moral-injury.html",
+    "https://www.rand.org/events/2026/11/ai-and-biosecurity.html",
+    "https://www.rand.org/events/2026/09/the-state-of-psychedelics-in-america.html",
+    "https://www.rand.org/events/2026/09/directed-energy-readiness-framework.html",
+    "https://www.rand.org/events/2026/09/veterans-earnings.html",
+    "https://www.rand.org/events/2026/07/veterans-psychedelics.html",
+    "https://www.rand.org/events/2026/05/ai-and-adolescent-mental-health.html",
+    "https://www.rand.org/events/2026/05/veterans-care-new-york.html",
+    "https://www.rand.org/events/2026/03/americas-housing-crunch.html",
+    "https://www.rand.org/events/2026/02/military-skills-careers.html",
+    "https://www.rand.org/events/2026/02/a-new-age-of-nations.html",
+    "https://www.rand.org/events/2026/02/the-us-japan-alliance.html",
+    "https://www.rand.org/events/2026/03/the-learning-health-care-system-how-can-statisticians-contribute.html",
+    "https://www.rand.org/events/2026/01/statistics-and-its-application.html",
+    "https://www.rand.org/events/2025/12/reading-the-national-security-strategy.html",
+    "https://www.rand.org/events/2025/11/military-exposure-outocomes-veterans.html",
+    "https://www.rand.org/events/2025/11/the-geopolitics-of-agi.html",
+    "https://www.rand.org/events/2025/11/transfer-learning-rhetoric.html",
+    "https://www.rand.org/events/2025/10/afghanistan-migration-data.html"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.rand.org:443/",
+   "status": 200,
+   "final_url": "https://www.rand.org:443/",
+   "title": "RAND Provides Objective Research Services and Public Policy Analysis | RAND",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://feeds.libsyn.com/131994/feed"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Attend RAND events and webinars",
+     "url": "https://www.rand.org:443/events.html"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.rand.org:443/events.html",
+   "status": 200,
+   "final_url": "https://www.rand.org:443/events.html",
+   "title": "Events | RAND",
+   "dates": 16,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.rand.org/events.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rand.org:443/events.html"
+    },
+    {
+     "text": "Dec 1 \n \n \n \n \n \n \n \n \n \n \n RAND Europe Deterrence Initiativ",
+     "url": "https://www.rand.org:443/randeurope/about/events/2026/building-the-foundations-of-european-deterrence.html"
+    },
+    {
+     "text": "Dec 3 \n \n \n \n \n \n \n \n \n \n \n Push or Pull: How can applied he",
+     "url": "https://www.rand.org:443/randeurope/about/events/2026/2026-cchsr-lecture.html"
+    },
+    {
+     "text": "Jan 25 \n \n \n \n \n \n \n \n \n \n \n RAND Europe Impact and Innovati",
+     "url": "https://www.rand.org:443/randeurope/about/events/2027/rand-europe-impact-and-innovation-forum-2027.html"
+    },
+    {
+     "text": "Feb 17 \n \n \n \n \n \n \n \n \n \n \n Resilience and Foresight Forum:",
+     "url": "https://www.rand.org:443/randeurope/about/events/2027/resilience-and-foresight-forum-the-1973-oil-embargo.html"
+    },
+    {
+     "text": "Upcoming Event \n \n \n Mar 10 \n 2027 \n \n \n \n Resilience and Fo",
+     "url": "https://www.rand.org:443/randeurope/about/events/2027/resilience-and-foresight-forum-europes-security-crisis-wargame.html"
+    },
+    {
+     "text": "Past Event \n \n \n Nov 24 \n 2026 \n \n \n \n Resilience and Foresi",
+     "url": "https://www.rand.org:443/randeurope/about/events/2026/resilience-and-foresight-forum-sovereignty-or-dependence.html"
+    },
+    {
+     "text": "Past Event \n \n \n Nov 19 \n 2026 \n \n \n \n Healing Moral Injury ",
+     "url": "https://www.rand.org:443/events/2026/11/healing-moral-injury.html"
+    },
+    {
+     "text": "Past Event \n \n \n Nov 19 \n 2026 \n \n \n \n AI and Biosecurity: M",
+     "url": "https://www.rand.org:443/events/2026/11/ai-and-biosecurity.html"
+    },
+    {
+     "text": "Past Event \n \n \n Nov 12 \n 2026 \n \n \n \n Unpacking trust \n \n 1",
+     "url": "https://www.rand.org:443/randeurope/about/events/2026/unpacking-trust.html"
+    },
+    {
+     "text": "Past Event \n \n \n Nov 10 \n 2026 \n \n \n \n Ready for 2030: How t",
+     "url": "https://www.rand.org:443/randeurope/about/events/2026/ready-for-2030.html"
+    },
+    {
+     "text": "Past Event \n \n \n Sep 30 \n 2026 \n \n \n \n The State of Psychede",
+     "url": "https://www.rand.org:443/events/2026/09/the-state-of-psychedelics-in-america.html"
+    },
+    {
+     "text": "Past Event \n \n \n Sep 23 \n 2026 \n \n \n \n Toward a Future of Di",
+     "url": "https://www.rand.org:443/events/2026/09/directed-energy-readiness-framework.html"
+    },
+    {
+     "text": "Next",
+     "url": "https://www.rand.org:443/content/rand/events.html?start=12#eventList-2000792353-form"
+    },
+    {
+     "text": "Last",
+     "url": "https://www.rand.org:443/content/rand/events.html?start=192#eventList-2000792353-form"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.rand.org:443/events.html"
+}

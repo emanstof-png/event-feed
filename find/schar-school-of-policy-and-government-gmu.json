@@ -1,0 +1,614 @@
+{
+ "row": "149",
+ "name": "Schar School of Policy and Government (GMU)",
+ "seed_url": "https://schar.gmu.edu",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:33Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133823b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://schar.gmu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://schar.gmu.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script src=\"https://cookie-cdn.cookiepro.com/consent//OtAutoBlock.js\"></script>\n<script src=\"https://cookie-cdn.cookiepro.com/scripttemplates/otSDKStub.js\" data-domain-script=\"\"></script"
+  },
+  {
+   "url": "https://schar.gmu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script src=\"https://cookie-cdn.cookiepro.com/consent//OtAutoBlock.js\"></script>\n<script src=\"https://cookie-cdn.cookiepro.com/scripttemplates/otSDKStub.js\" data-domain-script=\"\"></script"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://schar.gmu.edu",
+   "status": 200,
+   "final_url": "https://schar.gmu.edu/",
+   "title": "Home | Schar School of Policy and Government",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/VZIKGn99NNU?autoplay=0&start=0&rel=0&mute=0"
+   ],
+   "event_links": [
+    {
+     "text": "CALENDAR",
+     "url": "https://schar.gmu.edu/calendar"
+    },
+    {
+     "text": "Graduate Admissions Events",
+     "url": "https://schar.gmu.edu/admissions/masters-degree-admissions/graduate-admissions-events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://schar.gmu.edu/programs"
+    },
+    {
+     "text": "Undergraduate",
+     "url": "https://schar.gmu.edu/programs/undergraduate"
+    },
+    {
+     "text": "Global Opportunities",
+     "url": "https://schar.gmu.edu/programs/undergraduate/global-opportunities"
+    },
+    {
+     "text": "Public Administration, BS",
+     "url": "https://schar.gmu.edu/programs/undergraduate/public-administration-bs"
+    },
+    {
+     "text": "Northern Virginia Local Government Cohort",
+     "url": "https://schar.gmu.edu/programs/undergraduate/public-administration-bs/northern-virginia-local-government-cohort"
+    },
+    {
+     "text": "BA in International Security and Law",
+     "url": "https://schar.gmu.edu/programs/undergraduate/ba-international-security-and-law"
+    },
+    {
+     "text": "Major in Government and International Politics",
+     "url": "https://schar.gmu.edu/programs/undergraduate/ba-political-science"
+    },
+    {
+     "text": "Government and International Politics Concentrations",
+     "url": "https://schar.gmu.edu/programs/undergraduate/political-science-and-international-politics-formerly-government-and"
+    },
+    {
+     "text": "Philosophy, Politics, and Economics Concentration",
+     "url": "https://schar.gmu.edu/programs/undergraduate/government-and-international-politics-concentrations/philosophy-politics-and"
+    },
+    {
+     "text": "First-Year Learning Community",
+     "url": "https://schar.gmu.edu/programs/undergraduate/first-year-democracy-lab"
+    },
+    {
+     "text": "Technology Policy",
+     "url": "https://schar.gmu.edu/programs/undergraduate/technology-policy"
+    },
+    {
+     "text": "Undergraduate Minors and Joint Programs",
+     "url": "https://schar.gmu.edu/programs/undergraduate/undergraduate-minors-and-joint-programs"
+    },
+    {
+     "text": "How to Declare a Minor",
+     "url": "https://schar.gmu.edu/programs/undergraduate/undergraduate-minors-and-joint-programs/how-declare-minor"
+    },
+    {
+     "text": "Schar School Undergraduate Student Liaisons",
+     "url": "https://schar.gmu.edu/programs/undergraduate/schar-school-undergraduate-student-liaisons"
+    },
+    {
+     "text": "Prepare for a Career in Law",
+     "url": "https://schar.gmu.edu/programs/undergraduate/prepare-career-law"
+    },
+    {
+     "text": "Master's Programs",
+     "url": "https://schar.gmu.edu/programs/masters-programs"
+    },
+    {
+     "text": "MS in Biodefense",
+     "url": "https://schar.gmu.edu/programs/masters-programs/biodefense-ms"
+    },
+    {
+     "text": "Biodefense MS Degree Requirements",
+     "url": "https://schar.gmu.edu/programs/masters-programs/ms-biodefense/biodefense-ms-degree-requirements"
+    },
+    {
+     "text": "Master\u2019s in Global Commerce and Policy",
+     "url": "https://schar.gmu.edu/programs/masters-programs/global-commerce-and-policy-ma"
+    },
+    {
+     "text": "Global Commerce and Policy Curriculum",
+     "url": "https://schar.gmu.edu/programs/masters-programs/masters-global-commerce-and-policy/global-commerce-and-policy-curriculum"
+    },
+    {
+     "text": "MA in International Security",
+     "url": "https://schar.gmu.edu/programs/masters-programs/international-security-ma"
+    },
+    {
+     "text": "International Security MA Degree Requirements",
+     "url": "https://schar.gmu.edu/programs/masters-programs/ma-international-security/international-security-ma-degree-requirements"
+    },
+    {
+     "text": "Organization Development and Knowledge Management",
+     "url": "https://schar.gmu.edu/programs/masters-programs/odkm-ms"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://schar.gmu.edu/calendar",
+   "status": 200,
+   "final_url": "https://schar.gmu.edu/news-media/upcoming-events",
+   "title": "Upcoming Events | Schar School of Policy and Government",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "CALENDAR",
+     "url": "https://schar.gmu.edu/calendar"
+    },
+    {
+     "text": "Graduate Admissions Events",
+     "url": "https://schar.gmu.edu/admissions/masters-degree-admissions/graduate-admissions-events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://schar.gmu.edu/programs"
+    },
+    {
+     "text": "Undergraduate",
+     "url": "https://schar.gmu.edu/programs/undergraduate"
+    },
+    {
+     "text": "Global Opportunities",
+     "url": "https://schar.gmu.edu/programs/undergraduate/global-opportunities"
+    },
+    {
+     "text": "Public Administration, BS",
+     "url": "https://schar.gmu.edu/programs/undergraduate/public-administration-bs"
+    },
+    {
+     "text": "Northern Virginia Local Government Cohort",
+     "url": "https://schar.gmu.edu/programs/undergraduate/public-administration-bs/northern-virginia-local-government-cohort"
+    },
+    {
+     "text": "BA in International Security and Law",
+     "url": "https://schar.gmu.edu/programs/undergraduate/ba-international-security-and-law"
+    },
+    {
+     "text": "Major in Government and International Politics",
+     "url": "https://schar.gmu.edu/programs/undergraduate/ba-political-science"
+    },
+    {
+     "text": "Government and International Politics Concentrations",
+     "url": "https://schar.gmu.edu/programs/undergraduate/political-science-and-international-politics-formerly-government-and"
+    },
+    {
+     "text": "Philosophy, Politics, and Economics Concentration",
+     "url": "https://schar.gmu.edu/programs/undergraduate/government-and-international-politics-concentrations/philosophy-politics-and"
+    },
+    {
+     "text": "First-Year Learning Community",
+     "url": "https://schar.gmu.edu/programs/undergraduate/first-year-democracy-lab"
+    },
+    {
+     "text": "Technology Policy",
+     "url": "https://schar.gmu.edu/programs/undergraduate/technology-policy"
+    },
+    {
+     "text": "Undergraduate Minors and Joint Programs",
+     "url": "https://schar.gmu.edu/programs/undergraduate/undergraduate-minors-and-joint-programs"
+    },
+    {
+     "text": "How to Declare a Minor",
+     "url": "https://schar.gmu.edu/programs/undergraduate/undergraduate-minors-and-joint-programs/how-declare-minor"
+    },
+    {
+     "text": "Schar School Undergraduate Student Liaisons",
+     "url": "https://schar.gmu.edu/programs/undergraduate/schar-school-undergraduate-student-liaisons"
+    },
+    {
+     "text": "Prepare for a Career in Law",
+     "url": "https://schar.gmu.edu/programs/undergraduate/prepare-career-law"
+    },
+    {
+     "text": "Master's Programs",
+     "url": "https://schar.gmu.edu/programs/masters-programs"
+    },
+    {
+     "text": "MS in Biodefense",
+     "url": "https://schar.gmu.edu/programs/masters-programs/biodefense-ms"
+    },
+    {
+     "text": "Biodefense MS Degree Requirements",
+     "url": "https://schar.gmu.edu/programs/masters-programs/ms-biodefense/biodefense-ms-degree-requirements"
+    },
+    {
+     "text": "Master\u2019s in Global Commerce and Policy",
+     "url": "https://schar.gmu.edu/programs/masters-programs/global-commerce-and-policy-ma"
+    },
+    {
+     "text": "Global Commerce and Policy Curriculum",
+     "url": "https://schar.gmu.edu/programs/masters-programs/masters-global-commerce-and-policy/global-commerce-and-policy-curriculum"
+    },
+    {
+     "text": "MA in International Security",
+     "url": "https://schar.gmu.edu/programs/masters-programs/international-security-ma"
+    },
+    {
+     "text": "International Security MA Degree Requirements",
+     "url": "https://schar.gmu.edu/programs/masters-programs/ma-international-security/international-security-ma-degree-requirements"
+    },
+    {
+     "text": "Organization Development and Knowledge Management",
+     "url": "https://schar.gmu.edu/programs/masters-programs/odkm-ms"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://schar.gmu.edu/admissions/masters-degree-admissions/graduate-admissions-events",
+   "status": 200,
+   "final_url": "https://schar.gmu.edu/admissions/masters-degree-admissions/graduate-admissions-events",
+   "title": "Graduate Admissions Events | Schar School of Policy and Government",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://mason.tfaforms.net/218617"
+   ],
+   "event_links": [
+    {
+     "text": "CALENDAR",
+     "url": "https://schar.gmu.edu/calendar"
+    },
+    {
+     "text": "Programs",
+     "url": "https://schar.gmu.edu/programs"
+    },
+    {
+     "text": "Undergraduate",
+     "url": "https://schar.gmu.edu/programs/undergraduate"
+    },
+    {
+     "text": "Global Opportunities",
+     "url": "https://schar.gmu.edu/programs/undergraduate/global-opportunities"
+    },
+    {
+     "text": "Public Administration, BS",
+     "url": "https://schar.gmu.edu/programs/undergraduate/public-administration-bs"
+    },
+    {
+     "text": "Northern Virginia Local Government Cohort",
+     "url": "https://schar.gmu.edu/programs/undergraduate/public-administration-bs/northern-virginia-local-government-cohort"
+    },
+    {
+     "text": "BA in International Security and Law",
+     "url": "https://schar.gmu.edu/programs/undergraduate/ba-international-security-and-law"
+    },
+    {
+     "text": "Major in Government and International Politics",
+     "url": "https://schar.gmu.edu/programs/undergraduate/ba-political-science"
+    },
+    {
+     "text": "Government and International Politics Concentrations",
+     "url": "https://schar.gmu.edu/programs/undergraduate/political-science-and-international-politics-formerly-government-and"
+    },
+    {
+     "text": "Philosophy, Politics, and Economics Concentration",
+     "url": "https://schar.gmu.edu/programs/undergraduate/government-and-international-politics-concentrations/philosophy-politics-and"
+    },
+    {
+     "text": "First-Year Learning Community",
+     "url": "https://schar.gmu.edu/programs/undergraduate/first-year-democracy-lab"
+    },
+    {
+     "text": "Technology Policy",
+     "url": "https://schar.gmu.edu/programs/undergraduate/technology-policy"
+    },
+    {
+     "text": "Undergraduate Minors and Joint Programs",
+     "url": "https://schar.gmu.edu/programs/undergraduate/undergraduate-minors-and-joint-programs"
+    },
+    {
+     "text": "How to Declare a Minor",
+     "url": "https://schar.gmu.edu/programs/undergraduate/undergraduate-minors-and-joint-programs/how-declare-minor"
+    },
+    {
+     "text": "Schar School Undergraduate Student Liaisons",
+     "url": "https://schar.gmu.edu/programs/undergraduate/schar-school-undergraduate-student-liaisons"
+    },
+    {
+     "text": "Prepare for a Career in Law",
+     "url": "https://schar.gmu.edu/programs/undergraduate/prepare-career-law"
+    },
+    {
+     "text": "Master's Programs",
+     "url": "https://schar.gmu.edu/programs/masters-programs"
+    },
+    {
+     "text": "MS in Biodefense",
+     "url": "https://schar.gmu.edu/programs/masters-programs/biodefense-ms"
+    },
+    {
+     "text": "Biodefense MS Degree Requirements",
+     "url": "https://schar.gmu.edu/programs/masters-programs/ms-biodefense/biodefense-ms-degree-requirements"
+    },
+    {
+     "text": "Master\u2019s in Global Commerce and Policy",
+     "url": "https://schar.gmu.edu/programs/masters-programs/global-commerce-and-policy-ma"
+    },
+    {
+     "text": "Global Commerce and Policy Curriculum",
+     "url": "https://schar.gmu.edu/programs/masters-programs/masters-global-commerce-and-policy/global-commerce-and-policy-curriculum"
+    },
+    {
+     "text": "MA in International Security",
+     "url": "https://schar.gmu.edu/programs/masters-programs/international-security-ma"
+    },
+    {
+     "text": "International Security MA Degree Requirements",
+     "url": "https://schar.gmu.edu/programs/masters-programs/ma-international-security/international-security-ma-degree-requirements"
+    },
+    {
+     "text": "Organization Development and Knowledge Management",
+     "url": "https://schar.gmu.edu/programs/masters-programs/odkm-ms"
+    },
+    {
+     "text": "Coaching Skills for  Organizational Transformation",
+     "url": "https://schar.gmu.edu/programs/masters-programs/organization-development-and-knowledge-management/coaching-skills"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://schar.gmu.edu/programs",
+   "status": 200,
+   "final_url": "https://schar.gmu.edu/programs",
+   "title": "Programs | Schar School of Policy and Government",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "CALENDAR",
+     "url": "https://schar.gmu.edu/calendar"
+    },
+    {
+     "text": "Graduate Admissions Events",
+     "url": "https://schar.gmu.edu/admissions/masters-degree-admissions/graduate-admissions-events"
+    },
+    {
+     "text": "Undergraduate",
+     "url": "https://schar.gmu.edu/programs/undergraduate"
+    },
+    {
+     "text": "Global Opportunities",
+     "url": "https://schar.gmu.edu/programs/undergraduate/global-opportunities"
+    },
+    {
+     "text": "Public Administration, BS",
+     "url": "https://schar.gmu.edu/programs/undergraduate/public-administration-bs"
+    },
+    {
+     "text": "Northern Virginia Local Government Cohort",
+     "url": "https://schar.gmu.edu/programs/undergraduate/public-administration-bs/northern-virginia-local-government-cohort"
+    },
+    {
+     "text": "BA in International Security and Law",
+     "url": "https://schar.gmu.edu/programs/undergraduate/ba-international-security-and-law"
+    },
+    {
+     "text": "Major in Government and International Politics",
+     "url": "https://schar.gmu.edu/programs/undergraduate/ba-political-science"
+    },
+    {
+     "text": "Government and International Politics Concentrations",
+     "url": "https://schar.gmu.edu/programs/undergraduate/political-science-and-international-politics-formerly-government-and"
+    },
+    {
+     "text": "Philosophy, Politics, and Economics Concentration",
+     "url": "https://schar.gmu.edu/programs/undergraduate/government-and-international-politics-concentrations/philosophy-politics-and"
+    },
+    {
+     "text": "First-Year Learning Community",
+     "url": "https://schar.gmu.edu/programs/undergraduate/first-year-democracy-lab"
+    },
+    {
+     "text": "Technology Policy",
+     "url": "https://schar.gmu.edu/programs/undergraduate/technology-policy"
+    },
+    {
+     "text": "Undergraduate Minors and Joint Programs",
+     "url": "https://schar.gmu.edu/programs/undergraduate/undergraduate-minors-and-joint-programs"
+    },
+    {
+     "text": "How to Declare a Minor",
+     "url": "https://schar.gmu.edu/programs/undergraduate/undergraduate-minors-and-joint-programs/how-declare-minor"
+    },
+    {
+     "text": "Schar School Undergraduate Student Liaisons",
+     "url": "https://schar.gmu.edu/programs/undergraduate/schar-school-undergraduate-student-liaisons"
+    },
+    {
+     "text": "Prepare for a Career in Law",
+     "url": "https://schar.gmu.edu/programs/undergraduate/prepare-career-law"
+    },
+    {
+     "text": "Master's Programs",
+     "url": "https://schar.gmu.edu/programs/masters-programs"
+    },
+    {
+     "text": "MS in Biodefense",
+     "url": "https://schar.gmu.edu/programs/masters-programs/biodefense-ms"
+    },
+    {
+     "text": "Biodefense MS Degree Requirements",
+     "url": "https://schar.gmu.edu/programs/masters-programs/ms-biodefense/biodefense-ms-degree-requirements"
+    },
+    {
+     "text": "Master\u2019s in Global Commerce and Policy",
+     "url": "https://schar.gmu.edu/programs/masters-programs/global-commerce-and-policy-ma"
+    },
+    {
+     "text": "Global Commerce and Policy Curriculum",
+     "url": "https://schar.gmu.edu/programs/masters-programs/masters-global-commerce-and-policy/global-commerce-and-policy-curriculum"
+    },
+    {
+     "text": "MA in International Security",
+     "url": "https://schar.gmu.edu/programs/masters-programs/international-security-ma"
+    },
+    {
+     "text": "International Security MA Degree Requirements",
+     "url": "https://schar.gmu.edu/programs/masters-programs/ma-international-security/international-security-ma-degree-requirements"
+    },
+    {
+     "text": "Organization Development and Knowledge Management",
+     "url": "https://schar.gmu.edu/programs/masters-programs/odkm-ms"
+    },
+    {
+     "text": "Coaching Skills for  Organizational Transformation",
+     "url": "https://schar.gmu.edu/programs/masters-programs/organization-development-and-knowledge-management/coaching-skills"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://schar.gmu.edu/programs/undergraduate",
+   "status": 200,
+   "final_url": "https://schar.gmu.edu/programs/undergraduate",
+   "title": "Undergraduate | Schar School of Policy and Government",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/fK_pCUGCsjs?autoplay=0&start=0&rel=0&mute=0",
+    "https://signup.e2ma.net/signup/2100653/1969833/"
+   ],
+   "event_links": [
+    {
+     "text": "CALENDAR",
+     "url": "https://schar.gmu.edu/calendar"
+    },
+    {
+     "text": "Graduate Admissions Events",
+     "url": "https://schar.gmu.edu/admissions/masters-degree-admissions/graduate-admissions-events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://schar.gmu.edu/programs"
+    },
+    {
+     "text": "Global Opportunities",
+     "url": "https://schar.gmu.edu/programs/undergraduate/global-opportunities"
+    },
+    {
+     "text": "Public Administration, BS",
+     "url": "https://schar.gmu.edu/programs/undergraduate/public-administration-bs"
+    },
+    {
+     "text": "Northern Virginia Local Government Cohort",
+     "url": "https://schar.gmu.edu/programs/undergraduate/public-administration-bs/northern-virginia-local-government-cohort"
+    },
+    {
+     "text": "BA in International Security and Law",
+     "url": "https://schar.gmu.edu/programs/undergraduate/ba-international-security-and-law"
+    },
+    {
+     "text": "Major in Government and International Politics",
+     "url": "https://schar.gmu.edu/programs/undergraduate/ba-political-science"
+    },
+    {
+     "text": "Government and International Politics Concentrations",
+     "url": "https://schar.gmu.edu/programs/undergraduate/political-science-and-international-politics-formerly-government-and"
+    },
+    {
+     "text": "Philosophy, Politics, and Economics Concentration",
+     "url": "https://schar.gmu.edu/programs/undergraduate/government-and-international-politics-concentrations/philosophy-politics-and"
+    },
+    {
+     "text": "First-Year Learning Community",
+     "url": "https://schar.gmu.edu/programs/undergraduate/first-year-democracy-lab"
+    },
+    {
+     "text": "Technology Policy",
+     "url": "https://schar.gmu.edu/programs/undergraduate/technology-policy"
+    },
+    {
+     "text": "Undergraduate Minors and Joint Programs",
+     "url": "https://schar.gmu.edu/programs/undergraduate/undergraduate-minors-and-joint-programs"
+    },
+    {
+     "text": "How to Declare a Minor",
+     "url": "https://schar.gmu.edu/programs/undergraduate/undergraduate-minors-and-joint-programs/how-declare-minor"
+    },
+    {
+     "text": "Schar School Undergraduate Student Liaisons",
+     "url": "https://schar.gmu.edu/programs/undergraduate/schar-school-undergraduate-student-liaisons"
+    },
+    {
+     "text": "Prepare for a Career in Law",
+     "url": "https://schar.gmu.edu/programs/undergraduate/prepare-career-law"
+    },
+    {
+     "text": "Master's Programs",
+     "url": "https://schar.gmu.edu/programs/masters-programs"
+    },
+    {
+     "text": "MS in Biodefense",
+     "url": "https://schar.gmu.edu/programs/masters-programs/biodefense-ms"
+    },
+    {
+     "text": "Biodefense MS Degree Requirements",
+     "url": "https://schar.gmu.edu/programs/masters-programs/ms-biodefense/biodefense-ms-degree-requirements"
+    },
+    {
+     "text": "Master\u2019s in Global Commerce and Policy",
+     "url": "https://schar.gmu.edu/programs/masters-programs/global-commerce-and-policy-ma"
+    },
+    {
+     "text": "Global Commerce and Policy Curriculum",
+     "url": "https://schar.gmu.edu/programs/masters-programs/masters-global-commerce-and-policy/global-commerce-and-policy-curriculum"
+    },
+    {
+     "text": "MA in International Security",
+     "url": "https://schar.gmu.edu/programs/masters-programs/international-security-ma"
+    },
+    {
+     "text": "International Security MA Degree Requirements",
+     "url": "https://schar.gmu.edu/programs/masters-programs/ma-international-security/international-security-ma-degree-requirements"
+    },
+    {
+     "text": "Organization Development and Knowledge Management",
+     "url": "https://schar.gmu.edu/programs/masters-programs/odkm-ms"
+    },
+    {
+     "text": "Coaching Skills for  Organizational Transformation",
+     "url": "https://schar.gmu.edu/programs/masters-programs/organization-development-and-knowledge-management/coaching-skills"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://schar.gmu.edu/admissions/masters-degree-admissions/graduate-admissions-events"
+}

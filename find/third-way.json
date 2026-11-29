@@ -1,0 +1,229 @@
+{
+ "row": "104",
+ "name": "Third Way",
+ "seed_url": "http://thirdway.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:03Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 120787b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.thirdway.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.thirdway.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"scroll-smooth\" lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\n                <link rel=\"preconnect\" href=\"https://use.typekit.net\" crossorigin />\n        <link rel=\"preconnect\" href="
+  },
+  {
+   "url": "https://www.thirdway.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"scroll-smooth\" lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\n                <link rel=\"preconnect\" href=\"https://use.typekit.net\" crossorigin />\n        <link rel=\"preconnect\" href="
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://thirdway.org/events",
+   "status": 200,
+   "final_url": "https://www.thirdway.org/events",
+   "title": "Events | Third Way",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Event \n October 12, 2026 \n \n Across the Finish Line: The Rea",
+     "url": "https://www.thirdway.org/events/across-the-finish-line-the-real-costs-of-student-basic-needs"
+    },
+    {
+     "text": "Event \n October 7, 2026 \n \n Women in Energy x WCEE Happy Hou",
+     "url": "https://www.thirdway.org/events/women-in-energy-x-wcee-happy-hour"
+    },
+    {
+     "text": "Event \n July 21, 2026 \n \n Shining the Spotlight on Regional ",
+     "url": "https://www.thirdway.org/events/shining-the-spotlight-on-regional-public-university-students"
+    },
+    {
+     "text": "Event \n April 29, 2026 \n \n Women in Energy: Power Behind the",
+     "url": "https://www.thirdway.org/events/women-in-energy-power-behind-the-play"
+    },
+    {
+     "text": "Event \n March 9, 2026 \n \n What Voters Think About New Higher",
+     "url": "https://www.thirdway.org/events/what-voters-think-about-new-higher-education-reforms"
+    },
+    {
+     "text": "Event \n March 1, 2026 \n \n Winning the Middle \n Third Way",
+     "url": "https://www.thirdway.org/events/winning-the-middle"
+    },
+    {
+     "text": "Event \n February 12, 2026 \n \n Women in Energy: Galentines Ha",
+     "url": "https://www.thirdway.org/events/women-in-energy-galentines-happy-hour"
+    },
+    {
+     "text": "Event \n November 13, 2025 \n \n Women in Energy Happy Hour \n V",
+     "url": "https://www.thirdway.org/events/women-in-energy-happy-hour"
+    },
+    {
+     "text": "Event \n September 18, 2025 \n \n Women in Energy x AABE Breakf",
+     "url": "https://www.thirdway.org/events/women-in-energy-x-aabe-breakfast"
+    },
+    {
+     "text": "Event \n May 8, 2025 \n \n Third Way\u2019s First Women in Energy Ha",
+     "url": "https://www.thirdway.org/events/third-ways-first-women-in-energy-happy-hour"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.thirdway.org/",
+   "status": 200,
+   "final_url": "https://www.thirdway.org/",
+   "title": "Third Way | Third Way",
+   "dates": 14,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.20x35.org/",
+    "https://www.ceopolicy.org/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.thirdway.org/events"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.thirdway.org/series/a-new-economic-bargain"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.thirdway.org/events/across-the-finish-line-the-real-costs-of-student-basic-needs",
+   "status": 200,
+   "final_url": "https://www.thirdway.org/events/across-the-finish-line-the-real-costs-of-student-basic-needs",
+   "title": "Across the Finish Line: The Real Costs of Student Basic Needs | Third Way",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.thirdway.org/events"
+    },
+    {
+     "text": "Download PDF",
+     "url": "https://www.thirdway.org/events/across-the-finish-line-the-real-costs-of-student-basic-needs.pdf"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.thirdway.org/events/women-in-energy-x-wcee-happy-hour",
+   "status": 200,
+   "final_url": "https://www.thirdway.org/events/women-in-energy-x-wcee-happy-hour",
+   "title": "Women in Energy x WCEE Happy Hour | Third Way",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.thirdway.org/events"
+    },
+    {
+     "text": "Download PDF",
+     "url": "https://www.thirdway.org/events/women-in-energy-x-wcee-happy-hour.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.thirdway.org/series/women-in-energy"
+    },
+    {
+     "text": "Click here to see WCEE's upcoming events",
+     "url": "https://www.wcee.org/events/event_list.asp?show=&group=&start=6%2F29%2F2011&end=&view=&cid=4565"
+    },
+    {
+     "text": "Women in Energy: Power Behind the Play",
+     "url": "https://www.thirdway.org/events/women-in-energy-power-behind-the-play"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.thirdway.org/events/shining-the-spotlight-on-regional-public-university-students",
+   "status": 200,
+   "final_url": "https://www.thirdway.org/events/shining-the-spotlight-on-regional-public-university-students",
+   "title": "Shining the Spotlight on Regional Public University Students | Third Way",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.thirdway.org/events"
+    },
+    {
+     "text": "Event \n October 12, 2026 \n \n Across the Finish Line: The Rea",
+     "url": "https://www.thirdway.org/events/across-the-finish-line-the-real-costs-of-student-basic-needs"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.thirdway.org/events/women-in-energy-power-behind-the-play",
+   "status": 200,
+   "final_url": "https://www.thirdway.org/events/women-in-energy-power-behind-the-play",
+   "title": "Women in Energy: Power Behind the Play | Third Way",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.thirdway.org/events"
+    },
+    {
+     "text": "Download PDF",
+     "url": "https://www.thirdway.org/events/women-in-energy-power-behind-the-play.pdf"
+    },
+    {
+     "text": "",
+     "url": "https://www.thirdway.org/series/women-in-energy"
+    },
+    {
+     "text": "Women in Energy x WCEE Happy Hour",
+     "url": "https://www.thirdway.org/events/women-in-energy-x-wcee-happy-hour"
+    },
+    {
+     "text": "Women in Energy: Galentines Happy Hour",
+     "url": "https://www.thirdway.org/events/women-in-energy-galentines-happy-hour"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.thirdway.org/"
+}

@@ -1,0 +1,450 @@
+{
+ "row": "37",
+ "name": "Ethics and Public Policy Center",
+ "seed_url": "https://eppc.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:19Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 123481b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://eppc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"d0eXAA0E6l9Hj35lzDQuAA==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  },
+  {
+   "url": "https://eppc.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"v95XEfbN5rvoVwz453t6IA==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  },
+  {
+   "url": "https://eppc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"REVcjTLQAT6L6OKV/Z2itQ==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://eppc.org/events",
+   "status": 200,
+   "final_url": "https://eppc.org/events",
+   "title": "One moment, please...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://eppc.org/",
+   "status": 200,
+   "final_url": "https://eppc.org/",
+   "title": "Ethics and Public Policy Center (EPPC)",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://eppc.org/feed/",
+    "https://eppc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Feppc.org%2F",
+    "https://eppc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Feppc.org%2F&format=xml",
+    "https://eppc.org/wp-json/wp/v2/pages/43"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "ALL PROGRAMS",
+     "url": "https://eppc.org/program/"
+    },
+    {
+     "text": "Administrative State Accountability Project",
+     "url": "https://eppc.org/program/asap/"
+    },
+    {
+     "text": "Bioethics, Technology, and Human Flourishing",
+     "url": "https://eppc.org/program/bioethics-technology-and-human-flourishing/"
+    },
+    {
+     "text": "Catholic Studies",
+     "url": "https://eppc.org/program/catholic-studies/"
+    },
+    {
+     "text": "Catholic Women\u2019s Forum",
+     "url": "https://eppc.org/program/catholic-womens-forum/"
+    },
+    {
+     "text": "The Constitution, the Courts, and the Culture",
+     "url": "https://eppc.org/program/the-constitution-the-courts-and-the-culture/"
+    },
+    {
+     "text": "Economics and Ethics",
+     "url": "https://eppc.org/program/economics-and-ethics/"
+    },
+    {
+     "text": "Education and American Ideals",
+     "url": "https://eppc.org/program/education-and-american-ideals/"
+    },
+    {
+     "text": "Evangelicals in Civic Life",
+     "url": "https://eppc.org/program/evangelicals-in-civic-life/"
+    },
+    {
+     "text": "Life and Family Initiative",
+     "url": "https://eppc.org/program/life-and-family-initiative/"
+    },
+    {
+     "text": "Person and Identity Project",
+     "url": "https://eppc.org/program/person-and-identity-project/"
+    },
+    {
+     "text": "Events",
+     "url": "https://eppc.org/events/"
+    },
+    {
+     "text": "",
+     "url": "https://eppc.org/events/50th-anniversary-gala/"
+    },
+    {
+     "text": "Justice Antonin Scalia\u2019s Legacy: 10 Years Later \n \n \n \n \n AE",
+     "url": "https://eppc.org/events/justice-antonin-scalias-legacy-10-years-later/"
+    },
+    {
+     "text": "The Tech Exit: A Conversation with Author Clare Morell \n \n \n",
+     "url": "https://eppc.org/events/the-tech-exit-a-conversation-with-author-clare-morell/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://eppc.org/program/",
+   "status": 200,
+   "final_url": "https://eppc.org/program/",
+   "title": "Programs Archive - Ethics & Public Policy Center",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://eppc.org/feed/",
+    "https://eppc.org/program/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Administrative State Accountability Project",
+     "url": "https://eppc.org/program/asap/"
+    },
+    {
+     "text": "Bioethics, Technology, and Human Flourishing",
+     "url": "https://eppc.org/program/bioethics-technology-and-human-flourishing/"
+    },
+    {
+     "text": "Catholic Studies",
+     "url": "https://eppc.org/program/catholic-studies/"
+    },
+    {
+     "text": "Catholic Women\u2019s Forum",
+     "url": "https://eppc.org/program/catholic-womens-forum/"
+    },
+    {
+     "text": "The Constitution, the Courts, and the Culture",
+     "url": "https://eppc.org/program/the-constitution-the-courts-and-the-culture/"
+    },
+    {
+     "text": "Economics and Ethics",
+     "url": "https://eppc.org/program/economics-and-ethics/"
+    },
+    {
+     "text": "Education and American Ideals",
+     "url": "https://eppc.org/program/education-and-american-ideals/"
+    },
+    {
+     "text": "Evangelicals in Civic Life",
+     "url": "https://eppc.org/program/evangelicals-in-civic-life/"
+    },
+    {
+     "text": "Life and Family Initiative",
+     "url": "https://eppc.org/program/life-and-family-initiative/"
+    },
+    {
+     "text": "Person and Identity Project",
+     "url": "https://eppc.org/program/person-and-identity-project/"
+    },
+    {
+     "text": "Events",
+     "url": "https://eppc.org/events/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://eppc.org/program/asap/",
+   "status": 200,
+   "final_url": "https://eppc.org/program/asap/",
+   "title": "Administrative State Accountability Project - Ethics & Public Policy Center",
+   "dates": 22,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://eppc.org/feed/",
+    "https://eppc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Feppc.org%2Fprogram%2Fasap%2F",
+    "https://eppc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Feppc.org%2Fprogram%2Fasap%2F&format=xml",
+    "https://eppc.org/wp-json/wp/v2/program/32802"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "ALL PROGRAMS",
+     "url": "https://eppc.org/program/"
+    },
+    {
+     "text": "Bioethics, Technology, and Human Flourishing",
+     "url": "https://eppc.org/program/bioethics-technology-and-human-flourishing/"
+    },
+    {
+     "text": "Catholic Studies",
+     "url": "https://eppc.org/program/catholic-studies/"
+    },
+    {
+     "text": "Catholic Women\u2019s Forum",
+     "url": "https://eppc.org/program/catholic-womens-forum/"
+    },
+    {
+     "text": "The Constitution, the Courts, and the Culture",
+     "url": "https://eppc.org/program/the-constitution-the-courts-and-the-culture/"
+    },
+    {
+     "text": "Economics and Ethics",
+     "url": "https://eppc.org/program/economics-and-ethics/"
+    },
+    {
+     "text": "Education and American Ideals",
+     "url": "https://eppc.org/program/education-and-american-ideals/"
+    },
+    {
+     "text": "Evangelicals in Civic Life",
+     "url": "https://eppc.org/program/evangelicals-in-civic-life/"
+    },
+    {
+     "text": "Life and Family Initiative",
+     "url": "https://eppc.org/program/life-and-family-initiative/"
+    },
+    {
+     "text": "Person and Identity Project",
+     "url": "https://eppc.org/program/person-and-identity-project/"
+    },
+    {
+     "text": "Events",
+     "url": "https://eppc.org/events/"
+    },
+    {
+     "text": "Center for Ethics and Culture Fall Conference \n \n \n \n Fellow",
+     "url": "https://eppc.org/events/center-for-ethics-and-culture-fall-conference/"
+    },
+    {
+     "text": "On Vaccines and Mandates: Moral, Medical, and Legal Consider",
+     "url": "https://eppc.org/events/on-vaccines-and-mandates-moral-medical-and-legal-considerations/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://eppc.org/program/bioethics-technology-and-human-flourishing/",
+   "status": 200,
+   "final_url": "https://eppc.org/program/bioethics-technology-and-human-flourishing/",
+   "title": "Bioethics, Technology, and Human Flourishing\u00a0 - Ethics & Public Policy Center",
+   "dates": 21,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://eppc.org/feed/",
+    "https://eppc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Feppc.org%2Fprogram%2Fbioethics-technology-and-human-flourishing%2F",
+    "https://eppc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Feppc.org%2Fprogram%2Fbioethics-technology-and-human-flourishing%2F&format=xml",
+    "https://eppc.org/wp-json/wp/v2/program/44635"
+   ],
+   "iframes": [
+    "https://claremorell.substack.com/embed",
+    "https://www.podbean.com/player-v2/?i=j2qez-c57cd8-pbblog-playlist&share=1&download=1&rtl=0&fonts=Palatino&skin=f6f6f6&font-color=auto&logo_link=episode_page&order=episodic&limit=12&filter=all&ss=9759bd5d428236f9e94fa1e9343e28d5&btn-skin=3267a3&size=480"
+   ],
+   "event_links": [
+    {
+     "text": "ALL PROGRAMS",
+     "url": "https://eppc.org/program/"
+    },
+    {
+     "text": "Administrative State Accountability Project",
+     "url": "https://eppc.org/program/asap/"
+    },
+    {
+     "text": "Catholic Studies",
+     "url": "https://eppc.org/program/catholic-studies/"
+    },
+    {
+     "text": "Catholic Women\u2019s Forum",
+     "url": "https://eppc.org/program/catholic-womens-forum/"
+    },
+    {
+     "text": "The Constitution, the Courts, and the Culture",
+     "url": "https://eppc.org/program/the-constitution-the-courts-and-the-culture/"
+    },
+    {
+     "text": "Economics and Ethics",
+     "url": "https://eppc.org/program/economics-and-ethics/"
+    },
+    {
+     "text": "Education and American Ideals",
+     "url": "https://eppc.org/program/education-and-american-ideals/"
+    },
+    {
+     "text": "Evangelicals in Civic Life",
+     "url": "https://eppc.org/program/evangelicals-in-civic-life/"
+    },
+    {
+     "text": "Life and Family Initiative",
+     "url": "https://eppc.org/program/life-and-family-initiative/"
+    },
+    {
+     "text": "Person and Identity Project",
+     "url": "https://eppc.org/program/person-and-identity-project/"
+    },
+    {
+     "text": "Events",
+     "url": "https://eppc.org/events/"
+    },
+    {
+     "text": "The Tech Exit: A Conversation with Author Clare Morell \n \n \n",
+     "url": "https://eppc.org/events/the-tech-exit-a-conversation-with-author-clare-morell/"
+    },
+    {
+     "text": "Defending Digital Boundaries: The Conservative Case for Onli",
+     "url": "https://eppc.org/events/defending-digital-boundaries-the-conservative-case-for-online-protection/"
+    },
+    {
+     "text": "Should We Regulate Big Tech? Libertarian vs. Conservative Vi",
+     "url": "https://eppc.org/events/should-we-regulate-big-tech-libertarian-vs-conservative-viewpoints/"
+    },
+    {
+     "text": "Making Men Moral: 30th Anniversary Conference \n \n \n \n Thursd",
+     "url": "https://eppc.org/events/making-men-moral-30th-anniversary-conference/"
+    },
+    {
+     "text": "Minor Matters in Cyberspace: Examining Internet Age-Verifica",
+     "url": "https://eppc.org/events/minor-matters-in-cyberspace-examining-internet-age-verification-regulations/"
+    },
+    {
+     "text": "Being Human: A Panel Discussion with the Authors of Three Bo",
+     "url": "https://eppc.org/events/being-human-a-panel-discussion-with-the-authors-of-three-books-on-identity-and-flourishing/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://eppc.org/program/catholic-studies/",
+   "status": 200,
+   "final_url": "https://eppc.org/program/catholic-studies/",
+   "title": "Catholic Studies - Ethics & Public Policy Center",
+   "dates": 19,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://eppc.org/feed/",
+    "https://eppc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Feppc.org%2Fprogram%2Fcatholic-studies%2F",
+    "https://eppc.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Feppc.org%2Fprogram%2Fcatholic-studies%2F&format=xml",
+    "https://eppc.org/wp-json/wp/v2/program/1999"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "ALL PROGRAMS",
+     "url": "https://eppc.org/program/"
+    },
+    {
+     "text": "Administrative State Accountability Project",
+     "url": "https://eppc.org/program/asap/"
+    },
+    {
+     "text": "Bioethics, Technology, and Human Flourishing",
+     "url": "https://eppc.org/program/bioethics-technology-and-human-flourishing/"
+    },
+    {
+     "text": "Catholic Women\u2019s Forum",
+     "url": "https://eppc.org/program/catholic-womens-forum/"
+    },
+    {
+     "text": "The Constitution, the Courts, and the Culture",
+     "url": "https://eppc.org/program/the-constitution-the-courts-and-the-culture/"
+    },
+    {
+     "text": "Economics and Ethics",
+     "url": "https://eppc.org/program/economics-and-ethics/"
+    },
+    {
+     "text": "Education and American Ideals",
+     "url": "https://eppc.org/program/education-and-american-ideals/"
+    },
+    {
+     "text": "Evangelicals in Civic Life",
+     "url": "https://eppc.org/program/evangelicals-in-civic-life/"
+    },
+    {
+     "text": "Life and Family Initiative",
+     "url": "https://eppc.org/program/life-and-family-initiative/"
+    },
+    {
+     "text": "Person and Identity Project",
+     "url": "https://eppc.org/program/person-and-identity-project/"
+    },
+    {
+     "text": "Events",
+     "url": "https://eppc.org/events/"
+    },
+    {
+     "text": "Catholic Women\u2019s Forum",
+     "url": "https://eppc.org/programs/catholic-womens-forum/"
+    },
+    {
+     "text": "The Promise and Peril of Civic Renewal: Richard John Neuhaus",
+     "url": "https://eppc.org/events/the-promise-and-peril-of-civic-renewal-richard-john-neuhaus-peter-l-berger-and-to-empower-people/"
+    },
+    {
+     "text": "True Confessions: Voices of Faith from a Life in the Church ",
+     "url": "https://eppc.org/events/true-confessions-voices-of-faith-from-a-life-in-the-church/"
+    },
+    {
+     "text": "Adam and Eve after the Pill: REVISITED \n \n \n \n Wednesday, Ma",
+     "url": "https://eppc.org/events/adam-and-eve-after-the-pill-revisited/"
+    },
+    {
+     "text": "What Cardinal Pell Meant: A Personal Reflection \n \n \n \n Wedn",
+     "url": "https://eppc.org/events/what-cardinal-pell-meant-a-personal-reflection/"
+    },
+    {
+     "text": "The William E. Simon Lecture: What Ukraine Means \n \n \n \n Dis",
+     "url": "https://eppc.org/events/the-william-e-simon-lecture-what-ukraine-means/"
+    },
+    {
+     "text": "To Sanctify the World: The Vital Legacy of Vatican II with G",
+     "url": "https://eppc.org/events/to-sanctify-the-world-the-vital-legacy-of-vatican-ii-with-george-weigel/"
+    },
+    {
+     "text": "What is the Legacy of Pope Benedict XVI? \n \n \n \n On Thursday",
+     "url": "https://eppc.org/events/what-is-the-legacy-of-pope-benedict-xvi/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://eppc.org/program/asap/"
+}

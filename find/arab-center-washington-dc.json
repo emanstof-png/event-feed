@@ -1,0 +1,265 @@
+{
+ "row": "157",
+ "name": "Arab Center Washington DC",
+ "seed_url": "https://arabcenterdc.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:38Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133122b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://arabcenterdc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://arabcenterdc.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n\n<!--// OPEN HTML //-->\n<html lang=\"en-US\" >\n\n<!--// OPEN HEAD //-->\n<head>\n  \n        \n      <title>Events - View Upcoming and Past Events | Arab Center Washington DC</title>\n\n      <meta charset=\"UTF-8\"/>\n    \t      <meta name=\"viewport\" content=\"width=device-width, initial-scale=1"
+  },
+  {
+   "url": "https://arabcenterdc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n\n<!--// OPEN HTML //-->\n<html lang=\"en-US\" >\n\n<!--// OPEN HEAD //-->\n<head>\n  \n        \n      <title>Arab Center Washington DC</title>\n\n      <meta charset=\"UTF-8\"/>\n    \t      <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/>\n              <meta name=\"apple-mobil"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://arabcenterdc.org",
+   "status": 200,
+   "final_url": "https://arabcenterdc.org/",
+   "title": "Arab Center Washington DC",
+   "dates": 48,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://arabcenterdc.org/events"
+    },
+    {
+     "text": "",
+     "url": "https://arabcenterdc.org/event/a-tale-of-two-elections-assessing-the-results-of-us-midterms-and-israeli-elections-and-their-impact-on-palestinians/"
+    },
+    {
+     "text": "",
+     "url": "https://arabcenterdc.org/event/tunisias-fractured-transition-in-comparative-perspective/"
+    },
+    {
+     "text": "",
+     "url": "https://arabcenterdc.org/event/anti-palestinian-racism-in-the-us-data-and-implications/"
+    },
+    {
+     "text": "How to Fail at Preventing Atrocities: Sudan\u2019s Unlearned Less",
+     "url": "https://arabcenterdc.org/resource/how-to-fail-at-preventing-atrocities-sudans-unlearned-lessons/"
+    },
+    {
+     "text": "A Timeline of Key Events in Sudan",
+     "url": "https://arabcenterdc.org/resource/a-timeline-of-key-events-in-sudan/"
+    },
+    {
+     "text": "Events",
+     "url": "https://arabcenterdc.org/events/"
+    }
+   ],
+   "platform": "wordpress webflow [Site Kit by Google 1.189.0]",
+   "error": ""
+  },
+  {
+   "url": "https://arabcenterdc.org/events",
+   "status": 200,
+   "final_url": "https://arabcenterdc.org/events/",
+   "title": "Events - View Upcoming and Past Events | Arab Center Washington DC",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://arabcenterdc.org/events"
+    },
+    {
+     "text": "Show all",
+     "url": "https://arabcenterdc.org/events/?regions=All"
+    },
+    {
+     "text": "Algeria",
+     "url": "https://arabcenterdc.org/events/?regions=algeria"
+    },
+    {
+     "text": "Bahrain",
+     "url": "https://arabcenterdc.org/events/?regions=bahrain"
+    },
+    {
+     "text": "Djibouti",
+     "url": "https://arabcenterdc.org/events/?regions=djibouti"
+    },
+    {
+     "text": "Egypt",
+     "url": "https://arabcenterdc.org/events/?regions=egypt"
+    },
+    {
+     "text": "Iran",
+     "url": "https://arabcenterdc.org/events/?regions=iran"
+    },
+    {
+     "text": "Iraq",
+     "url": "https://arabcenterdc.org/events/?regions=iraq"
+    },
+    {
+     "text": "Jordan",
+     "url": "https://arabcenterdc.org/events/?regions=jordan"
+    },
+    {
+     "text": "Kuwait",
+     "url": "https://arabcenterdc.org/events/?regions=kuwait"
+    },
+    {
+     "text": "Lebanon",
+     "url": "https://arabcenterdc.org/events/?regions=lebanon"
+    },
+    {
+     "text": "Levant",
+     "url": "https://arabcenterdc.org/events/?regions=levant"
+    },
+    {
+     "text": "Libya",
+     "url": "https://arabcenterdc.org/events/?regions=libya"
+    },
+    {
+     "text": "Mauritania",
+     "url": "https://arabcenterdc.org/events/?regions=mauritania"
+    },
+    {
+     "text": "Morocco",
+     "url": "https://arabcenterdc.org/events/?regions=morocco"
+    },
+    {
+     "text": "North Africa",
+     "url": "https://arabcenterdc.org/events/?regions=north-africa"
+    },
+    {
+     "text": "Oman",
+     "url": "https://arabcenterdc.org/events/?regions=oman"
+    },
+    {
+     "text": "Palestine/Israel",
+     "url": "https://arabcenterdc.org/events/?regions=palestine-israel"
+    },
+    {
+     "text": "Qatar",
+     "url": "https://arabcenterdc.org/events/?regions=qatar"
+    },
+    {
+     "text": "Saudi Arabia",
+     "url": "https://arabcenterdc.org/events/?regions=saudi-arabia"
+    },
+    {
+     "text": "Somalia",
+     "url": "https://arabcenterdc.org/events/?regions=somalia"
+    },
+    {
+     "text": "Sudan",
+     "url": "https://arabcenterdc.org/events/?regions=sudan"
+    },
+    {
+     "text": "Syria",
+     "url": "https://arabcenterdc.org/events/?regions=syria"
+    },
+    {
+     "text": "The Arab World",
+     "url": "https://arabcenterdc.org/events/?regions=the-arab-world"
+    },
+    {
+     "text": "The Arabian Peninsula and The Gulf",
+     "url": "https://arabcenterdc.org/events/?regions=the-arabian-peninsula-and-the-gulf"
+    }
+   ],
+   "platform": "wordpress webflow [Site Kit by Google 1.189.0]",
+   "error": ""
+  },
+  {
+   "url": "https://arabcenterdc.org/event/a-tale-of-two-elections-assessing-the-results-of-us-midterms-and-israeli-elections-and-their-impact-on-palestinians/",
+   "status": 200,
+   "final_url": "https://arabcenterdc.org/event/a-tale-of-two-elections-assessing-the-results-of-us-midterms-and-israeli-elections-and-their-impact-on-palestinians/",
+   "title": "A Tale of Two Elections: Assessing the Results of US Midterms and Israeli Elections and Their Impact on Palestinians - A",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/41SiTgsElHM?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://arabcenterdc.org/events"
+    },
+    {
+     "text": "Events",
+     "url": "https://arabcenterdc.org/events/"
+    }
+   ],
+   "platform": "wordpress webflow [Site Kit by Google 1.189.0]",
+   "error": ""
+  },
+  {
+   "url": "https://arabcenterdc.org/event/tunisias-fractured-transition-in-comparative-perspective/",
+   "status": 200,
+   "final_url": "https://arabcenterdc.org/event/tunisias-fractured-transition-in-comparative-perspective/",
+   "title": "Tunisia\u2019s Fractured Transition in Comparative Perspective - Arab Center Washington DC",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/Z6chkxAuJDg?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://arabcenterdc.org/events"
+    },
+    {
+     "text": "Events",
+     "url": "https://arabcenterdc.org/events/"
+    }
+   ],
+   "platform": "wordpress webflow [Site Kit by Google 1.189.0]",
+   "error": ""
+  },
+  {
+   "url": "https://arabcenterdc.org/event/anti-palestinian-racism-in-the-us-data-and-implications/",
+   "status": 200,
+   "final_url": "https://arabcenterdc.org/event/anti-palestinian-racism-in-the-us-data-and-implications/",
+   "title": "Anti-Palestinian Racism in the US: Data and Implications - Arab Center Washington DC",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/7gcic_zLWck?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://arabcenterdc.org/events"
+    },
+    {
+     "text": "Events",
+     "url": "https://arabcenterdc.org/events/"
+    }
+   ],
+   "platform": "wordpress webflow [Site Kit by Google 1.189.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://arabcenterdc.org"
+}

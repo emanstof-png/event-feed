@@ -1,0 +1,61 @@
+{
+ "row": "16",
+ "name": "Bipartisan Policy Center",
+ "seed_url": "https://bipartisanpolicy.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15166b); www.bing.com 0 hits (200, 119134b); lite.duckduckgo.com 0 hits (202, 15178b)",
+ "probes": [
+  {
+   "url": "https://bipartisanpolicy.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"iHS+fG5GxONfSdv23roU9w==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  },
+  {
+   "url": "https://bipartisanpolicy.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"TkDOsQCVnP/PwmFowifVLA==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  },
+  {
+   "url": "https://bipartisanpolicy.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"mWelYZKKxGLy5E8g0FCmLg==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://bipartisanpolicy.org/events",
+   "status": 200,
+   "final_url": "https://bipartisanpolicy.org/events",
+   "title": "One moment, please...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://bipartisanpolicy.org/",
+   "status": 200,
+   "final_url": "https://bipartisanpolicy.org/",
+   "title": "One moment, please...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://bipartisanpolicy.org/events"
+}

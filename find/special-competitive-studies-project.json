@@ -1,0 +1,298 @@
+{
+ "row": "86",
+ "name": "Special Competitive Studies Project",
+ "seed_url": "https://scsp.ai/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:52Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121974b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.scsp.ai/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.scsp.ai/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en-US\">\n  <head>\n    \n  \n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\n    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, m"
+  },
+  {
+   "url": "https://www.scsp.ai/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en-US\">\n  <head>\n    \n  \n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\n    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, m"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://scsp.ai/events",
+   "status": 200,
+   "final_url": "https://www.scsp.ai/events/",
+   "title": "Events - SCSP",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.scsp.ai/feed/",
+    "https://www.scsp.ai/comments/feed/",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2Fevents%2F",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2Fevents%2F&format=xml",
+    "https://www.scsp.ai/wp-json/wp/v2/pages/230"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "NatSecTech Programs",
+     "url": "https://www.scsp.ai/natsectechprograms/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://scsp.ai/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ai-expo-2/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ai-intelligence/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ai-fusion/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ai-unlocked/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/the-exchange-ai-autonomy/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ai-science/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ai-expo/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ai-biotechnology/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ai-compute-connectivity/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ash-carter-exchange/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ai-robotics/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/ai-energy/"
+    },
+    {
+     "text": "",
+     "url": "https://www.scsp.ai/event/summit-2023/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://www.scsp.ai/",
+   "status": 200,
+   "final_url": "https://www.scsp.ai/",
+   "title": "Special Competitive Studies Project Homepage - SCSP",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.scsp.ai/feed/",
+    "https://www.scsp.ai/comments/feed/",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2F",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2F&format=xml",
+    "https://www.scsp.ai/wp-json/wp/v2/pages/5"
+   ],
+   "iframes": [
+    "https://player.simplecast.com/c00c5970-50c3-4dd8-b626-41bb92246236?dark=false"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.scsp.ai/events/"
+    },
+    {
+     "text": "NatSecTech Programs",
+     "url": "https://www.scsp.ai/natsectechprograms/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://scsp.ai/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://www.scsp.ai/natsectechprograms/",
+   "status": 200,
+   "final_url": "https://www.scsp.ai/natsectechprograms/",
+   "title": "NatSecTech Programs - SCSP",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.scsp.ai/feed/",
+    "https://www.scsp.ai/comments/feed/",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2Fnatsectechprograms%2F",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2Fnatsectechprograms%2F&format=xml",
+    "https://www.scsp.ai/wp-json/wp/v2/pages/1271"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.scsp.ai/events/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://scsp.ai/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://scsp.ai/",
+   "status": 200,
+   "final_url": "https://www.scsp.ai/",
+   "title": "Special Competitive Studies Project Homepage - SCSP",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.scsp.ai/feed/",
+    "https://www.scsp.ai/comments/feed/",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2F",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2F&format=xml",
+    "https://www.scsp.ai/wp-json/wp/v2/pages/5"
+   ],
+   "iframes": [
+    "https://player.simplecast.com/c00c5970-50c3-4dd8-b626-41bb92246236?dark=false"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.scsp.ai/events/"
+    },
+    {
+     "text": "NatSecTech Programs",
+     "url": "https://www.scsp.ai/natsectechprograms/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://scsp.ai/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://www.scsp.ai/event/ai-expo-2/",
+   "status": 200,
+   "final_url": "https://www.scsp.ai/event/ai-expo-2/",
+   "title": "AI+ Expo - SCSP",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "AI+ Expo",
+     "start": "2026-05-07T00:00:00-04:00",
+     "url": "https://www.scsp.ai/event/ai-expo-2/"
+    }
+   ],
+   "hints": [
+    "https://www.scsp.ai/feed/",
+    "https://www.scsp.ai/comments/feed/",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2Fevent%2Fai-expo-2%2F",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2Fevent%2Fai-expo-2%2F&format=xml",
+    "https://www.scsp.ai/wp-json/wp/v2/event/7163"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.scsp.ai/events/"
+    },
+    {
+     "text": "NatSecTech Programs",
+     "url": "https://www.scsp.ai/natsectechprograms/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://scsp.ai/"
+    },
+    {
+     "text": "Add to calendar",
+     "url": "https://www.google.com/calendar/render?action=TEMPLATE&text=AI%2B+Expo&dates=20260507T000000Z/SCSP%E2%80%99s+AI%2B+Expo+brought+together+leaders+from+government%2C+industry%2C+academia%2C+and+the+startup+ecosystem+in%26hellip%3B&sf=true&output=xmlAmerica%2FNew_York&ctz="
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://www.scsp.ai/event/ai-intelligence/",
+   "status": 200,
+   "final_url": "https://www.scsp.ai/event/ai-intelligence/",
+   "title": "AI+ Intelligence - SCSP",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "AI+ Intelligence",
+     "start": "2026-04-09T00:00:00-04:00",
+     "url": "https://www.scsp.ai/event/ai-intelligence/"
+    }
+   ],
+   "hints": [
+    "https://www.scsp.ai/feed/",
+    "https://www.scsp.ai/comments/feed/",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2Fevent%2Fai-intelligence%2F",
+    "https://www.scsp.ai/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.scsp.ai%2Fevent%2Fai-intelligence%2F&format=xml",
+    "https://www.scsp.ai/wp-json/wp/v2/event/7162"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.scsp.ai/events/"
+    },
+    {
+     "text": "NatSecTech Programs",
+     "url": "https://www.scsp.ai/natsectechprograms/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://scsp.ai/"
+    },
+    {
+     "text": "Add to calendar",
+     "url": "https://www.google.com/calendar/render?action=TEMPLATE&text=AI%2B+Intelligence&dates=20260409T000000Z/SCSP%E2%80%99s+AI%2B+Intelligence+summit+brought+together+national+security%2C+intelligence%2C+technology%2C+and+policy+leaders+in+Washington%2C%26hellip%3B&sf=true&output=xmlAmerica%2FNew_York&ctz="
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.scsp.ai/event/ai-intelligence/"
+}

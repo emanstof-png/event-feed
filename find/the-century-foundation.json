@@ -1,0 +1,208 @@
+{
+ "row": "172",
+ "name": "The Century Foundation",
+ "seed_url": "https://tcf.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:48Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 113677b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://tcf.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://tcf.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<!--[if IE 9]>         <html class=\"no-js ie9\" lang=\"en\"> <![endif]-->\n<!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en\"> <!--<![endif]-->\n<head>\n\n<meta charset=\"UTF-8\" />\n<meta test=\"test\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=1\">\n\n<"
+  },
+  {
+   "url": "https://tcf.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<!--[if IE 9]>         <html class=\"no-js ie9\" lang=\"en\"> <![endif]-->\n<!--[if gt IE 9]><!--> <html class=\"no-js\" lang=\"en\"> <!--<![endif]-->\n<head>\n\n<meta charset=\"UTF-8\" />\n<meta test=\"test\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, user-scalable=1\">\n\n<"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://tcf.org/events",
+   "status": 200,
+   "final_url": "https://tcf.org/events/",
+   "title": "Events - The Century Foundation",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "October 15, 2026 From 12:00 pm to 1:00 pm \n \n \n What the Nex",
+     "url": "https://tcf.org/content/event/what-the-next-congress-must-do-for-maternal-health/"
+    },
+    {
+     "text": "June 22, 2026 From 11:00 am to 12:30 pm The Century Foundati",
+     "url": "https://tcf.org/content/event/worldwide-webs-of-weapons-beyond-the-axis-report-launch/"
+    },
+    {
+     "text": "May 21, 2026 From 3:30 pm to 5:00 pm The Century Foundation,",
+     "url": "https://tcf.org/content/event/affordability-in-action-featuring-julie-su-nyc-deputy-mayor-for-economic-justice/"
+    },
+    {
+     "text": "March 19, 2026 From 3:00 pm to 4:00 pm Online \n \n \n Public S",
+     "url": "https://tcf.org/content/event/public-schools-on-the-frontlines-of-the-fight-against-fascism/"
+    },
+    {
+     "text": "March 10, 2026 From 12:00 pm to 1:00 pm Online \n \n \n Midwive",
+     "url": "https://tcf.org/content/event/midwives-matter-advancing-black-maternal-health-through-midwifery-policy/"
+    },
+    {
+     "text": "February 10, 2026 From 10:00 am to 11:00 am Online \n \n \n Fro",
+     "url": "https://tcf.org/content/event/from-smugglers-to-supply-chains-yemens-houthis-in-2026/"
+    },
+    {
+     "text": "December 3, 2025 From 6:00 pm to 7:30 pm Amalgamated Bank, 2",
+     "url": "https://tcf.org/content/event/why-american-higher-education-needs-an-overhaul/"
+    },
+    {
+     "text": "September 18, 2025 From 6:00 pm to 7:30 pm MLK Library Audit",
+     "url": "https://tcf.org/content/event/book-launch-the-double-tax-how-women-of-color-are-overcharged-and-underpaid/"
+    },
+    {
+     "text": "September 17, 2025 From 6:00 pm to 9:00 pm The Miracle Theat",
+     "url": "https://tcf.org/content/event/before-a-breath-film-screening/"
+    },
+    {
+     "text": "August 26, 2025 From 2:00 pm to 2:30 pm Online \n \n \n Shaping",
+     "url": "https://tcf.org/content/event/shaping-the-future-of-black-breastfeeding-through-community-led-policy/"
+    },
+    {
+     "text": "1",
+     "url": "https://tcf.org/events/page/1"
+    },
+    {
+     "text": "2",
+     "url": "https://tcf.org/events/page/2"
+    },
+    {
+     "text": "3",
+     "url": "https://tcf.org/events/page/3"
+    },
+    {
+     "text": "24",
+     "url": "https://tcf.org/events/page/24"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://tcf.org/",
+   "status": 200,
+   "final_url": "https://tcf.org/",
+   "title": "The Century Foundation | Home",
+   "dates": 14,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://tcf.org/events/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://tcf.org/content/event/what-the-next-congress-must-do-for-maternal-health/",
+   "status": 200,
+   "final_url": "https://tcf.org/content/event/what-the-next-congress-must-do-for-maternal-health/",
+   "title": "What the Next Congress Must Do for Maternal Health",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/9izcOD9vdfs?si=Q8V-fjrLkF9fbu_e"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://tcf.org/events/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://tcf.org/content/event/worldwide-webs-of-weapons-beyond-the-axis-report-launch/",
+   "status": 200,
+   "final_url": "https://tcf.org/content/event/worldwide-webs-of-weapons-beyond-the-axis-report-launch/",
+   "title": "Worldwide Webs of Weapons: Beyond the Axis Report Launch",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/b8dKI20VDl8?si=dbx9jkppeYNB2TIp"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://tcf.org/events/"
+    },
+    {
+     "text": "download the presentation here",
+     "url": "https://production-tcf.imgix.net/app/uploads/2026/06/24142639/Beyond-the-Axis-event-slides.pdf"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://tcf.org/content/event/affordability-in-action-featuring-julie-su-nyc-deputy-mayor-for-economic-justice/",
+   "status": 200,
+   "final_url": "https://tcf.org/content/event/affordability-in-action-featuring-julie-su-nyc-deputy-mayor-for-economic-justice/",
+   "title": "Affordability in Action Featuring Julie Su, NYC Deputy Mayor for Economic Justice",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://tcf.org/events/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://tcf.org/content/event/public-schools-on-the-frontlines-of-the-fight-against-fascism/",
+   "status": 200,
+   "final_url": "https://tcf.org/content/event/public-schools-on-the-frontlines-of-the-fight-against-fascism/",
+   "title": "Public Schools on the Frontlines of the Fight Against Fascism",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/HmQN4V4xctM?si=CuKVQQOacBiXOPKU"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://tcf.org/events/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://tcf.org/"
+}

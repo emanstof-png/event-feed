@@ -1,0 +1,154 @@
+{
+ "row": "70",
+ "name": "National Academy of Public Administration",
+ "seed_url": "https://napawash.org/events/hosted-event",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:41Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131128b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://napawash.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "TooManyRedirects",
+   "events": 0
+  },
+  {
+   "url": "https://napawash.org/events/?ical=1",
+   "status": "TooManyRedirects",
+   "events": 0
+  },
+  {
+   "url": "https://napawash.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\n<!doctype html>\n<html lang=\"en\">\n\t<head>\n\t\t\n\t\t\t\t<meta charset=\"utf-8\">\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t\t<meta content=\"en_US\" property=\"og:locale\">\n\t\t<link rel=\"icon\" type=\"image/png\" href=\"/dist/images/favicon.png\">\n\t\t\n\t\t<meta name=\"google-site-verification"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://napawash.org/events/hosted-event",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "TooManyRedirects: Failed to perform, curl: (47) Maximum (30) redirects followed. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  },
+  {
+   "url": "https://napawash.org/",
+   "status": 200,
+   "final_url": "https://napawash.org/",
+   "title": "National Academy of Public Administration | Home",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://napawash.org/event-calendar"
+    },
+    {
+     "text": "Award Programs",
+     "url": "https://napawash.org/award-programs"
+    }
+   ],
+   "platform": " [SEOmatic]",
+   "error": ""
+  },
+  {
+   "url": "https://napawash.org/event-calendar",
+   "status": 200,
+   "final_url": "https://napawash.org/calendar",
+   "title": "National Academy of Public Administration",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://napawash.org/event-calendar"
+    },
+    {
+     "text": "Award Programs",
+     "url": "https://napawash.org/award-programs"
+    },
+    {
+     "text": "Calendar",
+     "url": "https://napawash.org/calendar/month/2026/11"
+    },
+    {
+     "text": "List",
+     "url": "https://napawash.org/calendar/list/2026/11"
+    }
+   ],
+   "platform": " [SEOmatic]",
+   "error": ""
+  },
+  {
+   "url": "https://napawash.org/award-programs",
+   "status": 200,
+   "final_url": "https://napawash.org/award-programs",
+   "title": "National Academy of Public Administration | sponsored, national,\u2026",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://napawash.org/event-calendar"
+    },
+    {
+     "text": "Keeper of the Public Trust Award\n\t\t \n  \n\t\t\tThe Keeper of the",
+     "url": "https://napawash.org/napa-award-programs/keeper-of-the-public-trust-award"
+    },
+    {
+     "text": "National Public Service Award\n\t\t \n  \n\t\t\tCo-sponsored by ASPA",
+     "url": "https://napawash.org/napa-award-programs/national-public-service-award"
+    },
+    {
+     "text": "Rosslyn Kleeman Keeper of the Flame Award\n\t\t \n  \n\t\t\tThe \u201cKee",
+     "url": "https://napawash.org/napa-award-programs/rosslyn-kleeman-keeper-of-the-flame-award"
+    },
+    {
+     "text": "The Arthur S. Flemming Awards\n\t\t \n  \n\t\t\tThe Arthur S. Flemmi",
+     "url": "https://napawash.org/napa-award-programs/the-arthur-s-flemming-awards"
+    },
+    {
+     "text": "The Elliot L. Richardson Prize\n\t\t \n  \n\t\t\tThe Elliot L. Richa",
+     "url": "https://napawash.org/napa-award-programs/the-elliot-l-richardson-prize"
+    },
+    {
+     "text": "The George Graham Award for Exceptional Service to the Acade",
+     "url": "https://napawash.org/napa-award-programs/the-george-graham-award-for-exceptional-service-to-the-academy"
+    },
+    {
+     "text": "The Herbert Roback Scholarship\n\t\t \n  \n\t\t\tThe late Herbert Ro",
+     "url": "https://napawash.org/napa-award-programs/the-herbert-roback-scholarship"
+    },
+    {
+     "text": "The Louis Brownlow Book Award\n\t\t \n  \n\t\t\tSince 1968, the Nati",
+     "url": "https://napawash.org/napa-award-programs/the-louis-brownlow-book-award"
+    },
+    {
+     "text": "The Philip J. Rutledge Social Equity Leadership Award\n\t\t \n  ",
+     "url": "https://napawash.org/napa-award-programs/the-philip-j-rutledge-social-equity-leadership-award"
+    }
+   ],
+   "platform": " [SEOmatic]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://napawash.org/"
+}

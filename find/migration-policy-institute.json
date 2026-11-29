@@ -1,0 +1,294 @@
+{
+ "row": "68",
+ "name": "Migration Policy Institute",
+ "seed_url": "https://migrationpolicy.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:40Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122750b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.migrationpolicy.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.migrationpolicy.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\"><head>\n  <meta charset=\"utf-8\">\n<link rel=\"canonical\" href=\"https://www.migrationpolicy.org/events?ical=1\">\n<link rel=\"image_src\" href=\"/themes/custom/mpi/assets/img/fallback-image.png\">\n<meta property=\"og:site_name\" content=\""
+  },
+  {
+   "url": "https://www.migrationpolicy.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\"><head>\n  <meta charset=\"utf-8\">\n<meta name=\"description\" content=\"Leading nonpartisan, evidence-informed institution in the field of migration and immigrant integration policy\">\n<link rel=\"canonical\" href=\"https://www.migratio"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://migrationpolicy.org/events",
+   "status": 200,
+   "final_url": "https://www.migrationpolicy.org/events",
+   "title": "Events | Migration Policy Institute",
+   "dates": 13,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.migrationpolicy.org/about/programs"
+    },
+    {
+     "text": "23rd Annual Immigration Law & Policy Conference",
+     "url": "https://www.migrationpolicy.org/event/23rd-annual-immigration-law-policy-conference"
+    },
+    {
+     "text": "A Discussion of State and Local Policy and Practice for Asse",
+     "url": "https://www.migrationpolicy.org/event/discussion-state-and-local-policy-and-practice-assessing-english-learners"
+    },
+    {
+     "text": "Immigration and Integration Policymaking in a Shifting World",
+     "url": "https://www.migrationpolicy.org/event/blue-sky-conference-mpi-25th"
+    },
+    {
+     "text": "Subscribe          (opens in a new tab)",
+     "url": "https://mpi-production.sbx.so/sign-updates-upcoming-events"
+    },
+    {
+     "text": "Secondary Schools' Bilingual Gap: Promising Practices and a ",
+     "url": "https://www.migrationpolicy.org/event/secondary-schools-bilingual-gap"
+    },
+    {
+     "text": "Future-Ready Cities: Unlocking Immigrant Talent for Inclusiv",
+     "url": "https://www.migrationpolicy.org/event/future-ready-cities-unlocking-immigrant-talent-inclusive-economic-growth"
+    },
+    {
+     "text": "State and Local Language Access Efforts Amid Federal Policy ",
+     "url": "https://www.migrationpolicy.org/event/state-and-local-language-access-efforts-amid-federal-policy-shifts"
+    },
+    {
+     "text": "The ESSA Waiver Landscape and Implications for K-12 English ",
+     "url": "https://www.migrationpolicy.org/event/essa-waiver-landscape-and-implications-k-12-english-learners"
+    },
+    {
+     "text": "Meeting Labour Skill Needs While Expanding Refugee Protectio",
+     "url": "https://www.migrationpolicy.org/mpi-europe/event/meeting-labour-skill-needs-while-expanding-refugee-protection"
+    },
+    {
+     "text": "Migration amid Climate Change: Adaptation, Displacement, and",
+     "url": "https://www.migrationpolicy.org/event/migration-amid-climate-change-adaptation-displacement-and-people-trapped-place"
+    },
+    {
+     "text": "Beyond \u201cShock and Awe\u201d: Immigration Actions in the First Yea",
+     "url": "https://www.migrationpolicy.org/event/beyond-shock-and-awe-immigration-actions-first-year-under-trump-20"
+    },
+    {
+     "text": "Page  1",
+     "url": "https://www.migrationpolicy.org/events?page=0"
+    },
+    {
+     "text": "Page  2",
+     "url": "https://www.migrationpolicy.org/events?page=1"
+    },
+    {
+     "text": "Page  3",
+     "url": "https://www.migrationpolicy.org/events?page=2"
+    },
+    {
+     "text": "Page  4",
+     "url": "https://www.migrationpolicy.org/events?page=3"
+    },
+    {
+     "text": "Page  5",
+     "url": "https://www.migrationpolicy.org/events?page=4"
+    },
+    {
+     "text": "Last page",
+     "url": "https://www.migrationpolicy.org/events?page=43"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.migrationpolicy.org/",
+   "status": 200,
+   "final_url": "https://www.migrationpolicy.org/",
+   "title": "Migration Policy Institute",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.migrationpolicy.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.migrationpolicy.org/about/programs"
+    },
+    {
+     "text": "Julia Gelatt Discusses New Public Charge Rule on C-SPAN",
+     "url": "https://www.c-span.org/program/washington-journal/julia-gelatt-on-dhss-new-public-charge-rule/685397"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.migrationpolicy.org/about/programs",
+   "status": 200,
+   "final_url": "https://www.migrationpolicy.org/about/programs",
+   "title": "Programs | Migration Policy Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.migrationpolicy.org/events"
+    },
+    {
+     "text": "See all program work",
+     "url": "https://www.migrationpolicy.org/program/global-program"
+    },
+    {
+     "text": "See all program activities",
+     "url": "https://www.migrationpolicy.org/program/national-center-immigrant-integration-policy"
+    },
+    {
+     "text": "See all program work",
+     "url": "https://www.migrationpolicy.org/program/us-immigration-policy-program"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.migrationpolicy.org/event/23rd-annual-immigration-law-policy-conference",
+   "status": 200,
+   "final_url": "https://www.migrationpolicy.org/event/23rd-annual-immigration-law-policy-conference",
+   "title": "23rd Annual Immigration Law & Policy Conference | Migration Policy Institute",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.migrationpolicy.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.migrationpolicy.org/about/programs"
+    },
+    {
+     "text": "Virtual Instructions for registered guests\n              (PD",
+     "url": "https://www.migrationpolicy.org/system/files/2026-11/zoom-eventsattendeeswebbrowserfinal.pdf"
+    },
+    {
+     "text": "Virtual instructions on mobile for registered guests\n       ",
+     "url": "https://www.migrationpolicy.org/system/files/2026-11/zoom-events-for-attendees-on-mobile_final.pdf"
+    },
+    {
+     "text": "Immigration and Integration Policymaking in a Shifting World",
+     "url": "https://www.migrationpolicy.org/event/blue-sky-conference-mpi-25th"
+    },
+    {
+     "text": "22nd Annual Immigration Law and Policy Conference",
+     "url": "https://www.migrationpolicy.org/event/22nd-annual-immigration-law-and-policy-conference"
+    },
+    {
+     "text": "21st Annual Immigration Law & Policy Conference",
+     "url": "https://www.migrationpolicy.org/event/21st-annual-immigration-law-policy-conference"
+    },
+    {
+     "text": "20th Annual Immigration Law and Policy Conference",
+     "url": "https://www.migrationpolicy.org/event/20th-annual-immigration-law-and-policy-conference"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.migrationpolicy.org/event/discussion-state-and-local-policy-and-practice-assessing-english-learners",
+   "status": 200,
+   "final_url": "https://www.migrationpolicy.org/event/discussion-state-and-local-policy-and-practice-assessing-english-learners",
+   "title": "A Discussion of State and Local Policy and Practice for Assessing English Learners | Migration Policy Institute",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.migrationpolicy.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.migrationpolicy.org/about/programs"
+    },
+    {
+     "text": "Secondary Schools' Bilingual Gap: Promising Practices and a ",
+     "url": "https://www.migrationpolicy.org/event/secondary-schools-bilingual-gap"
+    },
+    {
+     "text": "The ESSA Waiver Landscape and Implications for K-12 English ",
+     "url": "https://www.migrationpolicy.org/event/essa-waiver-landscape-and-implications-k-12-english-learners"
+    },
+    {
+     "text": "Improving ECEC Quality for DLLs: Lessons from Home Language ",
+     "url": "https://www.migrationpolicy.org/event/improving-ecec-quality-dlls-lessons-home-language-survey-expansions"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.migrationpolicy.org/event/blue-sky-conference-mpi-25th",
+   "status": 200,
+   "final_url": "https://www.migrationpolicy.org/event/blue-sky-conference-mpi-25th",
+   "title": "Immigration and Integration Policymaking in a Shifting World: A Blue-Sky Conference to Mark MPI\u2019s 25th Year | Migration ",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.migrationpolicy.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.migrationpolicy.org/about/programs"
+    },
+    {
+     "text": "21st Annual Immigration Law & Policy Conference",
+     "url": "https://www.migrationpolicy.org/event/21st-annual-immigration-law-policy-conference"
+    },
+    {
+     "text": "20th Annual Immigration Law and Policy Conference",
+     "url": "https://www.migrationpolicy.org/event/20th-annual-immigration-law-and-policy-conference"
+    },
+    {
+     "text": "19th Annual Immigration Law and Policy Conference",
+     "url": "https://www.migrationpolicy.org/event/19th-annual-immigration-law-and-policy-conference"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://migrationpolicy.org/events"
+}

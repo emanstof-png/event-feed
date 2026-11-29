@@ -1,0 +1,58 @@
+{
+ "row": "14",
+ "name": "Aspen Institute",
+ "seed_url": "https://aspeninstitute.org/our-work/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15148b); www.bing.com 0 hits (200, 129711b); lite.duckduckgo.com 0 hits (202, 15160b)",
+ "probes": [
+  {
+   "url": "https://aspeninstitute.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://aspeninstitute.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://aspeninstitute.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://aspeninstitute.org/our-work/events",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  },
+  {
+   "url": "https://aspeninstitute.org/",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://aspeninstitute.org/our-work/events"
+}

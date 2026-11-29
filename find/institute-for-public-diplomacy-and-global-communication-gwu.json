@@ -1,0 +1,223 @@
+{
+ "row": "54",
+ "name": "Institute for Public Diplomacy and Global Communication (GWU)",
+ "seed_url": "https://ipdgc.gwu.edu/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:30Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122670b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://ipdgc.gwu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://ipdgc.gwu.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#\" class=\"no-js no-svg\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\n<script>\n(function(html){html.c"
+  },
+  {
+   "url": "https://ipdgc.gwu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#\" class=\"no-js no-svg\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\n<script>\n(function(html){html.c"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ipdgc.gwu.edu/events",
+   "status": 200,
+   "final_url": "https://ipdgc.gwu.edu/events/",
+   "title": "Events \u2013 The Institute for Public Diplomacy and Global Communication",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ipdgc.gwu.edu/feed/",
+    "https://ipdgc.gwu.edu/comments/feed/",
+    "https://ipdgc.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fipdgc.gwu.edu%2Fevents%2F",
+    "https://ipdgc.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fipdgc.gwu.edu%2Fevents%2F&format=xml",
+    "https://ipdgc.gwu.edu/wp-json/wp/v2/pages/7041",
+    "https://www.eventbrite.com/e/rethinking-public-diplomacy-cities-in-a-changing-world-tickets-2005417279066?aff=oddtdtcreator&keep_tld=true"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Past Events",
+     "url": "https://ipdgc.gwu.edu/events/6284-2/"
+    },
+    {
+     "text": "Engaging America \u2013 Ambassadorial Perspectives on Public Dipl",
+     "url": "https://ipdgc.gwu.edu/engaging-america-ambassadorial-perspectives-on-public-diplomacy-series/"
+    },
+    {
+     "text": "Rethinking Public Diplomacy: Cities in a Changing World",
+     "url": "https://www.eventbrite.com/e/rethinking-public-diplomacy-cities-in-a-changing-world-tickets-2005417279066?aff=oddtdtcreator&keep_tld=true"
+    }
+   ],
+   "platform": "wordpress eventbrite [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://ipdgc.gwu.edu/",
+   "status": 200,
+   "final_url": "https://ipdgc.gwu.edu/",
+   "title": "Institute for Public Diplomacy and Global Communication",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ipdgc.gwu.edu/feed/",
+    "https://ipdgc.gwu.edu/comments/feed/",
+    "https://ipdgc.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fipdgc.gwu.edu%2F",
+    "https://ipdgc.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fipdgc.gwu.edu%2F&format=xml",
+    "https://ipdgc.gwu.edu/wp-json/wp/v2/pages/4268",
+    "https://www.eventbrite.com/e/rethinking-public-diplomacy-cities-in-a-changing-world-tickets-2005417279066?aff=oddtdtcreator&keep_tld=true"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/mXRQetkO3fc?start=1&feature=oembed",
+    "https://www.youtube.com/embed/DNwXGsgP9Iw?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://ipdgc.gwu.edu/events/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://ipdgc.gwu.edu/events/6284-2/"
+    },
+    {
+     "text": "Engaging America \u2013 Ambassadorial Perspectives on Public Dipl",
+     "url": "https://ipdgc.gwu.edu/engaging-america-ambassadorial-perspectives-on-public-diplomacy-series/"
+    },
+    {
+     "text": "Rethinking Public Diplomacy: Cities in a Changing World",
+     "url": "https://www.eventbrite.com/e/rethinking-public-diplomacy-cities-in-a-changing-world-tickets-2005417279066?aff=oddtdtcreator&keep_tld=true"
+    }
+   ],
+   "platform": "wordpress eventbrite [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://ipdgc.gwu.edu/events/6284-2/",
+   "status": 200,
+   "final_url": "https://ipdgc.gwu.edu/events/6284-2/",
+   "title": "Past Events \u2013 The Institute for Public Diplomacy and Global Communication",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ipdgc.gwu.edu/feed/",
+    "https://ipdgc.gwu.edu/comments/feed/",
+    "https://ipdgc.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fipdgc.gwu.edu%2Fevents%2F6284-2%2F",
+    "https://ipdgc.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fipdgc.gwu.edu%2Fevents%2F6284-2%2F&format=xml",
+    "https://ipdgc.gwu.edu/wp-json/wp/v2/pages/6284"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://ipdgc.gwu.edu/events/"
+    },
+    {
+     "text": "Engaging America \u2013 Ambassadorial Perspectives on Public Dipl",
+     "url": "https://ipdgc.gwu.edu/engaging-america-ambassadorial-perspectives-on-public-diplomacy-series/"
+    },
+    {
+     "text": "Engaging America \u2013 Ambassadorial Perspectives on Public Dipl",
+     "url": "https://ipdgc.gwu.edu/2026/11/19/engaging-america-ambassadorial-perspectives-on-public-diplomacy-series-3/"
+    },
+    {
+     "text": "2",
+     "url": "https://ipdgc.gwu.edu/events/6284-2/?query-43-page=2"
+    },
+    {
+     "text": "3",
+     "url": "https://ipdgc.gwu.edu/events/6284-2/?query-43-page=3"
+    },
+    {
+     "text": "12",
+     "url": "https://ipdgc.gwu.edu/events/6284-2/?query-43-page=12"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://ipdgc.gwu.edu/engaging-america-ambassadorial-perspectives-on-public-diplomacy-series/",
+   "status": 200,
+   "final_url": "https://ipdgc.gwu.edu/engaging-america-ambassadorial-perspectives-on-public-diplomacy-series/",
+   "title": "Engaging America \u2013 Ambassadorial Perspectives on Public Diplomacy Series \u2013 The Institute for Public Diplomacy and Global",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ipdgc.gwu.edu/feed/",
+    "https://ipdgc.gwu.edu/comments/feed/",
+    "https://ipdgc.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fipdgc.gwu.edu%2Fengaging-america-ambassadorial-perspectives-on-public-diplomacy-series%2F",
+    "https://ipdgc.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fipdgc.gwu.edu%2Fengaging-america-ambassadorial-perspectives-on-public-diplomacy-series%2F&format=xml",
+    "https://ipdgc.gwu.edu/wp-json/wp/v2/pages/7919"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://ipdgc.gwu.edu/events/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://ipdgc.gwu.edu/events/6284-2/"
+    },
+    {
+     "text": "H.E. Mr. Gediminas Varvuolis  Ambassador Gediminas Varvuolis",
+     "url": "https://ipdgc.gwu.edu/2026/11/19/engaging-america-ambassadorial-perspectives-on-public-diplomacy-series-3/"
+    },
+    {
+     "text": "H.E Samuel A.A Hinds, O.E . was accredited as Guyana\u2019s Ambas",
+     "url": "https://ipdgc.gwu.edu/2026/04/24/engaging-america-ambassadorial-perspectives-on-public-diplomacy-series-2/"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://ipdgc.gwu.edu/events/",
+   "status": 200,
+   "final_url": "https://ipdgc.gwu.edu/events/",
+   "title": "Events \u2013 The Institute for Public Diplomacy and Global Communication",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ipdgc.gwu.edu/feed/",
+    "https://ipdgc.gwu.edu/comments/feed/",
+    "https://ipdgc.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fipdgc.gwu.edu%2Fevents%2F",
+    "https://ipdgc.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fipdgc.gwu.edu%2Fevents%2F&format=xml",
+    "https://ipdgc.gwu.edu/wp-json/wp/v2/pages/7041",
+    "https://www.eventbrite.com/e/rethinking-public-diplomacy-cities-in-a-changing-world-tickets-2005417279066?aff=oddtdtcreator&keep_tld=true"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Past Events",
+     "url": "https://ipdgc.gwu.edu/events/6284-2/"
+    },
+    {
+     "text": "Engaging America \u2013 Ambassadorial Perspectives on Public Dipl",
+     "url": "https://ipdgc.gwu.edu/engaging-america-ambassadorial-perspectives-on-public-diplomacy-series/"
+    },
+    {
+     "text": "Rethinking Public Diplomacy: Cities in a Changing World",
+     "url": "https://www.eventbrite.com/e/rethinking-public-diplomacy-cities-in-a-changing-world-tickets-2005417279066?aff=oddtdtcreator&keep_tld=true"
+    }
+   ],
+   "platform": "wordpress eventbrite [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://ipdgc.gwu.edu/events/6284-2/"
+}

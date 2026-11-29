@@ -1,0 +1,46 @@
+{
+ "row": "105",
+ "name": "Mercatus Center (GMU)",
+ "seed_url": "https://mercatus.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:04Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130398b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://mercatus.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://mercatus.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<!--[if IE 8 ]><html class=\"no-js coh-ie8\" lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\"> <![endif]-->\n<!--[if IE 9 ]><html class=\"no-js coh-ie9\" lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\"> <![endif]-->\n<!--[if (gt IE 9)|!(IE)]><!--> <html class=\"no-js\" lang=\"en\" dir="
+  },
+  {
+   "url": "https://mercatus.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<!--[if IE 8 ]><html class=\"no-js coh-ie8\" lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\"> <![endif]-->\n<!--[if IE 9 ]><html class=\"no-js coh-ie9\" lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\"> <![endif]-->\n<!--[if (gt IE 9)|!(IE)]><!--> <html class=\"no-js\" lang=\"en\" dir="
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://mercatus.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://mercatus.org"
+}

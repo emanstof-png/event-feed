@@ -1,0 +1,390 @@
+{
+ "row": "43",
+ "name": "GW Sigur Center for Asian Studies",
+ "seed_url": "http://gwu.edu/~sigur/news/events-calendar.cfm",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:23Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133033b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.gwu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.gwu.edu/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.gwu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioc"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://gwu.edu/~sigur/news/events-calendar.cfm",
+   "status": 200,
+   "final_url": "https://www.gwu.edu/",
+   "title": "The George Washington University",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Email",
+     "url": "https://www.gwu.edu/gw-email-calendar"
+    },
+    {
+     "text": "Academic Calendar",
+     "url": "https://www.gwu.edu/academic-calendar"
+    },
+    {
+     "text": "Find Your Program",
+     "url": "https://bulletin.gwu.edu/find-your-program/"
+    },
+    {
+     "text": "Find Your Program",
+     "url": "https://bulletin.gwu.edu/find-your-program?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=find-your-program"
+    },
+    {
+     "text": "Graduate Visits",
+     "url": "https://graduate.admissions.gwu.edu/visit-events?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=grad-visit"
+    },
+    {
+     "text": "Calendars",
+     "url": "https://calendar.gwu.edu/?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=calendar"
+    }
+   ],
+   "platform": "drupal localist [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://www.gwu.edu/gw-email-calendar",
+   "status": 200,
+   "final_url": "https://www.gwu.edu/gw-email-calendar",
+   "title": "GW Email & Calendar | The George Washington University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Academic Calendar",
+     "url": "https://www.gwu.edu/academic-calendar"
+    },
+    {
+     "text": "Student Calendar",
+     "url": "https://calendar.google.com/a/gwmail.gwu.edu"
+    },
+    {
+     "text": "Faculty & Staff Calendar",
+     "url": "https://calendar.google.com/a/email.gwu.edu"
+    },
+    {
+     "text": "Law School Calendar",
+     "url": "https://calendar.google.com/a/law.gwu.edu"
+    },
+    {
+     "text": "Find Your Program",
+     "url": "https://bulletin.gwu.edu/find-your-program?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=find-your-program"
+    },
+    {
+     "text": "Graduate Visits",
+     "url": "https://graduate.admissions.gwu.edu/visit-events?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=grad-visit"
+    },
+    {
+     "text": "Calendars",
+     "url": "https://calendar.gwu.edu/?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=calendar"
+    }
+   ],
+   "platform": "drupal localist [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://www.gwu.edu/academic-calendar",
+   "status": 200,
+   "final_url": "https://www.gwu.edu/academic-calendar",
+   "title": "Academic Calendar | The George Washington University",
+   "dates": 447,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Email",
+     "url": "https://www.gwu.edu/gw-email-calendar"
+    },
+    {
+     "text": "Schedule of Classes",
+     "url": "http://my.gwu.edu/mod/pws/"
+    },
+    {
+     "text": "GW Events Calendar",
+     "url": "https://calendar.gwu.edu/"
+    },
+    {
+     "text": "Find Your Program",
+     "url": "https://bulletin.gwu.edu/find-your-program?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=find-your-program"
+    },
+    {
+     "text": "Graduate Visits",
+     "url": "https://graduate.admissions.gwu.edu/visit-events?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=grad-visit"
+    },
+    {
+     "text": "Calendars",
+     "url": "https://calendar.gwu.edu/?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=calendar"
+    }
+   ],
+   "platform": "drupal localist [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://bulletin.gwu.edu/find-your-program/",
+   "status": 200,
+   "final_url": "https://bulletin.gwu.edu/find-your-program/",
+   "title": "Find Your Program | The George Washington University Bulletin",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://bulletin.gwu.edu/arts-sciences/anatomy/certificate-anatomical-translational-sciences/",
+    "https://bulletin.gwu.edu/arts-sciences/anatomy/ms-anatomical-translational-sciences/",
+    "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/minor-human-anatomy/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Academic Calendar  opens new window",
+     "url": "https://www.gwu.edu/academic-calendar"
+    },
+    {
+     "text": "Programs",
+     "url": "https://bulletin.gwu.edu/find-your-program"
+    },
+    {
+     "text": "Approved Columbian College Program and Data Science, BS and ",
+     "url": "https://bulletin.gwu.edu/arts-sciences/data-science/bs-ms/"
+    },
+    {
+     "text": "Approved Elliott School Program and Business Administration,",
+     "url": "https://bulletin.gwu.edu/business/joint-mba-ma-international-affairs/"
+    },
+    {
+     "text": "Approved Elliott School Program and Juris Doctor, MA and JD ",
+     "url": "https://bulletin.gwu.edu/international-affairs/graduate-programs/joint-ma-jd/"
+    },
+    {
+     "text": "Approved SEAS Program and Computer Science, BS and MS Foggy ",
+     "url": "https://bulletin.gwu.edu/engineering-applied-science/computer-science/combined-seas-bs-ms-computer-science/"
+    },
+    {
+     "text": "Approved SEAS Program and Cybersecurity in Computer Science,",
+     "url": "https://bulletin.gwu.edu/engineering-applied-science/computer-science/combined-seas-bs-ms-cybersecurity/"
+    },
+    {
+     "text": "Approved SEAS Program and Data Analytics, BS and MS Foggy Bo",
+     "url": "https://bulletin.gwu.edu/engineering-applied-science/engineering-management-systems-engineering/combined-seas-bs-data-analytics-ms/"
+    },
+    {
+     "text": "Asian Studies, BA Foggy Bottom - Main Campus Elliott School ",
+     "url": "https://bulletin.gwu.edu/international-affairs/undergraduate-programs/ba-asian-studies/"
+    },
+    {
+     "text": "Asian Studies, MA Foggy Bottom - Main Campus Elliott School ",
+     "url": "https://bulletin.gwu.edu/international-affairs/graduate-programs/ma-asian-studies/"
+    },
+    {
+     "text": "Biomedical Laboratory Science, Advanced Practice and Leaders",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/graduate-programs/mshs-biomedical-laboratory-science-advanced-practice-leadership-concentration/"
+    },
+    {
+     "text": "Biomedical Laboratory Science, Immunohematology and Biotechn",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/graduate-programs/mshs-biomedical-laboratory-science-immunohematology-biotechnology-concentration/"
+    },
+    {
+     "text": "Biomedical Laboratory Science, MSHS School of Medicine and H",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/graduate-programs/mshs-biomedical-laboratory-science-general-studies-concentration/"
+    },
+    {
+     "text": "Biomedical Laboratory Science, Translational Microbiology Co",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/graduate-programs/mshs-biomedical-laboratory-science-translational-microbiology-concentration/"
+    },
+    {
+     "text": "Blood Banking for Medical Laboratory Science, Minor Undergra",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/minor-bbmls/"
+    },
+    {
+     "text": "Business Administration and Tourism, Hospitality, and Event ",
+     "url": "https://bulletin.gwu.edu/business/dual-mba-ms-tourism-hospitality-event-management/"
+    },
+    {
+     "text": "Chronic Disease Prevention, MPH Foggy Bottom - Main Campus M",
+     "url": "https://bulletin.gwu.edu/public-health/exercise-science/mph-chronic-disease-prevention/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology (Se",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/secondary-bshs-clinical-embryology-and-assisted-reproductive-technology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology (ST",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/bshs-clinical-embryology-and-assisted-reproductive-technology-stem-general-studies/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology (ST",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/bshs-clinical-embryology-and-assisted-reproductive-technology-stem-microbiology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology (ST",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/bshs-clinical-embryology-and-assisted-reproductive-technology-stem-molecular-biology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology, BS",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/bshs-clinical-embryology-and-assisted-reproductive-technology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology, Mi",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/secondary-bshs-clinical-embryology-and-assisted-reproductive-technology-microbiology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology, Mo",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/secondary-bshs-clinical-embryology-and-assisted-reproductive-technology-molecular-biology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology, Se",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/secondary-bshs-clinical-embryology-and-assisted-reproductive-technology-general-studies/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://bulletin.gwu.edu/find-your-program?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=find-your-program",
+   "status": 200,
+   "final_url": "https://bulletin.gwu.edu/find-your-program/?utm_medium=link&utm_campaign=gwhomepage-footer&utm_source=find-your-program",
+   "title": "Find Your Program | The George Washington University Bulletin",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://bulletin.gwu.edu/arts-sciences/anatomy/certificate-anatomical-translational-sciences/",
+    "https://bulletin.gwu.edu/arts-sciences/anatomy/ms-anatomical-translational-sciences/",
+    "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/minor-human-anatomy/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Academic Calendar  opens new window",
+     "url": "https://www.gwu.edu/academic-calendar"
+    },
+    {
+     "text": "Programs",
+     "url": "https://bulletin.gwu.edu/find-your-program"
+    },
+    {
+     "text": "Approved Columbian College Program and Data Science, BS and ",
+     "url": "https://bulletin.gwu.edu/arts-sciences/data-science/bs-ms/"
+    },
+    {
+     "text": "Approved Elliott School Program and Business Administration,",
+     "url": "https://bulletin.gwu.edu/business/joint-mba-ma-international-affairs/"
+    },
+    {
+     "text": "Approved Elliott School Program and Juris Doctor, MA and JD ",
+     "url": "https://bulletin.gwu.edu/international-affairs/graduate-programs/joint-ma-jd/"
+    },
+    {
+     "text": "Approved SEAS Program and Computer Science, BS and MS Foggy ",
+     "url": "https://bulletin.gwu.edu/engineering-applied-science/computer-science/combined-seas-bs-ms-computer-science/"
+    },
+    {
+     "text": "Approved SEAS Program and Cybersecurity in Computer Science,",
+     "url": "https://bulletin.gwu.edu/engineering-applied-science/computer-science/combined-seas-bs-ms-cybersecurity/"
+    },
+    {
+     "text": "Approved SEAS Program and Data Analytics, BS and MS Foggy Bo",
+     "url": "https://bulletin.gwu.edu/engineering-applied-science/engineering-management-systems-engineering/combined-seas-bs-data-analytics-ms/"
+    },
+    {
+     "text": "Asian Studies, BA Foggy Bottom - Main Campus Elliott School ",
+     "url": "https://bulletin.gwu.edu/international-affairs/undergraduate-programs/ba-asian-studies/"
+    },
+    {
+     "text": "Asian Studies, MA Foggy Bottom - Main Campus Elliott School ",
+     "url": "https://bulletin.gwu.edu/international-affairs/graduate-programs/ma-asian-studies/"
+    },
+    {
+     "text": "Biomedical Laboratory Science, Advanced Practice and Leaders",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/graduate-programs/mshs-biomedical-laboratory-science-advanced-practice-leadership-concentration/"
+    },
+    {
+     "text": "Biomedical Laboratory Science, Immunohematology and Biotechn",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/graduate-programs/mshs-biomedical-laboratory-science-immunohematology-biotechnology-concentration/"
+    },
+    {
+     "text": "Biomedical Laboratory Science, MSHS School of Medicine and H",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/graduate-programs/mshs-biomedical-laboratory-science-general-studies-concentration/"
+    },
+    {
+     "text": "Biomedical Laboratory Science, Translational Microbiology Co",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/graduate-programs/mshs-biomedical-laboratory-science-translational-microbiology-concentration/"
+    },
+    {
+     "text": "Blood Banking for Medical Laboratory Science, Minor Undergra",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/minor-bbmls/"
+    },
+    {
+     "text": "Business Administration and Tourism, Hospitality, and Event ",
+     "url": "https://bulletin.gwu.edu/business/dual-mba-ms-tourism-hospitality-event-management/"
+    },
+    {
+     "text": "Chronic Disease Prevention, MPH Foggy Bottom - Main Campus M",
+     "url": "https://bulletin.gwu.edu/public-health/exercise-science/mph-chronic-disease-prevention/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology (Se",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/secondary-bshs-clinical-embryology-and-assisted-reproductive-technology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology (ST",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/bshs-clinical-embryology-and-assisted-reproductive-technology-stem-general-studies/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology (ST",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/bshs-clinical-embryology-and-assisted-reproductive-technology-stem-microbiology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology (ST",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/bshs-clinical-embryology-and-assisted-reproductive-technology-stem-molecular-biology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology, BS",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/bshs-clinical-embryology-and-assisted-reproductive-technology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology, Mi",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/secondary-bshs-clinical-embryology-and-assisted-reproductive-technology-microbiology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology, Mo",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/secondary-bshs-clinical-embryology-and-assisted-reproductive-technology-molecular-biology/"
+    },
+    {
+     "text": "Clinical Embryology and Assisted Reproductive Technology, Se",
+     "url": "https://bulletin.gwu.edu/medicine-health-sciences/undergraduate-programs/secondary-bshs-clinical-embryology-and-assisted-reproductive-technology-general-studies/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.gwu.edu/academic-calendar"
+}

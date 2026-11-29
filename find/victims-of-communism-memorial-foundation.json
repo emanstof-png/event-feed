@@ -1,0 +1,514 @@
+{
+ "row": "91",
+ "name": "Victims of Communism Memorial Foundation",
+ "seed_url": "http://victimsofcommunism.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:55Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121872b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://victimsofcommunism.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://victimsofcommunism.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventLis"
+  },
+  {
+   "url": "https://victimsofcommunism.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventLis"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://victimsofcommunism.org/events",
+   "status": 200,
+   "final_url": "https://victimsofcommunism.org/events/",
+   "title": "Events | Victims of Communism Memorial Foundation",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2Fevents%2F",
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2Fevents%2F&format=xml",
+    "https://victimsofcommunism.org/wp-json/wp/v2/pages/29"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research/"
+    },
+    {
+     "text": "Study Centers",
+     "url": "https://victimsofcommunism.org/programs/study-centers/"
+    },
+    {
+     "text": "Latin America Programs",
+     "url": "https://victimsofcommunism.org/study-center/latin-america/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://victimsofcommunism.org/programs/"
+    },
+    {
+     "text": "Education",
+     "url": "https://victimsofcommunism.org/programs/education/"
+    },
+    {
+     "text": "Curricular Resources",
+     "url": "https://victimsofcommunism.org/programs/curricular-resources/"
+    },
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research-programs/"
+    },
+    {
+     "text": "Human Rights",
+     "url": "https://victimsofcommunism.org/programs/human-rights/"
+    },
+    {
+     "text": "Truman-Reagan Medal of Freedom",
+     "url": "https://victimsofcommunism.org/programs/medal-of-freedom/"
+    },
+    {
+     "text": "Witness Project",
+     "url": "https://victimsofcommunism.org/programs/witness-project/"
+    },
+    {
+     "text": "Collections",
+     "url": "https://victimsofcommunism.org/programs/collections/"
+    },
+    {
+     "text": "College Events",
+     "url": "https://victimsofcommunism.org/programs/college/"
+    },
+    {
+     "text": "Educator Seminars",
+     "url": "https://victimsofcommunism.org/programs/seminars/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://victimsofcommunism.org/events/?t"
+    },
+    {
+     "text": "",
+     "url": "https://victimsofcommunism.org/event/family-day-at-the-voc-museum-2/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://victimsofcommunism.org/",
+   "status": 200,
+   "final_url": "https://victimsofcommunism.org/",
+   "title": "Victims of Communism Memorial Foundation | Keep the flame of liberty alive",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2F",
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2F&format=xml",
+    "https://victimsofcommunism.org/wp-json/wp/v2/pages/105"
+   ],
+   "iframes": [
+    "about:blank",
+    "https://www.google.com/maps/embed?pb=!4v1548127031676!6m8!1m7!1sCAoSLEFGMVFpcFBWeWNycVJuTUlCZ3JDQmpfUmJ1TS1UMDlINl9VLWVPQ2JlRldy!2m2!1d38.8985061!2d-77.0120653!3f145.7854943475348!4f-0.9786400165645119!5f0.4000000000000002"
+   ],
+   "event_links": [
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research/"
+    },
+    {
+     "text": "Study Centers",
+     "url": "https://victimsofcommunism.org/programs/study-centers/"
+    },
+    {
+     "text": "Latin America Programs",
+     "url": "https://victimsofcommunism.org/study-center/latin-america/"
+    },
+    {
+     "text": "Events",
+     "url": "https://victimsofcommunism.org/events/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://victimsofcommunism.org/programs/"
+    },
+    {
+     "text": "Education",
+     "url": "https://victimsofcommunism.org/programs/education/"
+    },
+    {
+     "text": "Curricular Resources",
+     "url": "https://victimsofcommunism.org/programs/curricular-resources/"
+    },
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research-programs/"
+    },
+    {
+     "text": "Human Rights",
+     "url": "https://victimsofcommunism.org/programs/human-rights/"
+    },
+    {
+     "text": "Truman-Reagan Medal of Freedom",
+     "url": "https://victimsofcommunism.org/programs/medal-of-freedom/"
+    },
+    {
+     "text": "Witness Project",
+     "url": "https://victimsofcommunism.org/programs/witness-project/"
+    },
+    {
+     "text": "Collections",
+     "url": "https://victimsofcommunism.org/programs/collections/"
+    },
+    {
+     "text": "College Events",
+     "url": "https://victimsofcommunism.org/programs/college/"
+    },
+    {
+     "text": "Educator Seminars",
+     "url": "https://victimsofcommunism.org/programs/seminars/"
+    },
+    {
+     "text": "Retreat is not an Option: Why Upholding Human Dignity Abroad",
+     "url": "https://victimsofcommunism.org/event/retreat-is-not-an-option-why-upholding-human-dignity-abroad-advances-us-interests/"
+    },
+    {
+     "text": "China Forum 2026                             \n \n            ",
+     "url": "https://victimsofcommunism.org/event/china-forum-2026/"
+    },
+    {
+     "text": "Family Day at the VOC Museum                             \n \n",
+     "url": "https://victimsofcommunism.org/event/family-day-at-the-voc-museum-2/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://victimsofcommunism.org/programs/research/",
+   "status": 200,
+   "final_url": "https://victimsofcommunism.org/programs/research/",
+   "title": "Research | Victims of Communism Memorial Foundation",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2Fprograms%2Fresearch%2F",
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2Fprograms%2Fresearch%2F&format=xml",
+    "https://victimsofcommunism.org/wp-json/wp/v2/pages/348"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Study Centers",
+     "url": "https://victimsofcommunism.org/programs/study-centers/"
+    },
+    {
+     "text": "Latin America Programs",
+     "url": "https://victimsofcommunism.org/study-center/latin-america/"
+    },
+    {
+     "text": "Events",
+     "url": "https://victimsofcommunism.org/events/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://victimsofcommunism.org/programs/"
+    },
+    {
+     "text": "Education",
+     "url": "https://victimsofcommunism.org/programs/education/"
+    },
+    {
+     "text": "Curricular Resources",
+     "url": "https://victimsofcommunism.org/programs/curricular-resources/"
+    },
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research-programs/"
+    },
+    {
+     "text": "Human Rights",
+     "url": "https://victimsofcommunism.org/programs/human-rights/"
+    },
+    {
+     "text": "Truman-Reagan Medal of Freedom",
+     "url": "https://victimsofcommunism.org/programs/medal-of-freedom/"
+    },
+    {
+     "text": "Witness Project",
+     "url": "https://victimsofcommunism.org/programs/witness-project/"
+    },
+    {
+     "text": "Collections",
+     "url": "https://victimsofcommunism.org/programs/collections/"
+    },
+    {
+     "text": "College Events",
+     "url": "https://victimsofcommunism.org/programs/college/"
+    },
+    {
+     "text": "Educator Seminars",
+     "url": "https://victimsofcommunism.org/programs/seminars/"
+    },
+    {
+     "text": "Books",
+     "url": "https://victimsofcommunism.org/programs/research/books/"
+    },
+    {
+     "text": "Next >",
+     "url": "https://victimsofcommunism.org/programs/research/page/2/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://victimsofcommunism.org/programs/study-centers/",
+   "status": 200,
+   "final_url": "https://victimsofcommunism.org/programs/study-centers/",
+   "title": "Study Centers | Victims of Communism Memorial Foundation",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2Fprograms%2Fstudy-centers%2F",
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2Fprograms%2Fstudy-centers%2F&format=xml",
+    "https://victimsofcommunism.org/wp-json/wp/v2/pages/330"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research/"
+    },
+    {
+     "text": "Latin America Programs",
+     "url": "https://victimsofcommunism.org/study-center/latin-america/"
+    },
+    {
+     "text": "Events",
+     "url": "https://victimsofcommunism.org/events/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://victimsofcommunism.org/programs/"
+    },
+    {
+     "text": "Education",
+     "url": "https://victimsofcommunism.org/programs/education/"
+    },
+    {
+     "text": "Curricular Resources",
+     "url": "https://victimsofcommunism.org/programs/curricular-resources/"
+    },
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research-programs/"
+    },
+    {
+     "text": "Human Rights",
+     "url": "https://victimsofcommunism.org/programs/human-rights/"
+    },
+    {
+     "text": "Truman-Reagan Medal of Freedom",
+     "url": "https://victimsofcommunism.org/programs/medal-of-freedom/"
+    },
+    {
+     "text": "Witness Project",
+     "url": "https://victimsofcommunism.org/programs/witness-project/"
+    },
+    {
+     "text": "Collections",
+     "url": "https://victimsofcommunism.org/programs/collections/"
+    },
+    {
+     "text": "College Events",
+     "url": "https://victimsofcommunism.org/programs/college/"
+    },
+    {
+     "text": "Educator Seminars",
+     "url": "https://victimsofcommunism.org/programs/seminars/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://victimsofcommunism.org/study-center/latin-america/",
+   "status": 200,
+   "final_url": "https://victimsofcommunism.org/study-center/latin-america/",
+   "title": "Latin America Studies and Programs | Victims of Communism Memorial Foundation",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2Fstudy-center%2Flatin-america%2F",
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2Fstudy-center%2Flatin-america%2F&format=xml"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research/"
+    },
+    {
+     "text": "Study Centers",
+     "url": "https://victimsofcommunism.org/programs/study-centers/"
+    },
+    {
+     "text": "Events",
+     "url": "https://victimsofcommunism.org/events/"
+    },
+    {
+     "text": "Programs",
+     "url": "https://victimsofcommunism.org/programs/"
+    },
+    {
+     "text": "Education",
+     "url": "https://victimsofcommunism.org/programs/education/"
+    },
+    {
+     "text": "Curricular Resources",
+     "url": "https://victimsofcommunism.org/programs/curricular-resources/"
+    },
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research-programs/"
+    },
+    {
+     "text": "Human Rights",
+     "url": "https://victimsofcommunism.org/programs/human-rights/"
+    },
+    {
+     "text": "Truman-Reagan Medal of Freedom",
+     "url": "https://victimsofcommunism.org/programs/medal-of-freedom/"
+    },
+    {
+     "text": "Witness Project",
+     "url": "https://victimsofcommunism.org/programs/witness-project/"
+    },
+    {
+     "text": "Collections",
+     "url": "https://victimsofcommunism.org/programs/collections/"
+    },
+    {
+     "text": "College Events",
+     "url": "https://victimsofcommunism.org/programs/college/"
+    },
+    {
+     "text": "Educator Seminars",
+     "url": "https://victimsofcommunism.org/programs/seminars/"
+    },
+    {
+     "text": "Latin America Programs",
+     "url": "https://victimsofcommunism.org/category/latin-america-programs/"
+    },
+    {
+     "text": "Events",
+     "url": "https://victimsofcommunism.org/category/events/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://victimsofcommunism.org/programs/",
+   "status": 200,
+   "final_url": "https://victimsofcommunism.org/programs/",
+   "title": "Programs | Victims of Communism Memorial Foundation",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2Fprograms%2F",
+    "https://victimsofcommunism.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fvictimsofcommunism.org%2Fprograms%2F&format=xml",
+    "https://victimsofcommunism.org/wp-json/wp/v2/pages/31"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research/"
+    },
+    {
+     "text": "Study Centers",
+     "url": "https://victimsofcommunism.org/programs/study-centers/"
+    },
+    {
+     "text": "Latin America Programs",
+     "url": "https://victimsofcommunism.org/study-center/latin-america/"
+    },
+    {
+     "text": "Events",
+     "url": "https://victimsofcommunism.org/events/"
+    },
+    {
+     "text": "Education",
+     "url": "https://victimsofcommunism.org/programs/education/"
+    },
+    {
+     "text": "Curricular Resources",
+     "url": "https://victimsofcommunism.org/programs/curricular-resources/"
+    },
+    {
+     "text": "Research",
+     "url": "https://victimsofcommunism.org/programs/research-programs/"
+    },
+    {
+     "text": "Human Rights",
+     "url": "https://victimsofcommunism.org/programs/human-rights/"
+    },
+    {
+     "text": "Truman-Reagan Medal of Freedom",
+     "url": "https://victimsofcommunism.org/programs/medal-of-freedom/"
+    },
+    {
+     "text": "Witness Project",
+     "url": "https://victimsofcommunism.org/programs/witness-project/"
+    },
+    {
+     "text": "Collections",
+     "url": "https://victimsofcommunism.org/programs/collections/"
+    },
+    {
+     "text": "College Events",
+     "url": "https://victimsofcommunism.org/programs/college/"
+    },
+    {
+     "text": "Educator Seminars",
+     "url": "https://victimsofcommunism.org/programs/seminars/"
+    },
+    {
+     "text": "Victims of Communism Memorial Day.",
+     "url": "https://victimsofcommunism.org/programs/voc-day/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://victimsofcommunism.org/study-center/latin-america/"
+}

@@ -1,0 +1,648 @@
+{
+ "row": "108",
+ "name": "Secure World Foundation",
+ "seed_url": "http://swfound.org/upcoming-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:06Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121960b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.swfound.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.swfound.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><!-- Last Published: Wed Nov 04 2026 20:31:44 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain=\"www.swfound.org\" data-wf-page=\"66df72ca70a70be1d21dbfc9\" data-wf-site=\"66cf82e93849a4f65e1e25d1\" lang=\"en\"><head><meta charset=\"utf-8\"/><link href=\"https://cdn.prod.website-fil"
+  },
+  {
+   "url": "https://www.swfound.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><!-- Last Published: Wed Nov 04 2026 20:31:44 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain=\"www.swfound.org\" data-wf-page=\"66cf82ea3849a4f65e1e262c\" data-wf-site=\"66cf82e93849a4f65e1e25d1\" lang=\"en\"><head><meta charset=\"utf-8\"/><link href=\"https://cdn.prod.website-fil"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://swfound.org/upcoming-events",
+   "status": 200,
+   "final_url": "https://www.swfound.org/upcoming-events",
+   "title": "Secure World Foundation: Upcoming Events",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Past Events",
+     "url": "https://www.swfound.org/past-events"
+    },
+    {
+     "text": "Responsible Behavior in Space",
+     "url": "https://www.swfound.org/events?topic-filter=Responsible+Behavior+In+Space"
+    },
+    {
+     "text": "Space Governance",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Governance"
+    },
+    {
+     "text": "Space Sustainability",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Sustainability"
+    },
+    {
+     "text": "03 Dec Victoria Samson to Participate in Security Discussion",
+     "url": "https://www.swfound.org/events/victoria-samson-to-participate-in-security-discussions-in-india"
+    },
+    {
+     "text": "25 Jan Space Boot Camp for Nuclear Policy Professionals \n \n ",
+     "url": "https://www.swfound.org/events/space-boot-camp-for-nuclear-policy-professionals"
+    },
+    {
+     "text": "Orbital Data Centers (ODCs)",
+     "url": "https://www.swfound.org/events-topics/orbital-data-centers-odcs"
+    },
+    {
+     "text": "Women In Space",
+     "url": "https://www.swfound.org/events-topics/women-in-space"
+    },
+    {
+     "text": "Verification And Compliance",
+     "url": "https://www.swfound.org/events-topics/verification-and-compliance"
+    },
+    {
+     "text": "Very Large Constellations",
+     "url": "https://www.swfound.org/events-topics/very-large-constellations"
+    },
+    {
+     "text": "Telecommunications Policy",
+     "url": "https://www.swfound.org/events-topics/telecommunications-policy"
+    },
+    {
+     "text": "Us Space Command",
+     "url": "https://www.swfound.org/events-topics/us-space-command"
+    },
+    {
+     "text": "Us Politics",
+     "url": "https://www.swfound.org/events-topics/us-politics"
+    },
+    {
+     "text": "Us Legislation",
+     "url": "https://www.swfound.org/events-topics/us-legislation"
+    },
+    {
+     "text": "Us Commercial Space",
+     "url": "https://www.swfound.org/events-topics/us-commercial-space"
+    },
+    {
+     "text": "Unoosa",
+     "url": "https://www.swfound.org/events-topics/unoosa"
+    },
+    {
+     "text": "United Nations",
+     "url": "https://www.swfound.org/events-topics/united-nations"
+    },
+    {
+     "text": "Un Treaties And Resolutions",
+     "url": "https://www.swfound.org/events-topics/un-treaties-and-resolutions"
+    },
+    {
+     "text": "Supply Chains In Space Sector",
+     "url": "https://www.swfound.org/events-topics/supply-chains-in-space-sector"
+    },
+    {
+     "text": "UN COPUOS",
+     "url": "https://www.swfound.org/events-topics/un-copuos"
+    },
+    {
+     "text": "Transparency And Confidence Measures",
+     "url": "https://www.swfound.org/events-topics/transparency-and-confidence-measures"
+    },
+    {
+     "text": "Technical Standards For Space",
+     "url": "https://www.swfound.org/events-topics/technical-standards-for-space"
+    },
+    {
+     "text": "Strategic Deterrence In Space",
+     "url": "https://www.swfound.org/events-topics/strategic-deterrence-in-space"
+    },
+    {
+     "text": "Ssa And Stm Interoperability",
+     "url": "https://www.swfound.org/events-topics/ssa-and-stm-interoperability"
+    },
+    {
+     "text": "Spoofing",
+     "url": "https://www.swfound.org/events-topics/spoofing"
+    }
+   ],
+   "platform": "webflow",
+   "error": ""
+  },
+  {
+   "url": "https://www.swfound.org/",
+   "status": 200,
+   "final_url": "https://www.swfound.org/",
+   "title": "Secure World Foundation: Home",
+   "dates": 4,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "The 8th Summit for Space Sustainability",
+     "start": "2026-11-04",
+     "url": "https://www.swfsummit.org/"
+    }
+   ],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.swfound.org/upcoming-events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.swfound.org/past-events"
+    },
+    {
+     "text": "Responsible Behavior in Space",
+     "url": "https://www.swfound.org/events?topic-filter=Responsible+Behavior+In+Space"
+    },
+    {
+     "text": "Space Governance",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Governance"
+    },
+    {
+     "text": "Space Sustainability",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Sustainability"
+    }
+   ],
+   "platform": "webflow",
+   "error": ""
+  },
+  {
+   "url": "https://www.swfound.org/past-events",
+   "status": 200,
+   "final_url": "https://www.swfound.org/past-events",
+   "title": "Secure World Foundation: Past Events",
+   "dates": 24,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.swfound.org/upcoming-events"
+    },
+    {
+     "text": "Responsible Behavior in Space",
+     "url": "https://www.swfound.org/events?topic-filter=Responsible+Behavior+In+Space"
+    },
+    {
+     "text": "Space Governance",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Governance"
+    },
+    {
+     "text": "Space Sustainability",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Sustainability"
+    },
+    {
+     "text": "November 23, 2026 Victoria Samson to Attend UN Space Securit",
+     "url": "https://www.swfound.org/events/victoria-samson-to-attend-un-space-security-discussions"
+    },
+    {
+     "text": "November 4, 2026 Conference The 8th Summit for Space Sustain",
+     "url": "https://www.swfound.org/events/the-8th-summit-for-space-sustainability"
+    },
+    {
+     "text": "October 26, 2026 Networking Event Verifying the Prohibition ",
+     "url": "https://www.swfound.org/events/verifying-the-prohibition-on-the-placement-of-nuclear-weapons-in-outer-space-legal-technical-and-policy-pathways"
+    },
+    {
+     "text": "October 21, 2026 Policy Dialogue Dialogue to Strengthen the ",
+     "url": "https://www.swfound.org/events/dialogue-to-strengthen-the-outer-space-treaty-new-york-follow-on-discussion"
+    },
+    {
+     "text": "October 20, 2026 Meeting International Telecommunication Uni",
+     "url": "https://www.swfound.org/events/international-telecommunication-union-study-group-4-working-party-4a-meeting"
+    },
+    {
+     "text": "October 20, 2026 Engagement Space Sustainability Workshop at",
+     "url": "https://www.swfound.org/events/space-sustainability-workshop-at-neospace-europe-2026"
+    },
+    {
+     "text": "October 19, 2026 ITU Working Party 4A Meeting October 2026 O",
+     "url": "https://www.swfound.org/events/itu-working-party-4a-meeting-october-2026"
+    },
+    {
+     "text": "October 16, 2026 Conference Senior Director of Program Plann",
+     "url": "https://www.swfound.org/events/senior-director-of-program-planning-krystal-azelton-will-contribute-to-the-international-panel-on-earth-space-sustainability-ipess-workshop"
+    },
+    {
+     "text": "October 15, 2026 Panel Discussion 2026 Future of Space Polic",
+     "url": "https://www.swfound.org/events/2026-future-of-space-policy-forum-and-expo"
+    },
+    {
+     "text": "October 15, 2026 Engagement Alex Shi to Speak at 2026 Future",
+     "url": "https://www.swfound.org/events/alex-shi-to-speak-at-2026-future-of-space-policy-forum-and-expo"
+    },
+    {
+     "text": "October 15, 2026 Symposium  Second Annual U.S. Space Forum O",
+     "url": "https://www.swfound.org/events/second-annual-u-s-space-forum"
+    },
+    {
+     "text": "October 13, 2026 Fireside Chat  Space Sustainability and Spa",
+     "url": "https://www.swfound.org/events/space-sustainability-and-space-diplomacy-from-an-asia-pacific-lens-priorities-goals-and-gaps"
+    },
+    {
+     "text": "",
+     "url": "https://www.swfound.org/past-events?2c0f6f25_page=2"
+    },
+    {
+     "text": "Orbital Data Centers (ODCs)",
+     "url": "https://www.swfound.org/events-topics/orbital-data-centers-odcs"
+    },
+    {
+     "text": "Women In Space",
+     "url": "https://www.swfound.org/events-topics/women-in-space"
+    },
+    {
+     "text": "Verification And Compliance",
+     "url": "https://www.swfound.org/events-topics/verification-and-compliance"
+    },
+    {
+     "text": "Very Large Constellations",
+     "url": "https://www.swfound.org/events-topics/very-large-constellations"
+    },
+    {
+     "text": "Telecommunications Policy",
+     "url": "https://www.swfound.org/events-topics/telecommunications-policy"
+    },
+    {
+     "text": "Us Space Command",
+     "url": "https://www.swfound.org/events-topics/us-space-command"
+    },
+    {
+     "text": "Us Politics",
+     "url": "https://www.swfound.org/events-topics/us-politics"
+    },
+    {
+     "text": "Us Legislation",
+     "url": "https://www.swfound.org/events-topics/us-legislation"
+    }
+   ],
+   "platform": "webflow",
+   "error": ""
+  },
+  {
+   "url": "https://www.swfound.org/events?topic-filter=Responsible+Behavior+In+Space",
+   "status": 200,
+   "final_url": "https://www.swfound.org/upcoming-events",
+   "title": "Secure World Foundation: Upcoming Events",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Past Events",
+     "url": "https://www.swfound.org/past-events"
+    },
+    {
+     "text": "Responsible Behavior in Space",
+     "url": "https://www.swfound.org/events?topic-filter=Responsible+Behavior+In+Space"
+    },
+    {
+     "text": "Space Governance",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Governance"
+    },
+    {
+     "text": "Space Sustainability",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Sustainability"
+    },
+    {
+     "text": "03 Dec Victoria Samson to Participate in Security Discussion",
+     "url": "https://www.swfound.org/events/victoria-samson-to-participate-in-security-discussions-in-india"
+    },
+    {
+     "text": "25 Jan Space Boot Camp for Nuclear Policy Professionals \n \n ",
+     "url": "https://www.swfound.org/events/space-boot-camp-for-nuclear-policy-professionals"
+    },
+    {
+     "text": "Orbital Data Centers (ODCs)",
+     "url": "https://www.swfound.org/events-topics/orbital-data-centers-odcs"
+    },
+    {
+     "text": "Women In Space",
+     "url": "https://www.swfound.org/events-topics/women-in-space"
+    },
+    {
+     "text": "Verification And Compliance",
+     "url": "https://www.swfound.org/events-topics/verification-and-compliance"
+    },
+    {
+     "text": "Very Large Constellations",
+     "url": "https://www.swfound.org/events-topics/very-large-constellations"
+    },
+    {
+     "text": "Telecommunications Policy",
+     "url": "https://www.swfound.org/events-topics/telecommunications-policy"
+    },
+    {
+     "text": "Us Space Command",
+     "url": "https://www.swfound.org/events-topics/us-space-command"
+    },
+    {
+     "text": "Us Politics",
+     "url": "https://www.swfound.org/events-topics/us-politics"
+    },
+    {
+     "text": "Us Legislation",
+     "url": "https://www.swfound.org/events-topics/us-legislation"
+    },
+    {
+     "text": "Us Commercial Space",
+     "url": "https://www.swfound.org/events-topics/us-commercial-space"
+    },
+    {
+     "text": "Unoosa",
+     "url": "https://www.swfound.org/events-topics/unoosa"
+    },
+    {
+     "text": "United Nations",
+     "url": "https://www.swfound.org/events-topics/united-nations"
+    },
+    {
+     "text": "Un Treaties And Resolutions",
+     "url": "https://www.swfound.org/events-topics/un-treaties-and-resolutions"
+    },
+    {
+     "text": "Supply Chains In Space Sector",
+     "url": "https://www.swfound.org/events-topics/supply-chains-in-space-sector"
+    },
+    {
+     "text": "UN COPUOS",
+     "url": "https://www.swfound.org/events-topics/un-copuos"
+    },
+    {
+     "text": "Transparency And Confidence Measures",
+     "url": "https://www.swfound.org/events-topics/transparency-and-confidence-measures"
+    },
+    {
+     "text": "Technical Standards For Space",
+     "url": "https://www.swfound.org/events-topics/technical-standards-for-space"
+    },
+    {
+     "text": "Strategic Deterrence In Space",
+     "url": "https://www.swfound.org/events-topics/strategic-deterrence-in-space"
+    },
+    {
+     "text": "Ssa And Stm Interoperability",
+     "url": "https://www.swfound.org/events-topics/ssa-and-stm-interoperability"
+    },
+    {
+     "text": "Spoofing",
+     "url": "https://www.swfound.org/events-topics/spoofing"
+    }
+   ],
+   "platform": "webflow",
+   "error": ""
+  },
+  {
+   "url": "https://www.swfound.org/events?topic-filter=Space+Governance",
+   "status": 200,
+   "final_url": "https://www.swfound.org/upcoming-events",
+   "title": "Secure World Foundation: Upcoming Events",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Past Events",
+     "url": "https://www.swfound.org/past-events"
+    },
+    {
+     "text": "Responsible Behavior in Space",
+     "url": "https://www.swfound.org/events?topic-filter=Responsible+Behavior+In+Space"
+    },
+    {
+     "text": "Space Governance",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Governance"
+    },
+    {
+     "text": "Space Sustainability",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Sustainability"
+    },
+    {
+     "text": "03 Dec Victoria Samson to Participate in Security Discussion",
+     "url": "https://www.swfound.org/events/victoria-samson-to-participate-in-security-discussions-in-india"
+    },
+    {
+     "text": "25 Jan Space Boot Camp for Nuclear Policy Professionals \n \n ",
+     "url": "https://www.swfound.org/events/space-boot-camp-for-nuclear-policy-professionals"
+    },
+    {
+     "text": "Orbital Data Centers (ODCs)",
+     "url": "https://www.swfound.org/events-topics/orbital-data-centers-odcs"
+    },
+    {
+     "text": "Women In Space",
+     "url": "https://www.swfound.org/events-topics/women-in-space"
+    },
+    {
+     "text": "Verification And Compliance",
+     "url": "https://www.swfound.org/events-topics/verification-and-compliance"
+    },
+    {
+     "text": "Very Large Constellations",
+     "url": "https://www.swfound.org/events-topics/very-large-constellations"
+    },
+    {
+     "text": "Telecommunications Policy",
+     "url": "https://www.swfound.org/events-topics/telecommunications-policy"
+    },
+    {
+     "text": "Us Space Command",
+     "url": "https://www.swfound.org/events-topics/us-space-command"
+    },
+    {
+     "text": "Us Politics",
+     "url": "https://www.swfound.org/events-topics/us-politics"
+    },
+    {
+     "text": "Us Legislation",
+     "url": "https://www.swfound.org/events-topics/us-legislation"
+    },
+    {
+     "text": "Us Commercial Space",
+     "url": "https://www.swfound.org/events-topics/us-commercial-space"
+    },
+    {
+     "text": "Unoosa",
+     "url": "https://www.swfound.org/events-topics/unoosa"
+    },
+    {
+     "text": "United Nations",
+     "url": "https://www.swfound.org/events-topics/united-nations"
+    },
+    {
+     "text": "Un Treaties And Resolutions",
+     "url": "https://www.swfound.org/events-topics/un-treaties-and-resolutions"
+    },
+    {
+     "text": "Supply Chains In Space Sector",
+     "url": "https://www.swfound.org/events-topics/supply-chains-in-space-sector"
+    },
+    {
+     "text": "UN COPUOS",
+     "url": "https://www.swfound.org/events-topics/un-copuos"
+    },
+    {
+     "text": "Transparency And Confidence Measures",
+     "url": "https://www.swfound.org/events-topics/transparency-and-confidence-measures"
+    },
+    {
+     "text": "Technical Standards For Space",
+     "url": "https://www.swfound.org/events-topics/technical-standards-for-space"
+    },
+    {
+     "text": "Strategic Deterrence In Space",
+     "url": "https://www.swfound.org/events-topics/strategic-deterrence-in-space"
+    },
+    {
+     "text": "Ssa And Stm Interoperability",
+     "url": "https://www.swfound.org/events-topics/ssa-and-stm-interoperability"
+    },
+    {
+     "text": "Spoofing",
+     "url": "https://www.swfound.org/events-topics/spoofing"
+    }
+   ],
+   "platform": "webflow",
+   "error": ""
+  },
+  {
+   "url": "https://www.swfound.org/events?topic-filter=Space+Sustainability",
+   "status": 200,
+   "final_url": "https://www.swfound.org/upcoming-events",
+   "title": "Secure World Foundation: Upcoming Events",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Past Events",
+     "url": "https://www.swfound.org/past-events"
+    },
+    {
+     "text": "Responsible Behavior in Space",
+     "url": "https://www.swfound.org/events?topic-filter=Responsible+Behavior+In+Space"
+    },
+    {
+     "text": "Space Governance",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Governance"
+    },
+    {
+     "text": "Space Sustainability",
+     "url": "https://www.swfound.org/events?topic-filter=Space+Sustainability"
+    },
+    {
+     "text": "03 Dec Victoria Samson to Participate in Security Discussion",
+     "url": "https://www.swfound.org/events/victoria-samson-to-participate-in-security-discussions-in-india"
+    },
+    {
+     "text": "25 Jan Space Boot Camp for Nuclear Policy Professionals \n \n ",
+     "url": "https://www.swfound.org/events/space-boot-camp-for-nuclear-policy-professionals"
+    },
+    {
+     "text": "Orbital Data Centers (ODCs)",
+     "url": "https://www.swfound.org/events-topics/orbital-data-centers-odcs"
+    },
+    {
+     "text": "Women In Space",
+     "url": "https://www.swfound.org/events-topics/women-in-space"
+    },
+    {
+     "text": "Verification And Compliance",
+     "url": "https://www.swfound.org/events-topics/verification-and-compliance"
+    },
+    {
+     "text": "Very Large Constellations",
+     "url": "https://www.swfound.org/events-topics/very-large-constellations"
+    },
+    {
+     "text": "Telecommunications Policy",
+     "url": "https://www.swfound.org/events-topics/telecommunications-policy"
+    },
+    {
+     "text": "Us Space Command",
+     "url": "https://www.swfound.org/events-topics/us-space-command"
+    },
+    {
+     "text": "Us Politics",
+     "url": "https://www.swfound.org/events-topics/us-politics"
+    },
+    {
+     "text": "Us Legislation",
+     "url": "https://www.swfound.org/events-topics/us-legislation"
+    },
+    {
+     "text": "Us Commercial Space",
+     "url": "https://www.swfound.org/events-topics/us-commercial-space"
+    },
+    {
+     "text": "Unoosa",
+     "url": "https://www.swfound.org/events-topics/unoosa"
+    },
+    {
+     "text": "United Nations",
+     "url": "https://www.swfound.org/events-topics/united-nations"
+    },
+    {
+     "text": "Un Treaties And Resolutions",
+     "url": "https://www.swfound.org/events-topics/un-treaties-and-resolutions"
+    },
+    {
+     "text": "Supply Chains In Space Sector",
+     "url": "https://www.swfound.org/events-topics/supply-chains-in-space-sector"
+    },
+    {
+     "text": "UN COPUOS",
+     "url": "https://www.swfound.org/events-topics/un-copuos"
+    },
+    {
+     "text": "Transparency And Confidence Measures",
+     "url": "https://www.swfound.org/events-topics/transparency-and-confidence-measures"
+    },
+    {
+     "text": "Technical Standards For Space",
+     "url": "https://www.swfound.org/events-topics/technical-standards-for-space"
+    },
+    {
+     "text": "Strategic Deterrence In Space",
+     "url": "https://www.swfound.org/events-topics/strategic-deterrence-in-space"
+    },
+    {
+     "text": "Ssa And Stm Interoperability",
+     "url": "https://www.swfound.org/events-topics/ssa-and-stm-interoperability"
+    },
+    {
+     "text": "Spoofing",
+     "url": "https://www.swfound.org/events-topics/spoofing"
+    }
+   ],
+   "platform": "webflow",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.swfound.org/past-events"
+}

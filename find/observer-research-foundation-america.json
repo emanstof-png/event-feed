@@ -1,0 +1,546 @@
+{
+ "row": "174",
+ "name": "Observer Research Foundation America",
+ "seed_url": "https://orfamerica.org/recent-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:49Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132876b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://orfamerica.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://orfamerica.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  class=\"touch-styles\">\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale"
+  },
+  {
+   "url": "https://orfamerica.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  class=\"touch-styles\">\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://orfamerica.org/recent-events",
+   "status": 200,
+   "final_url": "https://orfamerica.org/recent-events",
+   "title": "Events \u2014 ORF America",
+   "dates": 71,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa?format=ical",
+    "https://orfamerica.org/recent-events/talent-mobility-us-india-relations?format=ical",
+    "https://orfamerica.org/recent-events/orfamerica-at-cop31?format=ical",
+    "https://orfamerica.org/recent-events/the-future-of-israels-partnerships-with-india-and-the-united-states?format=ical",
+    "https://orfamerica.org/recent-events/william-and-mary-university-student-visit-2026?format=ical",
+    "https://orfamerica.org/recent-events/india-us-space-cooperation-ucf?format=ical",
+    "https://orfamerica.org/recent-events/power-under-pressure-building-resilient-energy-infrastructure?format=ical",
+    "https://orfamerica.org/recent-events/report-launch-american-views-of-india?format=ical",
+    "https://orfamerica.org/recent-events/book-launch-amp-discussion-energy-for-billions?format=ical",
+    "https://orfamerica.org/recent-events/us-indo-pacific-partnerships-in-revision?format=ical",
+    "https://orfamerica.org/recent-events/the-united-states-and-india-in-the-indian-ocean?format=ical",
+    "https://orfamerica.org/recent-events/the-future-of-development-finance-from-resource-absorption-to-sustainable-outcomes?format=ical",
+    "https://orfamerica.org/recent-events/indias-intellectual-property-and-tech-sovereignty?format=ical",
+    "https://orfamerica.org/recent-events/private-briefing-on-india-china-relations?format=ical",
+    "https://orfamerica.org/recent-events/india-to-the-world-from-a-solar-decade-to-the-next-terawatt?format=ical",
+    "https://orfamerica.org/recent-events/global-cyber-policy-dialogue-western-balkans-september-2026?format=ical",
+    "https://orfamerica.org/recent-events/global-south-expert-working-group-resource-mobilization-absorption-and-private-capital?format=ical",
+    "https://orfamerica.org/recent-events/from-hyperscale-ai-to-quantum-powering-the-next-compute-frontier?format=ical",
+    "https://orfamerica.org/recent-events/ibsaindonesia-intergovernmental-advisory-group-inaugural-convening?format=ical",
+    "https://orfamerica.org/recent-events/indias-military-transformation-lessons-from-recent-conflicts?format=ical",
+    "https://orfamerica.org/recent-events/building-the-clean-tech-corridor-an-ibsa-indonesia-roundtable-on-clean-trade-and-supply-chain-collaboration?format=ical",
+    "https://orfamerica.org/recent-events/young-professionals-ai-trivia?format=ical",
+    "https://orfamerica.org/recent-events/ai-infrastructure-middle-east?format=ical",
+    "https://orfamerica.org/recent-events/indias-economic-diplomacy-roundtable-trade?format=ical",
+    "https://orfamerica.org/recent-events/steering-indias-economy-through-global-turbulence?format=ical"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/YlgMQcJhYtA?feature=oembed",
+    "https://www.youtube.com/embed/tVjyU0c04SM?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "Internship Program",
+     "url": "https://orfamerica.org/internshipprogram"
+    },
+    {
+     "text": "Events",
+     "url": "https://orfamerica.org/events"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa"
+    },
+    {
+     "text": "Energy & Climate",
+     "url": "https://orfamerica.org/recent-events?category=Energy+%26+Climate"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Post-COP31%20Agenda%3A%20Takeaways%20from%20Antalya%20and%20the%20Road%20to%20Addis%20Ababa&dates=20261201T143000Z/20261201T163000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/talent-mobility-us-india-relations"
+    },
+    {
+     "text": "Technology Policy",
+     "url": "https://orfamerica.org/recent-events?category=Technology+Policy"
+    },
+    {
+     "text": "Foreign Policy & Security",
+     "url": "https://orfamerica.org/recent-events?category=Foreign+Policy+%26+Security"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Private%20Roundtable%3A%20High%20Skilled%20Talent%20Mobility%20in%20U.S.-India%20Relations&dates=20261117T200000Z/20261117T213000Z&location=1100%2017th%20Street%2C%20NW%2C%20Washington%2C%20DC%2020036%20%20"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/talent-mobility-us-india-relations?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/orfamerica-at-cop31"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=ORF%20America%20at%20COP31&dates=20261111T214500Z/20261114T163000Z&location=Antalya%2C%20Turkey"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/orfamerica-at-cop31?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/the-future-of-israels-partnerships-with-india-and-the-united-states"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Private%20Roundtable%3A%20The%20Future%20of%20Israel%E2%80%99s%20Partnerships%20with%20India%20and%20the%20United%20States&dates=20261110T210000Z/20261110T223000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/the-future-of-israels-partnerships-with-india-and-the-united-states?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/william-and-mary-university-student-visit-2026"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=A%20Conversation%20with%20William%20%26amp%3B%20Mary%20University%20Students&dates=20261106T150000Z/20261106T160000Z&location=1100%2017th%20Street%2C%20NW%2C%20Washington%2C%20DC%2020036%20%20"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/william-and-mary-university-student-visit-2026?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/india-us-space-cooperation-ucf"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Frontiers%20Beyond%20Borders%3A%20India-U.S.%20Space%20Cooperation%20in%20the%2021st%20Century&dates=20261105T170000Z/20261107T013000Z&location=Orlando%2C%20Florida"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/india-us-space-cooperation-ucf?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/power-under-pressure-building-resilient-energy-infrastructure"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Power%20Under%20Pressure%3A%20Building%20Resilient%20Energy%20Infrastructure&dates=20261105T133000Z/20261105T151500Z&location=1100%2017th%20Street%20NW%2C%20Suite%20501%2C%20Washington%2C%20DC%2C%2020036"
+    }
+   ],
+   "platform": "wordpress squarespace hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://orfamerica.org/",
+   "status": 200,
+   "final_url": "https://orfamerica.org/",
+   "title": "ORF America",
+   "dates": 147,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Internship Program",
+     "url": "https://orfamerica.org/internshipprogram"
+    },
+    {
+     "text": "Events",
+     "url": "https://orfamerica.org/events"
+    }
+   ],
+   "platform": "squarespace hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://orfamerica.org/internshipprogram",
+   "status": 200,
+   "final_url": "https://orfamerica.org/internshipprogram",
+   "title": "Internship Program \u2014 ORF America",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://orfamerica.org/events"
+    }
+   ],
+   "platform": "squarespace hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://orfamerica.org/events",
+   "status": 200,
+   "final_url": "https://orfamerica.org/events",
+   "title": "Events \u2014 ORF America",
+   "dates": 105,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Internship Program",
+     "url": "https://orfamerica.org/internshipprogram"
+    },
+    {
+     "text": "Dec \n 1",
+     "url": "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa"
+    },
+    {
+     "text": "Nov \n 17",
+     "url": "https://orfamerica.org/recent-events/talent-mobility-us-india-relations"
+    },
+    {
+     "text": "Nov \n 11",
+     "url": "https://orfamerica.org/recent-events/orfamerica-at-cop31"
+    },
+    {
+     "text": "Nov \n 10",
+     "url": "https://orfamerica.org/recent-events/the-future-of-israels-partnerships-with-india-and-the-united-states"
+    },
+    {
+     "text": "Nov \n 6",
+     "url": "https://orfamerica.org/recent-events/william-and-mary-university-student-visit-2026"
+    },
+    {
+     "text": "Nov \n 5",
+     "url": "https://orfamerica.org/recent-events/india-us-space-cooperation-ucf"
+    },
+    {
+     "text": "Nov \n 5",
+     "url": "https://orfamerica.org/recent-events/power-under-pressure-building-resilient-energy-infrastructure"
+    },
+    {
+     "text": "Oct \n 30",
+     "url": "https://orfamerica.org/recent-events/report-launch-american-views-of-india"
+    },
+    {
+     "text": "Oct \n 30",
+     "url": "https://orfamerica.org/recent-events/book-launch-amp-discussion-energy-for-billions"
+    },
+    {
+     "text": "Oct \n 20",
+     "url": "https://orfamerica.org/recent-events/us-indo-pacific-partnerships-in-revision"
+    },
+    {
+     "text": "Oct \n 14",
+     "url": "https://orfamerica.org/recent-events/the-united-states-and-india-in-the-indian-ocean"
+    },
+    {
+     "text": "Oct \n 7",
+     "url": "https://orfamerica.org/recent-events/the-future-of-development-finance-from-resource-absorption-to-sustainable-outcomes"
+    },
+    {
+     "text": "Oct \n 5",
+     "url": "https://orfamerica.org/recent-events/indias-intellectual-property-and-tech-sovereignty"
+    },
+    {
+     "text": "Sep \n 30",
+     "url": "https://orfamerica.org/recent-events/private-briefing-on-india-china-relations"
+    },
+    {
+     "text": "Sep \n 22",
+     "url": "https://orfamerica.org/recent-events/india-to-the-world-from-a-solar-decade-to-the-next-terawatt"
+    },
+    {
+     "text": "Sep \n 22",
+     "url": "https://orfamerica.org/recent-events/global-cyber-policy-dialogue-western-balkans-september-2026"
+    },
+    {
+     "text": "Sep \n 18",
+     "url": "https://orfamerica.org/recent-events/global-south-expert-working-group-resource-mobilization-absorption-and-private-capital"
+    },
+    {
+     "text": "Sep \n 17",
+     "url": "https://orfamerica.org/recent-events/from-hyperscale-ai-to-quantum-powering-the-next-compute-frontier"
+    },
+    {
+     "text": "Aug \n 27",
+     "url": "https://orfamerica.org/recent-events/ibsaindonesia-intergovernmental-advisory-group-inaugural-convening"
+    },
+    {
+     "text": "Aug \n 20",
+     "url": "https://orfamerica.org/recent-events/indias-military-transformation-lessons-from-recent-conflicts"
+    },
+    {
+     "text": "Aug \n 1",
+     "url": "https://orfamerica.org/recent-events/building-the-clean-tech-corridor-an-ibsa-indonesia-roundtable-on-clean-trade-and-supply-chain-collaboration"
+    },
+    {
+     "text": "Jul \n 22",
+     "url": "https://orfamerica.org/recent-events/young-professionals-ai-trivia"
+    },
+    {
+     "text": "Jul \n 22",
+     "url": "https://orfamerica.org/recent-events/ai-infrastructure-middle-east"
+    },
+    {
+     "text": "Jun \n 30",
+     "url": "https://orfamerica.org/recent-events/indias-economic-diplomacy-roundtable-trade"
+    }
+   ],
+   "platform": "squarespace hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa",
+   "status": 200,
+   "final_url": "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa",
+   "title": "The Post-COP31 Agenda: Takeaways from Antalya and the Road to Addis Ababa \u2014 ORF America",
+   "dates": 4,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "The Post-COP31 Agenda: Takeaways from Antalya and the Road to Addis Ababa \u2014 ORF America",
+     "start": "2026-12-01T09:30:00-0500",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa?format=ical"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Internship Program",
+     "url": "https://orfamerica.org/internshipprogram"
+    },
+    {
+     "text": "Events",
+     "url": "https://orfamerica.org/events"
+    },
+    {
+     "text": "Back to All Events",
+     "url": "https://orfamerica.org/recent-events"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Post-COP31%20Agenda%3A%20Takeaways%20from%20Antalya%20and%20the%20Road%20to%20Addis%20Ababa&dates=20261201T143000Z/20261201T163000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa?format=ical"
+    },
+    {
+     "text": "Energy & Climate",
+     "url": "https://orfamerica.org/recent-events?category=Energy+%26+Climate"
+    },
+    {
+     "text": "Medha Prasanna",
+     "url": "https://orfamerica.org/recent-events?tag=Medha+Prasanna"
+    },
+    {
+     "text": "Piyush Verma",
+     "url": "https://orfamerica.org/recent-events?tag=Piyush+Verma"
+    },
+    {
+     "text": "Caroline Arkalji",
+     "url": "https://orfamerica.org/recent-events?tag=Caroline+Arkalji"
+    },
+    {
+     "text": "Private Roundtable: High Skilled Talent Mobility in U.S.-Ind",
+     "url": "https://orfamerica.org/recent-events/talent-mobility-us-india-relations"
+    }
+   ],
+   "platform": "squarespace hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://orfamerica.org/recent-events?category=Energy+%26+Climate",
+   "status": 200,
+   "final_url": "https://orfamerica.org/recent-events?category=Energy+%26+Climate",
+   "title": "Events \u2014 ORF America",
+   "dates": 59,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa?format=ical",
+    "https://orfamerica.org/recent-events/orfamerica-at-cop31?format=ical",
+    "https://orfamerica.org/recent-events/power-under-pressure-building-resilient-energy-infrastructure?format=ical",
+    "https://orfamerica.org/recent-events/book-launch-amp-discussion-energy-for-billions?format=ical",
+    "https://orfamerica.org/recent-events/india-to-the-world-from-a-solar-decade-to-the-next-terawatt?format=ical",
+    "https://orfamerica.org/recent-events/from-hyperscale-ai-to-quantum-powering-the-next-compute-frontier?format=ical",
+    "https://orfamerica.org/recent-events/ibsaindonesia-intergovernmental-advisory-group-inaugural-convening?format=ical",
+    "https://orfamerica.org/recent-events/building-the-clean-tech-corridor-an-ibsa-indonesia-roundtable-on-clean-trade-and-supply-chain-collaboration?format=ical",
+    "https://orfamerica.org/recent-events/the-west-and-the-rest-rising-energy-powers-and-new-energy-diplomacy?format=ical",
+    "https://orfamerica.org/recent-events/global-webinar-forging-the-future-of-low-emissions-steel?format=ical",
+    "https://orfamerica.org/recent-events/eu-global-south-policy-dialogue-clean-trade-and-investment-partnerships?format=ical",
+    "https://orfamerica.org/recent-events/energy-at-the-chokepoint-oil-gas-and-hormuz?format=ical",
+    "https://orfamerica.org/recent-events/decarbonizing-steel-a-strategic-international-convening?format=ical",
+    "https://orfamerica.org/recent-events/ibsaindonesia-energy-transition-roundtable-at-the-embassy-of-brazil?format=ical",
+    "https://orfamerica.org/recent-events/nuclear-fusion-realities-and-prospects?format=ical",
+    "https://orfamerica.org/recent-events/book-launch-energy-for-billions-in-new-delhi?format=ical",
+    "https://orfamerica.org/recent-events/reimagining-heavy-industry-innovation-competitiveness-and-resilience?format=ical",
+    "https://orfamerica.org/recent-events/post-cop30-agenda-reflections-from-belem?format=ical",
+    "https://orfamerica.org/recent-events/shaping-pathways-unlocking-solutions-to-strengthen-ibsaindonesia-leadership-in-the-clean-energy-transition?format=ical",
+    "https://orfamerica.org/recent-events/orfamerica-at-cop30-brazil?format=ical",
+    "https://orfamerica.org/recent-events/future-of-energy-breakfast-series-ai-and-energy?format=ical",
+    "https://orfamerica.org/recent-events/clean-energy-ibsa-indonesia?format=ical",
+    "https://orfamerica.org/recent-events/us-india-energy-security-partnership-launch?format=ical",
+    "https://orfamerica.org/recent-events/critical-minerals?format=ical",
+    "https://orfamerica.org/recent-events/advancing-the-development-agenda-in-the-global-south?format=ical"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/YlgMQcJhYtA?feature=oembed",
+    "https://www.youtube.com/embed/tVjyU0c04SM?feature=oembed",
+    "https://cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FmkZIxwS7Ub4%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DmkZIxwS7Ub4&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmkZIxwS7Ub4%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+    "https://cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FoSZAbki8usc%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DoSZAbki8usc&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FoSZAbki8usc%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+    "https://cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FfPosRmQ9Y7E%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DfPosRmQ9Y7E&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FfPosRmQ9Y7E%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+    "https://cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2F7ZBsl5QZ5Q8%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D7ZBsl5QZ5Q8&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2F7ZBsl5QZ5Q8%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+    "https://cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FbZ18IWoqon8%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DbZ18IWoqon8&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FbZ18IWoqon8%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube",
+    "https://cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fembed%2FPVAa2-TGXjA%3Ffeature%3Doembed&display_name=YouTube&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DPVAa2-TGXjA&image=https%3A%2F%2Fi.ytimg.com%2Fvi%2FPVAa2-TGXjA%2Fhqdefault.jpg&type=text%2Fhtml&schema=youtube"
+   ],
+   "event_links": [
+    {
+     "text": "Internship Program",
+     "url": "https://orfamerica.org/internshipprogram"
+    },
+    {
+     "text": "Events",
+     "url": "https://orfamerica.org/events"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa"
+    },
+    {
+     "text": "Energy & Climate",
+     "url": "https://orfamerica.org/recent-events?category=Energy+%26+Climate"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20Post-COP31%20Agenda%3A%20Takeaways%20from%20Antalya%20and%20the%20Road%20to%20Addis%20Ababa&dates=20261201T143000Z/20261201T163000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/the-post-cop31-agenda-takeaways-from-antalya-and-the-road-to-addis-ababa?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/orfamerica-at-cop31"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=ORF%20America%20at%20COP31&dates=20261111T214500Z/20261114T163000Z&location=Antalya%2C%20Turkey"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/orfamerica-at-cop31?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/power-under-pressure-building-resilient-energy-infrastructure"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Power%20Under%20Pressure%3A%20Building%20Resilient%20Energy%20Infrastructure&dates=20261105T133000Z/20261105T151500Z&location=1100%2017th%20Street%20NW%2C%20Suite%20501%2C%20Washington%2C%20DC%2C%2020036"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/power-under-pressure-building-resilient-energy-infrastructure?format=ical"
+    },
+    {
+     "text": "\"1-Event-in-10-Years\"",
+     "url": "https://msites.epri.com/resource-adequacy/metrics/metrics-explainers"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/book-launch-amp-discussion-energy-for-billions"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Book%20Launch%20%26amp%3B%20Discussion%3A%20Energy%20for%20Billions&dates=20261030T160000Z/20261030T170000Z&location=1100%2017th%20Street%20NW%2C%20Suite%20501%2C%20Washington%2C%20DC%2C%2020036"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/book-launch-amp-discussion-energy-for-billions?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/india-to-the-world-from-a-solar-decade-to-the-next-terawatt"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=India%20to%20the%20World%3A%20From%20a%20Solar%20Decade%20to%20the%20Next%20Terawatt&dates=20260922T153000Z/20260922T173000Z&location=New%20York%20City"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/india-to-the-world-from-a-solar-decade-to-the-next-terawatt?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/from-hyperscale-ai-to-quantum-powering-the-next-compute-frontier"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=From%20Hyperscale%20AI%20to%20Quantum%3A%20Powering%20the%20Next%20Compute%20Frontier&dates=20260917T123000Z/20260917T141500Z&location=1100%2017th%20Street%20NW%2C%20Suite%20501%2C%20Washington%2C%20DC%2C%2020036"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/from-hyperscale-ai-to-quantum-powering-the-next-compute-frontier?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://orfamerica.org/recent-events/ibsaindonesia-intergovernmental-advisory-group-inaugural-convening"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=IBSA%2BIndonesia%20Intergovernmental%20Advisory%20Group%20%28IAG%29%3A%20Inaugural%20Convening%20%20&dates=20260827T133000Z/20260827T144500Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://orfamerica.org/recent-events/ibsaindonesia-intergovernmental-advisory-group-inaugural-convening?format=ical"
+    }
+   ],
+   "platform": "wordpress squarespace hubspot",
+   "error": ""
+  }
+ ],
+ "best_page": "https://orfamerica.org/"
+}

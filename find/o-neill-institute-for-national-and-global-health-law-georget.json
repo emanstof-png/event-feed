@@ -1,0 +1,476 @@
+{
+ "row": "75",
+ "name": "O'Neill Institute for National and Global Health Law (Georgetown)",
+ "seed_url": "https://oneill.law.georgetown.edu/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:45Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 128672b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://oneill.law.georgetown.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://oneill.law.georgetown.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en-US\">\n\t<head>\n\t\t<meta charset=\"UTF-8\">\n\t\t<title>Events - O&#039;Neill : O&#039;Neill</title>\n\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n\t\t<link rel=\"stylesheet\" href=\"https:"
+  },
+  {
+   "url": "https://oneill.law.georgetown.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en-US\">\n\t<head>\n\t\t<meta charset=\"UTF-8\">\n\t\t<title>Home - O&#039;Neill : O&#039;Neill</title>\n\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\n\t\t<link rel=\"stylesheet\" href=\"https://"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://oneill.law.georgetown.edu/events",
+   "status": 200,
+   "final_url": "https://oneill.law.georgetown.edu/events/",
+   "title": "Events - O'Neill : O'Neill",
+   "dates": 29,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Academic Programs",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/"
+    },
+    {
+     "text": "Upcoming",
+     "url": "https://oneill.law.georgetown.edu/event-time/upcoming/"
+    },
+    {
+     "text": "Recap",
+     "url": "https://oneill.law.georgetown.edu/event-time/recap/"
+    },
+    {
+     "text": "Past",
+     "url": "https://oneill.law.georgetown.edu/event-time/past/"
+    },
+    {
+     "text": "J.D. Colloquium",
+     "url": "https://oneill.law.georgetown.edu/event-time/jd-colloquium/"
+    },
+    {
+     "text": "Colloquium",
+     "url": "https://oneill.law.georgetown.edu/event-time/colloquium/"
+    },
+    {
+     "text": "Supreme Court Term in Review",
+     "url": "https://oneill.law.georgetown.edu/events/supreme-court-term-in-review/"
+    },
+    {
+     "text": "La xenofobia contra personas migrantes en las Am\u00e9ricas",
+     "url": "https://oneill.law.georgetown.edu/events/la-xenofobia-contra-personas-migrantes-en-las-americas/"
+    },
+    {
+     "text": "International Overdose Awareness Day: Naloxone Training and ",
+     "url": "https://oneill.law.georgetown.edu/events/international-overdose-awareness-day-naloxone-training-and-distribution/"
+    },
+    {
+     "text": "LL.M. Stolling Ceremony: In Celebration of the 2026 Health L",
+     "url": "https://oneill.law.georgetown.edu/events/class-of-2026-stole-ceremony/"
+    },
+    {
+     "text": "Shaping the Future of Global Health Across the Americas",
+     "url": "https://oneill.law.georgetown.edu/events/shaping-the-future-of-global-health-across-the-americas/"
+    },
+    {
+     "text": "Introducing the LL.M. in Global Health Law and Governance",
+     "url": "https://oneill.law.georgetown.edu/events/introducing-the-ll-m-in-global-health-law-and-governance-2/"
+    },
+    {
+     "text": "Countering Criminalization & Ensuring Access to Essential Re",
+     "url": "https://oneill.law.georgetown.edu/events/countering-criminalization-ensuring-access-to-essential-reproductive-health-care-in-oklahoma/"
+    },
+    {
+     "text": "Your Global Passport: Leveraging Your LL.M. for a Career in ",
+     "url": "https://oneill.law.georgetown.edu/events/your-global-passport-leveraging-your-ll-m-for-a-career-in-international-organizations/"
+    },
+    {
+     "text": "Balancing Pathogen Sharing, Equity, and Global Health Securi",
+     "url": "https://oneill.law.georgetown.edu/events/balancing-pathogen-sharing-equity-and-global-health-security/"
+    },
+    {
+     "text": "Virtual Book Launch: \u201cLas deudas pendientes del Caso Beatriz",
+     "url": "https://oneill.law.georgetown.edu/events/virtual-book-launch-las-deudas-pendientes-del-caso-beatriz-aportes-desde-la-academia/"
+    },
+    {
+     "text": "Career Pathways in Health Law: Academia and the Judiciary",
+     "url": "https://oneill.law.georgetown.edu/events/career-pathways-in-health-law-academia-and-the-judiciary/"
+    },
+    {
+     "text": "Disrupting Mis- and Disinformation: Foregrounding Facts on S",
+     "url": "https://oneill.law.georgetown.edu/events/disrupting-mis-and-disinformation-foregrounding-facts-on-sexual-and-reproductive-health-and-rights-against-the-threat-of-junk-science/"
+    },
+    {
+     "text": "Winter Institute on Addiction Policy and the Law Continuing ",
+     "url": "https://oneill.law.georgetown.edu/events/winter-institute-on-addiction-policy-and-the-law/"
+    },
+    {
+     "text": "United for Change: A Catholic Response to Today\u2019s Global Hea",
+     "url": "https://oneill.law.georgetown.edu/events/a-catholic-response-to-todays-global-health-challenges/"
+    },
+    {
+     "text": "Introducing the LL.M. in Global Health Law and Governance",
+     "url": "https://oneill.law.georgetown.edu/events/introducing-the-ll-m-in-global-health-law-and-governance/"
+    },
+    {
+     "text": "ACS at 25: Past, Present, and Future of the Progressive Lega",
+     "url": "https://oneill.law.georgetown.edu/events/acs-at-25-past-present-and-future-of-the-progressive-legal-movement/"
+    },
+    {
+     "text": "Webinar \u2013 Career Pathways in Health Law \u2013 Health Law Meets A",
+     "url": "https://oneill.law.georgetown.edu/events/career-pathways-in-health-law-health-law-meets-ai/"
+    },
+    {
+     "text": "The Pregnancy Criminalization Playbook: Maternal Health Care",
+     "url": "https://oneill.law.georgetown.edu/events/the-pregnancy-criminalization-playbook-maternal-health-care-on-trial/"
+    },
+    {
+     "text": "ICASA 2025",
+     "url": "https://oneill.law.georgetown.edu/events/icasa-2025/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://oneill.law.georgetown.edu/",
+   "status": 200,
+   "final_url": "https://oneill.law.georgetown.edu/",
+   "title": "Home - O'Neill : O'Neill",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://oneill.law.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Foneill.law.georgetown.edu%2F",
+    "https://oneill.law.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Foneill.law.georgetown.edu%2F&format=xml",
+    "https://oneill.law.georgetown.edu/wp-json/wp/v2/pages/65"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Academic Programs",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/"
+    },
+    {
+     "text": "Events",
+     "url": "https://oneill.law.georgetown.edu/events/"
+    },
+    {
+     "text": "Sustaining and Improving HIV Prevention in the United States",
+     "url": "https://oneill.law.georgetown.edu/publications/sustaining-and-improving-hiv-prevention-in-the-united-states/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/",
+   "status": 200,
+   "final_url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/",
+   "title": "Academic Programs - O'Neill : O'Neill",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://oneill.law.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Foneill.law.georgetown.edu%2Fcenters%2Fcapacity-building-initiative%2F",
+    "https://oneill.law.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Foneill.law.georgetown.edu%2Fcenters%2Fcapacity-building-initiative%2F&format=xml",
+    "https://oneill.law.georgetown.edu/wp-json/wp/v2/initiatives/73491"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://oneill.law.georgetown.edu/events/"
+    },
+    {
+     "text": "Academic Programs:  Our Team",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/our-team/"
+    },
+    {
+     "text": "Academic Programs:  Academic Programs",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/academic-programs/"
+    },
+    {
+     "text": "Academic Programs:  Fellowships",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/fellowships/"
+    },
+    {
+     "text": "Academic Programs:  Former Fellows",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/fellowships/former-fellows/"
+    },
+    {
+     "text": "Academic Programs:  Internships",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/internships/"
+    },
+    {
+     "text": "Academic Programs:  Previous Interns",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/internships/previous-interns/"
+    },
+    {
+     "text": "Academic Programs:  Named Awards",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/named-awards/"
+    },
+    {
+     "text": "Academic Programs:  Events",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/events/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://oneill.law.georgetown.edu/event-time/upcoming/",
+   "status": 200,
+   "final_url": "https://oneill.law.georgetown.edu/event-time/upcoming/",
+   "title": "Upcoming Archives - O'Neill : O'Neill",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://oneill.law.georgetown.edu/wp-json/wp/v2/event-categories/7"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Academic Programs",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/"
+    },
+    {
+     "text": "Events",
+     "url": "https://oneill.law.georgetown.edu/events/"
+    },
+    {
+     "text": "Upcoming",
+     "url": "https://oneill.law.georgetown.edu/event-time/upcoming/"
+    },
+    {
+     "text": "Recap",
+     "url": "https://oneill.law.georgetown.edu/event-time/recap/"
+    },
+    {
+     "text": "Past",
+     "url": "https://oneill.law.georgetown.edu/event-time/past/"
+    },
+    {
+     "text": "J.D. Colloquium",
+     "url": "https://oneill.law.georgetown.edu/event-time/jd-colloquium/"
+    },
+    {
+     "text": "Colloquium",
+     "url": "https://oneill.law.georgetown.edu/event-time/colloquium/"
+    },
+    {
+     "text": "Supreme Court Term in Review",
+     "url": "https://oneill.law.georgetown.edu/events/supreme-court-term-in-review/"
+    },
+    {
+     "text": "La xenofobia contra personas migrantes en las Am\u00e9ricas",
+     "url": "https://oneill.law.georgetown.edu/events/la-xenofobia-contra-personas-migrantes-en-las-americas/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://oneill.law.georgetown.edu/event-time/recap/",
+   "status": 200,
+   "final_url": "https://oneill.law.georgetown.edu/event-time/recap/",
+   "title": "Recap Archives - O'Neill : O'Neill",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://oneill.law.georgetown.edu/wp-json/wp/v2/event-categories/888"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Academic Programs",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/"
+    },
+    {
+     "text": "Events",
+     "url": "https://oneill.law.georgetown.edu/events/"
+    },
+    {
+     "text": "Upcoming",
+     "url": "https://oneill.law.georgetown.edu/event-time/upcoming/"
+    },
+    {
+     "text": "Recap",
+     "url": "https://oneill.law.georgetown.edu/event-time/recap/"
+    },
+    {
+     "text": "Past",
+     "url": "https://oneill.law.georgetown.edu/event-time/past/"
+    },
+    {
+     "text": "J.D. Colloquium",
+     "url": "https://oneill.law.georgetown.edu/event-time/jd-colloquium/"
+    },
+    {
+     "text": "Colloquium",
+     "url": "https://oneill.law.georgetown.edu/event-time/colloquium/"
+    },
+    {
+     "text": "Sustaining HIV Prevention in a Period of Transition",
+     "url": "https://oneill.law.georgetown.edu/events/sustaining-hiv-prevention-in-a-period-of-transition/"
+    },
+    {
+     "text": "Mobilize Recovery 2025 Campus Surge",
+     "url": "https://oneill.law.georgetown.edu/events/mobilize-recovery-2025-campus-surge/"
+    },
+    {
+     "text": "O\u2019Neill Institute\u2019s Center for Health and Human Rights hosts",
+     "url": "https://oneill.law.georgetown.edu/events/oneill-institutes-center-for-health-and-human-rights-hosts-supreme-court-justices-for-judicial-dialogues-on-health-and-the-law-in-latin-america-and-the-caribbean/"
+    },
+    {
+     "text": "South-South Dialogue on Respectful Maternity Care & Obstetri",
+     "url": "https://oneill.law.georgetown.edu/events/south-south-dialogue-on-respectful-maternity-care-obstetric-violence/"
+    },
+    {
+     "text": "Recap: Preserving Health and Humanity Now: A Festschrift in ",
+     "url": "https://oneill.law.georgetown.edu/events/recap-preserving-health-and-humanity-now-a-festschrift-in-honor-of-professor-lawrence-o-gostin/"
+    },
+    {
+     "text": "Speed-Up, Scale-Up TB Testing",
+     "url": "https://oneill.law.georgetown.edu/events/speed-up-scale-up-tb-testing/"
+    },
+    {
+     "text": "Recap: Artificial Intelligence, Technology and Health: Exami",
+     "url": "https://oneill.law.georgetown.edu/events/recap-ai-technology-and-health-examining-the-impacts-of-inequity-in-access-racism-and-structural-discrimination/"
+    }
+   ],
+   "platform": "wordpress eventbrite",
+   "error": ""
+  },
+  {
+   "url": "https://oneill.law.georgetown.edu/event-time/past/",
+   "status": 200,
+   "final_url": "https://oneill.law.georgetown.edu/event-time/past/",
+   "title": "Past Archives - O'Neill : O'Neill",
+   "dates": 27,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://oneill.law.georgetown.edu/wp-json/wp/v2/event-categories/6"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Academic Programs",
+     "url": "https://oneill.law.georgetown.edu/centers/capacity-building-initiative/"
+    },
+    {
+     "text": "Events",
+     "url": "https://oneill.law.georgetown.edu/events/"
+    },
+    {
+     "text": "Upcoming",
+     "url": "https://oneill.law.georgetown.edu/event-time/upcoming/"
+    },
+    {
+     "text": "Recap",
+     "url": "https://oneill.law.georgetown.edu/event-time/recap/"
+    },
+    {
+     "text": "Past",
+     "url": "https://oneill.law.georgetown.edu/event-time/past/"
+    },
+    {
+     "text": "J.D. Colloquium",
+     "url": "https://oneill.law.georgetown.edu/event-time/jd-colloquium/"
+    },
+    {
+     "text": "Colloquium",
+     "url": "https://oneill.law.georgetown.edu/event-time/colloquium/"
+    },
+    {
+     "text": "International Overdose Awareness Day: Naloxone Training and ",
+     "url": "https://oneill.law.georgetown.edu/events/international-overdose-awareness-day-naloxone-training-and-distribution/"
+    },
+    {
+     "text": "LL.M. Stolling Ceremony: In Celebration of the 2026 Health L",
+     "url": "https://oneill.law.georgetown.edu/events/class-of-2026-stole-ceremony/"
+    },
+    {
+     "text": "Shaping the Future of Global Health Across the Americas",
+     "url": "https://oneill.law.georgetown.edu/events/shaping-the-future-of-global-health-across-the-americas/"
+    },
+    {
+     "text": "Introducing the LL.M. in Global Health Law and Governance",
+     "url": "https://oneill.law.georgetown.edu/events/introducing-the-ll-m-in-global-health-law-and-governance-2/"
+    },
+    {
+     "text": "Countering Criminalization & Ensuring Access to Essential Re",
+     "url": "https://oneill.law.georgetown.edu/events/countering-criminalization-ensuring-access-to-essential-reproductive-health-care-in-oklahoma/"
+    },
+    {
+     "text": "Your Global Passport: Leveraging Your LL.M. for a Career in ",
+     "url": "https://oneill.law.georgetown.edu/events/your-global-passport-leveraging-your-ll-m-for-a-career-in-international-organizations/"
+    },
+    {
+     "text": "Balancing Pathogen Sharing, Equity, and Global Health Securi",
+     "url": "https://oneill.law.georgetown.edu/events/balancing-pathogen-sharing-equity-and-global-health-security/"
+    },
+    {
+     "text": "Virtual Book Launch: \u201cLas deudas pendientes del Caso Beatriz",
+     "url": "https://oneill.law.georgetown.edu/events/virtual-book-launch-las-deudas-pendientes-del-caso-beatriz-aportes-desde-la-academia/"
+    },
+    {
+     "text": "Career Pathways in Health Law: Academia and the Judiciary",
+     "url": "https://oneill.law.georgetown.edu/events/career-pathways-in-health-law-academia-and-the-judiciary/"
+    },
+    {
+     "text": "Disrupting Mis- and Disinformation: Foregrounding Facts on S",
+     "url": "https://oneill.law.georgetown.edu/events/disrupting-mis-and-disinformation-foregrounding-facts-on-sexual-and-reproductive-health-and-rights-against-the-threat-of-junk-science/"
+    },
+    {
+     "text": "Winter Institute on Addiction Policy and the Law Continuing ",
+     "url": "https://oneill.law.georgetown.edu/events/winter-institute-on-addiction-policy-and-the-law/"
+    },
+    {
+     "text": "United for Change: A Catholic Response to Today\u2019s Global Hea",
+     "url": "https://oneill.law.georgetown.edu/events/a-catholic-response-to-todays-global-health-challenges/"
+    },
+    {
+     "text": "Introducing the LL.M. in Global Health Law and Governance",
+     "url": "https://oneill.law.georgetown.edu/events/introducing-the-ll-m-in-global-health-law-and-governance/"
+    },
+    {
+     "text": "ACS at 25: Past, Present, and Future of the Progressive Lega",
+     "url": "https://oneill.law.georgetown.edu/events/acs-at-25-past-present-and-future-of-the-progressive-legal-movement/"
+    },
+    {
+     "text": "Webinar \u2013 Career Pathways in Health Law \u2013 Health Law Meets A",
+     "url": "https://oneill.law.georgetown.edu/events/career-pathways-in-health-law-health-law-meets-ai/"
+    },
+    {
+     "text": "The Pregnancy Criminalization Playbook: Maternal Health Care",
+     "url": "https://oneill.law.georgetown.edu/events/the-pregnancy-criminalization-playbook-maternal-health-care-on-trial/"
+    },
+    {
+     "text": "ICASA 2025",
+     "url": "https://oneill.law.georgetown.edu/events/icasa-2025/"
+    },
+    {
+     "text": "Second Annual Judicial Dialogues on Health and the Law: The ",
+     "url": "https://oneill.law.georgetown.edu/events/second-annual-judicial-dialogues-on-health-and-the-law/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://oneill.law.georgetown.edu/events"
+}

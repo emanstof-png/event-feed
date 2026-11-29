@@ -1,0 +1,294 @@
+{
+ "row": "145",
+ "name": "BMW Center for German and European Studies (Georgetown)",
+ "seed_url": "https://cges.georgetown.edu",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:31Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 127506b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://cges.georgetown.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://cges.georgetown.edu/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://cges.georgetown.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en\">\n<head>\n  <title>CGES |\n    Georgetown University</title>\n\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><script type=\"text/javascript\">(window.NREUM||(NRE"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cges.georgetown.edu",
+   "status": 200,
+   "final_url": "https://cges.georgetown.edu/",
+   "title": "CGES |\n    Georgetown University",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cges.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcges.georgetown.edu%2F",
+    "https://cges.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcges.georgetown.edu%2F&format=xml",
+    "https://cges.georgetown.edu/wp-json/wp/v2/pages/19"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.georgetown.edu/events/calendar/cges/"
+    },
+    {
+     "text": "Programming",
+     "url": "https://cges.georgetown.edu/research/event-programming/"
+    },
+    {
+     "text": "Master\u2019s Program",
+     "url": "https://sfs.georgetown.edu/ma-european-studies/curriculum/"
+    },
+    {
+     "text": "Chairman of the Board of BMW Oliver Zipse: Strategic Challen",
+     "url": "https://cges.georgetown.edu/news/event-recap/chairman-of-the-board-of-bmw-oliver-zipse-strategic-challenges-for-theglobal-auto-industry/"
+    },
+    {
+     "text": "Book Talk: The German Empire, 1871 \u2013 1918",
+     "url": "https://cges.georgetown.edu/news/event-recap/book-talk-the-german-empire-1871-1918/"
+    },
+    {
+     "text": "\u201cRomania and the US \u2013 Championing Shared Values on NATO\u2019s Ea",
+     "url": "https://cges.georgetown.edu/news/event-recap/romania-and-the-us-championing-shared-values-on-natos-eastern-flank-w-romanian-minister-of-foreign-affairs-oana-silvia-toiu/"
+    }
+   ],
+   "platform": "wordpress [WordPress]",
+   "error": ""
+  },
+  {
+   "url": "https://www.georgetown.edu/events/calendar/cges/",
+   "status": 200,
+   "final_url": "https://events.georgetown.edu/cges/",
+   "title": "BMW Center for German and European Studies Events | Georgetown University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Georgetown Events Calendar",
+     "url": "https://events.georgetown.edu/"
+    },
+    {
+     "text": "Planning an Event",
+     "url": "https://publicaffairs.georgetown.edu/protocol-and-events/"
+    },
+    {
+     "text": "Hilltop Campus Event Planning",
+     "url": "https://eventmanagement.georgetown.edu/"
+    },
+    {
+     "text": "Capitol Campus Event Planning",
+     "url": "https://capitolcampus.georgetown.edu/space-reservations/"
+    },
+    {
+     "text": "Accessible Events",
+     "url": "https://accessibility.georgetown.edu/events/"
+    },
+    {
+     "text": "Request Inclusion in Event Newsletter",
+     "url": "https://www.georgetown.edu/this-week-at-georgetown-newsletter/"
+    },
+    {
+     "text": "Capitol Campus Event Planning",
+     "url": "https://capitolcampus.georgetown.edu/space-reservations-2/"
+    },
+    {
+     "text": "Submit an Event",
+     "url": "https://events.georgetown.edu/submit/"
+    },
+    {
+     "text": "Academic Calendar",
+     "url": "https://registrar.georgetown.edu/academic-calendar"
+    },
+    {
+     "text": "Georgetown\n      Events Calendar",
+     "url": "https://sites.georgetown.edu/event-calendar"
+    }
+   ],
+   "platform": "wordpress [LiveWhale Calendar]",
+   "error": ""
+  },
+  {
+   "url": "https://cges.georgetown.edu/research/event-programming/",
+   "status": 200,
+   "final_url": "https://cges.georgetown.edu/research/event-programming/",
+   "title": "Event Programming | CGES |\n    Georgetown University",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cges.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcges.georgetown.edu%2Fresearch%2Fevent-programming%2F",
+    "https://cges.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcges.georgetown.edu%2Fresearch%2Fevent-programming%2F&format=xml",
+    "https://cges.georgetown.edu/wp-json/wp/v2/pages/461"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.georgetown.edu/events/calendar/cges/"
+    },
+    {
+     "text": "Master\u2019s Program",
+     "url": "https://sfs.georgetown.edu/ma-european-studies/curriculum/"
+    },
+    {
+     "text": "Transatlantic Policy Symposium",
+     "url": "https://cges.georgetown.edu/research/event-programming/taps/"
+    },
+    {
+     "text": "TAPS 2027 Call for Papers",
+     "url": "https://cges.georgetown.edu/research/event-programming/taps/2027-taps/"
+    },
+    {
+     "text": "Quandt Lecture Series",
+     "url": "https://cges.georgetown.edu/research/event-programming/quandt/"
+    },
+    {
+     "text": "DAAD Events",
+     "url": "https://cges.georgetown.edu/research/event-programming/daad/"
+    },
+    {
+     "text": "All Upcoming Events",
+     "url": "https://events.georgetown.edu/cges"
+    },
+    {
+     "text": "MAES Information Session",
+     "url": "https://events.georgetown.edu/cges/event/45636-maes-information-session"
+    },
+    {
+     "text": "Annalena Baerbock: The Future of the UN and the Rules-Based ",
+     "url": "https://events.georgetown.edu/cges/event/45505-annalena-baerbock-the-future-of-the-un-and-the"
+    },
+    {
+     "text": "SFS Info Session and Reception-Berlin, Germany",
+     "url": "https://events.georgetown.edu/live/events/45416-sfs-info-session-and-reception-berlin-germany"
+    },
+    {
+     "text": "Explore past events",
+     "url": "https://cges.georgetown.edu/category/news/event-recap/"
+    },
+    {
+     "text": "Chairman of the Board of BMW Oliver Zipse: Strategic Challen",
+     "url": "https://cges.georgetown.edu/news/event-recap/chairman-of-the-board-of-bmw-oliver-zipse-strategic-challenges-for-theglobal-auto-industry/"
+    },
+    {
+     "text": "Book Talk: The German Empire, 1871 \u2013 1918",
+     "url": "https://cges.georgetown.edu/news/event-recap/book-talk-the-german-empire-1871-1918/"
+    },
+    {
+     "text": "\u201cRomania and the US \u2013 Championing Shared Values on NATO\u2019s Ea",
+     "url": "https://cges.georgetown.edu/news/event-recap/romania-and-the-us-championing-shared-values-on-natos-eastern-flank-w-romanian-minister-of-foreign-affairs-oana-silvia-toiu/"
+    }
+   ],
+   "platform": "wordpress [WordPress]",
+   "error": ""
+  },
+  {
+   "url": "https://sfs.georgetown.edu/ma-european-studies/curriculum/",
+   "status": 200,
+   "final_url": "https://sfs.georgetown.edu/ma-european-studies/curriculum/",
+   "title": "M.A. in European Studies Curriculum | SFS | Georgetown",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events & News",
+     "url": "https://sfs.georgetown.edu/events-news/"
+    },
+    {
+     "text": "News",
+     "url": "https://sfs.georgetown.edu/events-news/news/"
+    },
+    {
+     "text": "Events",
+     "url": "https://sfs.georgetown.edu/events-news/events/"
+    },
+    {
+     "text": "Coffee Chats",
+     "url": "https://sfs.georgetown.edu/events-news/coffee-chats/"
+    },
+    {
+     "text": "Diplomatic Ball",
+     "url": "https://sfs.georgetown.edu/events-news/diplomatic-ball/"
+    },
+    {
+     "text": "Commencement",
+     "url": "https://sfs.georgetown.edu/events-news/commencement/"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://sfs.georgetown.edu/academics/graduate"
+    },
+    {
+     "text": "Admissions Events",
+     "url": "https://sfs.georgetown.edu/admissions-aid/admissions-events/"
+    },
+    {
+     "text": "Georgetown Schedule of Classes",
+     "url": "https://schedule.georgetown.edu/"
+    },
+    {
+     "text": "How to apply to the accelerated BSFS/MAES program",
+     "url": "https://sfs.georgetown.edu/ma-european-studies/admissions-tuition/how-to-apply/#dual-accelerated"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://cges.georgetown.edu/news/event-recap/chairman-of-the-board-of-bmw-oliver-zipse-strategic-challenges-for-theglobal-auto-industry/",
+   "status": 200,
+   "final_url": "https://cges.georgetown.edu/news/event-recap/chairman-of-the-board-of-bmw-oliver-zipse-strategic-challenges-for-theglobal-auto-industry/",
+   "title": "Chairman of the Board of BMW Oliver Zipse: Strategic Challenges for theGlobal Auto Industry | CGES |\n    Georgetown Univ",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cges.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcges.georgetown.edu%2Fnews%2Fevent-recap%2Fchairman-of-the-board-of-bmw-oliver-zipse-strategic-challenges-for-theglobal-auto-industry%2F",
+    "https://cges.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcges.georgetown.edu%2Fnews%2Fevent-recap%2Fchairman-of-the-board-of-bmw-oliver-zipse-strategic-challenges-for-theglobal-auto-industry%2F&format=xml",
+    "https://cges.georgetown.edu/wp-json/wp/v2/posts/7648"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.georgetown.edu/events/calendar/cges/"
+    },
+    {
+     "text": "Programming",
+     "url": "https://cges.georgetown.edu/research/event-programming/"
+    },
+    {
+     "text": "Master\u2019s Program",
+     "url": "https://sfs.georgetown.edu/ma-european-studies/curriculum/"
+    },
+    {
+     "text": "Event Recap",
+     "url": "https://cges.georgetown.edu/category/news/event-recap/"
+    }
+   ],
+   "platform": "wordpress [WordPress]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://cges.georgetown.edu/research/event-programming/"
+}

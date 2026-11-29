@@ -1,0 +1,346 @@
+{
+ "row": "30",
+ "name": "Council on Foreign Relations (Washington DC)",
+ "seed_url": "https://cfr.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:15Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130372b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.cfr.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.cfr.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html lang=\"en\" class=\"llTSRa_variable tYQxdW_variable BpG-YW_variable\" data-scroll-behavior=\"smooth\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesheet\" href=\"https://static.cfr.org/cfr/a698e80/_next/static/chunks/3"
+  },
+  {
+   "url": "https://www.cfr.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html lang=\"en\" class=\"llTSRa_variable tYQxdW_variable BpG-YW_variable\" data-scroll-behavior=\"smooth\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"preload\" as=\"image\" imageSrcSet=\"https://assets.cfr.org/images/t_cfr_3_2/f"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cfr.org/events",
+   "status": 200,
+   "final_url": "https://www.cfr.org/events",
+   "title": "Past Events | Council on Foreign Relations",
+   "dates": 24,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "The Future of American Strategy",
+     "url": "https://www.cfr.org/programs/the-future-of-american-strategy"
+    },
+    {
+     "text": "Screening and Discussion of PBS NOVA \"Space Wars\"",
+     "url": "https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars"
+    },
+    {
+     "text": "Rearming Europe: AI, Deterrence, and the Next Era of Transat",
+     "url": "https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security"
+    },
+    {
+     "text": "Media Briefing: Trump, Xi, Putin, and What to Expect",
+     "url": "https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect"
+    },
+    {
+     "text": "Global Rules and Risks Shaping AI Policy",
+     "url": "https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy"
+    },
+    {
+     "text": "CFR Fellows\u2019 Book Launch Series: The Realist",
+     "url": "https://www.cfr.org/event/cfr-fellows-book-launch-series-the-realist"
+    },
+    {
+     "text": "A Veteran\u2019s View of the Global War on Terror: A Conversation",
+     "url": "https://www.cfr.org/event/a-veterans-view-of-the-global-war-on-terror-a-conversation-with-jack-carr"
+    },
+    {
+     "text": "AI Safety and Governance",
+     "url": "https://www.cfr.org/event/ai-safety-and-governance"
+    },
+    {
+     "text": "Screening and Discussion of \"The Fight to Fight\"",
+     "url": "https://www.cfr.org/event/screening-and-discussion-of-the-fight-to-fight"
+    },
+    {
+     "text": "C. Peter McColough Series on International Economics With Mi",
+     "url": "https://www.cfr.org/event/c-peter-mccolough-series-on-international-economics-with-michelle-bowman"
+    },
+    {
+     "text": "CFR Fellows\u2019 Book Launch Series\u2014Germany Rearmed: The Return ",
+     "url": "https://www.cfr.org/event/cfr-fellows-book-launch-series-germany-rearmed-the-return-of-war-and-the-end-of-illusions"
+    },
+    {
+     "text": "A Conversation With Former Secretary of Veterans Affairs Dav",
+     "url": "https://www.cfr.org/event/a-conversation-with-former-secretary-of-veterans-affairs-david-shulkin"
+    },
+    {
+     "text": "Science Fair Series: When the Sun Strikes",
+     "url": "https://www.cfr.org/event/science-fair-series-when-the-sun-strikes"
+    },
+    {
+     "text": "China\u2019s Challenge to the U.S. Dollar",
+     "url": "https://www.cfr.org/event/chinas-challenge-to-the-u-s-dollar"
+    },
+    {
+     "text": "C. Peter McColough Series on International Economics With Da",
+     "url": "https://www.cfr.org/event/c-peter-mccolough-series-on-international-economics-with-daron-acemoglu"
+    },
+    {
+     "text": "Virtual Roundtable: A Conversation With Eli Kowaz on Israeli",
+     "url": "https://www.cfr.org/event/virtual-roundtable-a-conversation-with-eli-kowaz-on-israeli-elections"
+    },
+    {
+     "text": "Religion and Foreign Policy Webinar: Religion, Policy, and t",
+     "url": "https://www.cfr.org/event/religion-policy-and-the-2026-midterm-elections"
+    },
+    {
+     "text": "Thirty-First Term Member Conference",
+     "url": "https://www.cfr.org/event/thirty-first-term-member-conference"
+    },
+    {
+     "text": "2026 UN Secretary-General Candidate Series: A Conversation W",
+     "url": "https://www.cfr.org/event/2026-un-secretary-general-candidate-series-a-conversation-with-rebeca-grynspan"
+    },
+    {
+     "text": "Managing Risk in Clean Energy Supply Chains",
+     "url": "https://www.cfr.org/event/hybrid-dc-roundtable-chinese-investment-into-america"
+    },
+    {
+     "text": "Insights on Geopolitics Around the World",
+     "url": "https://www.cfr.org/event/insights-on-geopolitics-around-the-world"
+    },
+    {
+     "text": "Alan Greenspan\u2019s Legacy As Chair of the Federal Reserve",
+     "url": "https://www.cfr.org/event/alan-greenspans-legacy-as-chair-of-the-federal-reserve"
+    },
+    {
+     "text": "U.S. Strategy in an Era of Rising Conflict",
+     "url": "https://www.cfr.org/event/u-s-strategy-in-an-era-of-rising-conflict"
+    },
+    {
+     "text": "A Conversation With Kuwait Petroleum Corporation CEO Sheikh ",
+     "url": "https://www.cfr.org/event/a-conversation-with-kuwait-petroleum-corporation-ceo-shaikh-nawaf-saud-al-sabah"
+    },
+    {
+     "text": "Midterm Elections and Implications for U.S. Foreign Policy",
+     "url": "https://www.cfr.org/event/local-journalists-webinar-midterm-elections-and-implications-for-u-s-foreign-policy"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cfr.org/",
+   "status": 200,
+   "final_url": "https://www.cfr.org/",
+   "title": "Council on Foreign Relations",
+   "dates": 73,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.cfr.org/events"
+    },
+    {
+     "text": "The Future of American Strategy",
+     "url": "https://www.cfr.org/programs/the-future-of-american-strategy"
+    },
+    {
+     "text": "Screening and Discussion of PBS NOVA \"Space Wars\"",
+     "url": "https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars"
+    },
+    {
+     "text": "Rearming Europe: AI, Deterrence, and the Next Era of Transat",
+     "url": "https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security"
+    },
+    {
+     "text": "Media Briefing: Trump, Xi, Putin, and What to Expect",
+     "url": "https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect"
+    },
+    {
+     "text": "Global Rules and Risks Shaping AI Policy",
+     "url": "https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy"
+    },
+    {
+     "text": "CFR Fellows\u2019 Book Launch Series: The Realist",
+     "url": "https://www.cfr.org/event/cfr-fellows-book-launch-series-the-realist"
+    },
+    {
+     "text": "A Veteran\u2019s View of the Global War on Terror: A Conversation",
+     "url": "https://www.cfr.org/event/a-veterans-view-of-the-global-war-on-terror-a-conversation-with-jack-carr"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://www.cfr.org/programs/the-future-of-american-strategy",
+   "status": 200,
+   "final_url": "https://www.cfr.org/programs/the-future-of-american-strategy",
+   "title": "The Future of American Strategy | Council on Foreign Relations",
+   "dates": 44,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.cfr.org/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.cfr.org/programs"
+    },
+    {
+     "text": "In-Person Plenary II: Future of American Strategy Toward the",
+     "url": "https://www.cfr.org/event/thirty-first-term-member-conference#in-person-plenary-ii-future-of-american-strategy-toward-the-western-hemisphere"
+    },
+    {
+     "text": "Future of American Strategy Initiative Launch",
+     "url": "https://www.cfr.org/event/future-of-american-strategy-initiative-launch"
+    },
+    {
+     "text": "Next",
+     "url": "https://www.cfr.org/programs/the-future-of-american-strategy?page=2"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars",
+   "status": 200,
+   "final_url": "https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars",
+   "title": "Screening and Discussion of PBS NOVA \"Space Wars\" | Council on Foreign Relations",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.cfr.org/events"
+    },
+    {
+     "text": "The Future of American Strategy",
+     "url": "https://www.cfr.org/programs/the-future-of-american-strategy"
+    },
+    {
+     "text": "Defense and National Security Program",
+     "url": "https://www.cfr.org/programs/national-security-and-defense-program"
+    },
+    {
+     "text": "Rearming Europe: AI, Deterrence, and the Next Era of Transat",
+     "url": "https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security"
+    },
+    {
+     "text": "Media Briefing: Trump, Xi, Putin, and What to Expect",
+     "url": "https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect"
+    },
+    {
+     "text": "Global Rules and Risks Shaping AI Policy",
+     "url": "https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security",
+   "status": 200,
+   "final_url": "https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security",
+   "title": "Rearming Europe: AI, Deterrence, and the Next Era of Transatlantic Security | Council on Foreign Relations",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.cfr.org/events"
+    },
+    {
+     "text": "The Future of American Strategy",
+     "url": "https://www.cfr.org/programs/the-future-of-american-strategy"
+    },
+    {
+     "text": "Defense and National Security Program",
+     "url": "https://www.cfr.org/programs/national-security-and-defense-program"
+    },
+    {
+     "text": "Screening and Discussion of PBS NOVA \"Space Wars\"",
+     "url": "https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars"
+    },
+    {
+     "text": "Media Briefing: Trump, Xi, Putin, and What to Expect",
+     "url": "https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect"
+    },
+    {
+     "text": "Global Rules and Risks Shaping AI Policy",
+     "url": "https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect",
+   "status": 200,
+   "final_url": "https://www.cfr.org/event/media-briefing-trump-xi-putin-and-what-to-expect",
+   "title": "Media Briefing: Trump, Xi, Putin, and What to Expect | Council on Foreign Relations",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.cfr.org/events"
+    },
+    {
+     "text": "The Future of American Strategy",
+     "url": "https://www.cfr.org/programs/the-future-of-american-strategy"
+    },
+    {
+     "text": "Media Briefings",
+     "url": "https://www.cfr.org/event-series/media-briefings"
+    },
+    {
+     "text": "Screening and Discussion of PBS NOVA \"Space Wars\"",
+     "url": "https://www.cfr.org/event/screening-and-discussion-of-pbs-novas-space-wars"
+    },
+    {
+     "text": "Rearming Europe: AI, Deterrence, and the Next Era of Transat",
+     "url": "https://www.cfr.org/event/rearming-europe-ai-deterrence-and-the-next-era-of-transatlantic-security"
+    },
+    {
+     "text": "Global Rules and Risks Shaping AI Policy",
+     "url": "https://www.cfr.org/event/state-and-local-officials-webinar-global-rules-and-risks-shaping-ai-policy"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.cfr.org/"
+}

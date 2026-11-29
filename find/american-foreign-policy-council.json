@@ -1,0 +1,373 @@
+{
+ "row": "10",
+ "name": "American Foreign Policy Council",
+ "seed_url": "https://afpc.org/news/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:10Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15174b); www.bing.com 0 hits (200, 113417b); lite.duckduckgo.com 0 hits (202, 15192b)",
+ "probes": [
+  {
+   "url": "https://afpc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://afpc.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://afpc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\" data-component=\"site-search, site-menu, home-header\">\n<head>\n    <meta charset=\"utf-8\">\n    <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\">\n    <title>AFPC | American Foreign Policy Council</title>\n<meta name=\"description\" content=\"For close to four decades, the"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://afpc.org/news/events",
+   "status": 200,
+   "final_url": "https://afpc.org/news/events",
+   "title": "Events | American Foreign Policy Council",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://afpc.org/programs"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://afpc.org/news"
+    },
+    {
+     "text": "Events",
+     "url": "https://afpc.org/news/events"
+    },
+    {
+     "text": "Register: Ukraine\u2019s Quest for Mature Nation Statehood Roundt",
+     "url": "https://afpc.org/news/events/register-ukraines-quest-for-mature-nation-statehood-roundtable-xxvii-examining-the-human-capital-and-intangible-factors-needed-for-post-war-recovery"
+    },
+    {
+     "text": "AFPC and Derasat Convene Second GCC-U.S. Think Tanks Strateg",
+     "url": "https://afpc.org/news/events/afpc-and-derasat-convene-second-gcc-u.s-think-tanks-strategic-dialogue-in-washington"
+    },
+    {
+     "text": "September 10, 2026  book talk - The Propaganda Manual of the",
+     "url": "https://afpc.org/news/events/register-for-our-9-10-book-talk-the-propaganda-manual-of-the-ukraine-war-a-conversation-with-thomas-kent"
+    },
+    {
+     "text": "REGISTER! Summit XIV: Ukraine\u2019s Wartime Report Card",
+     "url": "https://afpc.org/news/events/summit-xiv-ukraines-wartime-report-card"
+    },
+    {
+     "text": "Statement before the U.S. Commission on Security and Coopera",
+     "url": "https://afpc.org/news/events/statement-before-the-u.s-commission-on-security-and-cooperation-in-europe-armenias-election-peace-pressure-and-what-comes-next"
+    },
+    {
+     "text": "2",
+     "url": "https://www.afpc.org/news/events/P5"
+    },
+    {
+     "text": "3",
+     "url": "https://www.afpc.org/news/events/P10"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://afpc.org/",
+   "status": 200,
+   "final_url": "https://afpc.org/",
+   "title": "AFPC | American Foreign Policy Council",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://afpc.org/programs"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://afpc.org/news"
+    },
+    {
+     "text": "Central Asia-Caucasus Institute",
+     "url": "https://afpc.org/programs/central-asia-caucasus-institute"
+    },
+    {
+     "text": "China Program",
+     "url": "https://afpc.org/programs/china-program"
+    },
+    {
+     "text": "Countering Islamic Extremism Project",
+     "url": "https://afpc.org/programs/countering-islamic-extremism-project"
+    },
+    {
+     "text": "Defense Technology Program",
+     "url": "https://afpc.org/programs/defense-technology-program"
+    },
+    {
+     "text": "Future of Public Diplomacy Project",
+     "url": "https://afpc.org/programs/future-of-public-diplomacy-project"
+    },
+    {
+     "text": "Indo-Pacific Security Program",
+     "url": "https://afpc.org/programs/indo-pacific-security-program"
+    },
+    {
+     "text": "Middle East Program",
+     "url": "https://afpc.org/programs/middle-east-program"
+    },
+    {
+     "text": "Russia and Ukraine Program",
+     "url": "https://afpc.org/programs/russia-and-ukraine-program"
+    },
+    {
+     "text": "Space Policy Initiative",
+     "url": "https://afpc.org/programs/space-policy-initiative"
+    },
+    {
+     "text": "U.S. Foreign Policy and National Security Program",
+     "url": "https://afpc.org/programs/u.s.-foreign-policy-and-national-security-program"
+    },
+    {
+     "text": "Senior Fellow for Eurasia and Director of Programs, Central ",
+     "url": "https://afpc.org/news/news/RFERL_Linderman_Laura"
+    },
+    {
+     "text": "",
+     "url": "https://afpc.org/news/events/register-ukraines-quest-for-mature-nation-statehood-roundtable-xxvii-examining-the-human-capital-and-intangible-factors-needed-for-post-war-recovery"
+    },
+    {
+     "text": "",
+     "url": "https://afpc.org/news/events/afpc-and-derasat-convene-second-gcc-u.s-think-tanks-strategic-dialogue-in-washington"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://afpc.org/programs",
+   "status": 200,
+   "final_url": "https://afpc.org/programs",
+   "title": "Programs | American Foreign Policy Council",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://afpc.org/programs"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://afpc.org/news"
+    },
+    {
+     "text": "Central Asia-Caucasus Institute \n Providing cutting edge ins",
+     "url": "https://afpc.org/programs/central-asia-caucasus-institute"
+    },
+    {
+     "text": "China Program \n Offering critical analysis on political, mil",
+     "url": "https://afpc.org/programs/china-program"
+    },
+    {
+     "text": "Countering Islamic Extremism Project \n Crafting informed, bi",
+     "url": "https://afpc.org/programs/countering-islamic-extremism-project"
+    },
+    {
+     "text": "Defense Technology Program \n Examining how emerging technolo",
+     "url": "https://afpc.org/programs/defense-technology-program"
+    },
+    {
+     "text": "Future of Public Diplomacy Project \n Elevating America\u2019s voi",
+     "url": "https://afpc.org/programs/future-of-public-diplomacy-project"
+    },
+    {
+     "text": "Indo-Pacific Security Program \n Mapping security and strateg",
+     "url": "https://afpc.org/programs/indo-pacific-security-program"
+    },
+    {
+     "text": "Middle East Program \n Analyzing regional security and emergi",
+     "url": "https://afpc.org/programs/middle-east-program"
+    },
+    {
+     "text": "Russia and Ukraine Program \n Exploring the politics and secu",
+     "url": "https://afpc.org/programs/russia-and-ukraine-program"
+    },
+    {
+     "text": "Space Policy Initiative \n Shaping a vision for the next stra",
+     "url": "https://afpc.org/programs/space-policy-initiative"
+    },
+    {
+     "text": "U.S. Foreign Policy and National Security Program \n Helping ",
+     "url": "https://afpc.org/programs/u.s.-foreign-policy-and-national-security-program"
+    },
+    {
+     "text": "Central Asia Counterterrorism Project \n Effective methods to",
+     "url": "https://afpc.org/programs/central-asia-counterterrorism-project"
+    },
+    {
+     "text": "Missile Defense And Proliferation Project \n Tracking of weap",
+     "url": "https://afpc.org/programs/missile-defense-and-proliferation-project"
+    },
+    {
+     "text": "South Asia Program \n Educating policymakers on the\u00a0geopoliti",
+     "url": "https://afpc.org/programs/south-asia-program"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://afpc.org/news",
+   "status": 200,
+   "final_url": "https://afpc.org/news",
+   "title": "News & Events | American Foreign Policy Council",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://afpc.org/programs"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://afpc.org/news"
+    },
+    {
+     "text": "Events",
+     "url": "https://afpc.org/news/events"
+    },
+    {
+     "text": "Senior Fellow for Eurasia and Director of Programs, Central ",
+     "url": "https://afpc.org/news/news/RFERL_Linderman_Laura"
+    },
+    {
+     "text": "",
+     "url": "https://afpc.org/news/events/register-ukraines-quest-for-mature-nation-statehood-roundtable-xxvii-examining-the-human-capital-and-intangible-factors-needed-for-post-war-recovery"
+    },
+    {
+     "text": "",
+     "url": "https://afpc.org/news/events/afpc-and-derasat-convene-second-gcc-u.s-think-tanks-strategic-dialogue-in-washington"
+    },
+    {
+     "text": "",
+     "url": "https://afpc.org/news/events/register-for-our-9-10-book-talk-the-propaganda-manual-of-the-ukraine-war-a-conversation-with-thomas-kent"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://afpc.org/news/events/register-ukraines-quest-for-mature-nation-statehood-roundtable-xxvii-examining-the-human-capital-and-intangible-factors-needed-for-post-war-recovery",
+   "status": 200,
+   "final_url": "https://afpc.org/news/events/register-ukraines-quest-for-mature-nation-statehood-roundtable-xxvii-examining-the-human-capital-and-intangible-factors-needed-for-post-war-recovery",
+   "title": "Register: Ukraine\u2019s Quest for Mature Nation Statehood Roundtable XXVII: Examining the Human Capital Needed for Post War ",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://afpc.org/programs"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://afpc.org/news"
+    },
+    {
+     "text": "Events",
+     "url": "https://afpc.org/news/events"
+    },
+    {
+     "text": "",
+     "url": "https://afpc.org/news/events/afpcs-moscow-summer-school-testing-the-limits-of-glasnost"
+    },
+    {
+     "text": "AFPC and Derasat Convene Second GCC-U.S. Think Tanks Strateg",
+     "url": "https://afpc.org/news/events/afpc-and-derasat-convene-second-gcc-u.s-think-tanks-strategic-dialogue-in-washington"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://afpc.org/news/events/afpc-and-derasat-convene-second-gcc-u.s-think-tanks-strategic-dialogue-in-washington",
+   "status": 200,
+   "final_url": "https://afpc.org/news/events/afpc-and-derasat-convene-second-gcc-u.s-think-tanks-strategic-dialogue-in-washington",
+   "title": "AFPC and Derasat Convene Second GCC-U.S. Think Tanks Strategic Dialogue in Washington | American Foreign Policy Council",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://afpc.org/programs"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://afpc.org/news"
+    },
+    {
+     "text": "Events",
+     "url": "https://afpc.org/news/events"
+    },
+    {
+     "text": "Democracy and Governance",
+     "url": "https://afpc.org/news/events?categories[]=1"
+    },
+    {
+     "text": "Energy Security",
+     "url": "https://afpc.org/news/events?categories[]=16"
+    },
+    {
+     "text": "Human Rights and Humanitarian Issues",
+     "url": "https://afpc.org/news/events?categories[]=23"
+    },
+    {
+     "text": "International Economics and Trade",
+     "url": "https://afpc.org/news/events?categories[]=2"
+    },
+    {
+     "text": "Middle East",
+     "url": "https://afpc.org/news/events?categories[]=6"
+    },
+    {
+     "text": "Bahrain",
+     "url": "https://afpc.org/news/events?categories[]=218"
+    },
+    {
+     "text": "",
+     "url": "https://afpc.org/news/events/register-ukraines-quest-for-mature-nation-statehood-roundtable-xxvii-examining-the-human-capital-and-intangible-factors-needed-for-post-war-recovery"
+    },
+    {
+     "text": "September 10, 2026  book talk - The Propaganda Manual of the",
+     "url": "https://afpc.org/news/events/register-for-our-9-10-book-talk-the-propaganda-manual-of-the-ukraine-war-a-conversation-with-thomas-kent"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://afpc.org/"
+}

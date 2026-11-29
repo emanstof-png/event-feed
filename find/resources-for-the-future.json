@@ -1,0 +1,286 @@
+{
+ "row": "84",
+ "name": "Resources for the Future",
+ "seed_url": "https://rff.org/events/all-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:50Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132530b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.rff.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.rff.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\n<!doctype html>\n<html class=\"no-js\" lang=\"en-US\">\n    <head>\n        \n        <meta charset=\"utf-8\" />\n        <title>Events</title>\n        <meta name=\"description\" content=\"\" />\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n        \n        \n        \n\n        \n  "
+  },
+  {
+   "url": "https://www.rff.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\n<!doctype html>\n<html class=\"no-js\" lang=\"en-US\">\n    <head>\n        \n        <meta charset=\"utf-8\" />\n        <title>Resources for the Future\u2014Healthy Environment, Thriving Economy</title>\n        <meta name=\"description\" content=\"RFF is an independent, nonprofit research institution in Washington"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://rff.org/events/all-events",
+   "status": 200,
+   "final_url": "https://www.rff.org/events/all-events/",
+   "title": "All Events",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rff.org/events/"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.rff.org/events/all-events/"
+    },
+    {
+     "text": "Policy Leadership Series",
+     "url": "https://www.rff.org/events/pls/"
+    },
+    {
+     "text": "RFF Live",
+     "url": "https://www.rff.org/events/rff-live/"
+    },
+    {
+     "text": "Webinars",
+     "url": "https://www.rff.org/events/webinars/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.rff.org/",
+   "status": 200,
+   "final_url": "https://www.rff.org/",
+   "title": "Resources for the Future\u2014Healthy Environment, Thriving Economy",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rff.org/events/"
+    },
+    {
+     "text": "Watch Now | Climate Change and the Financial Sector \n \n     ",
+     "url": "https://www.rff.org/events/webinars/climate-change-and-the-financial-sector/"
+    },
+    {
+     "text": "Watch Now | Evaluating the Effectiveness of Local, Regional,",
+     "url": "https://www.rff.org/events/webinars/resilient-energy-economies-evaluating-the-effectiveness-of-local-regional-and-federal-efforts-to-support-fossil-fuel-dependent-communities/"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.rff.org/events/all-events/"
+    },
+    {
+     "text": "Policy Leadership Series",
+     "url": "https://www.rff.org/events/pls/"
+    },
+    {
+     "text": "RFF Live",
+     "url": "https://www.rff.org/events/rff-live/"
+    },
+    {
+     "text": "Webinars",
+     "url": "https://www.rff.org/events/webinars/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.rff.org/events/",
+   "status": 200,
+   "final_url": "https://www.rff.org/events/",
+   "title": "Events",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rff.org/events/"
+    },
+    {
+     "text": "Resilient Energy Economies | Evaluating the Effectiveness of",
+     "url": "https://www.rff.org/events/webinars/resilient-energy-economies-evaluating-the-effectiveness-of-local-regional-and-federal-efforts-to-support-fossil-fuel-dependent-communities/"
+    },
+    {
+     "text": "Climate Change and the Financial Sector \n \n                O",
+     "url": "https://www.rff.org/events/webinars/climate-change-and-the-financial-sector/"
+    },
+    {
+     "text": "Resilient Energy Economies | Public Finances in Fossil Fuel ",
+     "url": "https://www.rff.org/events/webinars/resilient-energy-economies-public-finances-in-fossil-fuel-communities-strategies-for-fiscal-resilience/"
+    },
+    {
+     "text": "Conference",
+     "url": "https://www.rff.org/events/conferences/"
+    },
+    {
+     "text": "Energy Insights 2026",
+     "url": "https://www.rff.org/events/conferences/energy-insights-2026/"
+    },
+    {
+     "text": "EIEE Events \n \n            Convenings with RFF's European co",
+     "url": "https://www.rff.org/events/eiee-events/"
+    },
+    {
+     "text": "Exposure: Environmental Justice Series \n \n            Explor",
+     "url": "https://www.rff.org/events/environmental-justice-series/"
+    },
+    {
+     "text": "Policy Leadership Series \n \n            Featuring research a",
+     "url": "https://www.rff.org/events/pls/"
+    },
+    {
+     "text": "Resources Radio Live \n \n            Recordings of RFF's Reso",
+     "url": "https://www.rff.org/events/resources-radio-live/"
+    },
+    {
+     "text": "RFF Live \n \n            Covering topics from RFF\u2019s research ",
+     "url": "https://www.rff.org/events/rff-live/"
+    },
+    {
+     "text": "Webinars \n \n            Assembling a small group of experts ",
+     "url": "https://www.rff.org/events/webinars/"
+    },
+    {
+     "text": "Workshops \n \n            Delving into specific areas of rese",
+     "url": "https://www.rff.org/events/workshops/"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.rff.org/events/all-events/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.rff.org/events/all-events/",
+   "status": 200,
+   "final_url": "https://www.rff.org/events/all-events/",
+   "title": "All Events",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rff.org/events/"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.rff.org/events/all-events/"
+    },
+    {
+     "text": "Policy Leadership Series",
+     "url": "https://www.rff.org/events/pls/"
+    },
+    {
+     "text": "RFF Live",
+     "url": "https://www.rff.org/events/rff-live/"
+    },
+    {
+     "text": "Webinars",
+     "url": "https://www.rff.org/events/webinars/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.rff.org/events/pls/",
+   "status": 200,
+   "final_url": "https://www.rff.org/events/pls/",
+   "title": "Policy Leadership Series",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rff.org/events/"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.rff.org/events/all-events/"
+    },
+    {
+     "text": "Policy Leadership Series",
+     "url": "https://www.rff.org/events/pls/"
+    },
+    {
+     "text": "RFF Live",
+     "url": "https://www.rff.org/events/rff-live/"
+    },
+    {
+     "text": "Webinars",
+     "url": "https://www.rff.org/events/webinars/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.rff.org/events/rff-live/",
+   "status": 200,
+   "final_url": "https://www.rff.org/events/rff-live/",
+   "title": "RFF Live",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rff.org/events/"
+    },
+    {
+     "text": "All Events",
+     "url": "https://www.rff.org/events/all-events/"
+    },
+    {
+     "text": "Policy Leadership Series",
+     "url": "https://www.rff.org/events/pls/"
+    },
+    {
+     "text": "RFF Live",
+     "url": "https://www.rff.org/events/rff-live/"
+    },
+    {
+     "text": "Webinars",
+     "url": "https://www.rff.org/events/webinars/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.rff.org/"
+}

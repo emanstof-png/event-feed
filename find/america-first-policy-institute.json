@@ -1,0 +1,61 @@
+{
+ "row": "6",
+ "name": "America First Policy Institute",
+ "seed_url": "https://americafirstpolicy.com/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:10Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15178b); www.bing.com 0 hits (200, 121661b); lite.duckduckgo.com 0 hits (202, 15190b)",
+ "probes": [
+  {
+   "url": "https://americafirstpolicy.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"G24LL+TglVmf1ecRxeVQpQ==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  },
+  {
+   "url": "https://americafirstpolicy.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"Q8BtHM1Vyr2vbMX/eE6uqg==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  },
+  {
+   "url": "https://americafirstpolicy.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"FgdW8WCtgwM4yibrkIZu2A==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://americafirstpolicy.com/events",
+   "status": 200,
+   "final_url": "https://americafirstpolicy.com/events",
+   "title": "One moment, please...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://americafirstpolicy.com/",
+   "status": 200,
+   "final_url": "https://americafirstpolicy.com/",
+   "title": "One moment, please...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://americafirstpolicy.com/events"
+}

@@ -1,0 +1,61 @@
+{
+ "row": "23",
+ "name": "Center for International Policy",
+ "seed_url": "https://internationalpolicy.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:12Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15192b); www.bing.com 0 hits (200, 129348b); lite.duckduckgo.com 0 hits (202, 15198b)",
+ "probes": [
+  {
+   "url": "https://internationalpolicy.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"kUYKYiiEqLyny8X2K2samg==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  },
+  {
+   "url": "https://internationalpolicy.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"UViYoT5PaW1rhLxX5CpbhA==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  },
+  {
+   "url": "https://internationalpolicy.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"epuQD7v1o5pDTjurhANyMA==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://internationalpolicy.org/events",
+   "status": 200,
+   "final_url": "https://internationalpolicy.org/events",
+   "title": "One moment, please...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://internationalpolicy.org/",
+   "status": 200,
+   "final_url": "https://internationalpolicy.org/",
+   "title": "One moment, please...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://internationalpolicy.org/events"
+}

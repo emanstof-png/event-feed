@@ -1,0 +1,219 @@
+{
+ "row": "132",
+ "name": "Center for Climate and Energy Solutions (C2ES)",
+ "seed_url": "https://c2es.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:22Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 119599b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.c2es.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.c2es.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html>\n  <head><script type=\"text/javascript\">(window.NREUM||(NREUM={})).init={\"privacy\":{\"cookies_enabled\":true},\"ajax\":{\"deny_list\":[\"bam.nr-data.net\"]},\"feature_flags\":[\"rum_v2\"],\"distributed_tracing\":{\"enabled\":true}};(window.NREUM||(NREUM={})).loader_config={\"agentID\":\"601277673"
+  },
+  {
+   "url": "https://www.c2es.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html>\n  <head><script type=\"text/javascript\">(window.NREUM||(NREUM={})).init={\"privacy\":{\"cookies_enabled\":true},\"ajax\":{\"deny_list\":[\"bam.nr-data.net\"]},\"feature_flags\":[\"rum_v2\"],\"distributed_tracing\":{\"enabled\":true}};(window.NREUM||(NREUM={})).loader_config={\"agentID\":\"601277673"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://c2es.org/events",
+   "status": 200,
+   "final_url": "https://www.c2es.org/events/",
+   "title": "Events - Center for Climate and Energy SolutionsCenter for Climate and Energy Solutions",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2Fevents%2F",
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2Fevents%2F&format=xml",
+    "https://www.c2es.org/wp-json/wp/v2/pages/15"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Beyond the Boom: Exploring C2ES\u2019s latest \u201cCloser Look\u201d on AI",
+     "url": "https://www.c2es.org/event/beyond-the-boom/"
+    },
+    {
+     "text": "Americans Agree: Corporate Climate Action Still Matters",
+     "url": "https://www.c2es.org/event/americans-agree-corporate-climate-action-still-matters/"
+    },
+    {
+     "text": "Is the United Nations Ready to Deal With Climate Tipping Poi",
+     "url": "https://www.c2es.org/event/is-the-united-nations-ready-to-deal-with-climate-tipping-points/"
+    },
+    {
+     "text": "Charging Ahead: The Economic Opportunity of America\u2019s Batter",
+     "url": "https://www.c2es.org/event/charging-ahead-the-economic-opportunity-of-americas-battery-belt/"
+    },
+    {
+     "text": "Extreme Heat and Beyond: Power Infrastructure for a More Dem",
+     "url": "https://www.c2es.org/event/extreme-heat-and-beyond/"
+    },
+    {
+     "text": "C2ES Scale-Up Summit",
+     "url": "https://www.c2es.org/event/c2es-scale-up-summit/"
+    },
+    {
+     "text": "American Made, Deployed Everywhere: How big is the market fo",
+     "url": "https://www.c2es.org/event/american-made-deployed-everywhere/"
+    },
+    {
+     "text": "Beyond Pledges: Methane as a Test Case for Two-Tier Multilat",
+     "url": "https://www.c2es.org/event/beyond-pledges-methane-as-a-test-case-for-two-tier-multilateralism/"
+    },
+    {
+     "text": "Invitation-Only: A Climate Week NYC Company-Investor Roundta",
+     "url": "https://www.c2es.org/event/invitation-only-a-climate-week-nyc-company-investor-roundtable/"
+    },
+    {
+     "text": "C2ES at Climate Week NYC 2026",
+     "url": "https://www.c2es.org/event/c2es-at-nyc-climate-week-2026/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.c2es.org/",
+   "status": 200,
+   "final_url": "https://www.c2es.org/",
+   "title": "Home Page - Center for Climate and Energy SolutionsCenter for Climate and Energy Solutions",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2F",
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2F&format=xml",
+    "https://www.c2es.org/wp-json/wp/v2/pages/4"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.c2es.org/events/"
+    },
+    {
+     "text": "Beyond the Boom: Exploring C2ES's latest \"Closer Look\" on AI",
+     "url": "https://www.c2es.org/event/beyond-the-boom/"
+    },
+    {
+     "text": "Americans Agree: Corporate Climate Action Still Matters",
+     "url": "https://www.c2es.org/event/americans-agree-corporate-climate-action-still-matters/"
+    },
+    {
+     "text": "Invitation-Only: A Climate Week NYC Company-Investor Roundta",
+     "url": "https://www.c2es.org/event/invitation-only-a-climate-week-nyc-company-investor-roundtable/"
+    },
+    {
+     "text": "Billion-Dollar Extreme Weather Events",
+     "url": "https://www.c2es.org/document/billion-dollar-extreme-weather-events/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.c2es.org/event/beyond-the-boom/",
+   "status": 200,
+   "final_url": "https://www.c2es.org/event/beyond-the-boom/",
+   "title": "Beyond the Boom: Exploring C2ES's latest \"Closer Look\" on AI Data Center and Clean Firm Power - Center for Climate and E",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2Fevent%2Fbeyond-the-boom%2F",
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2Fevent%2Fbeyond-the-boom%2F&format=xml",
+    "https://luma.com/beyond-the-boom?utm_source=C2ESEventPage"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.c2es.org/events/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.c2es.org/event/americans-agree-corporate-climate-action-still-matters/",
+   "status": 200,
+   "final_url": "https://www.c2es.org/event/americans-agree-corporate-climate-action-still-matters/",
+   "title": "Americans Agree: Corporate Climate Action Still Matters - Center for Climate and Energy SolutionsCenter for Climate and ",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2Fevent%2Famericans-agree-corporate-climate-action-still-matters%2F",
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2Fevent%2Famericans-agree-corporate-climate-action-still-matters%2F&format=xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.c2es.org/events/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.c2es.org/event/is-the-united-nations-ready-to-deal-with-climate-tipping-points/",
+   "status": 200,
+   "final_url": "https://www.c2es.org/event/is-the-united-nations-ready-to-deal-with-climate-tipping-points/",
+   "title": "Is the United Nations Ready to Deal With Climate Tipping Points? - Center for Climate and Energy SolutionsCenter for Cli",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2Fevent%2Fis-the-united-nations-ready-to-deal-with-climate-tipping-points%2F",
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2Fevent%2Fis-the-united-nations-ready-to-deal-with-climate-tipping-points%2F&format=xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.c2es.org/events/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.c2es.org/event/charging-ahead-the-economic-opportunity-of-americas-battery-belt/",
+   "status": 200,
+   "final_url": "https://www.c2es.org/event/charging-ahead-the-economic-opportunity-of-americas-battery-belt/",
+   "title": "Charging Ahead: The Economic Opportunity of America\u2019s Battery Belt - Center for Climate and Energy SolutionsCenter for C",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2Fevent%2Fcharging-ahead-the-economic-opportunity-of-americas-battery-belt%2F",
+    "https://www.c2es.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.c2es.org%2Fevent%2Fcharging-ahead-the-economic-opportunity-of-americas-battery-belt%2F&format=xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.c2es.org/events/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://c2es.org/events"
+}

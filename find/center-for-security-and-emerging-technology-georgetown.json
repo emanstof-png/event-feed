@@ -1,0 +1,389 @@
+{
+ "row": "114",
+ "name": "Center for Security and Emerging Technology (Georgetown)",
+ "seed_url": "https://cset.georgetown.edu/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:10Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 119560b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://cset.georgetown.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://cset.georgetown.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n  \n      <!DOCTYPE html>\n<html lang=\"en-US\" class=\"no-js\"> \n<head>\n\t<meta charset=\"UTF-8\" />\n\t<link href=\"https://cset.georgetown.edu/wp-content/themes/cset/images/favicon.ico\" rel=\"shortcut icon\">\n\t<meta name=\"HandheldFriendly\" content=\"true\">\n\t<meta name=\"MobileOptimized\" content=\"width\">\n\t<meta "
+  },
+  {
+   "url": "https://cset.georgetown.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n  \n      <!DOCTYPE html>\n<html lang=\"en-US\" class=\"no-js\"> \n<head>\n\t<meta charset=\"UTF-8\" />\n\t<link href=\"https://cset.georgetown.edu/wp-content/themes/cset/images/favicon.ico\" rel=\"shortcut icon\">\n\t<meta name=\"HandheldFriendly\" content=\"true\">\n\t<meta name=\"MobileOptimized\" content=\"width\">\n\t<meta "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cset.georgetown.edu/events",
+   "status": 200,
+   "final_url": "https://cset.georgetown.edu/events",
+   "title": "Events | Center for Security and Emerging Technology",
+   "dates": 20,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cset.georgetown.edu/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://cset.georgetown.edu/news"
+    },
+    {
+     "text": "Subscribe for News & Events",
+     "url": "https://cset.georgetown.edu/subscribe/"
+    },
+    {
+     "text": "Events",
+     "url": "https://cset.georgetown.edu/events?fwp_uape=future"
+    },
+    {
+     "text": "Unlocking S&T Insights",
+     "url": "https://cset.georgetown.edu/event/unlocking-st-insights/"
+    },
+    {
+     "text": "CyberAI  (12)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=cyberai"
+    },
+    {
+     "text": "Applications  (12)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=applications"
+    },
+    {
+     "text": "Compete  (7)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=compete"
+    },
+    {
+     "text": "China  (7)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=china"
+    },
+    {
+     "text": "Workforce  (6)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=workforce"
+    },
+    {
+     "text": "Investment  (6)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=investment"
+    },
+    {
+     "text": "International standing  (5)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=international-standing"
+    },
+    {
+     "text": "Hardware and compute  (5)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=hardware-and-compute"
+    },
+    {
+     "text": "AI Governance  (4)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=ai-governance"
+    },
+    {
+     "text": "Biotech  (3)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=biotech"
+    },
+    {
+     "text": "Talent  (2)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=talent"
+    },
+    {
+     "text": "Supply Chains  (2)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=supply-chains"
+    },
+    {
+     "text": "Peer Watch  (2)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=peer-watch"
+    },
+    {
+     "text": "Foundations  (1)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=foundations"
+    },
+    {
+     "text": "Data  (1)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_topic=data"
+    },
+    {
+     "text": "CSET Events  (51)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_event_type=cset-events"
+    },
+    {
+     "text": "Our Experts at Other Events  (2)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_event_type=our-experts-at-other-events"
+    },
+    {
+     "text": "Expert Testimony  (1)",
+     "url": "https://cset.georgetown.edu/events/?ep_filter_event_type=expert-testimony"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://cset.georgetown.edu/events/?event_type=upcoming"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://cset.georgetown.edu/events/?event_type=past"
+    },
+    {
+     "text": "The New Bio Frontier",
+     "url": "https://cset.georgetown.edu/event/the-new-bio-frontier/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://cset.georgetown.edu/",
+   "status": 200,
+   "final_url": "https://cset.georgetown.edu/",
+   "title": "CSET | Center for Security and Emerging Technology",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cset.georgetown.edu/feed/",
+    "https://cset.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcset.georgetown.edu%2F",
+    "https://cset.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcset.georgetown.edu%2F&format=xml",
+    "https://cset.georgetown.edu/wp-json/wp/v2/pages/27"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://cset.georgetown.edu/news"
+    },
+    {
+     "text": "Subscribe for News & Events",
+     "url": "https://cset.georgetown.edu/subscribe/"
+    },
+    {
+     "text": "Events",
+     "url": "https://cset.georgetown.edu/events?fwp_uape=future"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://cset.georgetown.edu/news",
+   "status": 200,
+   "final_url": "https://cset.georgetown.edu/news",
+   "title": "News | Center for Security and Emerging Technology",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cset.georgetown.edu/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://cset.georgetown.edu/news"
+    },
+    {
+     "text": "Subscribe for News & Events",
+     "url": "https://cset.georgetown.edu/subscribe/"
+    },
+    {
+     "text": "Events",
+     "url": "https://cset.georgetown.edu/events?fwp_uape=future"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://cset.georgetown.edu/subscribe/",
+   "status": 200,
+   "final_url": "https://cset.georgetown.edu/subscribe/",
+   "title": "Subscribe | Center for Security and Emerging Technology",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cset.georgetown.edu/feed/",
+    "https://cset.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcset.georgetown.edu%2Fsubscribe%2F",
+    "https://cset.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcset.georgetown.edu%2Fsubscribe%2F&format=xml",
+    "https://cset.georgetown.edu/wp-json/wp/v2/pages/1287"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://cset.georgetown.edu/news"
+    },
+    {
+     "text": "Events",
+     "url": "https://cset.georgetown.edu/events?fwp_uape=future"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://cset.georgetown.edu/events?fwp_uape=future",
+   "status": 200,
+   "final_url": "https://cset.georgetown.edu/events?fwp_uape=future",
+   "title": "Events | Center for Security and Emerging Technology",
+   "dates": 20,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cset.georgetown.edu/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://cset.georgetown.edu/news"
+    },
+    {
+     "text": "Subscribe for News & Events",
+     "url": "https://cset.georgetown.edu/subscribe/"
+    },
+    {
+     "text": "Events",
+     "url": "https://cset.georgetown.edu/events?fwp_uape=future"
+    },
+    {
+     "text": "Unlocking S&T Insights",
+     "url": "https://cset.georgetown.edu/event/unlocking-st-insights/"
+    },
+    {
+     "text": "CyberAI  (12)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=cyberai"
+    },
+    {
+     "text": "Applications  (12)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=applications"
+    },
+    {
+     "text": "Compete  (7)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=compete"
+    },
+    {
+     "text": "China  (7)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=china"
+    },
+    {
+     "text": "Workforce  (6)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=workforce"
+    },
+    {
+     "text": "Investment  (6)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=investment"
+    },
+    {
+     "text": "International standing  (5)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=international-standing"
+    },
+    {
+     "text": "Hardware and compute  (5)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=hardware-and-compute"
+    },
+    {
+     "text": "AI Governance  (4)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=ai-governance"
+    },
+    {
+     "text": "Biotech  (3)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=biotech"
+    },
+    {
+     "text": "Talent  (2)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=talent"
+    },
+    {
+     "text": "Supply Chains  (2)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=supply-chains"
+    },
+    {
+     "text": "Peer Watch  (2)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=peer-watch"
+    },
+    {
+     "text": "Foundations  (1)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=foundations"
+    },
+    {
+     "text": "Data  (1)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_topic=data"
+    },
+    {
+     "text": "CSET Events  (51)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_event_type=cset-events"
+    },
+    {
+     "text": "Our Experts at Other Events  (2)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_event_type=our-experts-at-other-events"
+    },
+    {
+     "text": "Expert Testimony  (1)",
+     "url": "https://cset.georgetown.edu/events?ep_filter_event_type=expert-testimony"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://cset.georgetown.edu/events/?event_type=upcoming"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://cset.georgetown.edu/events/?event_type=past"
+    },
+    {
+     "text": "The New Bio Frontier",
+     "url": "https://cset.georgetown.edu/event/the-new-bio-frontier/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://cset.georgetown.edu/event/unlocking-st-insights/",
+   "status": 200,
+   "final_url": "https://cset.georgetown.edu/event/unlocking-st-insights/",
+   "title": "Unlocking S&T Insights | Center for Security and Emerging Technology",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cset.georgetown.edu/feed/",
+    "https://cset.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcset.georgetown.edu%2Fevent%2Funlocking-st-insights%2F",
+    "https://cset.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcset.georgetown.edu%2Fevent%2Funlocking-st-insights%2F&format=xml",
+    "https://cset.georgetown.edu/wp-json/wp/v2/event/25492"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/WaOLLIHkr5A?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://cset.georgetown.edu/news"
+    },
+    {
+     "text": "Subscribe for News & Events",
+     "url": "https://cset.georgetown.edu/subscribe/"
+    },
+    {
+     "text": "Events",
+     "url": "https://cset.georgetown.edu/events?fwp_uape=future"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://cset.georgetown.edu/events"
+}

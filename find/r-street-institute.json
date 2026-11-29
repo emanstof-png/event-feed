@@ -1,0 +1,211 @@
+{
+ "row": "82",
+ "name": "R Street Institute",
+ "seed_url": "https://rstreet.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:49Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 128602b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.rstreet.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.rstreet.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n    <meta charset=\"UTF-8\">\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventLi"
+  },
+  {
+   "url": "https://www.rstreet.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n    <meta charset=\"UTF-8\">\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventLi"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://rstreet.org/events",
+   "status": 200,
+   "final_url": "https://www.rstreet.org/events/",
+   "title": "Events - R Street Institute",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.rstreet.org/feed/"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Holiday Ales & Liberty Tales 2026",
+     "url": "https://www.rstreet.org/events/holiday-ales-liberty-tales-2026/"
+    },
+    {
+     "text": "Scoring the States: Policy Approaches to Primaries, Politica",
+     "url": "https://www.rstreet.org/events/scoring-the-states-policy-approaches-to-primaries-political-speech-and-election-security/"
+    },
+    {
+     "text": "Coffee, Croissants, and Clean Slate: A Preview of 2027 Polic",
+     "url": "https://www.rstreet.org/events/coffee-croissants-and-clean-slate-a-preview-of-2027-policy-in-maryland/"
+    },
+    {
+     "text": "Caught on Camera: A Candid Conversation on Public Safety, Pr",
+     "url": "https://www.rstreet.org/events/caught-on-camera-a-candid-conversation-on-public-safety-privacy-and-police-surveillance/"
+    },
+    {
+     "text": "Foreign Threats to Free Speech and Domestic Policy Responses",
+     "url": "https://www.rstreet.org/events/foreign-threats-to-free-speech-and-domestic-policy-responses/"
+    },
+    {
+     "text": "Powering North Carolina: Energy Policy Reception",
+     "url": "https://www.rstreet.org/events/powering-north-carolina-energy-policy-reception/"
+    },
+    {
+     "text": "AI and the American Workforce: A Briefing on the Future of W",
+     "url": "https://www.rstreet.org/events/ai-and-the-american-workforce-a-briefing-on-the-future-of-work/"
+    },
+    {
+     "text": "Access to Recovery: A Happy Hour on MOUD Policy",
+     "url": "https://www.rstreet.org/events/access-to-recovery-a-happy-hour-on-moud-policy/"
+    },
+    {
+     "text": "Agents, Assistants and Awareness Raisers: Next Steps for AI ",
+     "url": "https://www.rstreet.org/events/agents-assistants-and-awareness-raisers-next-steps-for-ai-in-think-tank-comms/"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.rstreet.org/",
+   "status": 200,
+   "final_url": "https://www.rstreet.org/",
+   "title": "Home - R Street Institute",
+   "dates": 30,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.rstreet.org/feed/"
+   ],
+   "iframes": [
+    "about:blank",
+    "https://www.youtube.com/embed/8uCZfHeKZ4k?feature=oembed",
+    "https://embed.podcasts.apple.com/us/podcast/red-tape/id1687562617"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rstreet.org/events/"
+    },
+    {
+     "text": "Holiday Ales & Liberty Tales 2026",
+     "url": "https://www.rstreet.org/events/holiday-ales-liberty-tales-2026/"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.rstreet.org/events/holiday-ales-liberty-tales-2026/",
+   "status": 200,
+   "final_url": "https://www.rstreet.org/events/holiday-ales-liberty-tales-2026/",
+   "title": "Holiday Ales & Liberty Tales 2026 - R Street Institute",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.rstreet.org/feed/",
+    "https://luma.com/rsi-holidays-2026"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rstreet.org/events/"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.rstreet.org/events/scoring-the-states-policy-approaches-to-primaries-political-speech-and-election-security/",
+   "status": 200,
+   "final_url": "https://www.rstreet.org/events/scoring-the-states-policy-approaches-to-primaries-political-speech-and-election-security/",
+   "title": "Scoring the States: Policy Approaches to Primaries, Political Speech, and Election Security - R Street Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.rstreet.org/feed/"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/S9HPEN2v2QE?feature=oembed",
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rstreet.org/events/"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.rstreet.org/events/coffee-croissants-and-clean-slate-a-preview-of-2027-policy-in-maryland/",
+   "status": 200,
+   "final_url": "https://www.rstreet.org/events/coffee-croissants-and-clean-slate-a-preview-of-2027-policy-in-maryland/",
+   "title": "Coffee, Croissants, and Clean Slate: A Preview of 2027 Policy in Maryland - R Street Institute",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.rstreet.org/feed/"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rstreet.org/events/"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.rstreet.org/events/caught-on-camera-a-candid-conversation-on-public-safety-privacy-and-police-surveillance/",
+   "status": 200,
+   "final_url": "https://www.rstreet.org/events/caught-on-camera-a-candid-conversation-on-public-safety-privacy-and-police-surveillance/",
+   "title": "Caught on Camera: A Candid Conversation on Public Safety, Privacy, and Police Surveillance - R Street Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.rstreet.org/feed/"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/cmKg8p9BAtg?feature=oembed",
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.rstreet.org/events/"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.rstreet.org/"
+}

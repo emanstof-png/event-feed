@@ -1,0 +1,356 @@
+{
+ "row": "97",
+ "name": "Michael V. Hayden Center (GMU)",
+ "seed_url": "https://haydencenter.gmu.edu",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:59Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133492b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://haydencenter.gmu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 1,
+   "head": "{\"events\":[{\"id\":2222,\"global_id\":\"haydencenter.gmu.edu?id=2222\",\"global_id_lineage\":[\"haydencenter.gmu.edu?id=2222\"],\"author\":\"4\",\"status\":\"publish\",\"date\":\"2026-11-23 19:17:09\",\"date_utc\":\"2026-11-23 19:17:09\",\"modified\":\"2026-11-23 20:20:19\",\"modified_utc\":\"2026-11-23 20:20:19\",\"url\":\"https:\\/\\/h"
+  },
+  {
+   "url": "https://haydencenter.gmu.edu/events/?ical=1",
+   "status": 200,
+   "events": 1,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-// - ECPv6.18.4.1//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-ORIGINAL-URL:https://haydencenter.gmu.edu\r\nX-WR-CALDESC:Events for \r\nREFRESH-INTERVAL;VALUE=DURATION:PT1H\r\nX-Robots-Tag:noindex\r\nX-PUBLISHED-TTL:PT1H\r\nBEGIN:VTIMEZONE\r\nTZID:UTC\r\nBEGIN:STA"
+  },
+  {
+   "url": "https://haydencenter.gmu.edu/?ical=1",
+   "status": 200,
+   "events": 1,
+   "head": "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-// - ECPv6.18.4.1//NONSGML v1.0//EN\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\nX-ORIGINAL-URL:https://haydencenter.gmu.edu\r\nX-WR-CALDESC:Events for \r\nREFRESH-INTERVAL;VALUE=DURATION:PT1H\r\nX-Robots-Tag:noindex\r\nX-PUBLISHED-TTL:PT1H\r\nBEGIN:VTIMEZONE\r\nTZID:UTC\r\nBEGIN:STA"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://haydencenter.gmu.edu",
+   "status": 200,
+   "final_url": "https://haydencenter.gmu.edu/",
+   "title": "Michael V. Hayden Center for Intelligence, Policy, and International Security",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://haydencenter.gmu.edu/feed/",
+    "https://haydencenter.gmu.edu/comments/feed/",
+    "https://haydencenter.gmu.edu/events/?ical=1",
+    "https://haydencenter.gmu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fhaydencenter.gmu.edu%2F",
+    "https://haydencenter.gmu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fhaydencenter.gmu.edu%2F&format=xml",
+    "https://haydencenter.gmu.edu/wp-content/themes/gmuj-wordpress-theme-mason-twentytwenty-child/css/block-rss.css?ver=1795909161",
+    "https://haydencenter.gmu.edu/wp-json/wp/v2/pages/49",
+    "https://haydencenter.gmu.edu/wp-json/tribe/tickets/v1/",
+    "https://haydencenter.gmu.edu/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/6HlG2Bjlc6o?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.gmu.edu/today-mason"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://haydencenter.gmu.edu/category/news/"
+    },
+    {
+     "text": "Event Calendar",
+     "url": "https://haydencenter.gmu.edu/events/"
+    },
+    {
+     "text": "Event Recap. \u201cSusan Gordon: A Life in Intelligence\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/12/21/event-recap-susan-gordon-a-life-in-intelligence/"
+    },
+    {
+     "text": "Event Recap. \u201cNew Term, New Challenges: National Security in",
+     "url": "https://haydencenter.gmu.edu/2024/12/21/event-recap-new-term-new-challenges-national-security-in-the-trump-administration/"
+    },
+    {
+     "text": "EVENT RECAP. \u201cWAR GAME.\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/10/31/event-recap-war-game/"
+    },
+    {
+     "text": "EVENT RECAP. \u201cOCTOBER 7TH FALLOUT: ONE YEAR LATER\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/10/22/hamas-and-israel-hayden-center-panelists-consider-the-aftermath-of-october-7/"
+    },
+    {
+     "text": "EVENT RECAP. \u201cJACK LIVE.\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/05/22/event-recap-jack-live/"
+    },
+    {
+     "text": "",
+     "url": "https://haydencenter.gmu.edu/event/good-morning-mr-president-a-peek-inside-the-presidents-daily-brief/"
+    },
+    {
+     "text": "",
+     "url": "https://www.c-span.org/program/public-affairs-event/washington-post-columnist-david-ignatius-discusses-the-us-intelligence-community/686192"
+    },
+    {
+     "text": "CLICK HERE",
+     "url": "https://www.c-span.org/program/public-affairs-event/washington-post-columnist-david-ignatius-on-the-us-intelligence-community/686192"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://www.gmu.edu/today-mason",
+   "status": 200,
+   "final_url": "https://www.gmu.edu/calendar",
+   "title": "Today at Mason | George Mason University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://www.gmu.edu/academics/undergraduate-programs"
+    },
+    {
+     "text": "Honors College",
+     "url": "https://www.gmu.edu/academics/undergraduate-programs/honors-college"
+    },
+    {
+     "text": "Undergraduate Research",
+     "url": "https://www.gmu.edu/academics/undergraduate-programs/undergraduate-research"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://www.gmu.edu/academics/graduate-programs"
+    },
+    {
+     "text": "SMSC Academic Programs",
+     "url": "https://www.gmu.edu/academics/smithsonian-mason-school-conservation/smsc-academic-programs"
+    },
+    {
+     "text": "Pre-College Programs",
+     "url": "https://www.gmu.edu/pre-college-programs"
+    },
+    {
+     "text": "Student Events",
+     "url": "https://www.gmu.edu/calendar/student-events"
+    },
+    {
+     "text": "Prospective Student Events",
+     "url": "https://www.gmu.edu/calendar/prospective-students"
+    },
+    {
+     "text": "Faculty and Staff Events",
+     "url": "https://www.gmu.edu/calendar/faculty-staff"
+    },
+    {
+     "text": "Alumni Events",
+     "url": "https://www.gmu.edu/calendar/alumni"
+    },
+    {
+     "text": "Eaglebank Arena",
+     "url": "https://www.gmu.edu/calendar/eaglebank"
+    },
+    {
+     "text": "Community Events",
+     "url": "https://www.gmu.edu/calendar/community"
+    }
+   ],
+   "platform": "drupal trumba",
+   "error": ""
+  },
+  {
+   "url": "https://haydencenter.gmu.edu/category/news/",
+   "status": 200,
+   "final_url": "https://haydencenter.gmu.edu/category/news/",
+   "title": "News",
+   "dates": 31,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://haydencenter.gmu.edu/feed/",
+    "https://haydencenter.gmu.edu/comments/feed/",
+    "https://haydencenter.gmu.edu/events/?ical=1",
+    "https://haydencenter.gmu.edu/category/news/feed/",
+    "https://haydencenter.gmu.edu/wp-content/themes/gmuj-wordpress-theme-mason-twentytwenty-child/css/block-rss.css?ver=1795906052",
+    "https://haydencenter.gmu.edu/wp-json/wp/v2/categories/3",
+    "https://haydencenter.gmu.edu/wp-json/tribe/tickets/v1/",
+    "https://haydencenter.gmu.edu/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.gmu.edu/today-mason"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://haydencenter.gmu.edu/category/news/"
+    },
+    {
+     "text": "Event Calendar",
+     "url": "https://haydencenter.gmu.edu/events/"
+    },
+    {
+     "text": "Event Recap. \u201cSusan Gordon: A Life in Intelligence\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/12/21/event-recap-susan-gordon-a-life-in-intelligence/"
+    },
+    {
+     "text": "Event Recap. \u201cNew Term, New Challenges: National Security in",
+     "url": "https://haydencenter.gmu.edu/2024/12/21/event-recap-new-term-new-challenges-national-security-in-the-trump-administration/"
+    },
+    {
+     "text": "EVENT RECAP. \u201cWAR GAME.\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/10/31/event-recap-war-game/"
+    },
+    {
+     "text": "EVENT RECAP. \u201cOCTOBER 7TH FALLOUT: ONE YEAR LATER\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/10/22/hamas-and-israel-hayden-center-panelists-consider-the-aftermath-of-october-7/"
+    },
+    {
+     "text": "EVENT RECAP. \u201cJACK LIVE.\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/05/22/event-recap-jack-live/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://haydencenter.gmu.edu/events/",
+   "status": 200,
+   "final_url": "https://haydencenter.gmu.edu/events/",
+   "title": "Events from December 3",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Good Morning, Mr. President! A Peek Inside the President&#8217;s Daily Brief",
+     "start": "2026-12-03T19:00:00+00:00",
+     "url": "https://haydencenter.gmu.edu/event/good-morning-mr-president-a-peek-inside-the-presidents-daily-brief/"
+    }
+   ],
+   "hints": [
+    "https://haydencenter.gmu.edu/feed/",
+    "https://haydencenter.gmu.edu/comments/feed/",
+    "https://haydencenter.gmu.edu/events/?ical=1",
+    "https://haydencenter.gmu.edu/events/feed/",
+    "https://haydencenter.gmu.edu/wp-content/themes/gmuj-wordpress-theme-mason-twentytwenty-child/css/block-rss.css?ver=1795907223",
+    "https://haydencenter.gmu.edu/wp-json/tribe/tickets/v1/",
+    "https://haydencenter.gmu.edu/wp-json/tribe/events/v1/",
+    "webcal://haydencenter.gmu.edu/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://haydencenter.gmu.edu/events/list/?ical=1",
+    "https://haydencenter.gmu.edu/events/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.gmu.edu/today-mason"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://haydencenter.gmu.edu/category/news/"
+    },
+    {
+     "text": "Event Calendar",
+     "url": "https://haydencenter.gmu.edu/events/"
+    },
+    {
+     "text": "List",
+     "url": "https://haydencenter.gmu.edu/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://haydencenter.gmu.edu/events/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://haydencenter.gmu.edu/events/today/"
+    },
+    {
+     "text": "",
+     "url": "https://haydencenter.gmu.edu/events/list/?eventDisplay=past"
+    },
+    {
+     "text": "Good Morning, Mr. President! A Peek Inside the President\u2019s D",
+     "url": "https://haydencenter.gmu.edu/event/good-morning-mr-president-a-peek-inside-the-presidents-daily-brief/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fhaydencenter.gmu.edu%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://haydencenter.gmu.edu/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://haydencenter.gmu.edu/events/list/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://haydencenter.gmu.edu/events/list/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events",
+   "error": ""
+  },
+  {
+   "url": "https://haydencenter.gmu.edu/2024/12/21/event-recap-susan-gordon-a-life-in-intelligence/",
+   "status": 200,
+   "final_url": "https://haydencenter.gmu.edu/2024/12/21/event-recap-susan-gordon-a-life-in-intelligence/",
+   "title": "Event Recap. \u201cSusan Gordon: A Life in Intelligence\u201d",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://haydencenter.gmu.edu/feed/",
+    "https://haydencenter.gmu.edu/comments/feed/",
+    "https://haydencenter.gmu.edu/events/?ical=1",
+    "https://haydencenter.gmu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fhaydencenter.gmu.edu%2F2024%2F12%2F21%2Fevent-recap-susan-gordon-a-life-in-intelligence%2F",
+    "https://haydencenter.gmu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fhaydencenter.gmu.edu%2F2024%2F12%2F21%2Fevent-recap-susan-gordon-a-life-in-intelligence%2F&format=xml",
+    "https://haydencenter.gmu.edu/wp-content/themes/gmuj-wordpress-theme-mason-twentytwenty-child/css/block-rss.css?ver=1795909199",
+    "https://haydencenter.gmu.edu/wp-json/wp/v2/posts/1969",
+    "https://haydencenter.gmu.edu/wp-json/tribe/tickets/v1/",
+    "https://haydencenter.gmu.edu/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Calendar",
+     "url": "https://www.gmu.edu/today-mason"
+    },
+    {
+     "text": "News & Events",
+     "url": "https://haydencenter.gmu.edu/category/news/"
+    },
+    {
+     "text": "Event Calendar",
+     "url": "https://haydencenter.gmu.edu/events/"
+    },
+    {
+     "text": "Event Recap. \u201cNew Term, New Challenges: National Security in",
+     "url": "https://haydencenter.gmu.edu/2024/12/21/event-recap-new-term-new-challenges-national-security-in-the-trump-administration/"
+    },
+    {
+     "text": "EVENT RECAP. \u201cWAR GAME.\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/10/31/event-recap-war-game/"
+    },
+    {
+     "text": "EVENT RECAP. \u201cOCTOBER 7TH FALLOUT: ONE YEAR LATER\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/10/22/hamas-and-israel-hayden-center-panelists-consider-the-aftermath-of-october-7/"
+    },
+    {
+     "text": "EVENT RECAP. \u201cJACK LIVE.\u201d",
+     "url": "https://haydencenter.gmu.edu/2024/05/22/event-recap-jack-live/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://haydencenter.gmu.edu/category/news/"
+}

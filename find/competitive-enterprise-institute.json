@@ -1,0 +1,266 @@
+{
+ "row": "117",
+ "name": "Competitive Enterprise Institute",
+ "seed_url": "https://cei.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:12Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130417b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://cei.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://cei.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://cei.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cei.org/events",
+   "status": 200,
+   "final_url": "https://cei.org/events/",
+   "title": "Events - Competitive Enterprise Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cei.org/feed/",
+    "https://cei.org/wp-json/wp/v2/pages/84306"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://cei.org/events"
+    },
+    {
+     "text": "",
+     "url": "https://cei.org/event/cei-summit-sedona/"
+    },
+    {
+     "text": "NYC Luncheon feat. John Berlau & Jeremy Nighohossian",
+     "url": "https://cei.org/event/nyc-luncheon-feat-john-berlau-jeremy-nighohossian/"
+    },
+    {
+     "text": "2027 Julian L. Simon Award Dinner",
+     "url": "https://cei.org/event/2027-julian-l-simon-award-dinner/"
+    },
+    {
+     "text": "Alfred E. Kahn Discussion feat. Rep. Scott Franklin",
+     "url": "https://cei.org/event/alfred-e-kahn-discussion-feat-rep-scott-franklin/"
+    },
+    {
+     "text": "See More Upcoming Events",
+     "url": "https://cei.org/event/?event-status=future"
+    },
+    {
+     "text": "Alfred Kahn Discussion Series",
+     "url": "https://cei.org/event_types/alfred-kahn-discussion-series/"
+    },
+    {
+     "text": "Capitol Hill Briefings",
+     "url": "https://cei.org/event_types/capitol-hill-briefings/"
+    },
+    {
+     "text": "CEI On the Move",
+     "url": "https://cei.org/event_types/cei-on-the-move/"
+    },
+    {
+     "text": "CEI Summit",
+     "url": "https://cei.org/event_types/cei-summit/"
+    },
+    {
+     "text": "Julian L. Simon Memorial Award Dinner",
+     "url": "https://cei.org/event_types/cei-annual-dinner/"
+    },
+    {
+     "text": "Online Events",
+     "url": "https://cei.org/event_types/online-event/"
+    },
+    {
+     "text": "Public Appearances",
+     "url": "https://cei.org/event_types/public-appearances/"
+    },
+    {
+     "text": "Book Forum: The Civilization of Commerce feat. Samuel Gregg",
+     "url": "https://cei.org/event/book-forum-the-civilization-of-commerce-feat-samuel-gregg/"
+    },
+    {
+     "text": "Reception: Free the Economy Podcast Turns 200",
+     "url": "https://cei.org/event/reception-free-the-economy-podcast-turns-200/"
+    },
+    {
+     "text": "NYC Luncheon feat. Brian Rankin",
+     "url": "https://cei.org/event/nyc-luncheon-feat-brian-rankin-2/"
+    },
+    {
+     "text": "See More Past Events",
+     "url": "https://cei.org/event/?event-status=past"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://cei.org/",
+   "status": 200,
+   "final_url": "https://cei.org/",
+   "title": "Competitive Enterprise Institute - Competitive Enterprise Institute",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cei.org/feed/",
+    "https://cei.org/wp-json/wp/v2/pages/5"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://cei.org/events"
+    },
+    {
+     "text": "All Events",
+     "url": "https://cei.org/events/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://cei.org/event/cei-summit-sedona/",
+   "status": 200,
+   "final_url": "https://cei.org/event/cei-summit-sedona/",
+   "title": "CEI Summit Sedona - Competitive Enterprise Institute",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cei.org/feed/",
+    "https://cei.org/wp-json/wp/v2/event/121473"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://cei.org/events"
+    },
+    {
+     "text": "All Events",
+     "url": "https://cei.org/events/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://cei.org/event/nyc-luncheon-feat-john-berlau-jeremy-nighohossian/",
+   "status": 200,
+   "final_url": "https://cei.org/event/nyc-luncheon-feat-john-berlau-jeremy-nighohossian/",
+   "title": "NYC Luncheon feat. John Berlau & Jeremy Nighohossian - Competitive Enterprise Institute",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cei.org/feed/",
+    "https://cei.org/wp-json/wp/v2/event/124009"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://cei.org/events"
+    },
+    {
+     "text": "All Events",
+     "url": "https://cei.org/events/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://cei.org/event/2027-julian-l-simon-award-dinner/",
+   "status": 200,
+   "final_url": "https://cei.org/event/2027-julian-l-simon-award-dinner/",
+   "title": "2027 Julian L. Simon Award Dinner - Competitive Enterprise Institute",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cei.org/feed/",
+    "https://cei.org/wp-json/wp/v2/event/123603"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://cei.org/events"
+    },
+    {
+     "text": "All Events",
+     "url": "https://cei.org/events/"
+    },
+    {
+     "text": "here",
+     "url": "https://www.marriott.com/event-reservations/reservation-link.mi?id=1792507250656&key=CORP&app=resvlink"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://cei.org/event/alfred-e-kahn-discussion-feat-rep-scott-franklin/",
+   "status": 200,
+   "final_url": "https://cei.org/event/alfred-e-kahn-discussion-feat-rep-scott-franklin/",
+   "title": "Alfred E. Kahn Discussion feat. Rep. Scott Franklin - Competitive Enterprise Institute",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://cei.org/feed/",
+    "https://cei.org/wp-json/wp/v2/event/123522"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://cei.org/events"
+    },
+    {
+     "text": "All Events",
+     "url": "https://cei.org/events/"
+    },
+    {
+     "text": "discussion series",
+     "url": "https://cei.org/alfred-e-kahn-discussion-series/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://cei.org/"
+}

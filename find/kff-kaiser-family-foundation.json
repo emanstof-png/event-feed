@@ -1,0 +1,374 @@
+{
+ "row": "163",
+ "name": "KFF (Kaiser Family Foundation)",
+ "seed_url": "https://kff.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:43Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 127878b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.kff.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.kff.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" class=\"no-js\">\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n\t\t<script>(function(html){html.className = html.className.replace(/\\bno-js\\b/,'js')})(document.documentElement);</script>\n<meta name='robots' "
+  },
+  {
+   "url": "https://www.kff.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" class=\"no-js\">\n\t<head>\n\t\t<meta charset=\"UTF-8\" /><script type=\"text/javascript\">(window.NREUM||(NREUM={})).init={\"ajax\":{\"deny_list\":[\"bam.nr-data.net\"]},\"feature_flags\":[\"rum_v2\"]};(window.NREUM||(NREUM={})).loader_config={\"licenseKey\":\"1fa8b5b91a\",\"applicationID\""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://kff.org",
+   "status": 200,
+   "final_url": "https://www.kff.org/",
+   "title": "KFF - The independent source for health policy research, polling, and news.",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.kff.org/feed/",
+    "https://www.kff.org/comments/feed/",
+    "https://www.kff.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kff.org%2F",
+    "https://www.kff.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.kff.org%2F&format=xml",
+    "https://www.kff.org/wp-json/wp/v2/pages/526318"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Beyond the Data",
+     "url": "https://www.kff.org/series/beyond-the-data/"
+    },
+    {
+     "text": "The Monitor",
+     "url": "https://www.kff.org/series/the-monitor/"
+    },
+    {
+     "text": "The Business of Health Podcast with Chip Kahn",
+     "url": "https://www.kff.org/series/business-of-health/"
+    },
+    {
+     "text": "The Health Wonk Shop",
+     "url": "https://www.kff.org/series/health-wonk-shop/"
+    },
+    {
+     "text": "KFF Health Tracking Poll",
+     "url": "https://www.kff.org/series/health-tracking-poll/"
+    },
+    {
+     "text": "ACA Preventive Services Tracker",
+     "url": "https://www.kff.org/affordable-care-act/aca-preventive-services-tracker/"
+    },
+    {
+     "text": "Our Work",
+     "url": "https://www.kff.org/about-us/our-programs/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.kff.org/events/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kff.org/event/navigating-the-reproductive-health-landscape-findings-from-the-2026-kff-womens-health-survey/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kff.org/series/womens-health-survey/"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.kff.org/series/beyond-the-data/",
+   "status": 200,
+   "final_url": "https://www.kff.org/series/beyond-the-data/",
+   "title": "Beyond the Data: A Column by Dr. Drew Altman | KFF",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.kff.org/feed/",
+    "https://www.kff.org/comments/feed/",
+    "https://www.kff.org/series/beyond-the-data/feed/",
+    "https://www.kff.org/wp-json/wp/v2/series/579145466"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "The Monitor",
+     "url": "https://www.kff.org/series/the-monitor/"
+    },
+    {
+     "text": "The Business of Health Podcast with Chip Kahn",
+     "url": "https://www.kff.org/series/business-of-health/"
+    },
+    {
+     "text": "The Health Wonk Shop",
+     "url": "https://www.kff.org/series/health-wonk-shop/"
+    },
+    {
+     "text": "KFF Health Tracking Poll",
+     "url": "https://www.kff.org/series/health-tracking-poll/"
+    },
+    {
+     "text": "ACA Preventive Services Tracker",
+     "url": "https://www.kff.org/affordable-care-act/aca-preventive-services-tracker/"
+    },
+    {
+     "text": "Our Work",
+     "url": "https://www.kff.org/about-us/our-programs/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.kff.org/events/"
+    },
+    {
+     "text": "List",
+     "url": "https://www.kff.org/series/beyond-the-data/?view=list"
+    },
+    {
+     "text": "Grid",
+     "url": "https://www.kff.org/series/beyond-the-data/?view=grid"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.kff.org/series/the-monitor/",
+   "status": 200,
+   "final_url": "https://www.kff.org/series/the-monitor/",
+   "title": "The Monitor | KFF",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.kff.org/feed/",
+    "https://www.kff.org/comments/feed/",
+    "https://www.kff.org/series/the-monitor/feed/",
+    "https://www.kff.org/wp-json/wp/v2/series/579145371"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Beyond the Data",
+     "url": "https://www.kff.org/series/beyond-the-data/"
+    },
+    {
+     "text": "The Business of Health Podcast with Chip Kahn",
+     "url": "https://www.kff.org/series/business-of-health/"
+    },
+    {
+     "text": "The Health Wonk Shop",
+     "url": "https://www.kff.org/series/health-wonk-shop/"
+    },
+    {
+     "text": "KFF Health Tracking Poll",
+     "url": "https://www.kff.org/series/health-tracking-poll/"
+    },
+    {
+     "text": "ACA Preventive Services Tracker",
+     "url": "https://www.kff.org/affordable-care-act/aca-preventive-services-tracker/"
+    },
+    {
+     "text": "Our Work",
+     "url": "https://www.kff.org/about-us/our-programs/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.kff.org/events/"
+    },
+    {
+     "text": "List",
+     "url": "https://www.kff.org/series/the-monitor/?view=list"
+    },
+    {
+     "text": "Grid",
+     "url": "https://www.kff.org/series/the-monitor/?view=grid"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.kff.org/series/business-of-health/",
+   "status": 200,
+   "final_url": "https://www.kff.org/series/business-of-health/",
+   "title": "The Business of Health | KFF",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.kff.org/feed/",
+    "https://www.kff.org/comments/feed/",
+    "https://www.kff.org/series/business-of-health/feed/",
+    "https://www.kff.org/wp-json/wp/v2/series/579145729"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=en-US&autohide=2&wmode=transparent&listType=playlist&list=PLBfqBziFkXIcetPMIwNAciDurDOPes63V",
+    "https://embed.acast.com/69d9381eaf4db69e0df8e553?feed=true"
+   ],
+   "event_links": [
+    {
+     "text": "Beyond the Data",
+     "url": "https://www.kff.org/series/beyond-the-data/"
+    },
+    {
+     "text": "The Monitor",
+     "url": "https://www.kff.org/series/the-monitor/"
+    },
+    {
+     "text": "The Health Wonk Shop",
+     "url": "https://www.kff.org/series/health-wonk-shop/"
+    },
+    {
+     "text": "KFF Health Tracking Poll",
+     "url": "https://www.kff.org/series/health-tracking-poll/"
+    },
+    {
+     "text": "ACA Preventive Services Tracker",
+     "url": "https://www.kff.org/affordable-care-act/aca-preventive-services-tracker/"
+    },
+    {
+     "text": "Our Work",
+     "url": "https://www.kff.org/about-us/our-programs/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.kff.org/events/"
+    },
+    {
+     "text": "List",
+     "url": "https://www.kff.org/series/business-of-health/?view=list"
+    },
+    {
+     "text": "Grid",
+     "url": "https://www.kff.org/series/business-of-health/?view=grid"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://www.kff.org/series/health-wonk-shop/",
+   "status": 200,
+   "final_url": "https://www.kff.org/series/health-wonk-shop/",
+   "title": "Health Wonk Shop | KFF",
+   "dates": 15,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.kff.org/feed/",
+    "https://www.kff.org/comments/feed/",
+    "https://www.kff.org/series/health-wonk-shop/feed/",
+    "https://www.kff.org/wp-json/wp/v2/series/579145223"
+   ],
+   "iframes": [
+    "https://embed.acast.com/6238b4c3dc63710013be6018?bgColor=004b87&feed=true"
+   ],
+   "event_links": [
+    {
+     "text": "Beyond the Data",
+     "url": "https://www.kff.org/series/beyond-the-data/"
+    },
+    {
+     "text": "The Monitor",
+     "url": "https://www.kff.org/series/the-monitor/"
+    },
+    {
+     "text": "The Business of Health Podcast with Chip Kahn",
+     "url": "https://www.kff.org/series/business-of-health/"
+    },
+    {
+     "text": "KFF Health Tracking Poll",
+     "url": "https://www.kff.org/series/health-tracking-poll/"
+    },
+    {
+     "text": "ACA Preventive Services Tracker",
+     "url": "https://www.kff.org/affordable-care-act/aca-preventive-services-tracker/"
+    },
+    {
+     "text": "Our Work",
+     "url": "https://www.kff.org/about-us/our-programs/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.kff.org/events/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kff.org/event/how-unaffordable-is-health-care-and-what-can-we-do-about-it/"
+    },
+    {
+     "text": "",
+     "url": "https://www.kff.org/event/consolidation-and-integration-in-health-care-what-it-means-for-patients-payers-and-policy/"
+    },
+    {
+     "text": "2",
+     "url": "https://www.kff.org/series/health-wonk-shop/?query-0-page=2"
+    },
+    {
+     "text": "3",
+     "url": "https://www.kff.org/series/health-wonk-shop/?query-0-page=3"
+    },
+    {
+     "text": "12",
+     "url": "https://www.kff.org/series/health-wonk-shop/?query-0-page=12"
+    },
+    {
+     "text": "List",
+     "url": "https://www.kff.org/series/health-wonk-shop/?view=list"
+    },
+    {
+     "text": "Grid",
+     "url": "https://www.kff.org/series/health-wonk-shop/?view=grid"
+    },
+    {
+     "text": "Developments in Prescription Drug Pricing under the Second T",
+     "url": "https://www.kff.org/event/developments-in-prescription-drug-pricing-under-the-second-trump-administration/"
+    },
+    {
+     "text": "How Will States Implement Medicaid Work Requirements?",
+     "url": "https://www.kff.org/event/how-will-states-implement-medicaid-work-requirements/"
+    },
+    {
+     "text": "Understanding Fraud and Abuse in Medicaid",
+     "url": "https://www.kff.org/event/april-24-virtual-event-understanding-fraud-and-abuse-in-medicaid/"
+    },
+    {
+     "text": "What\u2019s Next for the Affordable Care Act?",
+     "url": "https://www.kff.org/event/feb-10-virtual-event-the-health-wonk-shop-whats-next-for-the-affordable-care-act/"
+    },
+    {
+     "text": "What the 2024 Election Could Mean for Health Coverage, Affor",
+     "url": "https://www.kff.org/event/oct-1-virtual-event-what-the-2024-election-could-mean-for-health-coverage-affordability-and-the-budget/"
+    },
+    {
+     "text": "Beyond Chevron \u2013 How the Court\u2019s Decision Will Change Health",
+     "url": "https://www.kff.org/event/july-25-virtual-event-beyond-chevron-how-the-courts-decision-will-change-health-policy-legislating-and-rulemaking/"
+    },
+    {
+     "text": "What\u2019s Behind the Buzz about Site-Neutral Payments?",
+     "url": "https://www.kff.org/event/june-17-web-event-the-health-wonk-shop-whats-behind-the-buzz-about-site-neutral-payments/"
+    },
+    {
+     "text": "Primary Care Check Up: Why It Can Be Hard to Get an Appointm",
+     "url": "https://www.kff.org/event/april-3-virtual-event-primary-care-check-up-why-it-can-be-hard-to-get-an-appointment-and-how-to-fix-it/"
+    }
+   ],
+   "platform": "wordpress hubspot",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.kff.org/series/health-wonk-shop/"
+}

@@ -1,0 +1,286 @@
+{
+ "row": "148",
+ "name": "Georgetown Institute for Women, Peace and Security",
+ "seed_url": "https://giwps.georgetown.edu/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:33Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 135252b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://giwps.georgetown.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://giwps.georgetown.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js ok-to-alert\"\n\tlang=\"en-US\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"google\" value=\"notranslate\">\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><script type=\"text/javascript\">(window.NREUM||(NREUM={})).init={\"ajax\":{\"deny_list\":[\"bam.nr-data.net\"]},\"feat"
+  },
+  {
+   "url": "https://giwps.georgetown.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js ok-to-alert\"\n\tlang=\"en-US\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"google\" value=\"notranslate\">\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"><script type=\"text/javascript\">(window.NREUM||(NREUM={})).init={\"ajax\":{\"deny_list\":[\"bam.nr-data.net\"]},\"feat"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://giwps.georgetown.edu/events",
+   "status": 200,
+   "final_url": "https://giwps.georgetown.edu/events/",
+   "title": "Events - Georgetown Institute for Women, Peace and Security",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Meet the Moment: Yemen at a Crossroads",
+     "url": "https://giwps.georgetown.edu/events/meet-the-moment-yemen-at-a-crossroads/"
+    },
+    {
+     "text": "Open Wide the Doors: A Poetry Evening Honoring Mahvash Sabet",
+     "url": "https://giwps.georgetown.edu/events/open-wide-the-doors-a-poetry-evening-honoring-mahvash-sabet/"
+    },
+    {
+     "text": "Security and Defense in Ukraine: The Role of Women in War",
+     "url": "https://giwps.georgetown.edu/events/security-and-defense-in-ukraine-the-role-of-women-in-war/"
+    },
+    {
+     "text": "A Film Screening and Discussion about Wartime Sexual Violenc",
+     "url": "https://giwps.georgetown.edu/events/a-film-screening-and-discussion-about-wartime-sexual-violence-in-ethiopia/"
+    },
+    {
+     "text": "Meet the Moment:\u00a0What\u2019s at Stake if the U.S. Abandons Ukrain",
+     "url": "https://giwps.georgetown.edu/events/meet-the-moment-whats-at-stake-if-the-u-s-abandons-ukraine/"
+    },
+    {
+     "text": "I Choose My Beginning: A Conversation with Nadia Murad",
+     "url": "https://giwps.georgetown.edu/events/i-choose-my-beginning-a-conversation-with-nadia-murad/"
+    },
+    {
+     "text": "Six Years On: Women and the Renewed Crisis in Tigray",
+     "url": "https://giwps.georgetown.edu/events/six-years-on-women-and-the-renewed-crisis-in-tigray/"
+    },
+    {
+     "text": "Centering Women, Peace and Security in Critical Crises: Shif",
+     "url": "https://giwps.georgetown.edu/events/centering-wps-in-critical-crises-sudan-yemen-and-haiti/"
+    },
+    {
+     "text": "The 2026 Hillary Rodham Clinton Awards Ceremony\u00a0For Advancin",
+     "url": "https://giwps.georgetown.edu/events/the-2026-hillary-rodham-clinton-awards-ceremony-for-advancing-women-in-peace-and-security/"
+    },
+    {
+     "text": "Geneva Peace Forum: Scaling the Formal Impact of Women\u2019s Eng",
+     "url": "https://giwps.georgetown.edu/events/geneva-peace-forum-scaling-the-formalimpact-of-womens-engagement/"
+    },
+    {
+     "text": "Women and the Changing Landscape of Regional Mediation:",
+     "url": "https://giwps.georgetown.edu/events/women-and-the-changing-landscape-of-regional-mediation/"
+    },
+    {
+     "text": "Meet the Moment:\u00a0Atrocity Prevention, Response, and Recovery",
+     "url": "https://giwps.georgetown.edu/events/meet-the-moment-atrocity-prevention-response-and-recovery-in-sudan/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://giwps.georgetown.edu/",
+   "status": 200,
+   "final_url": "https://giwps.georgetown.edu/",
+   "title": "Homepage - Georgetown Institute for Women, Peace and Security",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Our Events",
+     "url": "https://giwps.georgetown.edu/events/"
+    },
+    {
+     "text": "All Events",
+     "url": "https://giwps.georgetown.edu/events"
+    },
+    {
+     "text": "Meet the Moment: Yemen at a Crossroads",
+     "url": "https://giwps.georgetown.edu/events/meet-the-moment-yemen-at-a-crossroads/"
+    },
+    {
+     "text": "Open Wide the Doors: A Poetry Evening Honoring Mahvash Sabet",
+     "url": "https://giwps.georgetown.edu/events/open-wide-the-doors-a-poetry-evening-honoring-mahvash-sabet/"
+    },
+    {
+     "text": "Climate Security and Environmental Resilience in Afghanistan",
+     "url": "https://giwps.georgetown.edu/resource/event-report-climate-security-and-environmental-resilience-in-afghanistan/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://giwps.georgetown.edu/events/meet-the-moment-yemen-at-a-crossroads/",
+   "status": 200,
+   "final_url": "https://giwps.georgetown.edu/events/meet-the-moment-yemen-at-a-crossroads/",
+   "title": "Meet the Moment: Yemen at a Crossroads - Georgetown Institute for Women, Peace and Security",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Our Events",
+     "url": "https://giwps.georgetown.edu/events/"
+    },
+    {
+     "text": "RSVP For This Virtual Event   (opens in new tab)",
+     "url": "https://secure.everyaction.com/9VfbBGsKH0quFtVDgJZqVg2"
+    },
+    {
+     "text": "All Events",
+     "url": "https://giwps.georgetown.edu/events"
+    },
+    {
+     "text": "Security and Defense in Ukraine: The Role of Women in War",
+     "url": "https://giwps.georgetown.edu/events/security-and-defense-in-ukraine-the-role-of-women-in-war/"
+    },
+    {
+     "text": "Open Wide the Doors: A Poetry Evening Honoring Mahvash Sabet",
+     "url": "https://giwps.georgetown.edu/events/open-wide-the-doors-a-poetry-evening-honoring-mahvash-sabet/"
+    },
+    {
+     "text": "A Film Screening and Discussion about Wartime Sexual Violenc",
+     "url": "https://giwps.georgetown.edu/events/a-film-screening-and-discussion-about-wartime-sexual-violence-in-ethiopia/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://giwps.georgetown.edu/events/open-wide-the-doors-a-poetry-evening-honoring-mahvash-sabet/",
+   "status": 200,
+   "final_url": "https://giwps.georgetown.edu/events/open-wide-the-doors-a-poetry-evening-honoring-mahvash-sabet/",
+   "title": "Open Wide the Doors: A Poetry Evening Honoring Mahvash Sabet - Georgetown Institute for Women, Peace and Security",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Our Events",
+     "url": "https://giwps.georgetown.edu/events/"
+    },
+    {
+     "text": "RSVP for this in-person event   (opens in new tab)",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSdFtpN9qO9iViEAEMNb92MHZ8uUOtXBR3M53iNbfS0USA193g/viewform"
+    },
+    {
+     "text": "All Events",
+     "url": "https://giwps.georgetown.edu/events"
+    },
+    {
+     "text": "Meet the Moment: Yemen at a Crossroads",
+     "url": "https://giwps.georgetown.edu/events/meet-the-moment-yemen-at-a-crossroads/"
+    },
+    {
+     "text": "Security and Defense in Ukraine: The Role of Women in War",
+     "url": "https://giwps.georgetown.edu/events/security-and-defense-in-ukraine-the-role-of-women-in-war/"
+    },
+    {
+     "text": "A Film Screening and Discussion about Wartime Sexual Violenc",
+     "url": "https://giwps.georgetown.edu/events/a-film-screening-and-discussion-about-wartime-sexual-violence-in-ethiopia/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://giwps.georgetown.edu/events/security-and-defense-in-ukraine-the-role-of-women-in-war/",
+   "status": 200,
+   "final_url": "https://giwps.georgetown.edu/events/security-and-defense-in-ukraine-the-role-of-women-in-war/",
+   "title": "Security and Defense in Ukraine: The Role of Women in War - Georgetown Institute for Women, Peace and Security",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Our Events",
+     "url": "https://giwps.georgetown.edu/events/"
+    },
+    {
+     "text": "RSVP for This Virtual Event  (opens in new tab)",
+     "url": "https://secure.everyaction.com/p1pZbijE_kK63_qo9eMvMA2"
+    },
+    {
+     "text": "All Events",
+     "url": "https://giwps.georgetown.edu/events"
+    },
+    {
+     "text": "Meet the Moment: Yemen at a Crossroads",
+     "url": "https://giwps.georgetown.edu/events/meet-the-moment-yemen-at-a-crossroads/"
+    },
+    {
+     "text": "Open Wide the Doors: A Poetry Evening Honoring Mahvash Sabet",
+     "url": "https://giwps.georgetown.edu/events/open-wide-the-doors-a-poetry-evening-honoring-mahvash-sabet/"
+    },
+    {
+     "text": "A Film Screening and Discussion about Wartime Sexual Violenc",
+     "url": "https://giwps.georgetown.edu/events/a-film-screening-and-discussion-about-wartime-sexual-violence-in-ethiopia/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://giwps.georgetown.edu/events/a-film-screening-and-discussion-about-wartime-sexual-violence-in-ethiopia/",
+   "status": 200,
+   "final_url": "https://giwps.georgetown.edu/events/a-film-screening-and-discussion-about-wartime-sexual-violence-in-ethiopia/",
+   "title": "A Film Screening and Discussion about Wartime Sexual Violence in Ethiopia - Georgetown Institute for Women, Peace and Se",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Our Events",
+     "url": "https://giwps.georgetown.edu/events/"
+    },
+    {
+     "text": "RSVP for This In-Person Event  (opens in new tab)",
+     "url": "https://secure.everyaction.com/DsmH9e8gBkGEHP5dMp3wwg2"
+    },
+    {
+     "text": "All Events",
+     "url": "https://giwps.georgetown.edu/events"
+    },
+    {
+     "text": "Meet the Moment: Yemen at a Crossroads",
+     "url": "https://giwps.georgetown.edu/events/meet-the-moment-yemen-at-a-crossroads/"
+    },
+    {
+     "text": "Security and Defense in Ukraine: The Role of Women in War",
+     "url": "https://giwps.georgetown.edu/events/security-and-defense-in-ukraine-the-role-of-women-in-war/"
+    },
+    {
+     "text": "Open Wide the Doors: A Poetry Evening Honoring Mahvash Sabet",
+     "url": "https://giwps.georgetown.edu/events/open-wide-the-doors-a-poetry-evening-honoring-mahvash-sabet/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://giwps.georgetown.edu/events"
+}

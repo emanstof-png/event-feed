@@ -1,0 +1,47 @@
+{
+ "row": "47",
+ "name": "Global Americans",
+ "seed_url": "https://globalamericans.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:26Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134372b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://globalamericans.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fwp-json%2Ftribe%2Fevents%2Fv1%2Fevents%3Fper_page%3D10&y=ipc:3.42.157.126:1795908377.879\"></meta></head></html>"
+  },
+  {
+   "url": "https://globalamericans.org/events/?ical=1",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fevents%2F%3Fical%3D1&y=ipc:3.42.157.126:1795908378.122\"></meta></head></html>"
+  },
+  {
+   "url": "https://globalamericans.org/?ical=1",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2F%3Fical%3D1&y=ipc:3.42.157.126:1795908378.363\"></meta></head></html>"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://globalamericans.org",
+   "status": 202,
+   "final_url": "https://globalamericans.org/",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://globalamericans.org"
+}

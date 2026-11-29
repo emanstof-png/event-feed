@@ -1,0 +1,52 @@
+{
+ "row": "3",
+ "name": "Advancing American Freedom",
+ "seed_url": "https://advancingamericanfreedom.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:09Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15176b); www.bing.com 0 hits (200, 129731b); lite.duckduckgo.com 0 hits (202, 15170b)",
+ "probes": [
+  {
+   "url": "https://advancingamericanfreedom.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://advancingamericanfreedom.com/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://advancingamericanfreedom.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><!-- This site was created in Webflow. https://webflow.com --><!-- Last Published: Sat Nov 28 2026 22:42:03 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain=\"advancingamericanfreedom.com\" data-wf-page=\"6a3d74d5d45b5ee5b438883c\" data-wf-site=\"6a3d74d3d45b5ee5b4388826\" lang"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://advancingamericanfreedom.com",
+   "status": 200,
+   "final_url": "https://advancingamericanfreedom.com/",
+   "title": "Advancing American Freedom - Advancing Freedom. Shaping the Future.",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://advancingamericanfreedom.com/memos/rss.xml",
+    "https://advancingamericanfreedom.com/press-releases/rss.xml",
+    "https://advancingamericanfreedom.com/news-blog/rss.xml",
+    "https://advancingamericanfreedom.com/policy/rss.xml",
+    "https://advancingamericanfreedom.com/legal-filings/rss.xml",
+    "https://advancingamericanfreedom.com/trackers/rss.xml"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "webflow [Webflow]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://advancingamericanfreedom.com"
+}

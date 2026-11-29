@@ -1,0 +1,426 @@
+{
+ "row": "45",
+ "name": "Georgetown Public Policy Institute",
+ "seed_url": "https://gppi.georgetown.edu",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:25Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122747b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://mccourt.georgetown.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://mccourt.georgetown.edu/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://mccourt.georgetown.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n\n\t<!-- This site is optimized with the Yoast SEO "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://gppi.georgetown.edu",
+   "status": 200,
+   "final_url": "https://mccourt.georgetown.edu/",
+   "title": "McCourt School of Public Policy - Georgetown University",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://mccourt.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmccourt.georgetown.edu%2F",
+    "https://mccourt.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmccourt.georgetown.edu%2F&format=xml",
+    "https://mccourt.georgetown.edu/wp-json/wp/v2/pages/11399"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://mccourt.georgetown.edu/news-events/"
+    },
+    {
+     "text": "News",
+     "url": "https://mccourt.georgetown.edu/news-events/news/"
+    },
+    {
+     "text": "Events",
+     "url": "https://mccourt.georgetown.edu/news-events/events/"
+    },
+    {
+     "text": "Policy Perspectives",
+     "url": "https://mccourt.georgetown.edu/news-events/policy-perspectives/"
+    },
+    {
+     "text": "McCourt Impacts",
+     "url": "https://mccourt.georgetown.edu/news-events/mccourt-impacts/"
+    },
+    {
+     "text": "Academic Programs",
+     "url": "https://mccourt.georgetown.edu/academics/"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://mccourt.georgetown.edu/joint-program-in-public-policy"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://mccourt.georgetown.edu/academics/graduate/"
+    },
+    {
+     "text": "Dual Degree Programs",
+     "url": "https://mccourt.georgetown.edu/academics/dual-degree/"
+    },
+    {
+     "text": "Admissions Events",
+     "url": "https://mccourt.georgetown.edu/admissions/events/"
+    },
+    {
+     "text": "Graduate programs",
+     "url": "https://mccourt.georgetown.edu/programs/graduate/"
+    },
+    {
+     "text": "Undergraduate program",
+     "url": "https://mccourt.georgetown.edu/joint-program-in-public-policy/"
+    },
+    {
+     "text": "Discover which program is right for you?",
+     "url": "https://mccourt.georgetown.edu/programs/graduate/which-program-is-right-for-you/"
+    },
+    {
+     "text": "What Happens When Public Transit Is Free? Philadelphia\u2019s Zer",
+     "url": "https://mccourt.georgetown.edu/news/what-happens-when-public-transit-is-free-philadelphias-zero-fare-program-offers-early-clues/"
+    },
+    {
+     "text": "View Event",
+     "url": "https://events.georgetown.edu/live/events/43110-sixth-annual-ai-in-action-conference-who-does-what"
+    },
+    {
+     "text": "View Event",
+     "url": "https://events.georgetown.edu/live/events/45634-entering-the-frontier-a-summit-on-unified-ai"
+    },
+    {
+     "text": "View Event",
+     "url": "https://events.georgetown.edu/mccourt/event/45523-policies-to-put-workers-first-in-the-ai-era-with-us-se"
+    },
+    {
+     "text": "Giving",
+     "url": "https://giving.georgetown.edu/what-to-support/schools-programs/mccourt-school-of-public-policy/#_ga=2.264880271.1007291441.1719156970-1763340221.1718386980"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://mccourt.georgetown.edu/news-events/",
+   "status": 200,
+   "final_url": "https://mccourt.georgetown.edu/news-events/",
+   "title": "News & Events - McCourt School of Public Policy - Georgetown",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://mccourt.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmccourt.georgetown.edu%2Fnews-events%2F",
+    "https://mccourt.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmccourt.georgetown.edu%2Fnews-events%2F&format=xml",
+    "https://mccourt.georgetown.edu/wp-json/wp/v2/pages/13211"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News",
+     "url": "https://mccourt.georgetown.edu/news-events/news/"
+    },
+    {
+     "text": "Events",
+     "url": "https://mccourt.georgetown.edu/news-events/events/"
+    },
+    {
+     "text": "Policy Perspectives",
+     "url": "https://mccourt.georgetown.edu/news-events/policy-perspectives/"
+    },
+    {
+     "text": "McCourt Impacts",
+     "url": "https://mccourt.georgetown.edu/news-events/mccourt-impacts/"
+    },
+    {
+     "text": "Academic Programs",
+     "url": "https://mccourt.georgetown.edu/academics/"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://mccourt.georgetown.edu/joint-program-in-public-policy"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://mccourt.georgetown.edu/academics/graduate/"
+    },
+    {
+     "text": "Dual Degree Programs",
+     "url": "https://mccourt.georgetown.edu/academics/dual-degree/"
+    },
+    {
+     "text": "Admissions Events",
+     "url": "https://mccourt.georgetown.edu/admissions/events/"
+    },
+    {
+     "text": "What Happens When Public Transit Is Free? Philadelphia\u2019s Zer",
+     "url": "https://mccourt.georgetown.edu/news/what-happens-when-public-transit-is-free-philadelphias-zero-fare-program-offers-early-clues/"
+    },
+    {
+     "text": "View All Events",
+     "url": "https://events.georgetown.edu/mccourt"
+    },
+    {
+     "text": "View Event",
+     "url": "https://events.georgetown.edu/live/events/43110-sixth-annual-ai-in-action-conference-who-does-what"
+    },
+    {
+     "text": "View Event",
+     "url": "https://events.georgetown.edu/live/events/45634-entering-the-frontier-a-summit-on-unified-ai"
+    },
+    {
+     "text": "View Event",
+     "url": "https://events.georgetown.edu/mccourt/event/45523-policies-to-put-workers-first-in-the-ai-era-with-us-se"
+    },
+    {
+     "text": "Giving",
+     "url": "https://giving.georgetown.edu/what-to-support/schools-programs/mccourt-school-of-public-policy/#_ga=2.264880271.1007291441.1719156970-1763340221.1718386980"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://mccourt.georgetown.edu/news-events/news/",
+   "status": 200,
+   "final_url": "https://mccourt.georgetown.edu/news-events/news/",
+   "title": "McCourt School News - School of Public Policy - Georgetown",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://mccourt.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmccourt.georgetown.edu%2Fnews-events%2Fnews%2F",
+    "https://mccourt.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmccourt.georgetown.edu%2Fnews-events%2Fnews%2F&format=xml",
+    "https://mccourt.georgetown.edu/wp-json/wp/v2/pages/12189"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://mccourt.georgetown.edu/news-events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://mccourt.georgetown.edu/news-events/events/"
+    },
+    {
+     "text": "Policy Perspectives",
+     "url": "https://mccourt.georgetown.edu/news-events/policy-perspectives/"
+    },
+    {
+     "text": "McCourt Impacts",
+     "url": "https://mccourt.georgetown.edu/news-events/mccourt-impacts/"
+    },
+    {
+     "text": "Academic Programs",
+     "url": "https://mccourt.georgetown.edu/academics/"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://mccourt.georgetown.edu/joint-program-in-public-policy"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://mccourt.georgetown.edu/academics/graduate/"
+    },
+    {
+     "text": "Dual Degree Programs",
+     "url": "https://mccourt.georgetown.edu/academics/dual-degree/"
+    },
+    {
+     "text": "Admissions Events",
+     "url": "https://mccourt.georgetown.edu/admissions/events/"
+    },
+    {
+     "text": "What Happens When Public Transit Is Free? Philadelphia\u2019s Zer",
+     "url": "https://mccourt.georgetown.edu/news/what-happens-when-public-transit-is-free-philadelphias-zero-fare-program-offers-early-clues/"
+    },
+    {
+     "text": "Dean\u2019s Internship Program Gives Undergraduate Public Policy ",
+     "url": "https://mccourt.georgetown.edu/news/deans-internship-program-gives-undergraduate-public-policy-students-hands-on-experience/"
+    },
+    {
+     "text": "G-Cal Is Your Pal: How I Stay Organized and Keep Up With Eve",
+     "url": "https://www.georgetown.edu/news/time-management-calendar-tips/#new_tab"
+    },
+    {
+     "text": "Giving",
+     "url": "https://giving.georgetown.edu/what-to-support/schools-programs/mccourt-school-of-public-policy/#_ga=2.264880271.1007291441.1719156970-1763340221.1718386980"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://mccourt.georgetown.edu/news-events/events/",
+   "status": 200,
+   "final_url": "https://mccourt.georgetown.edu/news-events/events/",
+   "title": "Events - McCourt School of Public Policy - Georgetown",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://mccourt.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmccourt.georgetown.edu%2Fnews-events%2Fevents%2F",
+    "https://mccourt.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmccourt.georgetown.edu%2Fnews-events%2Fevents%2F&format=xml",
+    "https://mccourt.georgetown.edu/wp-json/wp/v2/pages/13179"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://mccourt.georgetown.edu/news-events/"
+    },
+    {
+     "text": "News",
+     "url": "https://mccourt.georgetown.edu/news-events/news/"
+    },
+    {
+     "text": "Policy Perspectives",
+     "url": "https://mccourt.georgetown.edu/news-events/policy-perspectives/"
+    },
+    {
+     "text": "McCourt Impacts",
+     "url": "https://mccourt.georgetown.edu/news-events/mccourt-impacts/"
+    },
+    {
+     "text": "Academic Programs",
+     "url": "https://mccourt.georgetown.edu/academics/"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://mccourt.georgetown.edu/joint-program-in-public-policy"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://mccourt.georgetown.edu/academics/graduate/"
+    },
+    {
+     "text": "Dual Degree Programs",
+     "url": "https://mccourt.georgetown.edu/academics/dual-degree/"
+    },
+    {
+     "text": "Admissions Events",
+     "url": "https://mccourt.georgetown.edu/admissions/events/"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://events.georgetown.edu/mccourt"
+    },
+    {
+     "text": "Elizabeth Warren",
+     "url": "https://mccourt.georgetown.edu/mccourt-events/whittington-lecture/elizabeth-warren-2014/"
+    },
+    {
+     "text": "Jay Obernolte",
+     "url": "https://events.georgetown.edu/mccourt/event/28845-ai-policy-technology-and-public-service-a"
+    },
+    {
+     "text": "Hakeem Jeffries",
+     "url": "https://mccourt.georgetown.edu/mccourt-events/whittington-lecture/hakeem-jeffries-2021/"
+    },
+    {
+     "text": "Learn more about the Whittington Lecture",
+     "url": "https://mccourt.georgetown.edu/news-events/events/whittington-lecture/"
+    },
+    {
+     "text": "Events",
+     "url": "https://mccourt.georgetown.edu/tag/events/"
+    },
+    {
+     "text": "View Event",
+     "url": "https://events.georgetown.edu/live/events/43110-sixth-annual-ai-in-action-conference-who-does-what"
+    },
+    {
+     "text": "View Event",
+     "url": "https://events.georgetown.edu/live/events/45634-entering-the-frontier-a-summit-on-unified-ai"
+    },
+    {
+     "text": "View Event",
+     "url": "https://events.georgetown.edu/mccourt/event/45523-policies-to-put-workers-first-in-the-ai-era-with-us-se"
+    },
+    {
+     "text": "Giving",
+     "url": "https://giving.georgetown.edu/what-to-support/schools-programs/mccourt-school-of-public-policy/#_ga=2.264880271.1007291441.1719156970-1763340221.1718386980"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://mccourt.georgetown.edu/news-events/policy-perspectives/",
+   "status": 200,
+   "final_url": "https://mccourt.georgetown.edu/news-events/policy-perspectives/",
+   "title": "Policy Perspectives - School of Public Policy - Georgetown",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://mccourt.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmccourt.georgetown.edu%2Fnews-events%2Fpolicy-perspectives%2F",
+    "https://mccourt.georgetown.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fmccourt.georgetown.edu%2Fnews-events%2Fpolicy-perspectives%2F&format=xml",
+    "https://mccourt.georgetown.edu/wp-json/wp/v2/pages/13222"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://mccourt.georgetown.edu/news-events/"
+    },
+    {
+     "text": "News",
+     "url": "https://mccourt.georgetown.edu/news-events/news/"
+    },
+    {
+     "text": "Events",
+     "url": "https://mccourt.georgetown.edu/news-events/events/"
+    },
+    {
+     "text": "McCourt Impacts",
+     "url": "https://mccourt.georgetown.edu/news-events/mccourt-impacts/"
+    },
+    {
+     "text": "Academic Programs",
+     "url": "https://mccourt.georgetown.edu/academics/"
+    },
+    {
+     "text": "Undergraduate Programs",
+     "url": "https://mccourt.georgetown.edu/joint-program-in-public-policy"
+    },
+    {
+     "text": "Graduate Programs",
+     "url": "https://mccourt.georgetown.edu/academics/graduate/"
+    },
+    {
+     "text": "Dual Degree Programs",
+     "url": "https://mccourt.georgetown.edu/academics/dual-degree/"
+    },
+    {
+     "text": "Admissions Events",
+     "url": "https://mccourt.georgetown.edu/admissions/events/"
+    },
+    {
+     "text": "Giving",
+     "url": "https://giving.georgetown.edu/what-to-support/schools-programs/mccourt-school-of-public-policy/#_ga=2.264880271.1007291441.1719156970-1763340221.1718386980"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://mccourt.georgetown.edu/news-events/news/"
+}

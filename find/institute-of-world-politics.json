@@ -1,0 +1,61 @@
+{
+ "row": "58",
+ "name": "Institute of World Politics",
+ "seed_url": "https://iwp.edu/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:33Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133766b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://iwp.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fwp-json%2Ftribe%2Fevents%2Fv1%2Fevents%3Fper_page%3D10&y=ipc:3.42.157.126:1795908820.780\"></meta></head></html>"
+  },
+  {
+   "url": "https://iwp.edu/events/?ical=1",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fevents%2F%3Fical%3D1&y=ipc:3.42.157.126:1795908820.861\"></meta></head></html>"
+  },
+  {
+   "url": "https://iwp.edu/?ical=1",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2F%3Fical%3D1&y=ipc:3.42.157.126:1795908820.947\"></meta></head></html>"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://iwp.edu/events",
+   "status": 202,
+   "final_url": "https://iwp.edu/events",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://iwp.edu/",
+   "status": 202,
+   "final_url": "https://iwp.edu/",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://iwp.edu/events"
+}

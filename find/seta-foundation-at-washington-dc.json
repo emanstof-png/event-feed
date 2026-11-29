@@ -1,0 +1,320 @@
+{
+ "row": "158",
+ "name": "SETA Foundation at Washington DC",
+ "seed_url": "https://setadc.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:39Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133475b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://setadc.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://setadc.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" >\n<head>\n\n<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\" />\n<link rel=\"pingback\" href=\"https://setadc.org/xmlrpc.php\" />\n\n \n\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n\n\t<!-- This site is optimi"
+  },
+  {
+   "url": "https://setadc.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" >\n<head>\n\n<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\" />\n<link rel=\"pingback\" href=\"https://setadc.org/xmlrpc.php\" />\n\n \n\n<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n\n\t<!-- This site is optimi"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://setadc.org/events",
+   "status": 200,
+   "final_url": "https://setadc.org/events/",
+   "title": "Events - SETA Foundation at Washington DC",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://setadc.org/wp-content/plugins/event-organiser-rsssl-q-KQZ0NX/lib/leaflet/leaflet.min.css"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://setadc.org/events/private-roundtable-with-turkish-president-recep-tayyip-erdogan-2/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/the-turkish-american-alliance-at-the-heart-of-natos-new-geopolitics/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/america-and-israels-war-with-iran/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/syria-at-a-turning-point-integration-stability-and-state-authority/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/private-roundtable-with-h-e-fuat-oktay/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/syrias-new-chapter-integration-and-reconstruction/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/private-roundtable-with-turkish-president-recep-tayyip-erdogan/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/israel-iran-war-whats-next/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/iran-israel-tensions-and-potential-for-regional-escalation/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/private-roundtable-with-nuh-yilmaz-deputy-foreign-minister-of-turkiye/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/forging-peace-in-ukraine-u-s-strategy-russian-calculus-and-turkiyes-role/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/u-s-withdrawal-from-syria-and-what-comes-next/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/private-roundtable-with-h-e-hakan-fidan-foreign-minister-of-turkiye/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/trumps-gaza-plan-and-regional-reactions/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/turkish-american-relations-in-the-second-trump-administration/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/a-private-roundtable-discussion-with-president-of-the-republic-of-turkiye-his-excellency-recep-tayyip-erdogan/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/book-discussion-artificial-intelligence-arms-dynamics-the-case-of-the-u-s-and-china-rivalry/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/a-roundtable-on-turkiyes-role-in-nato/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/roundtable-with-the-speaker-of-the-grand-national-assembly-of-turkiye-numan-kurtulmus/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/book-discussion-mapping-the-fault-lines-in-turkey-us-relations/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/69972/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/the-us-policy-on-israel-in-an-election-year/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/private-roundtable-with-turkish-foreign-minister-h-e-hakan-fidan/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/the-f-16-deals-implications-for-us-turkiye-relations/"
+    },
+    {
+     "text": "",
+     "url": "https://setadc.org/events/israels-war-in-gaza-the-humanitarian-crisis-and-prospects-for-peace/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.191.0]",
+   "error": ""
+  },
+  {
+   "url": "https://setadc.org/",
+   "status": 200,
+   "final_url": "https://setadc.org/",
+   "title": "Home - SETA Foundation at Washington DC",
+   "dates": 19,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://setadc.org/wp-content/plugins/event-organiser-rsssl-q-KQZ0NX/lib/leaflet/leaflet.min.css"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://setadc.org/events/"
+    },
+    {
+     "text": "Event Summary",
+     "url": "https://setadc.org/turkish-american-relations-in-the-second-trump-administration/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.184.0]",
+   "error": ""
+  },
+  {
+   "url": "https://setadc.org/events/private-roundtable-with-turkish-president-recep-tayyip-erdogan-2/",
+   "status": 200,
+   "final_url": "https://setadc.org/events/private-roundtable-with-turkish-president-recep-tayyip-erdogan-2/",
+   "title": "Private Roundtable with Turkish President Recep Tayyip Erdogan - SETA Foundation at Washington DC",
+   "dates": 23,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://setadc.org/wp-content/plugins/event-organiser-rsssl-q-KQZ0NX/lib/leaflet/leaflet.min.css"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://setadc.org/events/"
+    },
+    {
+     "text": "0",
+     "url": "https://setadc.org/events/private-roundtable-with-turkish-president-recep-tayyip-erdogan-2/#respond"
+    },
+    {
+     "text": "home slider",
+     "url": "https://setadc.org/events/category/home-slider/"
+    },
+    {
+     "text": "upcoming event",
+     "url": "https://setadc.org/events/category/upcoming-event/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://setadc.org/events/the-turkish-american-alliance-at-the-heart-of-natos-new-geopolitics/",
+   "status": 200,
+   "final_url": "https://setadc.org/events/the-turkish-american-alliance-at-the-heart-of-natos-new-geopolitics/",
+   "title": "The Turkish-American Alliance at the Heart of NATO's New Geopolitics - SETA Foundation at Washington DC",
+   "dates": 22,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://setadc.org/wp-content/plugins/event-organiser-rsssl-q-KQZ0NX/lib/leaflet/leaflet.min.css"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/KFkT5Xcq-6g?enablejsapi=1&autoplay=0&cc_load_policy=0&cc_lang_pref=&iv_load_policy=1&loop=0&rel=1&fs=1&playsinline=0&autohide=2&theme=dark&color=red&controls=1&disablekb=0&"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://setadc.org/events/"
+    },
+    {
+     "text": "0",
+     "url": "https://setadc.org/events/the-turkish-american-alliance-at-the-heart-of-natos-new-geopolitics/#respond"
+    },
+    {
+     "text": "The SETA Foundation at Washington DC, 1025 Connecticut Ave. ",
+     "url": "https://setadc.org/events/venues/the-seta-foundation-at-washington-dc/"
+    },
+    {
+     "text": "home slider",
+     "url": "https://setadc.org/events/category/home-slider/"
+    },
+    {
+     "text": "upcoming event",
+     "url": "https://setadc.org/events/category/upcoming-event/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.189.0]",
+   "error": ""
+  },
+  {
+   "url": "https://setadc.org/events/america-and-israels-war-with-iran/",
+   "status": 200,
+   "final_url": "https://setadc.org/events/america-and-israels-war-with-iran/",
+   "title": "America and Israel\u2019s War with Iran - SETA Foundation at Washington DC",
+   "dates": 23,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://setadc.org/wp-content/plugins/event-organiser-rsssl-q-KQZ0NX/lib/leaflet/leaflet.min.css"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/FFfb0nuI6O8?enablejsapi=1&autoplay=0&cc_load_policy=0&cc_lang_pref=&iv_load_policy=1&loop=0&rel=1&fs=1&playsinline=0&autohide=2&theme=dark&color=red&controls=1&disablekb=0&"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://setadc.org/events/"
+    },
+    {
+     "text": "0",
+     "url": "https://setadc.org/events/america-and-israels-war-with-iran/#respond"
+    },
+    {
+     "text": "home slider",
+     "url": "https://setadc.org/events/category/home-slider/"
+    },
+    {
+     "text": "upcoming event",
+     "url": "https://setadc.org/events/category/upcoming-event/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.191.0]",
+   "error": ""
+  },
+  {
+   "url": "https://setadc.org/events/syria-at-a-turning-point-integration-stability-and-state-authority/",
+   "status": 200,
+   "final_url": "https://setadc.org/events/syria-at-a-turning-point-integration-stability-and-state-authority/",
+   "title": "Syria at a Turning Point: Integration, Stability, and State Authority - SETA Foundation at Washington DC",
+   "dates": 23,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://setadc.org/wp-content/plugins/event-organiser-rsssl-q-KQZ0NX/lib/leaflet/leaflet.min.css"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/jR8yvNbaJW0?enablejsapi=1&autoplay=0&cc_load_policy=0&cc_lang_pref=&iv_load_policy=1&loop=0&rel=1&fs=1&playsinline=0&autohide=2&theme=dark&color=red&controls=1&disablekb=0&"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://setadc.org/events/"
+    },
+    {
+     "text": "0",
+     "url": "https://setadc.org/events/syria-at-a-turning-point-integration-stability-and-state-authority/#respond"
+    },
+    {
+     "text": "The SETA Foundation at Washington DC, 1025 Connecticut Ave. ",
+     "url": "https://setadc.org/events/venues/the-seta-foundation-at-washington-dc/"
+    },
+    {
+     "text": "home slider",
+     "url": "https://setadc.org/events/category/home-slider/"
+    },
+    {
+     "text": "upcoming event",
+     "url": "https://setadc.org/events/category/upcoming-event/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.189.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://setadc.org/events/private-roundtable-with-turkish-president-recep-tayyip-erdogan-2/"
+}

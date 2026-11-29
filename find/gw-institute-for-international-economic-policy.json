@@ -1,0 +1,310 @@
+{
+ "row": "41",
+ "name": "GW Institute for International Economic Policy",
+ "seed_url": "https://iiep.gwu.edu/events/international-trade-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:22Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118878b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://iiep.gwu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://iiep.gwu.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioc"
+  },
+  {
+   "url": "https://iiep.gwu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioc"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://iiep.gwu.edu/events/international-trade-events",
+   "status": 200,
+   "final_url": "https://iiep.gwu.edu/ongoing-series",
+   "title": "Ongoing Series | Institute for International Economic Policy | Elliott School of International Affairs |The George Washi",
+   "dates": 63,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Networking Events",
+     "url": "https://iiep.gwu.edu/iiep-exec-networking-series"
+    },
+    {
+     "text": "Online Economics Programs",
+     "url": "https://iiep.gwu.edu/economic-review-sessions"
+    },
+    {
+     "text": "Events",
+     "url": "https://iiep.gwu.edu/news-events"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://iiep.gwu.edu/upcoming-events"
+    },
+    {
+     "text": "Principles Programs",
+     "url": "https://iiep.gwu.edu/principles-programs"
+    },
+    {
+     "text": "Review Programs",
+     "url": "https://iiep.gwu.edu/review-programs"
+    },
+    {
+     "text": "World Bank Group & GWU Workshop Series \u2013 Housing in Developi",
+     "url": "https://iiep.gwu.edu/world-bank-group-gwu-workshop-series-housing-developing-urban-areas"
+    },
+    {
+     "text": "Livable and Sustainable Cities World Bank & GWU Workshop Ser",
+     "url": "https://iiep.gwu.edu/livable-and-sustainable-cities-world-bank-gwu-workshop-series-workshop-6-flooding-and-cities"
+    },
+    {
+     "text": "Past WADES Events",
+     "url": "https://iiep.gwu.edu/annual-washington-area-development-economics-symposium-wades"
+    },
+    {
+     "text": "here",
+     "url": "https://events.iadb.org/calendar/event/31195?lang=en"
+    },
+    {
+     "text": "here",
+     "url": "https://events.georgetown.edu/mccourt/event/37575-washington-area-labor-economics-symposium-wales"
+    },
+    {
+     "text": "here",
+     "url": "https://events.iadb.org/calendar/event/25685?lang=en"
+    },
+    {
+     "text": "here",
+     "url": "https://econ.umd.edu/sites/www.econ.umd.edu/files/ctr-intl-econ-wash-symposium/WAIFS%20Program%202019.pdf"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://iiep.gwu.edu/",
+   "status": 200,
+   "final_url": "https://iiep.gwu.edu/",
+   "title": "Institute for International Economic Policy | Elliott School of International Affairs |The George Washington University ",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Networking Events",
+     "url": "https://iiep.gwu.edu/iiep-exec-networking-series"
+    },
+    {
+     "text": "Online Economics Programs",
+     "url": "https://iiep.gwu.edu/economic-review-sessions"
+    },
+    {
+     "text": "Events",
+     "url": "https://iiep.gwu.edu/news-events"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://iiep.gwu.edu/upcoming-events"
+    },
+    {
+     "text": "Ongoing Series",
+     "url": "https://iiep.gwu.edu/ongoing-series"
+    },
+    {
+     "text": "Principles Programs",
+     "url": "https://iiep.gwu.edu/principles-programs"
+    },
+    {
+     "text": "Review Programs",
+     "url": "https://iiep.gwu.edu/review-programs"
+    },
+    {
+     "text": "2026 STAIR Book Award",
+     "url": "https://www.isanet.org/Programs/Awards/STAIR-Book-Award"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://iiep.gwu.edu/iiep-exec-networking-series",
+   "status": 200,
+   "final_url": "https://iiep.gwu.edu/iiep-exec-networking-series",
+   "title": "IIEP-EXEC Networking Series | Institute for International Economic Policy | Elliott School of International Affairs |The",
+   "dates": 16,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Online Economics Programs",
+     "url": "https://iiep.gwu.edu/economic-review-sessions"
+    },
+    {
+     "text": "Events",
+     "url": "https://iiep.gwu.edu/news-events"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://iiep.gwu.edu/upcoming-events"
+    },
+    {
+     "text": "Ongoing Series",
+     "url": "https://iiep.gwu.edu/ongoing-series"
+    },
+    {
+     "text": "Principles Programs",
+     "url": "https://iiep.gwu.edu/principles-programs"
+    },
+    {
+     "text": "Review Programs",
+     "url": "https://iiep.gwu.edu/review-programs"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://iiep.gwu.edu/economic-review-sessions",
+   "status": 200,
+   "final_url": "https://iiep.gwu.edu/economic-review-sessions",
+   "title": "Economic Review Sessions | Institute for International Economic Policy | Elliott School of International Affairs |The Ge",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Networking Events",
+     "url": "https://iiep.gwu.edu/iiep-exec-networking-series"
+    },
+    {
+     "text": "Events",
+     "url": "https://iiep.gwu.edu/news-events"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://iiep.gwu.edu/upcoming-events"
+    },
+    {
+     "text": "Ongoing Series",
+     "url": "https://iiep.gwu.edu/ongoing-series"
+    },
+    {
+     "text": "Principles Programs",
+     "url": "https://iiep.gwu.edu/principles-programs"
+    },
+    {
+     "text": "Review Programs",
+     "url": "https://iiep.gwu.edu/review-programs"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://iiep.gwu.edu/news-events",
+   "status": 200,
+   "final_url": "https://iiep.gwu.edu/news-events",
+   "title": "News & Events | Institute for International Economic Policy | Elliott School of International Affairs |The George Washin",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Networking Events",
+     "url": "https://iiep.gwu.edu/iiep-exec-networking-series"
+    },
+    {
+     "text": "Online Economics Programs",
+     "url": "https://iiep.gwu.edu/economic-review-sessions"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://iiep.gwu.edu/upcoming-events"
+    },
+    {
+     "text": "Ongoing Series",
+     "url": "https://iiep.gwu.edu/ongoing-series"
+    },
+    {
+     "text": "Principles Programs",
+     "url": "https://iiep.gwu.edu/principles-programs"
+    },
+    {
+     "text": "Review Programs",
+     "url": "https://iiep.gwu.edu/review-programs"
+    },
+    {
+     "text": "View past events",
+     "url": "https://iiep.gwu.edu/past-events"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://iiep.gwu.edu/upcoming-events",
+   "status": 200,
+   "final_url": "https://iiep.gwu.edu/upcoming-events",
+   "title": "Upcoming Events | Institute for International Economic Policy | Elliott School of International Affairs |The George Wash",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Networking Events",
+     "url": "https://iiep.gwu.edu/iiep-exec-networking-series"
+    },
+    {
+     "text": "Online Economics Programs",
+     "url": "https://iiep.gwu.edu/economic-review-sessions"
+    },
+    {
+     "text": "Events",
+     "url": "https://iiep.gwu.edu/news-events"
+    },
+    {
+     "text": "Ongoing Series",
+     "url": "https://iiep.gwu.edu/ongoing-series"
+    },
+    {
+     "text": "Principles Programs",
+     "url": "https://iiep.gwu.edu/principles-programs"
+    },
+    {
+     "text": "Review Programs",
+     "url": "https://iiep.gwu.edu/review-programs"
+    },
+    {
+     "text": "View past events",
+     "url": "https://iiep.gwu.edu/past-events"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://iiep.gwu.edu/events/international-trade-events"
+}

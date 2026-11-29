@@ -1,0 +1,210 @@
+{
+ "row": "109",
+ "name": "James Wilson Institute",
+ "seed_url": "https://jameswilsoninstitute.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:07Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121493b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.jameswilsoninstitute.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.jameswilsoninstitute.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.jameswilsoninstitute.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<html lang=\"en\">\n<head>\n\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-25HFEZ17P6\"></script>\n  <script>\n    window.dataLayer = window.dataLayer || [];\n    function gtag(){dataLayer.push(arguments);}\n    gtag('js', new Date());\n\n    gtag('config',"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://jameswilsoninstitute.org",
+   "status": 200,
+   "final_url": "https://www.jameswilsoninstitute.org/",
+   "title": "James Wilson Institute",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.anchoringtruths.org/2026/11/19/civilization-of-commerce-with-samuel-gregg/?utm_source=rss&utm_medium=rss&utm_campaign=civilization-of-commerce-with-samuel-gregg",
+    "https://www.anchoringtruths.org/on-the-laws-of-nature-natures-god/?utm_source=rss&utm_medium=rss&utm_campaign=on-the-laws-of-nature-natures-god",
+    "https://www.anchoringtruths.org/2026/11/18/video-the-laws-of-nature-and-natures-god-panel-feat-hadley-arkes-at-the-2026-federalist-society-national-lawyers-convention/?utm_source=rss&utm_medium=rss&utm_campaign=video-the-laws-of-nature-and-natures-god-panel-feat-hadley-arkes-at-the-2026-federalist-society-national-lawyers-convention"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Internships",
+     "url": "https://www.jameswilsoninstitute.org/internship-program"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.jameswilsoninstitute.org/programs"
+    },
+    {
+     "text": "Fellowship Alumni Programs",
+     "url": "https://www.jameswilsoninstitute.org/fellowship-alumni-program"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.jameswilsoninstitute.org/upcoming_events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.jameswilsoninstitute.org/past_events"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://www.jameswilsoninstitute.org/internship-program",
+   "status": 200,
+   "final_url": "https://www.jameswilsoninstitute.org/internship-program",
+   "title": "Internship Program -  James Wilson Institute",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Internships",
+     "url": "https://www.jameswilsoninstitute.org/internship-program"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.jameswilsoninstitute.org/programs"
+    },
+    {
+     "text": "Fellowship Alumni Programs",
+     "url": "https://www.jameswilsoninstitute.org/fellowship-alumni-program"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.jameswilsoninstitute.org/upcoming_events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.jameswilsoninstitute.org/past_events"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.jameswilsoninstitute.org/programs",
+   "status": 200,
+   "final_url": "https://www.jameswilsoninstitute.org/programs",
+   "title": "Programs -  James Wilson Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Internships",
+     "url": "https://www.jameswilsoninstitute.org/internship-program"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.jameswilsoninstitute.org/programs"
+    },
+    {
+     "text": "Fellowship Alumni Programs",
+     "url": "https://www.jameswilsoninstitute.org/fellowship-alumni-program"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.jameswilsoninstitute.org/upcoming_events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.jameswilsoninstitute.org/past_events"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.jameswilsoninstitute.org/fellowship-alumni-program",
+   "status": 200,
+   "final_url": "https://www.jameswilsoninstitute.org/fellowship-alumni-program",
+   "title": "Fellowship Alumni Program -  James Wilson Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Internships",
+     "url": "https://www.jameswilsoninstitute.org/internship-program"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.jameswilsoninstitute.org/programs"
+    },
+    {
+     "text": "Fellowship Alumni Programs",
+     "url": "https://www.jameswilsoninstitute.org/fellowship-alumni-program"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.jameswilsoninstitute.org/upcoming_events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.jameswilsoninstitute.org/past_events"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.jameswilsoninstitute.org/upcoming_events",
+   "status": 200,
+   "final_url": "https://www.jameswilsoninstitute.org/upcoming_events",
+   "title": "Upcoming Events -  James Wilson Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Internships",
+     "url": "https://www.jameswilsoninstitute.org/internship-program"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.jameswilsoninstitute.org/programs"
+    },
+    {
+     "text": "Fellowship Alumni Programs",
+     "url": "https://www.jameswilsoninstitute.org/fellowship-alumni-program"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.jameswilsoninstitute.org/upcoming_events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.jameswilsoninstitute.org/past_events"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://jameswilsoninstitute.org"
+}

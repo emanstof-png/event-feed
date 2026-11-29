@@ -1,0 +1,399 @@
+{
+ "row": "176",
+ "name": "Women's Foreign Policy Group",
+ "seed_url": "http://wfpg.org/upcoming-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:51Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118540b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.wfpg.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.wfpg.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.wfpg.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en-us\" lang=\"en-us\" >\r\n<head>\r\n<link href=\"https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap\" rel=\"stylesh"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://wfpg.org/upcoming-events",
+   "status": 200,
+   "final_url": "https://www.wfpg.org/upcoming-events",
+   "title": "Upcoming Events",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.wfpg.org/index.php?option=com_jevents&task=modlatest.rss&format=feed&type=rss&Itemid=100&modid=0",
+    "https://www.wfpg.org/index.php?option=com_jevents&task=modlatest.rss&format=feed&type=atom&Itemid=100&modid=0"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/programs"
+    },
+    {
+     "text": "Program Series",
+     "url": "https://www.wfpg.org/programseries"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.wfpg.org/upcoming-events"
+    },
+    {
+     "text": "Mentorship Programs",
+     "url": "https://www.wfpg.org/mentorship-programs"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/program-series"
+    },
+    {
+     "text": "Mentorship",
+     "url": "https://www.wfpg.org/mentoring-programs"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events-1"
+    },
+    {
+     "text": "View Event List",
+     "url": "https://wfpg.memberclicks.net/index.php?option=com_jevents&amp;task=year.listevents"
+    }
+   ],
+   "platform": " [MemberClicks Content Management System]",
+   "error": ""
+  },
+  {
+   "url": "https://www.wfpg.org/",
+   "status": 200,
+   "final_url": "https://www.wfpg.org/",
+   "title": "Home",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/programs"
+    },
+    {
+     "text": "Program Series",
+     "url": "https://www.wfpg.org/programseries"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.wfpg.org/upcoming-events"
+    },
+    {
+     "text": "Mentorship Programs",
+     "url": "https://www.wfpg.org/mentorship-programs"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/program-series"
+    },
+    {
+     "text": "Mentorship",
+     "url": "https://www.wfpg.org/mentoring-programs"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events-1"
+    },
+    {
+     "text": "View Event List",
+     "url": "https://wfpg.memberclicks.net/index.php?option=com_jevents&amp;task=year.listevents"
+    }
+   ],
+   "platform": " [MemberClicks Content Management System]",
+   "error": ""
+  },
+  {
+   "url": "https://www.wfpg.org/programs",
+   "status": 200,
+   "final_url": "https://www.wfpg.org/programs",
+   "title": "Program Series",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/programs"
+    },
+    {
+     "text": "Program Series",
+     "url": "https://www.wfpg.org/programseries"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.wfpg.org/upcoming-events"
+    },
+    {
+     "text": "Mentorship Programs",
+     "url": "https://www.wfpg.org/mentorship-programs"
+    },
+    {
+     "text": "Explore Mentorship Programs",
+     "url": "https://www.wfpg.org/mentorship"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/program-series"
+    },
+    {
+     "text": "Mentorship",
+     "url": "https://www.wfpg.org/mentoring-programs"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events-1"
+    },
+    {
+     "text": "View Event List",
+     "url": "https://wfpg.memberclicks.net/index.php?option=com_jevents&amp;task=year.listevents"
+    }
+   ],
+   "platform": " [MemberClicks Content Management System]",
+   "error": ""
+  },
+  {
+   "url": "https://www.wfpg.org/programseries",
+   "status": 200,
+   "final_url": "https://www.wfpg.org/programseries",
+   "title": "Program Series",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/programs"
+    },
+    {
+     "text": "Program Series",
+     "url": "https://www.wfpg.org/programseries"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.wfpg.org/upcoming-events"
+    },
+    {
+     "text": "Mentorship Programs",
+     "url": "https://www.wfpg.org/mentorship-programs"
+    },
+    {
+     "text": "Explore Mentorship Programs",
+     "url": "https://www.wfpg.org/mentorship"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/program-series"
+    },
+    {
+     "text": "Mentorship",
+     "url": "https://www.wfpg.org/mentoring-programs"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events-1"
+    },
+    {
+     "text": "View Event List",
+     "url": "https://wfpg.memberclicks.net/index.php?option=com_jevents&amp;task=year.listevents"
+    }
+   ],
+   "platform": " [MemberClicks Content Management System]",
+   "error": ""
+  },
+  {
+   "url": "https://www.wfpg.org/recent-events",
+   "status": 200,
+   "final_url": "https://www.wfpg.org/recent-events",
+   "title": "Recent Events 2026",
+   "dates": 48,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/programs"
+    },
+    {
+     "text": "Program Series",
+     "url": "https://www.wfpg.org/programseries"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.wfpg.org/upcoming-events"
+    },
+    {
+     "text": "Mentorship Programs",
+     "url": "https://www.wfpg.org/mentorship-programs"
+    },
+    {
+     "text": "2026",
+     "url": "https://www.wfpg.org/recent-events-2026"
+    },
+    {
+     "text": "2025",
+     "url": "https://www.wfpg.org/recent-events-2025"
+    },
+    {
+     "text": "2024",
+     "url": "https://www.wfpg.org/recent-events-2024"
+    },
+    {
+     "text": "2023",
+     "url": "https://www.wfpg.org/recent-events-2023"
+    },
+    {
+     "text": "2022",
+     "url": "https://www.wfpg.org/recent-events-2022"
+    },
+    {
+     "text": "2021",
+     "url": "https://www.wfpg.org/recent-events-2021"
+    },
+    {
+     "text": "2020",
+     "url": "https://www.wfpg.org/recent-events-2020"
+    },
+    {
+     "text": "2019",
+     "url": "https://www.wfpg.org/recent-events-2019"
+    },
+    {
+     "text": "2018",
+     "url": "https://www.wfpg.org/recent-events-2018"
+    },
+    {
+     "text": "2016",
+     "url": "https://www.wfpg.org/recent-events-2016"
+    },
+    {
+     "text": "OLDER",
+     "url": "https://wfpg.memberclicks.net/old-events"
+    },
+    {
+     "text": "NEW YORK CITY EVENT: Learning & Educating in the Age of AI: ",
+     "url": "https://wfpg.memberclicks.net/index.php?option=com_jevents&task=icalrepeat.detail&evid=615&Itemid=100&year=2026&month=05&day=06&title=new-york-city-event-learning-a-educating-in-the-age-of-ai-global-opportunities-and-challenges&uid=14bedf6389896ee7812fe9c57f848c5c"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/program-series"
+    },
+    {
+     "text": "Mentorship",
+     "url": "https://www.wfpg.org/mentoring-programs"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events-1"
+    },
+    {
+     "text": "View Event List",
+     "url": "https://wfpg.memberclicks.net/index.php?option=com_jevents&amp;task=year.listevents"
+    }
+   ],
+   "platform": " [MemberClicks Content Management System]",
+   "error": ""
+  },
+  {
+   "url": "https://www.wfpg.org/upcoming-events",
+   "status": 200,
+   "final_url": "https://www.wfpg.org/upcoming-events",
+   "title": "Upcoming Events",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.wfpg.org/index.php?option=com_jevents&task=modlatest.rss&format=feed&type=rss&Itemid=100&modid=0",
+    "https://www.wfpg.org/index.php?option=com_jevents&task=modlatest.rss&format=feed&type=atom&Itemid=100&modid=0"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/programs"
+    },
+    {
+     "text": "Program Series",
+     "url": "https://www.wfpg.org/programseries"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.wfpg.org/upcoming-events"
+    },
+    {
+     "text": "Mentorship Programs",
+     "url": "https://www.wfpg.org/mentorship-programs"
+    },
+    {
+     "text": "Programs",
+     "url": "https://www.wfpg.org/program-series"
+    },
+    {
+     "text": "Mentorship",
+     "url": "https://www.wfpg.org/mentoring-programs"
+    },
+    {
+     "text": "Recent Events",
+     "url": "https://www.wfpg.org/recent-events-1"
+    },
+    {
+     "text": "View Event List",
+     "url": "https://wfpg.memberclicks.net/index.php?option=com_jevents&amp;task=year.listevents"
+    }
+   ],
+   "platform": " [MemberClicks Content Management System]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.wfpg.org/recent-events"
+}

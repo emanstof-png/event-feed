@@ -1,0 +1,265 @@
+{
+ "row": "52",
+ "name": "Information Technology and Innovation Foundation",
+ "seed_url": "http://itif.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:29Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 137509b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://itif.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://itif.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html lang=\"en\" data-dpl-id=\"dpl_GtXmw2VKbs9EXnTsVrvPHMo4cP94\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">Events | ITIF</title><meta name=\"robots\" content=\"index,follow\" data-next-head=\""
+  },
+  {
+   "url": "https://itif.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html lang=\"en\" data-dpl-id=\"dpl_GtXmw2VKbs9EXnTsVrvPHMo4cP94\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><title data-next-head=\"\">Information Technology and Innovation Foundation - The leading think tank for sc"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://itif.org/events",
+   "status": 200,
+   "final_url": "https://itif.org/events/",
+   "title": "Events | ITIF",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://itif.org/feed/rss.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Presentations",
+     "url": "https://itif.org/events/presentations/"
+    },
+    {
+     "text": "The Future of Transportation Safety and Automation",
+     "url": "https://itif.org/events/2026/12/11/the-future-of-transportation-safety-and-automation/"
+    },
+    {
+     "text": "National Economic Power Conference",
+     "url": "https://itif.org/events/2026/11/17/national-economic-power-conference/"
+    },
+    {
+     "text": "Immersive Technology in the Classroom: Making Sense of Immer",
+     "url": "https://itif.org/events/2026/10/28/immersive-technology-in-the-classroom-making-sense-of-immersive-xr-in-education/"
+    },
+    {
+     "text": "Korean Competition Policy and the Stakes for the US-Korea Re",
+     "url": "https://itif.org/events/2026/10/20/korean-competition-policy-stakes-for-us-korea-relationship/"
+    },
+    {
+     "text": "China\u2019s Biopharma Rise: How America Should Respond",
+     "url": "https://itif.org/events/2026/09/30/chinas-biopharma-rise-how-america-should-respond/"
+    },
+    {
+     "text": "AR/VR Policy Conference 2026",
+     "url": "https://itif.org/events/2026/09/24/arvr-policy-conference-2026/"
+    },
+    {
+     "text": "Browse All Past Events",
+     "url": "https://itif.org/events/past/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://itif.org/",
+   "status": 200,
+   "final_url": "https://itif.org/",
+   "title": "Information Technology and Innovation Foundation - The leading think tank for science and technology policy.",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://itif.org/feed/rss.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://itif.org/events/"
+    },
+    {
+     "text": "Presentations",
+     "url": "https://itif.org/events/presentations/"
+    },
+    {
+     "text": "",
+     "url": "https://itif.org/publications/2026/11/16/national-economic-power-industry-series-anthology/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://itif.org/events/presentations/",
+   "status": 200,
+   "final_url": "https://itif.org/events/presentations/",
+   "title": "Presentations | ITIF",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://itif.org/feed/rss.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://itif.org/events/"
+    },
+    {
+     "text": "Antitrust and National Security: Balancing Competition, Inno",
+     "url": "https://itif.org/events/2026/11/05/antitrust-and-national-security-balancing-competition-innovation-and-technological-leadership/"
+    },
+    {
+     "text": "U.S.-Indonesia Digital Trade and AI Cooperation Forum",
+     "url": "https://itif.org/events/2026/10/13/us-indonesia-digital-trade-and-ai-cooperation-forum/"
+    },
+    {
+     "text": "Regulating the Conversation: The U.S. Landscape for AI Chatb",
+     "url": "https://itif.org/events/2026/10/07/regulating-the-conversation-the-u-s-landscape-for-ai-chatbot-legislation-webinar/"
+    },
+    {
+     "text": "Debate: Do the Risks of Artificial Intelligence Outweigh Its",
+     "url": "https://itif.org/events/2026/10/03/debate-do-the-risks-of-artificial-intelligence-outweigh-its-benefits/"
+    },
+    {
+     "text": "The 2026 STEPI Intelligence Dialogue: Intelligence Beyond In",
+     "url": "https://itif.org/events/2026/09/30/the-2026-stepi-intelligence-dialogue/"
+    },
+    {
+     "text": "Browse All Past Presentations",
+     "url": "https://itif.org/events/presentations/past/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://itif.org/events/2026/12/11/the-future-of-transportation-safety-and-automation/",
+   "status": 200,
+   "final_url": "https://itif.org/events/2026/12/11/the-future-of-transportation-safety-and-automation/",
+   "title": "The Future of Transportation Safety and Automation | Event | Dec 11, 2026 | ITIF",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "The Future of Transportation Safety and Automation",
+     "start": "2026-12-11T20:00:00.000Z",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://itif.org/events/the-future-of-transportation-safety-and-automation.md",
+    "https://itif.org/feed/rss.xml",
+    "https://luma.com/ny8yk2is"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/m1v5HLzXPY0"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://itif.org/events/"
+    },
+    {
+     "text": "Presentations",
+     "url": "https://itif.org/events/presentations/"
+    },
+    {
+     "text": "Ask on Slido.",
+     "url": "https://app.sli.do/event/5Vvi2D31XArfWHnqKjrWKU"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://itif.org/events/2026/11/17/national-economic-power-conference/",
+   "status": 200,
+   "final_url": "https://itif.org/events/2026/11/17/national-economic-power-conference/",
+   "title": "National Economic Power Conference | Event | Nov 17, 2026 | ITIF",
+   "dates": 12,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "National Economic Power Conference",
+     "start": "2026-11-17T13:00:00.000Z",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://itif.org/events/national-economic-power-conference.md",
+    "https://itif.org/feed/rss.xml"
+   ],
+   "iframes": [
+    "https://youtube.com/embed?list=PLKDKPS_rt1eU"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://itif.org/events/"
+    },
+    {
+     "text": "Presentations",
+     "url": "https://itif.org/events/presentations/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://itif.org/events/2026/10/28/immersive-technology-in-the-classroom-making-sense-of-immersive-xr-in-education/",
+   "status": 200,
+   "final_url": "https://itif.org/events/2026/10/28/immersive-technology-in-the-classroom-making-sense-of-immersive-xr-in-education/",
+   "title": "Immersive Technology in the Classroom: Making Sense of Immersive XR in Education | Event | Oct 28, 2026 | ITIF",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Immersive Technology in the Classroom: Making Sense of Immersive XR in Education",
+     "start": "2026-10-28T17:00:00.000Z",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://itif.org/events/immersive-technology-in-the-classroom-making-sense-of-immersive-xr-in-education.md",
+    "https://itif.org/feed/rss.xml",
+    "https://www.eventbrite.com/e/immersive-tech-in-the-classroom-making-sense-of-immersive-xr-in-education-tickets-2003184063458?aff=oddtdtcreator"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://itif.org/events/"
+    },
+    {
+     "text": "Presentations",
+     "url": "https://itif.org/events/presentations/"
+    },
+    {
+     "text": "Register",
+     "url": "https://www.eventbrite.com/e/immersive-tech-in-the-classroom-making-sense-of-immersive-xr-in-education-tickets-2003184063458?aff=oddtdtcreator"
+    }
+   ],
+   "platform": "eventbrite",
+   "error": ""
+  }
+ ],
+ "best_page": "https://itif.org/events/2026/11/17/national-economic-power-conference/"
+}

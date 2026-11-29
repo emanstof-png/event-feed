@@ -1,0 +1,47 @@
+{
+ "row": "79",
+ "name": "Phoenix Center for Advanced Legal & Economic Public Policy Studies",
+ "seed_url": "https://phoenix-center.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:47Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129929b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://phoenix-center.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"yQFDruoqsi8y7W/sacdO8g==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  },
+  {
+   "url": "https://phoenix-center.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"bnnwLVMOi7Z5JQ4ZpvK9BQ==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  },
+  {
+   "url": "https://phoenix-center.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"SEvTg1fJN882M7E4E5IqeQ==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://phoenix-center.org",
+   "status": 200,
+   "final_url": "https://phoenix-center.org/",
+   "title": "One moment, please...",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://phoenix-center.org"
+}

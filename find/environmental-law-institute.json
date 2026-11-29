@@ -1,0 +1,533 @@
+{
+ "row": "35",
+ "name": "Environmental Law Institute",
+ "seed_url": "https://eli.org/events-archive",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:18Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133443b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.eli.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.eli.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.eli.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\n<!DOCTYPE html>\n<!--\n___\n | _  _ _. _  _\n |(_)| _)|(_)| )\n\nSorry no support for IE9 and below!\n-->\n\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<noscript><style>form.antibot * :not(.antibot-message) { display: none !important; }</style>\n</noscript><link rel=\"canonical\" href=\"h"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://eli.org/events-archive",
+   "status": 200,
+   "final_url": "https://www.eli.org/events-archive",
+   "title": "Events Archive | Environmental Law Institute",
+   "dates": 24,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Visiting Scholars",
+     "url": "https://www.eli.org/international-programs/visiting-scholars-bios"
+    },
+    {
+     "text": "WELL Events",
+     "url": "https://www.eli.org/events/eli-well-women-environmental-law-leadership-series"
+    },
+    {
+     "text": "Explore Our Programs",
+     "url": "https://www.eli.org/programs"
+    },
+    {
+     "text": "Attend An Event",
+     "url": "https://www.eli.org/events-calendar"
+    },
+    {
+     "text": "Monthly Climate Change Briefing: November 2026",
+     "url": "https://www.eli.org/events/monthly-climate-change-briefing-november-2026"
+    },
+    {
+     "text": "35th Annual Eastern Boot Camp on Environmental Law\u00ae",
+     "url": "https://www.eli.org/events/35th-annual-eastern-boot-camp-environmental-lawr"
+    },
+    {
+     "text": "EPA\u2019s Proposed Rule Revising the National Pollutant Discharg",
+     "url": "https://www.eli.org/events/epas-proposed-rule-revising-national-pollutant-discharge-elimination-system-definitions-and"
+    },
+    {
+     "text": "Bridging the Gap Between National and International Environm",
+     "url": "https://www.eli.org/events/bridging-gap-between-national-and-international-environmental-law-fireside-chat-tseming-yang"
+    },
+    {
+     "text": "Environmental Pro Bono Programs",
+     "url": "https://www.eli.org/events/environmental-pro-bono-programs"
+    },
+    {
+     "text": "Women in Environmental Law & Leadership Fall Happy Hour",
+     "url": "https://www.eli.org/events/women-environmental-law-leadership-fall-happy-hour"
+    },
+    {
+     "text": "ELI Annual Environmental Award Dinner, 2026",
+     "url": "https://www.eli.org/events/eli-annual-environmental-award-dinner-2026"
+    },
+    {
+     "text": "Firestone Policy Forum: Driving Environmental Progress Throu",
+     "url": "https://www.eli.org/events/firestone-policy-forum-driving-environmental-progress-through-intersection-science"
+    },
+    {
+     "text": "Annual Supreme Court Review & Preview (2026)",
+     "url": "https://www.eli.org/events/annual-supreme-court-review-preview-2026"
+    },
+    {
+     "text": "PFAS Briefing: PFOA and PFOS Hazardous Substance Designation",
+     "url": "https://www.eli.org/events/pfas-briefing-pfoa-and-pfos-hazardous-substance-designation"
+    },
+    {
+     "text": "2",
+     "url": "https://www.eli.org/events-archive?page=1"
+    },
+    {
+     "text": "3",
+     "url": "https://www.eli.org/events-archive?page=2"
+    },
+    {
+     "text": "Conferences & Seminars",
+     "url": "https://www.eli.org/events-calendar/13956"
+    },
+    {
+     "text": "Boot Camps",
+     "url": "https://www.eli.org/events-calendar/13957"
+    },
+    {
+     "text": "ELI Award Dinner",
+     "url": "https://www.eli.org/events-calendar/13962"
+    },
+    {
+     "text": "National Wetlands Awards",
+     "url": "https://www.eli.org/events-calendar/13963"
+    },
+    {
+     "text": "Monthly Climate Change Briefings",
+     "url": "https://www.eli.org/events-calendar/13964"
+    },
+    {
+     "text": "Networking Events",
+     "url": "https://www.eli.org/events-calendar/13965"
+    },
+    {
+     "text": "Summer School Series",
+     "url": "https://www.eli.org/events-calendar/13969"
+    },
+    {
+     "text": "Evidence and Tools to Protect Environmental and Land Defende",
+     "url": "https://www.eli.org/events/evidence-and-tools-protect-environmental-and-land-defenders"
+    },
+    {
+     "text": "Monthly Climate Change Briefing: December 2026",
+     "url": "https://www.eli.org/events/monthly-climate-change-briefing-december-2026"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.eli.org/",
+   "status": 200,
+   "final_url": "https://www.eli.org/",
+   "title": "ELI Home | Environmental Law Institute",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Visiting Scholars",
+     "url": "https://www.eli.org/international-programs/visiting-scholars-bios"
+    },
+    {
+     "text": "WELL Events",
+     "url": "https://www.eli.org/events/eli-well-women-environmental-law-leadership-series"
+    },
+    {
+     "text": "Explore Our Programs",
+     "url": "https://www.eli.org/programs"
+    },
+    {
+     "text": "Attend An Event",
+     "url": "https://www.eli.org/events-calendar"
+    },
+    {
+     "text": "Evidence and Tools to Protect Environmental and Land Defende",
+     "url": "https://www.eli.org/events/evidence-and-tools-protect-environmental-and-land-defenders"
+    },
+    {
+     "text": "Monthly Climate Change Briefing: December 2026",
+     "url": "https://www.eli.org/events/monthly-climate-change-briefing-december-2026"
+    },
+    {
+     "text": "PFAS Briefing: End-of-Year Highlights",
+     "url": "https://www.eli.org/events/pfas-briefing-end-year-highlights"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.eli.org/international-programs/visiting-scholars-bios",
+   "status": 200,
+   "final_url": "https://www.eli.org/international-programs/visiting-scholars-bios",
+   "title": "Visiting Scholars Biographies | Environmental Law Institute",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "WELL Events",
+     "url": "https://www.eli.org/events/eli-well-women-environmental-law-leadership-series"
+    },
+    {
+     "text": "Explore Our Programs",
+     "url": "https://www.eli.org/programs"
+    },
+    {
+     "text": "Attend An Event",
+     "url": "https://www.eli.org/events-calendar"
+    },
+    {
+     "text": "ELI's International Programs",
+     "url": "https://www.eli.org/international-programs"
+    },
+    {
+     "text": "How We Work",
+     "url": "https://www.eli.org/international-programs/how-we-work"
+    },
+    {
+     "text": "Publications",
+     "url": "https://www.eli.org/international-programs/list-international-programs-publications-focus-area"
+    },
+    {
+     "text": "Contact Us",
+     "url": "https://www.eli.org/international-programs/contact-international-programs-staff"
+    },
+    {
+     "text": "ELI International Visiting Scholar Program",
+     "url": "https://www.eli.org/international-programs/visiting-scholars-program"
+    },
+    {
+     "text": "Water Management & Hydrological Science program",
+     "url": "https://waterprogram.tamu.edu/"
+    },
+    {
+     "text": "post-conflict natural resource governance",
+     "url": "https://www.routledge.com/Post-Conflict-Peacebuilding-and-Natural-Resource-Management/book-series/PCPNRM"
+    },
+    {
+     "text": "Food Waste Initiative",
+     "url": "https://www.eli.org/food-waste-initiative/food-waste-prevention-recovery-and-recycling"
+    },
+    {
+     "text": "Evidence and Tools to Protect Environmental and Land Defende",
+     "url": "https://www.eli.org/events/evidence-and-tools-protect-environmental-and-land-defenders"
+    },
+    {
+     "text": "Monthly Climate Change Briefing: December 2026",
+     "url": "https://www.eli.org/events/monthly-climate-change-briefing-december-2026"
+    },
+    {
+     "text": "PFAS Briefing: End-of-Year Highlights",
+     "url": "https://www.eli.org/events/pfas-briefing-end-year-highlights"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.eli.org/events/eli-well-women-environmental-law-leadership-series",
+   "status": 200,
+   "final_url": "https://www.eli.org/events/eli-well-women-environmental-law-leadership-series",
+   "title": "ELI-WELL: Women in Environmental Law & Leadership Series | Environmental Law Institute",
+   "dates": 14,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Visiting Scholars",
+     "url": "https://www.eli.org/international-programs/visiting-scholars-bios"
+    },
+    {
+     "text": "Explore Our Programs",
+     "url": "https://www.eli.org/programs"
+    },
+    {
+     "text": "Attend An Event",
+     "url": "https://www.eli.org/events-calendar"
+    },
+    {
+     "text": "Inaugural West Coast ELI-WELL Networking Event",
+     "url": "https://www.eli.org/events/inaugural-west-coast-eli-well-networking-event"
+    },
+    {
+     "text": "\"RBG\" Screening and Reception (ELI-WELL event)",
+     "url": "https://www.eli.org/events/rbg-screening-and-reception-eli-well-event"
+    },
+    {
+     "text": "Advancing the Careers of Women in the Environmental Practice",
+     "url": "https://www.eli.org/events/advancing-careers-women-environmental-practice-obstacles-opportunities-eli-well-event"
+    },
+    {
+     "text": "Women and Environmental Law Careers",
+     "url": "https://www.eli.org/events/women-and-environmental-law-careers"
+    },
+    {
+     "text": "The Leadership of Women in Developing U.S. Environmental Law",
+     "url": "https://www.eli.org/events/leadership-women-developing-us-environmental-law-and-policy-what-they-did-what-it-meant-and"
+    },
+    {
+     "text": "Community-Based Water Tenure and Women in Water Diplomacy",
+     "url": "https://www.eli.org/events/community-based-water-tenure-and-women-water-diplomacy"
+    },
+    {
+     "text": "The Value of Increased Women on Board",
+     "url": "https://www.eli.org/events/value-increased-women-board"
+    },
+    {
+     "text": "How to Give the Best Speech Ever! (ELI WELL event)",
+     "url": "https://www.eli.org/events/how-give-best-speech-ever-eli-well-event"
+    },
+    {
+     "text": "ELI-ELI and ELI-WELL Reception",
+     "url": "https://www.eli.org/events/eli-eli-and-eli-well-reception"
+    },
+    {
+     "text": "WELL-DC Virtual Networking Event featuring Cathy Pagano, USP",
+     "url": "https://www.eli.org/events/well-dc-virtual-networking-event-featuring-cathy-pagano-usps"
+    },
+    {
+     "text": "2",
+     "url": "https://www.eli.org/events/eli-well-women-environmental-law-leadership-series?page=1"
+    },
+    {
+     "text": "3",
+     "url": "https://www.eli.org/events/eli-well-women-environmental-law-leadership-series?page=2"
+    },
+    {
+     "text": "Evidence and Tools to Protect Environmental and Land Defende",
+     "url": "https://www.eli.org/events/evidence-and-tools-protect-environmental-and-land-defenders"
+    },
+    {
+     "text": "Monthly Climate Change Briefing: December 2026",
+     "url": "https://www.eli.org/events/monthly-climate-change-briefing-december-2026"
+    },
+    {
+     "text": "PFAS Briefing: End-of-Year Highlights",
+     "url": "https://www.eli.org/events/pfas-briefing-end-year-highlights"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.eli.org/programs",
+   "status": 200,
+   "final_url": "https://www.eli.org/programs",
+   "title": "Explore Our Programs | Environmental Law Institute",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Visiting Scholars",
+     "url": "https://www.eli.org/international-programs/visiting-scholars-bios"
+    },
+    {
+     "text": "WELL Events",
+     "url": "https://www.eli.org/events/eli-well-women-environmental-law-leadership-series"
+    },
+    {
+     "text": "Attend An Event",
+     "url": "https://www.eli.org/events-calendar"
+    },
+    {
+     "text": "International Water",
+     "url": "https://www.eli.org/international-water/international-water-program"
+    },
+    {
+     "text": "Invasive Species",
+     "url": "https://www.eli.org/invasive-species/elis-invasive-species-program"
+    },
+    {
+     "text": "Ocean",
+     "url": "https://www.eli.org/ocean-program/ocean-program-1"
+    },
+    {
+     "text": "Brownfields",
+     "url": "https://www.eli.org/environmental-health/brownfields-program"
+    },
+    {
+     "text": "Ocean",
+     "url": "https://www.eli.org/ocean-program"
+    },
+    {
+     "text": "Wetlands",
+     "url": "https://www.eli.org/wetlands-program"
+    },
+    {
+     "text": "International Programs",
+     "url": "https://www.eli.org/international-programs"
+    },
+    {
+     "text": "China",
+     "url": "https://www.eli.org/china-program"
+    },
+    {
+     "text": "Europe",
+     "url": "https://www.eli.org/europe-program"
+    },
+    {
+     "text": "India",
+     "url": "https://www.eli.org/india-program"
+    },
+    {
+     "text": "Inter-American",
+     "url": "https://www.eli.org/inter-american-program"
+    },
+    {
+     "text": "Capacity Building",
+     "url": "https://www.eli.org/international-programs/capacity-building"
+    },
+    {
+     "text": "Sustainable Livelihoods",
+     "url": "https://www.eli.org/international-programs/sustainable-livelihoods"
+    },
+    {
+     "text": "Technologies for Sustainable Development",
+     "url": "https://www.eli.org/international-programs/technologies-sustainable-development"
+    },
+    {
+     "text": "Brownfields",
+     "url": "https://www.eli.org/brownfields-program"
+    },
+    {
+     "text": "Center for State and Local Governance",
+     "url": "https://www.eli.org/center-state-tribal-and-local-environmental-programs"
+    },
+    {
+     "text": "Nanotechnology",
+     "url": "https://www.eli.org/environmental-governance/nanotechnology-program"
+    },
+    {
+     "text": "Program on the Constitution, Courts, and Legislation",
+     "url": "https://www.eli.org/constitution-courts-and-legislation"
+    },
+    {
+     "text": "Technology, Innovation and the Environment",
+     "url": "https://www.eli.org/technology-innovation-and-environment-program"
+    },
+    {
+     "text": "Evidence and Tools to Protect Environmental and Land Defende",
+     "url": "https://www.eli.org/events/evidence-and-tools-protect-environmental-and-land-defenders"
+    },
+    {
+     "text": "Monthly Climate Change Briefing: December 2026",
+     "url": "https://www.eli.org/events/monthly-climate-change-briefing-december-2026"
+    },
+    {
+     "text": "PFAS Briefing: End-of-Year Highlights",
+     "url": "https://www.eli.org/events/pfas-briefing-end-year-highlights"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.eli.org/events-calendar",
+   "status": 200,
+   "final_url": "https://www.eli.org/events-calendar",
+   "title": "All Events | Environmental Law Institute",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Visiting Scholars",
+     "url": "https://www.eli.org/international-programs/visiting-scholars-bios"
+    },
+    {
+     "text": "WELL Events",
+     "url": "https://www.eli.org/events/eli-well-women-environmental-law-leadership-series"
+    },
+    {
+     "text": "Explore Our Programs",
+     "url": "https://www.eli.org/programs"
+    },
+    {
+     "text": "Evidence and Tools to Protect Environmental and Land Defende",
+     "url": "https://www.eli.org/events/evidence-and-tools-protect-environmental-and-land-defenders"
+    },
+    {
+     "text": "Monthly Climate Change Briefing: December 2026",
+     "url": "https://www.eli.org/events/monthly-climate-change-briefing-december-2026"
+    },
+    {
+     "text": "PFAS Briefing: End-of-Year Highlights",
+     "url": "https://www.eli.org/events/pfas-briefing-end-year-highlights"
+    },
+    {
+     "text": "View archived events",
+     "url": "https://www.eli.org/events-archive"
+    },
+    {
+     "text": "Conferences & Seminars",
+     "url": "https://www.eli.org/events-calendar/13956"
+    },
+    {
+     "text": "Boot Camps",
+     "url": "https://www.eli.org/events-calendar/13957"
+    },
+    {
+     "text": "ELI Award Dinner",
+     "url": "https://www.eli.org/events-calendar/13962"
+    },
+    {
+     "text": "National Wetlands Awards",
+     "url": "https://www.eli.org/events-calendar/13963"
+    },
+    {
+     "text": "Monthly Climate Change Briefings",
+     "url": "https://www.eli.org/events-calendar/13964"
+    },
+    {
+     "text": "Networking Events",
+     "url": "https://www.eli.org/events-calendar/13965"
+    },
+    {
+     "text": "Summer School Series",
+     "url": "https://www.eli.org/events-calendar/13969"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://eli.org/events-archive"
+}

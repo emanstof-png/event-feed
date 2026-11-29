@@ -1,0 +1,175 @@
+{
+ "row": "103",
+ "name": "National Institute for Public Policy",
+ "seed_url": "https://nipp.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:03Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133736b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://nipp.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://nipp.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://nipp.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<!-- Set up Meta -->\n\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/>\n\t<meta charset=\"UTF-8\">\n\n\t<!-- Set the viewport width to device width for mobile -->\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=5, user-sca"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://nipp.org",
+   "status": 200,
+   "final_url": "https://nipp.org/",
+   "title": "Nipp",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://nipp.org/feed/",
+    "https://nipp.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnipp.org%2F",
+    "https://nipp.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnipp.org%2F&format=xml",
+    "https://nipp.org/wp-json/wp/v2/pages/9"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Information Series",
+     "url": "https://nipp.org/information-series/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://nipp.org/information-series/",
+   "status": 200,
+   "final_url": "https://nipp.org/information-series/",
+   "title": "INFORMATION SERIES \u2013 Nipp",
+   "dates": 30,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://nipp.org/feed/",
+    "https://nipp.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnipp.org%2Finformation-series%2F",
+    "https://nipp.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fnipp.org%2Finformation-series%2F&format=xml",
+    "https://nipp.org/wp-json/wp/v2/pages/205"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "2026",
+     "url": "https://nipp.org/information-series/2026-2/"
+    },
+    {
+     "text": "2025",
+     "url": "https://nipp.org/information-series/2025-2/"
+    },
+    {
+     "text": "2024",
+     "url": "https://nipp.org/information-series/2024-2/"
+    },
+    {
+     "text": "2023",
+     "url": "https://nipp.org/information-series/2023-2/"
+    },
+    {
+     "text": "2022",
+     "url": "https://nipp.org/information-series/2022-2/"
+    },
+    {
+     "text": "2021",
+     "url": "https://nipp.org/information-series/2021-3/"
+    },
+    {
+     "text": "2020",
+     "url": "https://nipp.org/information-series/2020-3/"
+    },
+    {
+     "text": "2019",
+     "url": "https://nipp.org/information-series/2019-2/"
+    },
+    {
+     "text": "2018",
+     "url": "https://nipp.org/information-series/2018-2/"
+    },
+    {
+     "text": "2017",
+     "url": "https://nipp.org/information-series/2017-2/"
+    },
+    {
+     "text": "2016",
+     "url": "https://nipp.org/information-series/2016-2/"
+    },
+    {
+     "text": "Mark B. Schneider, The Need to Remove All Fissile Material f",
+     "url": "https://nipp.org/information_series/mark-b-schneider-the-need-to-remove-all-fissile-material-from-iran-no-676-november-19-2026/"
+    },
+    {
+     "text": "Stephen J. Cimbala, Tailored Deterrence and Nuclear First Us",
+     "url": "https://nipp.org/information_series/stephen-j-cimbala-tailored-deterrence-and-nuclear-first-use-in-europe-no-675-november-12-2026/"
+    },
+    {
+     "text": "Keith B. Payne, Misuse of Deterrence Arguments Against Strat",
+     "url": "https://nipp.org/information_series/keith-b-payne-misuse-of-deterrence-arguments-against-strategic-missile-defense-no-674-november-9-2026/"
+    },
+    {
+     "text": "Joshua Howard, Strengthening Deterrence Against Russia\u2019s Con",
+     "url": "https://nipp.org/information_series/joshua-howard-strengthening-deterrence-against-russias-conventional-attack-of-latvia-lithuania-and-estonia-no-673-november-3-2026/"
+    },
+    {
+     "text": "Kyle Balzer, In the Eye of the Beholder: Deterrence Gaps, Re",
+     "url": "https://nipp.org/information_series/kyle-balzer-in-the-eye-of-the-beholder-deterrence-gaps-real-or-imagined-no-672-october-29-2026/"
+    },
+    {
+     "text": "Christopher A. Williams, The Coming War in America:\u00a0 Iranian",
+     "url": "https://nipp.org/information_series/christopher-a-williams-the-coming-war-in-america-iranian-threats-to-the-u-s-homelandno-671-october-13-2026/"
+    },
+    {
+     "text": "Mark B. Schneider, Implications of the Successful Russian Sa",
+     "url": "https://nipp.org/information_series/mark-b-schneider-implications-of-the-successful-russian-sarmat-icbm-test-no-670-september-24-2026/"
+    },
+    {
+     "text": "Michael R\u00fchle, Nuclear Deterrence: Germany\u2019s Options in a Ch",
+     "url": "https://nipp.org/information_series/michael-ruhle-nuclear-deterrence-germanys-options-in-a-changing-security-order-no-669-september-15-2026/"
+    },
+    {
+     "text": "Joseph H. Lyons, Beyond Strategic Sufficiency: Nuclear Postu",
+     "url": "https://nipp.org/information_series/joseph-h-lyons-beyond-strategic-sufficiency-nuclear-posture-for-the-simultaneity-problem-no-668-september-1-2026/"
+    },
+    {
+     "text": "Michael R\u00fchle, U.S. Extended Nuclear Deterrence: A Guide for",
+     "url": "https://nipp.org/information_series/michael-ruhle-u-s-extended-nuclear-deterrence-a-guide-for-the-perplexed-no-667-august-5-2026/"
+    },
+    {
+     "text": "Mark B. Schneider, Russia\u2019s May 2026 Nuclear Exercise, No. 6",
+     "url": "https://nipp.org/information_series/mark-b-schneider-russias-may-2026-nuclear-exercise-no-666-august-3-2026/"
+    },
+    {
+     "text": "Michaela Dodge and Michael Hochberg, Artificial Intelligence",
+     "url": "https://nipp.org/information_series/michaela-dodge-and-michael-hochberg-artificial-intelligence-arms-control-would-be-a-disastrous-mistake-no-665-july-13-2026/"
+    },
+    {
+     "text": "Keith B. Payne, Fundamental Deterrence Challenges and Tailor",
+     "url": "https://nipp.org/information_series/keith-b-payne-fundamental-deterrence-challenges-and-tailoring-no-664-july-7-2026/"
+    },
+    {
+     "text": "Mark B. Schneider, The 2025 Pentagon Assessment of Chinese N",
+     "url": "https://nipp.org/information_series/mark-b-schneider-the-2025-pentagon-assessment-of-chinese-nuclear-weapons-capabilities-no-663-july-1-2026/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://nipp.org/information-series/"
+}

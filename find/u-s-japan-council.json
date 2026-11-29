@@ -1,0 +1,418 @@
+{
+ "row": "112",
+ "name": "U.S.-Japan Council",
+ "seed_url": "https://usjapancouncil.org/upcoming-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:09Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 127302b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.usjapancouncil.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.usjapancouncil.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\t<!doctype html>\n<!--[if lt IE 9]><html class=\"no-js no-svg ie lt-ie9 lt-ie8 lt-ie7\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 9]><html class=\"no-js no-svg ie ie9 lt-ie9 lt-ie8\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 9]><!-->\n\t<html\n\tclass=\"no-js no-svg\" lang=\"en-US\"> <!--<![endif]-->\n\t<head>\n\t\t<meta"
+  },
+  {
+   "url": "https://www.usjapancouncil.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\t<!doctype html>\n<!--[if lt IE 9]><html class=\"no-js no-svg ie lt-ie9 lt-ie8 lt-ie7\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 9]><html class=\"no-js no-svg ie ie9 lt-ie9 lt-ie8\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 9]><!-->\n\t<html\n\tclass=\"no-js no-svg\" lang=\"en-US\"> <!--<![endif]-->\n\t<head>\n\t\t<meta"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://usjapancouncil.org/upcoming-events",
+   "status": 200,
+   "final_url": "https://www.usjapancouncil.org/upcoming-events/",
+   "title": "Events - U.S.-Japan Council",
+   "dates": 14,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.usjapancouncil.org/feed/",
+    "https://www.usjapancouncil.org/comments/feed/",
+    "https://www.usjapancouncil.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2Fupcoming-events%2F",
+    "https://www.usjapancouncil.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2Fupcoming-events%2F&format=xml",
+    "https://www.usjapancouncil.org/wp-json/wp/v2/pages/3840"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "\u65e5\u672c\u8a9e",
+     "url": "https://www.usjapancouncil.org/ja/events/"
+    },
+    {
+     "text": "The Toshizo Watanabe\u200b Study Abroad Scholarship Program",
+     "url": "https://www.usjapancouncil.org/watanabe-scholarship/"
+    },
+    {
+     "text": "Mineta Ambassadors Program",
+     "url": "https://www.usjapancouncil.org/mineta-ambassadors-program/"
+    },
+    {
+     "text": "Japanese American Storytelling Program",
+     "url": "https://www.usjapancouncil.org/the-japanese-american-storytelling-program/"
+    },
+    {
+     "text": "Emerging Leaders Program",
+     "url": "https://www.usjapancouncil.org/emerging-leaders-program/"
+    },
+    {
+     "text": "U40 Summit",
+     "url": "https://www.usjapancouncil.org/events/2026-u40-summit/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.usjapancouncil.org/upcoming-events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.usjapancouncil.org/past-events/"
+    },
+    {
+     "text": "Events Calendar",
+     "url": "https://www.usjapancouncil.org/events-calendar/"
+    },
+    {
+     "text": "New Member Orientation",
+     "url": "https://www.usjapancouncil.org/events/new-member-orientation-32/"
+    },
+    {
+     "text": "USJC Japan Region | Year-End Douki Dinner",
+     "url": "https://www.usjapancouncil.org/events/usjc-japan-region-year-end-douki-dinner/"
+    },
+    {
+     "text": "Government-Private Partnerships to Promote the Introduction ",
+     "url": "https://www.usjapancouncil.org/events/government-private-partnerships-to-promote-the-introduction-and-market-creation-of-green-materials-current-challenges-and-future-prospects/"
+    },
+    {
+     "text": "USJC Hawaii Region B\u014dnenkai",
+     "url": "https://www.usjapancouncil.org/events/usjc-hawaii-region-bonenkai/"
+    },
+    {
+     "text": "USJC Japan Region B\u014dnenkai \u2013 Year-End Celebration",
+     "url": "https://www.usjapancouncil.org/events/usjc-japan-region-bonenkai-year-end-celebration/"
+    },
+    {
+     "text": "NY & Vicinity Year-End Celebration: The Met Tour & Dinner",
+     "url": "https://www.usjapancouncil.org/events/ny-vicinity-year-end-celebration-the-met-tour-dinner/"
+    },
+    {
+     "text": "New England B\u014dnenkai Lunch",
+     "url": "https://www.usjapancouncil.org/events/new-england-bonenkai-lunch/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.usjapancouncil.org/",
+   "status": 200,
+   "final_url": "https://www.usjapancouncil.org/",
+   "title": "Home - U.S.-Japan Council",
+   "dates": 13,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.usjapancouncil.org/feed/",
+    "https://www.usjapancouncil.org/comments/feed/",
+    "https://www.usjapancouncil.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2F",
+    "https://www.usjapancouncil.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2F&format=xml",
+    "https://www.usjapancouncil.org/wp-json/wp/v2/pages/3770"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "The Toshizo Watanabe\u200b Study Abroad Scholarship Program",
+     "url": "https://www.usjapancouncil.org/watanabe-scholarship/"
+    },
+    {
+     "text": "Mineta Ambassadors Program",
+     "url": "https://www.usjapancouncil.org/mineta-ambassadors-program/"
+    },
+    {
+     "text": "Japanese American Storytelling Program",
+     "url": "https://www.usjapancouncil.org/the-japanese-american-storytelling-program/"
+    },
+    {
+     "text": "Emerging Leaders Program",
+     "url": "https://www.usjapancouncil.org/emerging-leaders-program/"
+    },
+    {
+     "text": "U40 Summit",
+     "url": "https://www.usjapancouncil.org/events/2026-u40-summit/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.usjapancouncil.org/upcoming-events"
+    },
+    {
+     "text": "Women\u2019s Leadership in the AI Era",
+     "url": "https://www.usjapancouncil.org/events/womens-leadership-in-the-ai-era-2/"
+    },
+    {
+     "text": "Government-Private Partnerships to Promote the Introduction ",
+     "url": "https://www.usjapancouncil.org/events/government-private-partnerships-to-promote-the-introduction-and-market-creation-of-green-materials-current-challenges-and-future-prospects/"
+    },
+    {
+     "text": "ELP Kaiwa Series \u2502 Between Cultures, Beyond Borders: A Conve",
+     "url": "https://www.usjapancouncil.org/events/elp-kaiwa-series/"
+    },
+    {
+     "text": "Visionary Voices Leadership Series featuring Ernest Higa & M",
+     "url": "https://www.usjapancouncil.org/events/visionary-voices-leadership-series-featuring-ernest-higa-merle-aiko-okawara/"
+    },
+    {
+     "text": "2026 Annual Conference",
+     "url": "https://www.usjapancouncil.org/events/annual-conference/"
+    },
+    {
+     "text": "Visionary Voices Leadership Series featuring Dr. Mariko Silv",
+     "url": "https://www.usjapancouncil.org/events/visionary-voices-leadership-series-featuring-dr-mariko-silver/"
+    },
+    {
+     "text": "40th Business Advisory Board featuring Yutaka Ito",
+     "url": "https://www.usjapancouncil.org/events/40th-business-advisory-board-featuring-yutaka-ito/"
+    },
+    {
+     "text": "Events Calendar",
+     "url": "https://www.usjapancouncil.org/events-calendar/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.usjapancouncil.org/ja/events/",
+   "status": 200,
+   "final_url": "https://www.usjapancouncil.org/ja/events/",
+   "title": "\u30a4\u30d9\u30f3\u30c8 - U.S.-Japan Council",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.usjapancouncil.org/ja/feed/",
+    "https://www.usjapancouncil.org/ja/comments/feed/",
+    "https://www.usjapancouncil.org/ja/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2Fja%2Fevents%2F",
+    "https://www.usjapancouncil.org/ja/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2Fja%2Fevents%2F&format=xml",
+    "https://www.usjapancouncil.org/ja/wp-json/wp/v2/pages/15297"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "English",
+     "url": "https://www.usjapancouncil.org/upcoming-events/"
+    },
+    {
+     "text": "\u65e5\u7cfb\u30a2\u30e1\u30ea\u30ab\u4eba\u30b9\u30c8\u30fc\u30ea\u30fc\u30c6\u30ea\u30f3\u30b0\u30fb\u30d7\u30ed\u30b0\u30e9 (JASP)",
+     "url": "https://www.usjapancouncil.org/ja/the-japanese-american-storytelling-program/"
+    },
+    {
+     "text": "\u65b0\u751f\u30ea\u30fc\u30c0\u30fc\u30d7\u30ed\u30b0\u30e9\u30e0 (ELP\uff09",
+     "url": "https://www.usjapancouncil.org/ja/emerging-leaders-program/"
+    },
+    {
+     "text": "\u904e\u53bb\u306e\u30a4\u30d9\u30f3\u30c8",
+     "url": "https://www.usjapancouncil.org/ja/past-events/"
+    },
+    {
+     "text": "\u30a4\u30d9\u30f3\u30c8\u30ab\u30ec\u30f3\u30c0\u30fc",
+     "url": "https://www.usjapancouncil.org/ja/event-calendar/"
+    },
+    {
+     "text": "New Member Orientation",
+     "url": "https://www.usjapancouncil.org/ja/events/new-member-orientation-32/"
+    },
+    {
+     "text": "USJC Japan Region | Year-End Douki Dinner",
+     "url": "https://www.usjapancouncil.org/ja/events/usjc-japan-region-year-end-douki-dinner/"
+    },
+    {
+     "text": "\u5b98\u6c11\u9023\u643a\u3067\u9032\u3081\u308b\u30b0\u30ea\u30fc\u30f3\u30de\u30c6\u30ea\u30a2\u30eb\u306e\u666e\u53ca\u3068\u5e02\u5834\u5f62\u6210\u2015\u2015\u898b\u3048\u3066\u304d\u305f\u8ab2\u984c\u3068\u5c55\u671b",
+     "url": "https://www.usjapancouncil.org/ja/events/%e5%ae%98%e6%b0%91%e9%80%a3%e6%90%ba%e3%81%a7%e9%80%b2%e3%82%81%e3%82%8b%e3%82%b0%e3%83%aa%e3%83%bc%e3%83%b3%e3%83%9e%e3%83%86%e3%83%aa%e3%82%a2%e3%83%ab%e3%81%ae%e6%99%ae%e5%8f%8a%e3%81%a8%e5%b8%82/"
+    },
+    {
+     "text": "USJC Hawaii Region B\u014dnenkai",
+     "url": "https://www.usjapancouncil.org/ja/events/usjc-hawaii-region-bonenkai/"
+    },
+    {
+     "text": "USJC Japan Region B\u014dnenkai \u2013 Year-End Celebration",
+     "url": "https://www.usjapancouncil.org/ja/events/usjc-japan-region-bonenkai-year-end-celebration/"
+    },
+    {
+     "text": "NY & Vicinity Year-End Celebration: The Met Tour & Dinner",
+     "url": "https://www.usjapancouncil.org/ja/events/ny-vicinity-year-end-celebration-the-met-tour-dinner/"
+    },
+    {
+     "text": "New England B\u014dnenkai Lunch",
+     "url": "https://www.usjapancouncil.org/ja/events/new-england-bonenkai-lunch/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.usjapancouncil.org/watanabe-scholarship/",
+   "status": 200,
+   "final_url": "https://www.usjapancouncil.org/watanabe-scholarship/",
+   "title": "The Toshizo Watanabe\u200b Study Abroad Scholarship Program - U.S.-Japan Council",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.usjapancouncil.org/feed/",
+    "https://www.usjapancouncil.org/comments/feed/",
+    "https://www.usjapancouncil.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2Fwatanabe-scholarship%2F",
+    "https://www.usjapancouncil.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2Fwatanabe-scholarship%2F&format=xml",
+    "https://www.usjapancouncil.org/wp-json/wp/v2/pages/5111"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Mineta Ambassadors Program",
+     "url": "https://www.usjapancouncil.org/mineta-ambassadors-program/"
+    },
+    {
+     "text": "Japanese American Storytelling Program",
+     "url": "https://www.usjapancouncil.org/the-japanese-american-storytelling-program/"
+    },
+    {
+     "text": "Emerging Leaders Program",
+     "url": "https://www.usjapancouncil.org/emerging-leaders-program/"
+    },
+    {
+     "text": "U40 Summit",
+     "url": "https://www.usjapancouncil.org/events/2026-u40-summit/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.usjapancouncil.org/upcoming-events"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.usjapancouncil.org/mineta-ambassadors-program/",
+   "status": 200,
+   "final_url": "https://www.usjapancouncil.org/mineta-ambassadors-program/",
+   "title": "Mineta Ambassadors Program - U.S.-Japan Council",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.usjapancouncil.org/feed/",
+    "https://www.usjapancouncil.org/comments/feed/",
+    "https://www.usjapancouncil.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2Fmineta-ambassadors-program%2F",
+    "https://www.usjapancouncil.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2Fmineta-ambassadors-program%2F&format=xml",
+    "https://www.usjapancouncil.org/wp-json/wp/v2/pages/48562"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "The Toshizo Watanabe\u200b Study Abroad Scholarship Program",
+     "url": "https://www.usjapancouncil.org/watanabe-scholarship/"
+    },
+    {
+     "text": "Japanese American Storytelling Program",
+     "url": "https://www.usjapancouncil.org/the-japanese-american-storytelling-program/"
+    },
+    {
+     "text": "Emerging Leaders Program",
+     "url": "https://www.usjapancouncil.org/emerging-leaders-program/"
+    },
+    {
+     "text": "U40 Summit",
+     "url": "https://www.usjapancouncil.org/events/2026-u40-summit/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.usjapancouncil.org/upcoming-events"
+    },
+    {
+     "text": "here",
+     "url": "https://www.usjapancouncil.org/wp-content/uploads/2026/10/Mineta-Ambassadors-Program-2026-2027.pdf"
+    },
+    {
+     "text": "Apply here",
+     "url": "https://usjapancouncil.submittable.com/submit/e72622c2-1bc4-4764-a556-2fa16ba14081/2027-2028-mineta-ambassadors-program-map-grant-application"
+    },
+    {
+     "text": "2026-2027 Mineta Ambassadors Program",
+     "url": "https://www.usjapancouncil.org/2026-2027-mineta-ambassadors-program/"
+    },
+    {
+     "text": "2025-2026 Mineta Ambassadors Program",
+     "url": "https://www.usjapancouncil.org/2025-2026-mineta-ambassadors-programacademic-year/"
+    },
+    {
+     "text": "2024-2025 Mineta Ambassadors Pilot Program",
+     "url": "https://www.usjapancouncil.org/2024-2025-mineta-ambassadors-pilot-program/"
+    },
+    {
+     "text": "Meet the Scholars",
+     "url": "https://www.usjapancouncil.org/meet-the-2024-2025-mineta-ambassadors-program-scholars-awarded-directly-by-usjc/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.usjapancouncil.org/the-japanese-american-storytelling-program/",
+   "status": 200,
+   "final_url": "https://www.usjapancouncil.org/the-japanese-american-storytelling-program/",
+   "title": "The Japanese American Storytelling Program - U.S.-Japan Council",
+   "dates": 22,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.usjapancouncil.org/feed/",
+    "https://www.usjapancouncil.org/comments/feed/",
+    "https://www.usjapancouncil.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2Fthe-japanese-american-storytelling-program%2F",
+    "https://www.usjapancouncil.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.usjapancouncil.org%2Fthe-japanese-american-storytelling-program%2F&format=xml",
+    "https://www.usjapancouncil.org/wp-json/wp/v2/pages/32992"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "\u65e5\u672c\u8a9e",
+     "url": "https://www.usjapancouncil.org/ja/the-japanese-american-storytelling-program/"
+    },
+    {
+     "text": "The Toshizo Watanabe\u200b Study Abroad Scholarship Program",
+     "url": "https://www.usjapancouncil.org/watanabe-scholarship/"
+    },
+    {
+     "text": "Mineta Ambassadors Program",
+     "url": "https://www.usjapancouncil.org/mineta-ambassadors-program/"
+    },
+    {
+     "text": "Emerging Leaders Program",
+     "url": "https://www.usjapancouncil.org/emerging-leaders-program/"
+    },
+    {
+     "text": "U40 Summit",
+     "url": "https://www.usjapancouncil.org/events/2026-u40-summit/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.usjapancouncil.org/upcoming-events"
+    },
+    {
+     "text": "Program to send young Maui fire victims to Japan | Honolulu ",
+     "url": "https://www.staradvertiser.com/2024/02/06/hawaii-news/program-to-send-young-maui-fire-victims-to-japan/"
+    }
+   ],
+   "platform": "wordpress [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.usjapancouncil.org/the-japanese-american-storytelling-program/"
+}

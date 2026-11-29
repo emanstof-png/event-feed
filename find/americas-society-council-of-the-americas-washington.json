@@ -1,0 +1,44 @@
+{
+ "row": "162",
+ "name": "Americas Society / Council of the Americas (Washington)",
+ "seed_url": "https://as-coa.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:42Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134722b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://as-coa.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://as-coa.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://as-coa.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://as-coa.org",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://as-coa.org"
+}

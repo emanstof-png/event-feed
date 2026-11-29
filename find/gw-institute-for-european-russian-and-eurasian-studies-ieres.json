@@ -1,0 +1,588 @@
+{
+ "row": "143",
+ "name": "GW Institute for European, Russian and Eurasian Studies (IERES)",
+ "seed_url": "https://ieres.elliott.gwu.edu",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:29Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130467b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://ieres.elliott.gwu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://ieres.elliott.gwu.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#\" class=\"no-js no-svg\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\n<script>\n(function(html){html.c"
+  },
+  {
+   "url": "https://ieres.elliott.gwu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#\" class=\"no-js no-svg\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\n<script>\n(function(html){html.c"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ieres.elliott.gwu.edu",
+   "status": 200,
+   "final_url": "https://ieres.elliott.gwu.edu/",
+   "title": "The Institute for European, Russian, and Eurasian Studies (IERES) \u2013 at the Elliott School of International Affairs",
+   "dates": 35,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ieres.elliott.gwu.edu/feed/",
+    "https://ieres.elliott.gwu.edu/comments/feed/",
+    "https://ieres.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fieres.elliott.gwu.edu%2F",
+    "https://ieres.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fieres.elliott.gwu.edu%2F&format=xml",
+    "https://ieres.elliott.gwu.edu/wp-json/wp/v2/pages/5413"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/YY5jUHCKTvg?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://ieres.elliott.gwu.edu/events/"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://calendar.gwu.edu/group/ieres"
+    },
+    {
+     "text": "Event Videos",
+     "url": "https://ieres.elliott.gwu.edu/event-recordings/"
+    },
+    {
+     "text": "Event Archive",
+     "url": "https://ieres.elliott.gwu.edu/event-archive/"
+    },
+    {
+     "text": "Special Events",
+     "url": "https://ieres.elliott.gwu.edu/special-events/"
+    },
+    {
+     "text": "Russia\u2019s Past and Future: A\u00a0Symposium\u00a0Honoring Prof. Peter\u00a0R",
+     "url": "https://ieres.elliott.gwu.edu/events/russias-past-and-future-a-symposium-honoring-prof-peter-reddaway/"
+    },
+    {
+     "text": "University Seminar \u2013 Europe Since COVID-19",
+     "url": "https://ieres.elliott.gwu.edu/project/europe-since-covid-19-university-seminar-series/"
+    },
+    {
+     "text": "Research Programs",
+     "url": "https://ieres.elliott.gwu.edu/programs/"
+    },
+    {
+     "text": "Arctic Program",
+     "url": "https://ieres.elliott.gwu.edu/programs/arctic-program/"
+    },
+    {
+     "text": "Central Asia Program",
+     "url": "https://centralasiaprogram.org/"
+    },
+    {
+     "text": "GW Cold War Group",
+     "url": "https://ieres.elliott.gwu.edu/programs/gw-cold-war-group/"
+    },
+    {
+     "text": "Illiberalism Studies Program",
+     "url": "https://www.illiberalism.org/"
+    },
+    {
+     "text": "Petrach Program on Ukraine",
+     "url": "https://www.petrachprogram.org/"
+    },
+    {
+     "text": "Russia Program",
+     "url": "https://therussiaprogram.org"
+    },
+    {
+     "text": "Transatlantic Program",
+     "url": "https://ieres.elliott.gwu.edu/transatlantic-program/"
+    },
+    {
+     "text": "Opportunities",
+     "url": "https://ieres.elliott.gwu.edu/ieres-visiting-scholar-program/"
+    },
+    {
+     "text": "William and Helen Petrach Endowment for Ukrainian Studies",
+     "url": "https://ieres.elliott.gwu.edu/about-us/support/william-and-helen-petrach-program-on-ukraine/"
+    },
+    {
+     "text": "\ue023",
+     "url": "https://calendar.gwu.edu/event/global-perspectives-on-cop-31"
+    },
+    {
+     "text": "C-Span: Scholars Discuss Russia\u2019s Forced Displacement of Ukr",
+     "url": "https://www.c-span.org/program/public-affairs-event/scholars-discuss-russias-forced-displacement-of-ukrainians-from-ukraine/686088#new_tab"
+    },
+    {
+     "text": "On Russia with Evidence: GW\u2019s Russia Program Launches New Re",
+     "url": "https://conta.cc/48xxLmq"
+    },
+    {
+     "text": "Central Asia Program Announces New Special Advisor September",
+     "url": "https://ieres.elliott.gwu.edu/project/central-asia-program-announces-new-special-advisor/"
+    },
+    {
+     "text": "Russia Program \u2013 Graduate Research Cooperation Project June ",
+     "url": "https://conta.cc/4kQzAha#new_tab"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://ieres.elliott.gwu.edu/events/",
+   "status": 200,
+   "final_url": "https://ieres.elliott.gwu.edu/events/",
+   "title": "Events \u2013 The Institute for European, Russian, and Eurasian Studies (IERES)",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ieres.elliott.gwu.edu/feed/",
+    "https://ieres.elliott.gwu.edu/comments/feed/",
+    "https://ieres.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fieres.elliott.gwu.edu%2Fevents%2F",
+    "https://ieres.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fieres.elliott.gwu.edu%2Fevents%2F&format=xml",
+    "https://ieres.elliott.gwu.edu/wp-json/wp/v2/pages/63"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "https://calendar.gwu.edu/group/ieres"
+    },
+    {
+     "text": "Event Videos",
+     "url": "https://ieres.elliott.gwu.edu/event-recordings/"
+    },
+    {
+     "text": "Event Archive",
+     "url": "https://ieres.elliott.gwu.edu/event-archive/"
+    },
+    {
+     "text": "Special Events",
+     "url": "https://ieres.elliott.gwu.edu/special-events/"
+    },
+    {
+     "text": "Russia\u2019s Past and Future: A\u00a0Symposium\u00a0Honoring Prof. Peter\u00a0R",
+     "url": "https://ieres.elliott.gwu.edu/events/russias-past-and-future-a-symposium-honoring-prof-peter-reddaway/"
+    },
+    {
+     "text": "University Seminar \u2013 Europe Since COVID-19",
+     "url": "https://ieres.elliott.gwu.edu/project/europe-since-covid-19-university-seminar-series/"
+    },
+    {
+     "text": "Research Programs",
+     "url": "https://ieres.elliott.gwu.edu/programs/"
+    },
+    {
+     "text": "Arctic Program",
+     "url": "https://ieres.elliott.gwu.edu/programs/arctic-program/"
+    },
+    {
+     "text": "Central Asia Program",
+     "url": "https://centralasiaprogram.org/"
+    },
+    {
+     "text": "GW Cold War Group",
+     "url": "https://ieres.elliott.gwu.edu/programs/gw-cold-war-group/"
+    },
+    {
+     "text": "Illiberalism Studies Program",
+     "url": "https://www.illiberalism.org/"
+    },
+    {
+     "text": "Petrach Program on Ukraine",
+     "url": "https://www.petrachprogram.org/"
+    },
+    {
+     "text": "Russia Program",
+     "url": "https://therussiaprogram.org"
+    },
+    {
+     "text": "Transatlantic Program",
+     "url": "https://ieres.elliott.gwu.edu/transatlantic-program/"
+    },
+    {
+     "text": "Opportunities",
+     "url": "https://ieres.elliott.gwu.edu/ieres-visiting-scholar-program/"
+    },
+    {
+     "text": "William and Helen Petrach Endowment for Ukrainian Studies",
+     "url": "https://ieres.elliott.gwu.edu/about-us/support/william-and-helen-petrach-program-on-ukraine/"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://calendar.gwu.edu/group/ieres",
+   "status": 200,
+   "final_url": "https://calendar.gwu.edu/group/ieres",
+   "title": "Institute for European, Russian, and Eurasian Studies (IERES) - GW Calendar",
+   "dates": 10,
+   "jsonld": 10,
+   "jsonld_samples": [
+    {
+     "name": "Overcoming the Unexpected: How NATO and the EU can adapt to new realities and preserve Ukraine's freedom",
+     "start": "2026-11-30T12:30:00-05:00",
+     "url": "https://calendar.gwu.edu/event/overcoming-the-unexpected-how-nato-and-the-eu-can-adapt-to-new-realities-and-preserve-ukraines-freedom"
+    },
+    {
+     "name": "Roundtable: Diasporas as Strategic Actors",
+     "start": "2026-12-01T12:00:00-05:00",
+     "url": "https://calendar.gwu.edu/event/roundtable-diasporas-as-strategic-actors"
+    },
+    {
+     "name": "Global Perspectives on COP-31",
+     "start": "2026-12-02T10:00:00-05:00",
+     "url": "https://calendar.gwu.edu/event/global-perspectives-on-cop-31"
+    },
+    {
+     "name": "The Darkened Light of Faith",
+     "start": "2026-12-03T16:30:00-05:00",
+     "url": "https://calendar.gwu.edu/event/the-darkened-light-of-faith"
+    },
+    {
+     "name": "U.S. Partnerships in European Energy Security",
+     "start": "2026-11-19T14:00:00-05:00",
+     "url": "https://calendar.gwu.edu/event/us-partnerships-in-european-energy-security"
+    }
+   ],
+   "hints": [
+    "https://www.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://gwtoday.gwu.edu/?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility",
+    "https://www.eventbrite.com/e/2005031666689?aff=oddtdtcreator",
+    "https://www.eventbrite.com/e/2004247252485?aff=oddtdtcreator",
+    "http://www.gwu.edu?utm_medium=link&utm_campaign=localist&utm_source=gwu",
+    "https://campusadvisories.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=campus-advisories",
+    "https://compliance.gwu.edu/equal-opportunity-nondiscrimination-anti-harassment-and-non-retaliation?utm_medium=link&utm_campaign=localist&utm_source=EEO-nondiscrimination-policy",
+    "https://www.gwu.edu/privacy-notice?utm_medium=link&utm_campaign=localist&utm_source=privacy-notice",
+    "https://www.gwu.edu/contact-gw?utm_medium=link&utm_campaign=localist&utm_source=contact-gw",
+    "https://accessibility.gwu.edu/?utm_medium=link&utm_campaign=localist&utm_source=accessibility",
+    "https://www.gwu.edu/terms-use?utm_medium=link&utm_campaign=localist&utm_source=terms-use",
+    "https://www.gwu.edu/copyright?utm_medium=link&utm_campaign=localist&utm_source=copyright",
+    "https://accessibility.gwu.edu/report-barrier-accessibility?utm_medium=link&utm_campaign=utm_campaign=localist&utm_source=accessibility-feedback"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "About the Calendar",
+     "url": "https://calendar.gwu.edu/about?utm_source=utilitynav&utm_medium=audience-students&utm_campaign=localist-utility"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/overcoming-the-unexpected-how-nato-and-the-eu-can-adapt-to-new-realities-and-preserve-ukraines-freedom"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54605488029796/confirm?instance_id=54605488030821&return=https%3A%2F%2Fcalendar.gwu.edu%2Fgroup%2Fieres"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/roundtable-diasporas-as-strategic-actors"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54611809872301/confirm?instance_id=54611809873326&return=https%3A%2F%2Fcalendar.gwu.edu%2Fgroup%2Fieres"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/global-perspectives-on-cop-31"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54240807724191/confirm?instance_id=54240807725216&return=https%3A%2F%2Fcalendar.gwu.edu%2Fgroup%2Fieres"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/the-darkened-light-of-faith"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54549540501845/confirm?instance_id=54549540501846&return=https%3A%2F%2Fcalendar.gwu.edu%2Fgroup%2Fieres"
+    },
+    {
+     "text": "View full calendar",
+     "url": "https://calendar.gwu.edu/group/ieres/calendar"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/us-partnerships-in-european-energy-security"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54315392460123/confirm?instance_id=54315392461148&return=https%3A%2F%2Fcalendar.gwu.edu%2Fgroup%2Fieres"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/forest-germans-between-geography-history-and-memory-mapping-a-forgotten-settlement-region-in-southern-poland"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54471826918541/confirm?instance_id=54471826919566&return=https%3A%2F%2Fcalendar.gwu.edu%2Fgroup%2Fieres"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/the-role-of-solidarity-in-the-end-of-the-cold-war-in-europe-a-roundtable-discussion-with-lech-walesa-and-gw-cold-war-historians-6159"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54474352405330/confirm?instance_id=54474352406355&return=https%3A%2F%2Fcalendar.gwu.edu%2Fgroup%2Fieres"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/anxious-society-the-criminal-justice-system-in-wartime"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54427107177857/confirm?instance_id=54427107179906&return=https%3A%2F%2Fcalendar.gwu.edu%2Fgroup%2Fieres"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/a-conversation-with-niki-kerameus-minister-of-labour-and-social-security-of-greece"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54497355716700/confirm?instance_id=54497355718749&return=https%3A%2F%2Fcalendar.gwu.edu%2Fgroup%2Fieres"
+    },
+    {
+     "text": "",
+     "url": "https://calendar.gwu.edu/event/the-illiberal-age-the-politics-of-entrenchment"
+    },
+    {
+     "text": "I'm Interested",
+     "url": "https://calendar.gwu.edu/event/54409954763721/confirm?instance_id=54409954763722&return=https%3A%2F%2Fcalendar.gwu.edu%2Fgroup%2Fieres"
+    }
+   ],
+   "platform": "eventbrite localist",
+   "error": ""
+  },
+  {
+   "url": "https://ieres.elliott.gwu.edu/event-recordings/",
+   "status": 200,
+   "final_url": "https://ieres.elliott.gwu.edu/event-recordings/",
+   "title": "Event Videos \u2013 The Institute for European, Russian, and Eurasian Studies (IERES)",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ieres.elliott.gwu.edu/feed/",
+    "https://ieres.elliott.gwu.edu/comments/feed/",
+    "https://ieres.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fieres.elliott.gwu.edu%2Fevent-recordings%2F",
+    "https://ieres.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fieres.elliott.gwu.edu%2Fevent-recordings%2F&format=xml",
+    "https://ieres.elliott.gwu.edu/wp-json/wp/v2/pages/10612"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://ieres.elliott.gwu.edu/events/"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://calendar.gwu.edu/group/ieres"
+    },
+    {
+     "text": "Event Archive",
+     "url": "https://ieres.elliott.gwu.edu/event-archive/"
+    },
+    {
+     "text": "Special Events",
+     "url": "https://ieres.elliott.gwu.edu/special-events/"
+    },
+    {
+     "text": "Russia\u2019s Past and Future: A\u00a0Symposium\u00a0Honoring Prof. Peter\u00a0R",
+     "url": "https://ieres.elliott.gwu.edu/events/russias-past-and-future-a-symposium-honoring-prof-peter-reddaway/"
+    },
+    {
+     "text": "University Seminar \u2013 Europe Since COVID-19",
+     "url": "https://ieres.elliott.gwu.edu/project/europe-since-covid-19-university-seminar-series/"
+    },
+    {
+     "text": "Research Programs",
+     "url": "https://ieres.elliott.gwu.edu/programs/"
+    },
+    {
+     "text": "Arctic Program",
+     "url": "https://ieres.elliott.gwu.edu/programs/arctic-program/"
+    },
+    {
+     "text": "Central Asia Program",
+     "url": "https://centralasiaprogram.org/"
+    },
+    {
+     "text": "GW Cold War Group",
+     "url": "https://ieres.elliott.gwu.edu/programs/gw-cold-war-group/"
+    },
+    {
+     "text": "Illiberalism Studies Program",
+     "url": "https://www.illiberalism.org/"
+    },
+    {
+     "text": "Petrach Program on Ukraine",
+     "url": "https://www.petrachprogram.org/"
+    },
+    {
+     "text": "Russia Program",
+     "url": "https://therussiaprogram.org"
+    },
+    {
+     "text": "Transatlantic Program",
+     "url": "https://ieres.elliott.gwu.edu/transatlantic-program/"
+    },
+    {
+     "text": "Opportunities",
+     "url": "https://ieres.elliott.gwu.edu/ieres-visiting-scholar-program/"
+    },
+    {
+     "text": "William and Helen Petrach Endowment for Ukrainian Studies",
+     "url": "https://ieres.elliott.gwu.edu/about-us/support/william-and-helen-petrach-program-on-ukraine/"
+    },
+    {
+     "text": "\u00ab Older Entries",
+     "url": "https://ieres.elliott.gwu.edu/event-recordings/page/2/?et_portfolio"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://ieres.elliott.gwu.edu/event-archive/",
+   "status": 200,
+   "final_url": "https://ieres.elliott.gwu.edu/event-archive/",
+   "title": "Event Archive \u2013 The Institute for European, Russian, and Eurasian Studies (IERES)",
+   "dates": 1390,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ieres.elliott.gwu.edu/feed/",
+    "https://ieres.elliott.gwu.edu/comments/feed/",
+    "https://ieres.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fieres.elliott.gwu.edu%2Fevent-archive%2F",
+    "https://ieres.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fieres.elliott.gwu.edu%2Fevent-archive%2F&format=xml",
+    "https://ieres.elliott.gwu.edu/wp-json/wp/v2/pages/10616",
+    "https://www.eventbrite.com/e/u-nation-conference-in-washington-dc-tickets-1987446465880",
+    "https://www.eventbrite.com/e/celebrating-mukhtar-auezovs-legacy-tickets-440538772327",
+    "https://www.eventbrite.com/e/the-cinema-of-soviet-kazakhstan-1925-1991-an-uneasy-legacy-registration-166737587613",
+    "https://www.eventbrite.com/e/afghanistan-what-comes-next-tickets-167868981643",
+    "https://www.eventbrite.com/e/public-private-partnerships-and-russias-vocational-education-revolution-registration-89782663363",
+    "https://www.eventbrite.com/e/disturbance-surviving-charlie-hebdo-registration-88873829015"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://ieres.elliott.gwu.edu/events/"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://calendar.gwu.edu/group/ieres"
+    },
+    {
+     "text": "Event Videos",
+     "url": "https://ieres.elliott.gwu.edu/event-recordings/"
+    },
+    {
+     "text": "Special Events",
+     "url": "https://ieres.elliott.gwu.edu/special-events/"
+    },
+    {
+     "text": "Russia\u2019s Past and Future: A\u00a0Symposium\u00a0Honoring Prof. Peter\u00a0R",
+     "url": "https://ieres.elliott.gwu.edu/events/russias-past-and-future-a-symposium-honoring-prof-peter-reddaway/"
+    },
+    {
+     "text": "University Seminar \u2013 Europe Since COVID-19",
+     "url": "https://ieres.elliott.gwu.edu/project/europe-since-covid-19-university-seminar-series/"
+    },
+    {
+     "text": "Research Programs",
+     "url": "https://ieres.elliott.gwu.edu/programs/"
+    },
+    {
+     "text": "Arctic Program",
+     "url": "https://ieres.elliott.gwu.edu/programs/arctic-program/"
+    },
+    {
+     "text": "Central Asia Program",
+     "url": "https://centralasiaprogram.org/"
+    },
+    {
+     "text": "GW Cold War Group",
+     "url": "https://ieres.elliott.gwu.edu/programs/gw-cold-war-group/"
+    },
+    {
+     "text": "Illiberalism Studies Program",
+     "url": "https://www.illiberalism.org/"
+    },
+    {
+     "text": "Petrach Program on Ukraine",
+     "url": "https://www.petrachprogram.org/"
+    },
+    {
+     "text": "Russia Program",
+     "url": "https://therussiaprogram.org"
+    },
+    {
+     "text": "Transatlantic Program",
+     "url": "https://ieres.elliott.gwu.edu/transatlantic-program/"
+    },
+    {
+     "text": "Opportunities",
+     "url": "https://ieres.elliott.gwu.edu/ieres-visiting-scholar-program/"
+    },
+    {
+     "text": "William and Helen Petrach Endowment for Ukrainian Studies",
+     "url": "https://ieres.elliott.gwu.edu/about-us/support/william-and-helen-petrach-program-on-ukraine/"
+    },
+    {
+     "text": "Dean\u2019s Global Perspective Series: A Conversation with Nobel ",
+     "url": "https://conta.cc/4e5jmQ7"
+    },
+    {
+     "text": "How the Global South Views Russia",
+     "url": "https://myemail.constantcontact.com/Online-Event---How-the-Global-South-Views-Russia.html?soid=1110347635144&aid=sN8Zfylzdek"
+    },
+    {
+     "text": "U-Nation Conference \u2013 Innovations to Rebuild Ukraine",
+     "url": "https://www.eventbrite.com/e/u-nation-conference-in-washington-dc-tickets-1987446465880"
+    },
+    {
+     "text": "Central Asia Program Annual Security Workshop",
+     "url": "https://conta.cc/4uq9kPe"
+    },
+    {
+     "text": "NATO Allied Command Transformation Event Series",
+     "url": "https://conta.cc/4u0WLtA"
+    },
+    {
+     "text": "DIA/spora Exhibition Opening",
+     "url": "https://conta.cc/4arlUH1"
+    },
+    {
+     "text": "The 2025 Petrach Program Online Conference: \u201cUnderstanding W",
+     "url": "https://conta.cc/44Dmy1u"
+    },
+    {
+     "text": "The Russia Program Annual Conference",
+     "url": "https://myemail.constantcontact.com/Next-Week---Russia-Program-at-GW-Annual-Conference---April-18--2025.html?soid=1110347635144&aid=fjeW-UKzLhk"
+    },
+    {
+     "text": "The Role of Russian Intelligence in the Invasion of Ukraine",
+     "url": "https://myemail.constantcontact.com/Event--The-Role-of-Russian-Intelligence-in-the-Invasion-of-Ukraine.html?soid=1110347635144&aid=BjBq167GijA"
+    }
+   ],
+   "platform": "wordpress eventbrite [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://ieres.elliott.gwu.edu/event-archive/"
+}

@@ -1,0 +1,107 @@
+{
+ "row": "88",
+ "name": "Tax Policy Center (Urban-Brookings)",
+ "seed_url": "https://taxpolicycenter.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:53Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131336b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://taxpolicycenter.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://taxpolicycenter.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n        <style>\n      lbj-header, lbj-layout, lbj-footer, lbj-link {visibility:hidden}\n      lbj-header.hydrated, lbj-layout.hydrated, lbj-footer.hydrated, lbj-link.hydrated {visibility:inherit}\n    </style>\n\n    <me"
+  },
+  {
+   "url": "https://taxpolicycenter.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n        <style>\n      lbj-header, lbj-layout, lbj-footer, lbj-link {visibility:hidden}\n      lbj-header.hydrated, lbj-layout.hydrated, lbj-footer.hydrated, lbj-link.hydrated {visibility:inherit}\n    </style>\n\n    <me"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://taxpolicycenter.org",
+   "status": 200,
+   "final_url": "https://taxpolicycenter.org/",
+   "title": "Home | Tax Policy Center",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Trust, Tax Policy, and the Future of the Nonprofit Sector",
+     "url": "https://taxpolicycenter.org/events/trust-tax-policy-and-future-nonprofit-sector"
+    },
+    {
+     "text": "16th Annual IRS/TPC Joint Research Conference on Tax Adminis",
+     "url": "https://taxpolicycenter.org/events/16th-annual-irstpc-joint-research-conference-tax-administration-0"
+    },
+    {
+     "text": "Low-Income Families, High-Income Taxpayers, and a Looming Fi",
+     "url": "https://taxpolicycenter.org/events/low-income-families-high-income-taxpayers-and-looming-fiscal-crisis-tribute-len-burman"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://taxpolicycenter.org/events/trust-tax-policy-and-future-nonprofit-sector",
+   "status": 200,
+   "final_url": "https://taxpolicycenter.org/events/trust-tax-policy-and-future-nonprofit-sector",
+   "title": "Trust, Tax Policy, and the Future of the Nonprofit Sector | Tax Policy Center",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://taxpolicycenter.org/media/oembed?url=https%3A//youtu.be/YKo9VJCdyTc&max_width=1160&max_height=653&hash=cn_FiOzRGoDQn9zn-PdxJnP6SuCxl7FqJjEhon4pzn4"
+   ],
+   "event_links": [],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://taxpolicycenter.org/events/16th-annual-irstpc-joint-research-conference-tax-administration-0",
+   "status": 200,
+   "final_url": "https://taxpolicycenter.org/events/16th-annual-irstpc-joint-research-conference-tax-administration-0",
+   "title": "16th Annual IRS/TPC Joint Research Conference on Tax Administration | Tax Policy Center",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://taxpolicycenter.org/media/oembed?url=https%3A//www.youtube.com/watch%3Fv%3D5zGIWgVcQZA%26list%3DPLKwtk-CIkUCE&max_width=1160&max_height=653&hash=7-Sij8cpmu8XXergbW2kt8tlqinCW3Wl0QpBkp3Vjo8"
+   ],
+   "event_links": [],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://taxpolicycenter.org/events/low-income-families-high-income-taxpayers-and-looming-fiscal-crisis-tribute-len-burman",
+   "status": 200,
+   "final_url": "https://taxpolicycenter.org/events/low-income-families-high-income-taxpayers-and-looming-fiscal-crisis-tribute-len-burman",
+   "title": "Low-Income Families, High-Income Taxpayers, and a Looming Fiscal Crisis: A Tribute to Len Burman | Tax Policy Center",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://taxpolicycenter.org/media/oembed?url=https%3A//youtu.be/zeAwMmXOsVY%3Fsi%3DR7_4lyafRXUIcwcp&max_width=1160&max_height=653&hash=LBf9CjDGfZtdrAcDxsTnfNa68dRGhCkVWmdljW_W5vA"
+   ],
+   "event_links": [],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://taxpolicycenter.org/events/low-income-families-high-income-taxpayers-and-looming-fiscal-crisis-tribute-len-burman"
+}

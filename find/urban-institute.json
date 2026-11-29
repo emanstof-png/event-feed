@@ -1,0 +1,284 @@
+{
+ "row": "90",
+ "name": "Urban Institute",
+ "seed_url": "https://urban.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:54Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122004b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.urban.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.urban.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n        <style>\n      lbj-header, lbj-layout, lbj-footer, lbj-link {visibility:hidden}\n      lbj-header.hydrated, lbj-layout.hydrated, lbj-footer.hydrated, lbj-link.hydrated {visibility:inherit}\n    </style>\n        "
+  },
+  {
+   "url": "https://www.urban.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n        <style>\n      lbj-header, lbj-layout, lbj-footer, lbj-link {visibility:hidden}\n      lbj-header.hydrated, lbj-layout.hydrated, lbj-footer.hydrated, lbj-link.hydrated {visibility:inherit}\n    </style>\n        "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://urban.org/events",
+   "status": 200,
+   "final_url": "https://www.urban.org/events",
+   "title": "Events | Urban Institute",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.tfaforms.com/dist/form-builder/5.0.0/wforms-jsonly.css?v=1747341414"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Photo by ANGELA WEISS/AFP via Getty Images",
+     "url": "https://www.urban.org/events/launching-center-nonprofits-and-philanthropys-democracy-and-civil-society-initiative"
+    },
+    {
+     "text": "Google",
+     "url": "https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20261201T130000/20261201T160000&ctz=America/New_York&text=Launching+the+Center+on+Nonprofits+and+Philanthropy%E2%80%99s+Democracy+and+Civil+Society+Initiative"
+    },
+    {
+     "text": "Outlook.com",
+     "url": "https://outlook.live.com/calendar/action/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-01T18:00:00Z&enddt=2026-12-01T21:00:00Z&subject=Launching%20the%20Center%20on%20Nonprofits%20and%20Philanthropy%E2%80%99s%20Democracy%20and%20Civil%20Society%20Initiative"
+    },
+    {
+     "text": "Office.com",
+     "url": "https://outlook.office.com/calendar/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-01T18:00:00Z&enddt=2026-12-01T21:00:00Z&subject=Launching%20the%20Center%20on%20Nonprofits%20and%20Philanthropy%E2%80%99s%20Democracy%20and%20Civil%20Society%20Initiative"
+    },
+    {
+     "text": "iCal / MS Outlook",
+     "url": "data:text/calendar;charset=utf8;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOlNwYXRpZSBjYWxlbmRhci1saW5rcw0KQkVHSU46VkVWRU5UDQpVSUQ6NDE0MmE3YzU1YjRiYzgyODljMDEzZGI1MWUwOWU3MjgNClNVTU1BUlk6TGF1bmNoaW5nIHRoZSBDZW50ZXIgb24gTm9ucHJvZml0cyBhbmQgUGhpbGFudGhyb3B54oCZcyBEZW1vY3JhY3kgYW5kIENpdmlsIFNvY2lldHkgSW5pdGlhdGl2ZQ0KRFRTVEFNUDoyMDI2MTIwMVQxODAwMDBaDQpEVFNUQVJUOjIwMjYxMjAxVDE4MDAwMFoNCkRURU5EOjIwMjYxMjAxVDIxMDAwMFoNCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVI="
+    },
+    {
+     "text": "Who Shares in the Gains? Income, Wealth, and How Communities",
+     "url": "https://www.urban.org/events/who-shares-gains-income-wealth-and-how-communities-can-thrive-ai-advances"
+    },
+    {
+     "text": "See How Older Adults Are Faring in Your State and County",
+     "url": "https://www.urban.org/events/see-how-older-adults-are-faring-your-state-and-county"
+    },
+    {
+     "text": "Using Climate Scenarios to Build Health Resilience in Gulf C",
+     "url": "https://www.urban.org/events/using-climate-scenarios-build-health-resilience-gulf-coast-communities"
+    },
+    {
+     "text": "Image",
+     "url": "https://www.urban.org/events/government-regulation-nonprofits-crossroads-crafting-research-agenda-new-era"
+    },
+    {
+     "text": "Image",
+     "url": "https://www.urban.org/events/public-transit-funding-and-community-infrastructure-needs"
+    },
+    {
+     "text": "Image",
+     "url": "https://upward-mobility.urban.org/events/building-dignity-and-belonging-local-programs-and-services"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.urban.org/",
+   "status": 200,
+   "final_url": "https://www.urban.org/",
+   "title": "Driving impact by equipping changemakers with evidence and solutions. | Urban Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.tfaforms.com/dist/form-builder/5.0.0/wforms-jsonly.css?v=1747341414"
+   ],
+   "iframes": [
+    "https://www.urban.org/media/oembed?url=https%3A//www.youtube.com/watch%3Fv%3DTpoq7OoxEJU&max_width=1160&max_height=653&hash=WHLE9l-uhgZa0t7uolxjEcrIjuRvd8aoPn8HhOoPYHA"
+   ],
+   "event_links": [
+    {
+     "text": "Launching the Center on Nonprofits and Philanthropy\u2019s Democr",
+     "url": "https://www.urban.org/events/launching-center-nonprofits-and-philanthropys-democracy-and-civil-society-initiative"
+    },
+    {
+     "text": "Who Shares in the Gains? Income, Wealth, and How Communities",
+     "url": "https://www.urban.org/events/who-shares-gains-income-wealth-and-how-communities-can-thrive-ai-advances"
+    },
+    {
+     "text": "See How Older Adults Are Faring in Your State and County",
+     "url": "https://www.urban.org/events/see-how-older-adults-are-faring-your-state-and-county"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.urban.org/events/launching-center-nonprofits-and-philanthropys-democracy-and-civil-society-initiative",
+   "status": 200,
+   "final_url": "https://www.urban.org/events/launching-center-nonprofits-and-philanthropys-democracy-and-civil-society-initiative",
+   "title": "Launching the Center on Nonprofits and Philanthropy\u2019s Democracy and Civil Society Initiative | Urban Institute",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Launching the Center on Nonprofits and Philanthropy\u2019s Democracy and Civil Society Initiative",
+     "start": "2026-12-01T13:00:00-0500",
+     "url": "https://www.urban.org/events/launching-center-nonprofits-and-philanthropys-democracy-and-civil-society-initiative"
+    }
+   ],
+   "hints": [
+    "https://www.tfaforms.com/dist/form-builder/5.0.0/wforms-jsonly.css?v=1747341414"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Google",
+     "url": "https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20261201T130000/20261201T160000&ctz=America/New_York&text=Launching+the+Center+on+Nonprofits+and+Philanthropy%E2%80%99s+Democracy+and+Civil+Society+Initiative"
+    },
+    {
+     "text": "Outlook.com",
+     "url": "https://outlook.live.com/calendar/action/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-01T18:00:00Z&enddt=2026-12-01T21:00:00Z&subject=Launching%20the%20Center%20on%20Nonprofits%20and%20Philanthropy%E2%80%99s%20Democracy%20and%20Civil%20Society%20Initiative"
+    },
+    {
+     "text": "Office.com",
+     "url": "https://outlook.office.com/calendar/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-01T18:00:00Z&enddt=2026-12-01T21:00:00Z&subject=Launching%20the%20Center%20on%20Nonprofits%20and%20Philanthropy%E2%80%99s%20Democracy%20and%20Civil%20Society%20Initiative"
+    },
+    {
+     "text": "iCal / MS Outlook",
+     "url": "data:text/calendar;charset=utf8;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOlNwYXRpZSBjYWxlbmRhci1saW5rcw0KQkVHSU46VkVWRU5UDQpVSUQ6NDE0MmE3YzU1YjRiYzgyODljMDEzZGI1MWUwOWU3MjgNClNVTU1BUlk6TGF1bmNoaW5nIHRoZSBDZW50ZXIgb24gTm9ucHJvZml0cyBhbmQgUGhpbGFudGhyb3B54oCZcyBEZW1vY3JhY3kgYW5kIENpdmlsIFNvY2lldHkgSW5pdGlhdGl2ZQ0KRFRTVEFNUDoyMDI2MTIwMVQxODAwMDBaDQpEVFNUQVJUOjIwMjYxMjAxVDE4MDAwMFoNCkRURU5EOjIwMjYxMjAxVDIxMDAwMFoNCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVI="
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.urban.org/events/who-shares-gains-income-wealth-and-how-communities-can-thrive-ai-advances",
+   "status": 200,
+   "final_url": "https://www.urban.org/events/who-shares-gains-income-wealth-and-how-communities-can-thrive-ai-advances",
+   "title": "Who Shares in the Gains? Income, Wealth, and How Communities Can Thrive as AI Advances | Urban Institute",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Who Shares in the Gains? Income, Wealth, and How Communities Can Thrive as AI Advances",
+     "start": "2026-12-03T13:00:00-0500",
+     "url": "https://www.urban.org/events/who-shares-gains-income-wealth-and-how-communities-can-thrive-ai-advances"
+    }
+   ],
+   "hints": [
+    "https://www.tfaforms.com/dist/form-builder/5.0.0/wforms-jsonly.css?v=1747341414"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Policies for Action\u202fprogram",
+     "url": "https://policiesforaction.org/"
+    },
+    {
+     "text": "Google",
+     "url": "https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20261203T130000/20261203T161500&ctz=America/New_York&text=Who+Shares+in+the+Gains%3F+Income%2C+Wealth%2C+and+How+Communities+Can+Thrive+as+AI+Advances"
+    },
+    {
+     "text": "Outlook.com",
+     "url": "https://outlook.live.com/calendar/action/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-03T18:00:00Z&enddt=2026-12-03T21:15:00Z&subject=Who%20Shares%20in%20the%20Gains%3F%20Income%2C%20Wealth%2C%20and%20How%20Communities%20Can%20Thrive%20as%20AI%20Advances"
+    },
+    {
+     "text": "Office.com",
+     "url": "https://outlook.office.com/calendar/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-03T18:00:00Z&enddt=2026-12-03T21:15:00Z&subject=Who%20Shares%20in%20the%20Gains%3F%20Income%2C%20Wealth%2C%20and%20How%20Communities%20Can%20Thrive%20as%20AI%20Advances"
+    },
+    {
+     "text": "iCal / MS Outlook",
+     "url": "data:text/calendar;charset=utf8;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOlNwYXRpZSBjYWxlbmRhci1saW5rcw0KQkVHSU46VkVWRU5UDQpVSUQ6MDNiZjc2OTYyNTNjZjljNmUwYmQ5ODQxOGM1YTIyZmENClNVTU1BUlk6V2hvIFNoYXJlcyBpbiB0aGUgR2FpbnM/IEluY29tZVwsIFdlYWx0aFwsIGFuZCBIb3cgQ29tbXVuaXRpZXMgQ2FuIFRocml2ZSBhcyBBSSBBZHZhbmNlcw0KRFRTVEFNUDoyMDI2MTIwM1QxODAwMDBaDQpEVFNUQVJUOjIwMjYxMjAzVDE4MDAwMFoNCkRURU5EOjIwMjYxMjAzVDIxMTUwMFoNCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVI="
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.urban.org/events/see-how-older-adults-are-faring-your-state-and-county",
+   "status": 200,
+   "final_url": "https://www.urban.org/events/see-how-older-adults-are-faring-your-state-and-county",
+   "title": "See How Older Adults Are Faring in Your State and County | Urban Institute",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "See How Older Adults Are Faring in Your State and County",
+     "start": "2026-12-07T13:00:00-0500",
+     "url": "https://www.urban.org/events/see-how-older-adults-are-faring-your-state-and-county"
+    }
+   ],
+   "hints": [
+    "https://www.tfaforms.com/dist/form-builder/5.0.0/wforms-jsonly.css?v=1747341414"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Google",
+     "url": "https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20261207T130000/20261207T140000&ctz=America/New_York&text=See+How+Older+Adults+Are+Faring+in+Your+State+and+County"
+    },
+    {
+     "text": "Outlook.com",
+     "url": "https://outlook.live.com/calendar/action/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-07T18:00:00Z&enddt=2026-12-07T19:00:00Z&subject=See%20How%20Older%20Adults%20Are%20Faring%20in%20Your%20State%20and%20County"
+    },
+    {
+     "text": "Office.com",
+     "url": "https://outlook.office.com/calendar/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-07T18:00:00Z&enddt=2026-12-07T19:00:00Z&subject=See%20How%20Older%20Adults%20Are%20Faring%20in%20Your%20State%20and%20County"
+    },
+    {
+     "text": "iCal / MS Outlook",
+     "url": "data:text/calendar;charset=utf8;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOlNwYXRpZSBjYWxlbmRhci1saW5rcw0KQkVHSU46VkVWRU5UDQpVSUQ6NmQ3NWE5MmJmYmIxZGQzZWE0MTgxYWU5NzY4MDE3YTYNClNVTU1BUlk6U2VlIEhvdyBPbGRlciBBZHVsdHMgQXJlIEZhcmluZyBpbiBZb3VyIFN0YXRlIGFuZCBDb3VudHkNCkRUU1RBTVA6MjAyNjEyMDdUMTgwMDAwWg0KRFRTVEFSVDoyMDI2MTIwN1QxODAwMDBaDQpEVEVORDoyMDI2MTIwN1QxOTAwMDBaDQpFTkQ6VkVWRU5UDQpFTkQ6VkNBTEVOREFS"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.urban.org/events/using-climate-scenarios-build-health-resilience-gulf-coast-communities",
+   "status": 200,
+   "final_url": "https://www.urban.org/events/using-climate-scenarios-build-health-resilience-gulf-coast-communities",
+   "title": "Using Climate Scenarios to Build Health Resilience in Gulf Coast Communities | Urban Institute",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Using Climate Scenarios to Build Health Resilience in Gulf Coast Communities",
+     "start": "2026-12-09T13:00:00-0500",
+     "url": "https://www.urban.org/events/using-climate-scenarios-build-health-resilience-gulf-coast-communities"
+    }
+   ],
+   "hints": [
+    "https://www.tfaforms.com/dist/form-builder/5.0.0/wforms-jsonly.css?v=1747341414"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Google",
+     "url": "https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20261209T130000/20261209T141500&ctz=America/New_York&text=Using+Climate+Scenarios+to+Build+Health+Resilience+in+Gulf+Coast+Communities"
+    },
+    {
+     "text": "Outlook.com",
+     "url": "https://outlook.live.com/calendar/action/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-09T18:00:00Z&enddt=2026-12-09T19:15:00Z&subject=Using%20Climate%20Scenarios%20to%20Build%20Health%20Resilience%20in%20Gulf%20Coast%20Communities"
+    },
+    {
+     "text": "Office.com",
+     "url": "https://outlook.office.com/calendar/deeplink/compose?path=/calendar/action/compose&rru=addevent&startdt=2026-12-09T18:00:00Z&enddt=2026-12-09T19:15:00Z&subject=Using%20Climate%20Scenarios%20to%20Build%20Health%20Resilience%20in%20Gulf%20Coast%20Communities"
+    },
+    {
+     "text": "iCal / MS Outlook",
+     "url": "data:text/calendar;charset=utf8;base64,QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOlNwYXRpZSBjYWxlbmRhci1saW5rcw0KQkVHSU46VkVWRU5UDQpVSUQ6ZmIyMTIxNzUwMmVkMjg1YzYwMTYxZTU0ZWJmNmJiZGYNClNVTU1BUlk6VXNpbmcgQ2xpbWF0ZSBTY2VuYXJpb3MgdG8gQnVpbGQgSGVhbHRoIFJlc2lsaWVuY2UgaW4gR3VsZiBDb2FzdCBDb21tdW5pdGllcw0KRFRTVEFNUDoyMDI2MTIwOVQxODAwMDBaDQpEVFNUQVJUOjIwMjYxMjA5VDE4MDAwMFoNCkRURU5EOjIwMjYxMjA5VDE5MTUwMFoNCkVORDpWRVZFTlQNCkVORDpWQ0FMRU5EQVI="
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.urban.org/events/launching-center-nonprofits-and-philanthropys-democracy-and-civil-society-initiative"
+}

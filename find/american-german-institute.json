@@ -1,0 +1,413 @@
+{
+ "row": "11",
+ "name": "American-German Institute",
+ "seed_url": "https://americangerman.institute/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:10Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15174b); www.bing.com 0 hits (200, 123652b); lite.duckduckgo.com 0 hits (202, 15192b)",
+ "probes": [
+  {
+   "url": "https://americangerman.institute/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://americangerman.institute/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" xmlns:fb=\"http://ogp.me/ns/fb#\">\n<head>\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> \n<meta charset=\"utf-8\">\n\n<script>\nvar BASE = \"https:\\/\\/americangerman.institute\\/wp-content\\/themes\\/aicgs2023\";\nvar BASEWP = \"https:\\/\\/americangerman.institute\";\nvar "
+  },
+  {
+   "url": "https://americangerman.institute/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" xmlns:fb=\"http://ogp.me/ns/fb#\">\n<head>\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" /> \n<meta charset=\"utf-8\">\n\n<script>\nvar BASE = \"https:\\/\\/americangerman.institute\\/wp-content\\/themes\\/aicgs2023\";\nvar BASEWP = \"https:\\/\\/americangerman.institute\";\nvar "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://americangerman.institute/events",
+   "status": 200,
+   "final_url": "https://americangerman.institute/events/",
+   "title": "Upcoming Events \u2013 AGI",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://americangerman.institute/wp-json/oembed/1.0/embed?url=https%3A%2F%2Famericangerman.institute%2Fevents%2F",
+    "https://americangerman.institute/wp-json/oembed/1.0/embed?url=https%3A%2F%2Famericangerman.institute%2Fevents%2F&format=xml",
+    "https://americangerman.institute/wp-json/wp/v2/pages/36",
+    "https://americangerman.institute/about-aicgs/rss-feeds"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "AGI Gala",
+     "url": "https://americangerman.institute/events/2026/12/2026-global-leadership-award-dinner/"
+    },
+    {
+     "text": "Foreign & Security Policy",
+     "url": "https://americangerman.institute/by-program/foreign-security/"
+    },
+    {
+     "text": "Geoeconomics",
+     "url": "https://americangerman.institute/by-program/geoeconomics/"
+    },
+    {
+     "text": "Society, Culture & Politics",
+     "url": "https://americangerman.institute/by-program/society-culture-politics/"
+    },
+    {
+     "text": "Sign Up for Event Invitations",
+     "url": "https://www.z2systems.com/np/clients/aicgs/account.jsp"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/11/book-talk-cold-war-city/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/10/climate-economic-security-and-the-global-trading-system/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/09/selling-the-past/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/09/rechtsruck-analyzing-the-2026-saxony-anhalt-elections/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/08/the-limits-of-ideological-alignment/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/07/dinner-with-felix-banaszak-co-chair-of-alliance-90-the-greens/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/07/transatlantic-trade-week/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/06/building-lgbtq-communities-in-germany-and-the-united-states-past-present-and-future-6/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/06/whats-next-for-transatlantic-cooperation-on-critical-minerals/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/05/german-hungarian-relations-after-orban/"
+    },
+    {
+     "text": "2",
+     "url": "https://americangerman.institute/events/page/2/"
+    },
+    {
+     "text": "3",
+     "url": "https://americangerman.institute/events/page/3/"
+    },
+    {
+     "text": "4",
+     "url": "https://americangerman.institute/events/page/4/"
+    },
+    {
+     "text": "58",
+     "url": "https://americangerman.institute/events/page/58/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://americangerman.institute/",
+   "status": 200,
+   "final_url": "https://americangerman.institute/",
+   "title": "AGI \u2013 Building a Smarter German-American Partnership",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://americangerman.institute/wp-json/oembed/1.0/embed?url=https%3A%2F%2Famericangerman.institute%2F",
+    "https://americangerman.institute/wp-json/oembed/1.0/embed?url=https%3A%2F%2Famericangerman.institute%2F&format=xml",
+    "https://americangerman.institute/wp-json/wp/v2/pages/848",
+    "https://americangerman.institute/about-aicgs/rss-feeds"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://americangerman.institute/events/"
+    },
+    {
+     "text": "AGI Gala",
+     "url": "https://americangerman.institute/events/2026/12/2026-global-leadership-award-dinner/"
+    },
+    {
+     "text": "Foreign & Security Policy",
+     "url": "https://americangerman.institute/by-program/foreign-security/"
+    },
+    {
+     "text": "Geoeconomics",
+     "url": "https://americangerman.institute/by-program/geoeconomics/"
+    },
+    {
+     "text": "Society, Culture & Politics",
+     "url": "https://americangerman.institute/by-program/society-culture-politics/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://americangerman.institute/events/2026/12/2026-global-leadership-award-dinner/",
+   "status": 200,
+   "final_url": "https://americangerman.institute/events/2026/12/2026-global-leadership-award-dinner/",
+   "title": "2026 Global Leadership Award Dinner \u2013 AGI",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://americangerman.institute/wp-json/oembed/1.0/embed?url=https%3A%2F%2Famericangerman.institute%2Fevents%2F2026%2F12%2F2026-global-leadership-award-dinner%2F",
+    "https://americangerman.institute/wp-json/oembed/1.0/embed?url=https%3A%2F%2Famericangerman.institute%2Fevents%2F2026%2F12%2F2026-global-leadership-award-dinner%2F&format=xml",
+    "https://americangerman.institute/about-aicgs/rss-feeds"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://americangerman.institute/events/"
+    },
+    {
+     "text": "Foreign & Security Policy",
+     "url": "https://americangerman.institute/by-program/foreign-security/"
+    },
+    {
+     "text": "Geoeconomics",
+     "url": "https://americangerman.institute/by-program/geoeconomics/"
+    },
+    {
+     "text": "Society, Culture & Politics",
+     "url": "https://americangerman.institute/by-program/society-culture-politics/"
+    },
+    {
+     "text": "New York, NY",
+     "url": "https://americangerman.institute/event-city/new-york/"
+    },
+    {
+     "text": "GLAD 2025",
+     "url": "https://americangerman.institute/events/2025/10/global-leadership-award-dinner-2025/"
+    },
+    {
+     "text": "GLAD Nov 2024",
+     "url": "https://americangerman.institute/events/2024/11/2024-nov-global-leadership-award-dinner/"
+    },
+    {
+     "text": "GLAD June 2024",
+     "url": "https://americangerman.institute/events/2023/04/2024-global-leadership-award-dinner/"
+    },
+    {
+     "text": "GLAD 2023",
+     "url": "https://americangerman.institute/events/2023/04/2023-global-leadership-award-dinner/"
+    },
+    {
+     "text": "GLAD 2022",
+     "url": "https://americangerman.institute/events/2022/05/2022-global-leadership-award-dinner/"
+    },
+    {
+     "text": "GLAD 2019",
+     "url": "https://americangerman.institute/events/2019/10/2019-global-leadership-award-dinner/"
+    },
+    {
+     "text": "GLAD 2018",
+     "url": "https://americangerman.institute/events/2018/10/2018-global-leadership-award-dinner/"
+    },
+    {
+     "text": "United States",
+     "url": "https://americangerman.institute/event-country/united-states/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/11/book-talk-cold-war-city/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/10/climate-economic-security-and-the-global-trading-system/"
+    },
+    {
+     "text": "",
+     "url": "https://americangerman.institute/events/2026/09/selling-the-past/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://americangerman.institute/by-program/foreign-security/",
+   "status": 200,
+   "final_url": "https://americangerman.institute/by-program/foreign-security/",
+   "title": "Foreign & Security Policy \u2013 AGI",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://americangerman.institute/wp-json/wp/v2/program/4",
+    "https://americangerman.institute/about-aicgs/rss-feeds"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://americangerman.institute/events/"
+    },
+    {
+     "text": "AGI Gala",
+     "url": "https://americangerman.institute/events/2026/12/2026-global-leadership-award-dinner/"
+    },
+    {
+     "text": "Foreign & Security Policy",
+     "url": "https://americangerman.institute/by-program/foreign-security/"
+    },
+    {
+     "text": "Geoeconomics",
+     "url": "https://americangerman.institute/by-program/geoeconomics/"
+    },
+    {
+     "text": "Society, Culture & Politics",
+     "url": "https://americangerman.institute/by-program/society-culture-politics/"
+    },
+    {
+     "text": "2",
+     "url": "https://americangerman.institute/by-program/foreign-security/page/2/"
+    },
+    {
+     "text": "3",
+     "url": "https://americangerman.institute/by-program/foreign-security/page/3/"
+    },
+    {
+     "text": "4",
+     "url": "https://americangerman.institute/by-program/foreign-security/page/4/"
+    },
+    {
+     "text": "104",
+     "url": "https://americangerman.institute/by-program/foreign-security/page/104/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://americangerman.institute/by-program/geoeconomics/",
+   "status": 200,
+   "final_url": "https://americangerman.institute/by-program/geoeconomics/",
+   "title": "Geoeconomics \u2013 AGI",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://americangerman.institute/wp-json/wp/v2/program/3",
+    "https://americangerman.institute/about-aicgs/rss-feeds"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://americangerman.institute/events/"
+    },
+    {
+     "text": "AGI Gala",
+     "url": "https://americangerman.institute/events/2026/12/2026-global-leadership-award-dinner/"
+    },
+    {
+     "text": "Foreign & Security Policy",
+     "url": "https://americangerman.institute/by-program/foreign-security/"
+    },
+    {
+     "text": "Geoeconomics",
+     "url": "https://americangerman.institute/by-program/geoeconomics/"
+    },
+    {
+     "text": "Society, Culture & Politics",
+     "url": "https://americangerman.institute/by-program/society-culture-politics/"
+    },
+    {
+     "text": "2",
+     "url": "https://americangerman.institute/by-program/geoeconomics/page/2/"
+    },
+    {
+     "text": "3",
+     "url": "https://americangerman.institute/by-program/geoeconomics/page/3/"
+    },
+    {
+     "text": "4",
+     "url": "https://americangerman.institute/by-program/geoeconomics/page/4/"
+    },
+    {
+     "text": "72",
+     "url": "https://americangerman.institute/by-program/geoeconomics/page/72/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://americangerman.institute/by-program/society-culture-politics/",
+   "status": 200,
+   "final_url": "https://americangerman.institute/by-program/society-culture-politics/",
+   "title": "Society, Culture & Politics \u2013 AGI",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://americangerman.institute/wp-json/wp/v2/program/5",
+    "https://americangerman.institute/about-aicgs/rss-feeds"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://americangerman.institute/events/"
+    },
+    {
+     "text": "AGI Gala",
+     "url": "https://americangerman.institute/events/2026/12/2026-global-leadership-award-dinner/"
+    },
+    {
+     "text": "Foreign & Security Policy",
+     "url": "https://americangerman.institute/by-program/foreign-security/"
+    },
+    {
+     "text": "Geoeconomics",
+     "url": "https://americangerman.institute/by-program/geoeconomics/"
+    },
+    {
+     "text": "Society, Culture & Politics",
+     "url": "https://americangerman.institute/by-program/society-culture-politics/"
+    },
+    {
+     "text": "2",
+     "url": "https://americangerman.institute/by-program/society-culture-politics/page/2/"
+    },
+    {
+     "text": "3",
+     "url": "https://americangerman.institute/by-program/society-culture-politics/page/3/"
+    },
+    {
+     "text": "4",
+     "url": "https://americangerman.institute/by-program/society-culture-politics/page/4/"
+    },
+    {
+     "text": "72",
+     "url": "https://americangerman.institute/by-program/society-culture-politics/page/72/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://americangerman.institute/events/2026/12/2026-global-leadership-award-dinner/"
+}

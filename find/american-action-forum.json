@@ -1,0 +1,95 @@
+{
+ "row": "7",
+ "name": "American Action Forum",
+ "seed_url": "https://americanactionforum.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:10Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15166b); www.bing.com 0 hits (200, 127093b); lite.duckduckgo.com 0 hits (202, 15160b)",
+ "probes": [
+  {
+   "url": "https://www.americanactionforum.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.americanactionforum.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!doctype html>\n<html lang=\"en-US\" class=\"no-js\">\n<head>\n\t<meta charset=\"UTF-8\">\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),windo"
+  },
+  {
+   "url": "https://www.americanactionforum.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!doctype html>\n<html lang=\"en-US\" class=\"no-js\">\n<head>\n\t<meta charset=\"UTF-8\">\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),windo"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://americanactionforum.org",
+   "status": 200,
+   "final_url": "https://www.americanactionforum.org/",
+   "title": "The American Action Forum",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://regrodeo.com/widget/us-regulatory-costs"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.americanactionforum.org/event"
+    },
+    {
+     "text": "",
+     "url": "https://www.americanactionforum.org/series/center-for-health-and-economy/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://www.americanactionforum.org/event",
+   "status": 200,
+   "final_url": "https://www.americanactionforum.org/event/",
+   "title": "Events Archive - AAF",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.americanactionforum.org/event"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://www.americanactionforum.org/series/center-for-health-and-economy/",
+   "status": 200,
+   "final_url": "https://www.americanactionforum.org/series/center-for-health-and-economy/",
+   "title": "Center for Health and Economy - AAF",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.americanactionforum.org/event"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://americanactionforum.org"
+}

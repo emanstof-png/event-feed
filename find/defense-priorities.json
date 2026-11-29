@@ -1,0 +1,376 @@
+{
+ "row": "123",
+ "name": "Defense Priorities",
+ "seed_url": "http://defensepriorities.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:16Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133506b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.defensepriorities.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.defensepriorities.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventLis"
+  },
+  {
+   "url": "https://www.defensepriorities.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n<script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventLis"
+  }
+ ],
+ "pages": [
+  {
+   "url": "http://defensepriorities.org/events",
+   "status": 200,
+   "final_url": "https://www.defensepriorities.org/events/",
+   "title": "Events - Defense Priorities",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.defensepriorities.org/feed/",
+    "https://www.defensepriorities.org/comments/feed/",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2Fevents%2F",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2Fevents%2F&format=xml",
+    "https://www.defensepriorities.org/wp-json/wp/v2/pages/19"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Grand Strategy Explained",
+     "url": "https://www.defensepriorities.org/series/grand-strategy-explained/"
+    },
+    {
+     "text": "Target Taiwan",
+     "url": "https://www.defensepriorities.org/series/target-taiwan/"
+    },
+    {
+     "text": "Grand Strategy Program",
+     "url": "https://www.defensepriorities.org/programs/grand-strategy-program/"
+    },
+    {
+     "text": "Military Analysis Program",
+     "url": "https://www.defensepriorities.org/programs/military-analysis-program/"
+    },
+    {
+     "text": "Asia Program",
+     "url": "https://www.defensepriorities.org/programs/asia-program/"
+    },
+    {
+     "text": "Middle East Program",
+     "url": "https://www.defensepriorities.org/programs/middle-east-program/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/assessing-the-2026-nds-how-does-it-deal-with-defense-deficits/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/assessing-the-2026-nds-alignment-or-abandonment-with-restraint/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/assessing-the-2026-nds-toward-western-hemisphere-dominance/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/assessing-the-2026-nds-what-comes-next/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/assessing-the-2026-nds-will-it-usher-in-burden-shifting/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/whats-next-for-us-foreign-policy-in-2026-western-hemisphere-edition/"
+    }
+   ],
+   "platform": "wordpress [Defense Priorities Custom Child Theme v.]",
+   "error": ""
+  },
+  {
+   "url": "https://www.defensepriorities.org/",
+   "status": 200,
+   "final_url": "https://www.defensepriorities.org/",
+   "title": "The hub of realism and restraint - Defense Priorities",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.defensepriorities.org/feed/",
+    "https://www.defensepriorities.org/comments/feed/",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2F",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2F&format=xml",
+    "https://www.defensepriorities.org/wp-json/wp/v2/pages/10"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/_R3_Fwzm_6c?si=R1dlDH9pR2Sw_kfR",
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Grand Strategy Explained",
+     "url": "https://www.defensepriorities.org/series/grand-strategy-explained/"
+    },
+    {
+     "text": "Target Taiwan",
+     "url": "https://www.defensepriorities.org/series/target-taiwan/"
+    },
+    {
+     "text": "Grand Strategy Program",
+     "url": "https://www.defensepriorities.org/programs/grand-strategy-program/"
+    },
+    {
+     "text": "Military Analysis Program",
+     "url": "https://www.defensepriorities.org/programs/military-analysis-program/"
+    },
+    {
+     "text": "Asia Program",
+     "url": "https://www.defensepriorities.org/programs/asia-program/"
+    },
+    {
+     "text": "Middle East Program",
+     "url": "https://www.defensepriorities.org/programs/middle-east-program/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.defensepriorities.org/events/"
+    }
+   ],
+   "platform": "wordpress [Defense Priorities Custom Child Theme v.]",
+   "error": ""
+  },
+  {
+   "url": "https://www.defensepriorities.org/series/grand-strategy-explained/",
+   "status": 200,
+   "final_url": "https://www.defensepriorities.org/series/grand-strategy-explained/",
+   "title": "Grand Strategy Explained - Defense Priorities",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.defensepriorities.org/feed/",
+    "https://www.defensepriorities.org/comments/feed/",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2Fseries%2Fgrand-strategy-explained%2F",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2Fseries%2Fgrand-strategy-explained%2F&format=xml",
+    "https://www.defensepriorities.org/wp-json/wp/v2/pages/9343"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Target Taiwan",
+     "url": "https://www.defensepriorities.org/series/target-taiwan/"
+    },
+    {
+     "text": "Grand Strategy Program",
+     "url": "https://www.defensepriorities.org/programs/grand-strategy-program/"
+    },
+    {
+     "text": "Military Analysis Program",
+     "url": "https://www.defensepriorities.org/programs/military-analysis-program/"
+    },
+    {
+     "text": "Asia Program",
+     "url": "https://www.defensepriorities.org/programs/asia-program/"
+    },
+    {
+     "text": "Middle East Program",
+     "url": "https://www.defensepriorities.org/programs/middle-east-program/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.defensepriorities.org/events/"
+    },
+    {
+     "text": "Series",
+     "url": "https://www.defensepriorities.org/series/"
+    }
+   ],
+   "platform": "wordpress [Defense Priorities Custom Child Theme v.]",
+   "error": ""
+  },
+  {
+   "url": "https://www.defensepriorities.org/series/target-taiwan/",
+   "status": 200,
+   "final_url": "https://www.defensepriorities.org/series/target-taiwan/",
+   "title": "Target Taiwan - Defense Priorities",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.defensepriorities.org/feed/",
+    "https://www.defensepriorities.org/comments/feed/",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2Fseries%2Ftarget-taiwan%2F",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2Fseries%2Ftarget-taiwan%2F&format=xml",
+    "https://www.defensepriorities.org/wp-json/wp/v2/pages/15905"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Grand Strategy Explained",
+     "url": "https://www.defensepriorities.org/series/grand-strategy-explained/"
+    },
+    {
+     "text": "Grand Strategy Program",
+     "url": "https://www.defensepriorities.org/programs/grand-strategy-program/"
+    },
+    {
+     "text": "Military Analysis Program",
+     "url": "https://www.defensepriorities.org/programs/military-analysis-program/"
+    },
+    {
+     "text": "Asia Program",
+     "url": "https://www.defensepriorities.org/programs/asia-program/"
+    },
+    {
+     "text": "Middle East Program",
+     "url": "https://www.defensepriorities.org/programs/middle-east-program/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.defensepriorities.org/events/"
+    },
+    {
+     "text": "Series",
+     "url": "https://www.defensepriorities.org/series/"
+    }
+   ],
+   "platform": "wordpress [Defense Priorities Custom Child Theme v.]",
+   "error": ""
+  },
+  {
+   "url": "https://www.defensepriorities.org/programs/grand-strategy-program/",
+   "status": 200,
+   "final_url": "https://www.defensepriorities.org/programs/grand-strategy-program/",
+   "title": "Grand Strategy Program - Defense Priorities",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.defensepriorities.org/feed/",
+    "https://www.defensepriorities.org/comments/feed/",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2Fprograms%2Fgrand-strategy-program%2F",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2Fprograms%2Fgrand-strategy-program%2F&format=xml",
+    "https://www.defensepriorities.org/wp-json/wp/v2/programs/951"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/96ruUttFsDw",
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Grand Strategy Explained",
+     "url": "https://www.defensepriorities.org/series/grand-strategy-explained/"
+    },
+    {
+     "text": "Target Taiwan",
+     "url": "https://www.defensepriorities.org/series/target-taiwan/"
+    },
+    {
+     "text": "Military Analysis Program",
+     "url": "https://www.defensepriorities.org/programs/military-analysis-program/"
+    },
+    {
+     "text": "Asia Program",
+     "url": "https://www.defensepriorities.org/programs/asia-program/"
+    },
+    {
+     "text": "Middle East Program",
+     "url": "https://www.defensepriorities.org/programs/middle-east-program/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.defensepriorities.org/events/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/assessing-the-2026-nds-how-does-it-deal-with-defense-deficits/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/assessing-the-2026-nds-toward-western-hemisphere-dominance/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/assessing-the-2026-nds-what-comes-next/"
+    }
+   ],
+   "platform": "wordpress [Defense Priorities Custom Child Theme v.]",
+   "error": ""
+  },
+  {
+   "url": "https://www.defensepriorities.org/programs/military-analysis-program/",
+   "status": 200,
+   "final_url": "https://www.defensepriorities.org/programs/military-analysis-program/",
+   "title": "Military Analysis Program - Defense Priorities",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.defensepriorities.org/feed/",
+    "https://www.defensepriorities.org/comments/feed/",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2Fprograms%2Fmilitary-analysis-program%2F",
+    "https://www.defensepriorities.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.defensepriorities.org%2Fprograms%2Fmilitary-analysis-program%2F&format=xml",
+    "https://www.defensepriorities.org/wp-json/wp/v2/programs/8937"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Grand Strategy Explained",
+     "url": "https://www.defensepriorities.org/series/grand-strategy-explained/"
+    },
+    {
+     "text": "Target Taiwan",
+     "url": "https://www.defensepriorities.org/series/target-taiwan/"
+    },
+    {
+     "text": "Grand Strategy Program",
+     "url": "https://www.defensepriorities.org/programs/grand-strategy-program/"
+    },
+    {
+     "text": "Asia Program",
+     "url": "https://www.defensepriorities.org/programs/asia-program/"
+    },
+    {
+     "text": "Middle East Program",
+     "url": "https://www.defensepriorities.org/programs/middle-east-program/"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.defensepriorities.org/events/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/assessing-the-2026-nds-how-does-it-deal-with-defense-deficits/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/a-new-war-next-door-the-case-against-us-military-strikes-in-mexico/"
+    },
+    {
+     "text": "",
+     "url": "https://www.defensepriorities.org/events/naval-power-american-shipbuilding-capacity-and-competition-with-china/"
+    }
+   ],
+   "platform": "wordpress [Defense Priorities Custom Child Theme v.]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.defensepriorities.org/"
+}

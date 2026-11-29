@@ -1,0 +1,44 @@
+{
+ "row": "142",
+ "name": "Henry A. Kissinger Center for Global Affairs (SAIS)",
+ "seed_url": "https://kissinger.sais.jhu.edu",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:28Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 134975b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://kissinger.sais.jhu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://kissinger.sais.jhu.edu/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://kissinger.sais.jhu.edu/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://kissinger.sais.jhu.edu",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 403: "
+  }
+ ],
+ "best_page": "https://kissinger.sais.jhu.edu"
+}

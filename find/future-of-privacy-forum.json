@@ -1,0 +1,282 @@
+{
+ "row": "39",
+ "name": "Future of Privacy Forum",
+ "seed_url": "https://fpf.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:21Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129855b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://fpf.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://fpf.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://fpf.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"en-US\">\n<head>\n  <!-- Google Tag Manager -->\n  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.s"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://fpf.org/events",
+   "status": 200,
+   "final_url": "https://fpf.org/fpf-events/upcoming/",
+   "title": "Upcoming Events - Future of Privacy Forum",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2Ffpf-events%2Fupcoming%2F",
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2Ffpf-events%2Fupcoming%2F&format=xml",
+    "https://fpf.org/wp-json/wp/v2/pages/151096"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "FPF Member Training FAQs",
+     "url": "https://fpf.org/fpf-training-program-2024-faqs/"
+    },
+    {
+     "text": "FPF Events",
+     "url": "https://fpf.org/fpf-events/"
+    },
+    {
+     "text": "Register",
+     "url": "https://fpf.org/fpf-event/agentic-data-flows-a-closer-look-at-data-realities-risks-and-safeguards/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://fpf.org/events/past#events-listing"
+    },
+    {
+     "text": "SAVE THE DATE: FPF 2nd Annual EU Privacy Leadership Forum \n ",
+     "url": "https://fpf.org/fpf-event/save-the-date-fpf-2nd-annual-eu-privacy-leadership-forum/"
+    }
+   ],
+   "platform": "wordpress eventbrite [WordPress 7.1.4]",
+   "error": ""
+  },
+  {
+   "url": "https://fpf.org/",
+   "status": 200,
+   "final_url": "https://fpf.org/",
+   "title": "The Future of Privacy Forum",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2F",
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2F&format=xml",
+    "https://fpf.org/wp-json/wp/v2/pages/84"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://fpf.org/fpf-events/upcoming/"
+    },
+    {
+     "text": "FPF Member Training FAQs",
+     "url": "https://fpf.org/fpf-training-program-2024-faqs/"
+    },
+    {
+     "text": "",
+     "url": "https://fpf.org/blog/fpf-launches-roundtable-series-on-agentic-ai-privacy-and-pets/"
+    }
+   ],
+   "platform": "wordpress eventbrite [WordPress 7.1.4]",
+   "error": ""
+  },
+  {
+   "url": "https://fpf.org/fpf-training-program-2024-faqs/",
+   "status": 200,
+   "final_url": "https://fpf.org/fpf-training-program-faqs/",
+   "title": "FPF Training FAQs: Essential Answers for Training Program",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2Ffpf-training-program-faqs%2F",
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2Ffpf-training-program-faqs%2F&format=xml",
+    "https://fpf.org/wp-json/wp/v2/pages/242889"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://fpf.org/fpf-events/upcoming/"
+    },
+    {
+     "text": "FPF Member Training FAQs",
+     "url": "https://fpf.org/fpf-training-program-2024-faqs/"
+    }
+   ],
+   "platform": "wordpress eventbrite [WordPress 7.1.4]",
+   "error": ""
+  },
+  {
+   "url": "https://fpf.org/fpf-events/",
+   "status": 200,
+   "final_url": "https://fpf.org/fpf-events/upcoming/",
+   "title": "Upcoming Events - Future of Privacy Forum",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2Ffpf-events%2Fupcoming%2F",
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2Ffpf-events%2Fupcoming%2F&format=xml",
+    "https://fpf.org/wp-json/wp/v2/pages/151096"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "FPF Member Training FAQs",
+     "url": "https://fpf.org/fpf-training-program-2024-faqs/"
+    },
+    {
+     "text": "FPF Events",
+     "url": "https://fpf.org/fpf-events/"
+    },
+    {
+     "text": "Register",
+     "url": "https://fpf.org/fpf-event/agentic-data-flows-a-closer-look-at-data-realities-risks-and-safeguards/"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://fpf.org/events/past#events-listing"
+    },
+    {
+     "text": "SAVE THE DATE: FPF 2nd Annual EU Privacy Leadership Forum \n ",
+     "url": "https://fpf.org/fpf-event/save-the-date-fpf-2nd-annual-eu-privacy-leadership-forum/"
+    }
+   ],
+   "platform": "wordpress eventbrite [WordPress 7.1.4]",
+   "error": ""
+  },
+  {
+   "url": "https://fpf.org/fpf-event/agentic-data-flows-a-closer-look-at-data-realities-risks-and-safeguards/",
+   "status": 200,
+   "final_url": "https://fpf.org/fpf-event/agentic-data-flows-a-closer-look-at-data-realities-risks-and-safeguards/",
+   "title": "Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2Ffpf-event%2Fagentic-data-flows-a-closer-look-at-data-realities-risks-and-safeguards%2F",
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2Ffpf-event%2Fagentic-data-flows-a-closer-look-at-data-realities-risks-and-safeguards%2F&format=xml",
+    "https://fpf.org/wp-json/wp/v2/fpf-event/251143",
+    "https://www.eventbrite.com/e/2004036622485"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://fpf.org/fpf-events/upcoming/"
+    },
+    {
+     "text": "FPF Member Training FAQs",
+     "url": "https://fpf.org/fpf-training-program-2024-faqs/"
+    },
+    {
+     "text": "Agentic Data Flows: Privacy, Data Minimization, and PETs in ",
+     "url": "https://fpf.org/fpf-event/agentic-data-flows-privacy-data-minimization-and-pets-in-agentic-deployment/"
+    },
+    {
+     "text": "here",
+     "url": "https://www.eventbrite.com/help/en-us/articles/460838/eventbrite-privacy-policy/"
+    },
+    {
+     "text": "Eventbrite website",
+     "url": "https://www.eventbrite.com/e/2004036622485"
+    }
+   ],
+   "platform": "wordpress eventbrite [WordPress 7.1.4]",
+   "error": ""
+  },
+  {
+   "url": "https://fpf.org/events/past#events-listing",
+   "status": 200,
+   "final_url": "https://fpf.org/fpf-events/past/",
+   "title": "Past Events - Future of Privacy Forum",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2Ffpf-events%2Fpast%2F",
+    "https://fpf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffpf.org%2Ffpf-events%2Fpast%2F&format=xml",
+    "https://fpf.org/wp-json/wp/v2/pages/151099"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://fpf.org/fpf-events/upcoming/"
+    },
+    {
+     "text": "FPF Member Training FAQs",
+     "url": "https://fpf.org/fpf-training-program-2024-faqs/"
+    },
+    {
+     "text": "FPF Events",
+     "url": "https://fpf.org/fpf-events/"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://fpf.org/events/upcoming#events-listing"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://fpf.org/fpf-events/past/past#events-listing"
+    },
+    {
+     "text": "FPF Europe\u2019s New Office Warming \n \n\t\t\tPublic Event\t\t\t \n We'v",
+     "url": "https://fpf.org/fpf-event/fpf-europes-new-office-warming/"
+    },
+    {
+     "text": "Empowering Aging Through Technology: Privacy, Economics, and",
+     "url": "https://fpf.org/fpf-event/empowering-aging-through-technology-privacy-economics-and-adoption/"
+    },
+    {
+     "text": "Open Loop Japan: Report Launch \n \n\t\t\tPublic Event\t\t\t \n This ",
+     "url": "https://fpf.org/fpf-event/open-loop-japan-report-launch/"
+    },
+    {
+     "text": "FPF Member Training: Employee AI Monitoring \u2013 Enforcement an",
+     "url": "https://fpf.org/fpf-event/fpf-member-training-employee-ai-monitoring-enforcement-and-litigation/"
+    },
+    {
+     "text": "FPF\u2019s 3rd Annual Privacy Executives Summit \n \n\t\t\tMembers Onl",
+     "url": "https://fpf.org/fpf-event/fpfs-3rd-annual-privacy-executives-summit/"
+    },
+    {
+     "text": "FPF AI Governance Workshop: Advanced Issues in Agentic Deplo",
+     "url": "https://fpf.org/fpf-event/fpf-ai-governance-workshop-advanced-issues-in-agentic-deployment/"
+    },
+    {
+     "text": "Agentic Data Flows: Privacy, Data Minimization, and PETs in ",
+     "url": "https://fpf.org/fpf-event/agentic-data-flows-privacy-data-minimization-and-pets-in-agentic-deployment/"
+    },
+    {
+     "text": "Brussels Privacy Symposium 2026 \n \n\t\t\tPublic Event\t\t\t \n You ",
+     "url": "https://fpf.org/fpf-event/brussels-privacy-symposium-2026/"
+    },
+    {
+     "text": "AI Practical Education Series: Translating Legal Policy into",
+     "url": "https://fpf.org/fpf-event/fpf-member-training-ai-practical-education-series-translating-legal-policy-into-engineering-code/"
+    }
+   ],
+   "platform": "wordpress eventbrite cvent [WordPress 7.1.4]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://fpf.org/events/past#events-listing"
+}

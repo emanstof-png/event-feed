@@ -1,0 +1,621 @@
+{
+ "row": "48",
+ "name": "Global Taiwan Institute",
+ "seed_url": "https://globaltaiwan.org/event_categories/public-seminar-series",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:27Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122509b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://globaltaiwan.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://globaltaiwan.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />"
+  },
+  {
+   "url": "https://globaltaiwan.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://globaltaiwan.org/event_categories/public-seminar-series",
+   "status": 200,
+   "final_url": "https://globaltaiwan.org/event_categories/public-seminar-series/",
+   "title": "Public Seminar Series Archives | Global Taiwan Institute",
+   "dates": 24,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://globaltaiwan.org/feed/",
+    "https://globaltaiwan.org/comments/feed/",
+    "https://globaltaiwan.org/event_categories/public-seminar-series/feed/",
+    "https://globaltaiwan.org/wp-json/wp/v2/event_categories/1560"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Taiwan Salon",
+     "url": "https://globaltaiwan.org/podcasts/taiwan-salon/"
+    },
+    {
+     "text": "Events",
+     "url": "https://globaltaiwan.org/events"
+    },
+    {
+     "text": "Public Seminars",
+     "url": "https://globaltaiwan.org/public-seminar-series/"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://globaltaiwan.org/cultural-events/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/voices-of-the-island/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/if-china-seizes-taiwan/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/from-resilient-island-to-resilience-partner/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/strengthening-taiwans-democracy-the-role-of-civil-society-in-legislative-oversight/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/building-a-taiwan-u-s-partnership-under-pax-silica/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/prc-influence-in-taiwans-grassroots-society/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/information-resilience-in-taiwan-security-ai-civil-society/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/major-issues-in-the-us-taiwan-trade-relationship/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-connections-to-regional-and-global-security/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/growing-threats-to-taiwan-and-taiwans-efforts-to-boost-its-defenses/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/april-15-us-taiwan-task-force-launch-fireside-chat-with-ambassador-robert-c-obrien-ret-and-dr-ely-ratner/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/looking-ahead-for-taiwan-policy-in-2026/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/representing-taiwan-in-dc/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/a-book-talk-with-willy-lam/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-energy-resilience-security-innovation-and-policy/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-china-free-drone-industry/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-initiatives-for-civil-defense/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/zero-day-attack-screening/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-unofficial-diplomacy-in-asia/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-great-recall-elections-and-the-impact-on-taiwans-future-politics/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-global-impact-reflections-from-tupp-2025-fellows/"
+    }
+   ],
+   "platform": "wordpress eventbrite [Elementor 4.4.0; settings: css_print_met]",
+   "error": ""
+  },
+  {
+   "url": "https://globaltaiwan.org/",
+   "status": 200,
+   "final_url": "https://globaltaiwan.org/",
+   "title": "Global Taiwan Institute | Policy Research and Programs",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://globaltaiwan.org/feed/",
+    "https://globaltaiwan.org/comments/feed/",
+    "https://globaltaiwan.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobaltaiwan.org%2F",
+    "https://globaltaiwan.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobaltaiwan.org%2F&format=xml",
+    "https://globaltaiwan.org/wp-json/wp/v2/pages/2"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Taiwan Salon",
+     "url": "https://globaltaiwan.org/podcasts/taiwan-salon/"
+    },
+    {
+     "text": "Events",
+     "url": "https://globaltaiwan.org/events"
+    },
+    {
+     "text": "Public Seminars",
+     "url": "https://globaltaiwan.org/public-seminar-series/"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://globaltaiwan.org/cultural-events/"
+    },
+    {
+     "text": "Watch Here",
+     "url": "https://globaltaiwan.org/events/if-china-seizes-taiwan/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/2026/11/taiwan-leader-disaster-prevention-management/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/voices-of-the-island/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/from-resilient-island-to-resilience-partner/"
+    }
+   ],
+   "platform": "wordpress [Elementor 4.4.0; settings: css_print_met]",
+   "error": ""
+  },
+  {
+   "url": "https://globaltaiwan.org/podcasts/taiwan-salon/",
+   "status": 200,
+   "final_url": "https://globaltaiwan.org/podcasts/taiwan-salon/",
+   "title": "Taiwan Salon | Global Taiwan Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://globaltaiwan.org/feed/",
+    "https://globaltaiwan.org/comments/feed/",
+    "https://globaltaiwan.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobaltaiwan.org%2Fpodcasts%2Ftaiwan-salon%2F",
+    "https://globaltaiwan.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobaltaiwan.org%2Fpodcasts%2Ftaiwan-salon%2F&format=xml",
+    "https://globaltaiwan.org/wp-json/wp/v2/pages/21253"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://globaltaiwan.org/events"
+    },
+    {
+     "text": "Public Seminars",
+     "url": "https://globaltaiwan.org/public-seminar-series/"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://globaltaiwan.org/cultural-events/"
+    },
+    {
+     "text": "Listen Now",
+     "url": "https://globaltaiwan.org/podcasts/taiwan-salon/taiwan-salon-season-5/"
+    },
+    {
+     "text": "Listen Now",
+     "url": "https://globaltaiwan.org/podcasts/taiwan-salon/taiwan-salon-season-4/"
+    },
+    {
+     "text": "Listen Now",
+     "url": "https://globaltaiwan.org/podcasts/taiwan-salon/taiwan-salon-season-3/"
+    },
+    {
+     "text": "Listen Now",
+     "url": "https://globaltaiwan.org/podcasts/taiwan-salon/taiwan-salon-season-2/"
+    },
+    {
+     "text": "Listen Now",
+     "url": "https://globaltaiwan.org/podcasts/taiwan-salon/taiwan-salon-season-1/"
+    }
+   ],
+   "platform": "wordpress [Elementor 4.4.0; settings: css_print_met]",
+   "error": ""
+  },
+  {
+   "url": "https://globaltaiwan.org/events",
+   "status": 200,
+   "final_url": "https://globaltaiwan.org/events/",
+   "title": "Events Archive | Global Taiwan Institute",
+   "dates": 357,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://globaltaiwan.org/feed/",
+    "https://globaltaiwan.org/comments/feed/",
+    "https://globaltaiwan.org/events/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Taiwan Salon",
+     "url": "https://globaltaiwan.org/podcasts/taiwan-salon/"
+    },
+    {
+     "text": "Events",
+     "url": "https://globaltaiwan.org/events"
+    },
+    {
+     "text": "Public Seminars",
+     "url": "https://globaltaiwan.org/public-seminar-series/"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://globaltaiwan.org/cultural-events/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/voices-of-the-island/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/if-china-seizes-taiwan/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/from-resilient-island-to-resilience-partner/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/strengthening-taiwans-democracy-the-role-of-civil-society-in-legislative-oversight/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/building-a-taiwan-u-s-partnership-under-pax-silica/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/prc-influence-in-taiwans-grassroots-society/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/information-resilience-in-taiwan-security-ai-civil-society/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-connections-to-regional-and-global-security/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/growing-threats-to-taiwan-and-taiwans-efforts-to-boost-its-defenses/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/april-15-us-taiwan-task-force-launch-fireside-chat-with-ambassador-robert-c-obrien-ret-and-dr-ely-ratner/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/looking-ahead-for-taiwan-policy-in-2026/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/representing-taiwan-in-dc/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/a-book-talk-with-willy-lam/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-energy-resilience-security-innovation-and-policy/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-china-free-drone-industry/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-initiatives-for-civil-defense/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/zero-day-attack-screening/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-unofficial-diplomacy-in-asia/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-great-recall-elections-and-the-impact-on-taiwans-future-politics/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-global-impact-reflections-from-tupp-2025-fellows/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/enhancing-taiwans-information-resilience/"
+    }
+   ],
+   "platform": "wordpress [Elementor 4.4.0; settings: css_print_met]",
+   "error": ""
+  },
+  {
+   "url": "https://globaltaiwan.org/public-seminar-series/",
+   "status": 200,
+   "final_url": "https://globaltaiwan.org/public-seminar-series/",
+   "title": "Public Seminar Series | Global Taiwan Institute",
+   "dates": 364,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://globaltaiwan.org/feed/",
+    "https://globaltaiwan.org/comments/feed/",
+    "https://globaltaiwan.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobaltaiwan.org%2Fpublic-seminar-series%2F",
+    "https://globaltaiwan.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobaltaiwan.org%2Fpublic-seminar-series%2F&format=xml",
+    "https://globaltaiwan.org/wp-json/wp/v2/pages/15763"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Taiwan Salon",
+     "url": "https://globaltaiwan.org/podcasts/taiwan-salon/"
+    },
+    {
+     "text": "Events",
+     "url": "https://globaltaiwan.org/events"
+    },
+    {
+     "text": "Cultural Events",
+     "url": "https://globaltaiwan.org/cultural-events/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/voices-of-the-island/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/if-china-seizes-taiwan/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/from-resilient-island-to-resilience-partner/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/strengthening-taiwans-democracy-the-role-of-civil-society-in-legislative-oversight/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/building-a-taiwan-u-s-partnership-under-pax-silica/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/prc-influence-in-taiwans-grassroots-society/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/information-resilience-in-taiwan-security-ai-civil-society/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/major-issues-in-the-us-taiwan-trade-relationship/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-connections-to-regional-and-global-security/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/growing-threats-to-taiwan-and-taiwans-efforts-to-boost-its-defenses/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/april-15-us-taiwan-task-force-launch-fireside-chat-with-ambassador-robert-c-obrien-ret-and-dr-ely-ratner/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/looking-ahead-for-taiwan-policy-in-2026/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/representing-taiwan-in-dc/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/a-book-talk-with-willy-lam/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-energy-resilience-security-innovation-and-policy/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-china-free-drone-industry/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-initiatives-for-civil-defense/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/zero-day-attack-screening/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-unofficial-diplomacy-in-asia/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-great-recall-elections-and-the-impact-on-taiwans-future-politics/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/taiwans-global-impact-reflections-from-tupp-2025-fellows/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/enhancing-taiwans-information-resilience/"
+    }
+   ],
+   "platform": "wordpress eventbrite [Elementor 4.4.0; settings: css_print_met]",
+   "error": ""
+  },
+  {
+   "url": "https://globaltaiwan.org/cultural-events/",
+   "status": 200,
+   "final_url": "https://globaltaiwan.org/cultural-events/",
+   "title": "Cultural Events | Global Taiwan Institute",
+   "dates": 43,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://globaltaiwan.org/feed/",
+    "https://globaltaiwan.org/comments/feed/",
+    "https://globaltaiwan.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobaltaiwan.org%2Fcultural-events%2F",
+    "https://globaltaiwan.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fglobaltaiwan.org%2Fcultural-events%2F&format=xml",
+    "https://globaltaiwan.org/wp-json/wp/v2/pages/15789"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Taiwan Salon",
+     "url": "https://globaltaiwan.org/podcasts/taiwan-salon/"
+    },
+    {
+     "text": "Events",
+     "url": "https://globaltaiwan.org/events"
+    },
+    {
+     "text": "Public Seminars",
+     "url": "https://globaltaiwan.org/public-seminar-series/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/major-issues-in-the-us-taiwan-trade-relationship/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/september-27-making-films-in-the-shadow-of-china/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/2022-gti-taiwanese-film-week/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/2021-gti-taiwanese-film-week/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/gti-taiwanese-film-week/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/september-19-taiwan-cinema-at-gti-last-exit-to-kai-tak/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/may-23-taiwan-cinema-at-gti-our-youth-in-taiwan-2/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/may-22-taiwan-cinema-at-gti-our-youth-in-taiwan/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/november-8-taiwan-cinema-at-gti-after-spring-the-tamaki-family/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/march-24-taiwan-cinema-at-gti-after-spring-the-tamaki-family/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/november-8-taiwan-cinema-at-gti-blue-gate-crossing/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/november-2-gti-book-talk-with-shawna-yang-ryan-author-of-green-island/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/october-4-5-taiwan-cinema-at-gti-way-out-d-fight/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/august-22-taiwan-cinema-at-gti-warriors-of-the-rainbow-seediq-bale-part-i-the-sun-flag/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/sept-25-gti-taiwan-cinema-night-on-happiness-road/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/sept-24-gti-taiwan-cinema-night-kano/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/july-26-gti-art-exhibition-taiwan-a-beautiful-landscape-2/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/may-25-gti-taiwan-culture-day/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/gti-cultural-presentation-an-introduction-to-taiwans-indigenous-people-and-the-atayal-tayan-tribe/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/april-6-taiwan-cinema-night-together/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/feb-28-movie-night-super-citizen-ko/"
+    },
+    {
+     "text": "",
+     "url": "https://globaltaiwan.org/events/dec-7-movie-night-it-takes-two-to-tango/"
+    }
+   ],
+   "platform": "wordpress eventbrite [Elementor 4.4.0; settings: css_print_met]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://globaltaiwan.org/public-seminar-series/"
+}

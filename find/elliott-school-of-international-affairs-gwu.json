@@ -1,0 +1,443 @@
+{
+ "row": "34",
+ "name": "Elliott School of International Affairs (GWU)",
+ "seed_url": "https://iafs.elliott.gwu.edu/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:18Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 121914b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://iafs.elliott.gwu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://iafs.elliott.gwu.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#\" class=\"no-js no-svg\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\n<script>\n(function(html){html.c"
+  },
+  {
+   "url": "https://iafs.elliott.gwu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns# fb: https://ogp.me/ns/fb#\" class=\"no-js no-svg\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\n<script>\n(function(html){html.c"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://iafs.elliott.gwu.edu/events",
+   "status": 200,
+   "final_url": "https://iafs.elliott.gwu.edu/events/",
+   "title": "EVENTS \u2013 The Institute for African Studies",
+   "dates": 103,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://iafs.elliott.gwu.edu/feed/",
+    "https://iafs.elliott.gwu.edu/comments/feed/",
+    "https://iafs.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fiafs.elliott.gwu.edu%2Fevents%2F",
+    "https://iafs.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fiafs.elliott.gwu.edu%2Fevents%2F&format=xml",
+    "https://iafs.elliott.gwu.edu/wp-json/wp/v2/pages/68",
+    "https://www.eventbrite.com/e/a-conversation-with-tanzanian-opposition-leader-tindu-lissu-tickets-49995574108",
+    "https://www.eventbrite.com/e/idebate-rwanda-tickets-51892371480",
+    "https://www.eventbrite.com/e/upcoming-elections-in-the-democratic-republic-of-congo-with-tom-perriello-tickets-51299495171",
+    "https://www.eventbrite.com/e/film-screening-discussion-in-the-name-of-your-daughter-tickets-51071532328",
+    "https://www.eventbrite.com/e/icwa-fellow-onyinye-edeh-on-enablers-and-barriers-to-girls-education-in-nigeria-tickets-50192279459",
+    "https://www.eventbrite.com/e/brown-bag-lunch-use-of-evidence-to-promote-inclusiveness-in-the-nassp-tickets-48923573726",
+    "https://www.eventbrite.com/e/book-talk-africanistan-development-or-jihad-tickets-46770071543",
+    "https://www.eventbrite.com/e/the-changing-nature-of-work-economic-growth-and-talent-management-in-nigeria-tickets-50369807450",
+    "https://www.eventbrite.com/e/a-conversation-with-kenyas-minister-of-foreign-affairs-amb-monica-juma-tickets-49216848920",
+    "https://www.eventbrite.com/e/equality-its-all-in-the-family-film-screening-discussion-tickets-48731729916",
+    "https://www.eventbrite.com/e/how-to-rig-an-election-talk-us-book-launch-tickets-44796321002",
+    "https://www.eventbrite.com/e/world-without-borders-and-women-rise-tickets-44308414661",
+    "https://www.eventbrite.com/e/beautiful-africa-east-to-west-photo-exhibit-reception-by-photographer-johnette-iris-stubbs-tickets-45296969455",
+    "https://www.eventbrite.com/e/fgmc-in-sudan-with-dr-samira-amin-tickets-45387530325",
+    "https://www.eventbrite.com/e/when-elephants-fight-screening-tickets-44935948632",
+    "https://www.eventbrite.com/e/foreign-aid-in-africa-with-herve-berville-deputy-french-national-assembly-tickets-45205629254?aff=erelexpmlt",
+    "https://www.eventbrite.com/e/does-stakeholder-engagement-benefit-communities-the-case-of-oil-in-western-uganda-tickets-43860109769",
+    "https://www.eventbrite.com/e/grounding-global-health-work-in-african-knowledge-lessons-learned-tickets-43857198060",
+    "https://www.eventbrite.com/e/a-resilient-africa-and-the-role-of-higher-education-institutions-tickets-42802965823",
+    "https://www.eventbrite.com/e/nelson-mandela-the-aristocrat-and-the-revolution-a-historical-biography-tickets-43395411845"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "More Information",
+     "url": "https://connect.gwu.edu/site/Calendar?id=122790&view=Detail"
+    },
+    {
+     "text": "See event page for details.",
+     "url": "https://iafs.elliott.gwu.edu/calendar_event/science-diplomacy-in-africa-with-cdc-africa-director-dr-john-nkengasong/"
+    },
+    {
+     "text": "David H. Miller Lecture Series 2019",
+     "url": "https://iafs.elliott.gwu.edu/2019/04/25/david-h-miller-lecture-series-2019/"
+    },
+    {
+     "text": "February 5, 2019: Tanzania\u2019s Democratic Challenge: A Convers",
+     "url": "https://www.eventbrite.com/e/a-conversation-with-tanzanian-opposition-leader-tindu-lissu-tickets-49995574108"
+    },
+    {
+     "text": "November 2, 2018: Confronting a Post-Genocide Society: iDeba",
+     "url": "https://www.eventbrite.com/e/idebate-rwanda-tickets-51892371480"
+    },
+    {
+     "text": "October 29, 2018: \u00a0 The Political Situation in Congo: An Eve",
+     "url": "https://www.eventbrite.com/e/upcoming-elections-in-the-democratic-republic-of-congo-with-tom-perriello-tickets-51299495171"
+    },
+    {
+     "text": "October 24, 2018: \u201cFilm Screening & Discussion: In the Name ",
+     "url": "https://www.eventbrite.com/e/film-screening-discussion-in-the-name-of-your-daughter-tickets-51071532328"
+    },
+    {
+     "text": "October",
+     "url": "https://www.eventbrite.com/e/icwa-fellow-onyinye-edeh-on-enablers-and-barriers-to-girls-education-in-nigeria-tickets-50192279459"
+    },
+    {
+     "text": "September 27, 2018: Brown Bag Lunch: Use of Evidence to Prom",
+     "url": "https://www.eventbrite.com/e/brown-bag-lunch-use-of-evidence-to-promote-inclusiveness-in-the-nassp-tickets-48923573726"
+    },
+    {
+     "text": "September 25, 2018: Book Talk: \u201cAfricanistan: Development or",
+     "url": "https://www.eventbrite.com/e/book-talk-africanistan-development-or-jihad-tickets-46770071543"
+    },
+    {
+     "text": "September 19, 2018: The Changing Nature of Work, Economic Gr",
+     "url": "https://www.eventbrite.com/e/the-changing-nature-of-work-economic-growth-and-talent-management-in-nigeria-tickets-50369807450"
+    },
+    {
+     "text": "September 7, 2018: 5th Urbanization and Poverty Reduction Re",
+     "url": "http://www.worldbank.org/en/events/2018/05/02/5th-urbanization-and-poverty-reduction-research-conference"
+    },
+    {
+     "text": "Aug. 24, 2018: A Conversation with Kenya\u2019s Minister of Forei",
+     "url": "https://www.eventbrite.com/e/a-conversation-with-kenyas-minister-of-foreign-affairs-amb-monica-juma-tickets-49216848920"
+    },
+    {
+     "text": "Aug. 22, 2018: \u201cEquality: It\u2019s All in the Family\u201d \u2013 Film Scr",
+     "url": "https://www.eventbrite.com/e/equality-its-all-in-the-family-film-screening-discussion-tickets-48731729916"
+    },
+    {
+     "text": "May 23, 2018: How to Rig an Election: Talk & U.S. Book Launc",
+     "url": "https://www.eventbrite.com/e/how-to-rig-an-election-talk-us-book-launch-tickets-44796321002"
+    },
+    {
+     "text": "May 8, 2018: World Without Borders: \u201cAnd Women Rise\u201d",
+     "url": "https://www.eventbrite.com/e/world-without-borders-and-women-rise-tickets-44308414661"
+    },
+    {
+     "text": "April 30, 2018: Beautiful Africa: East to West (Photo Exhibi",
+     "url": "https://www.eventbrite.com/e/beautiful-africa-east-to-west-photo-exhibit-reception-by-photographer-johnette-iris-stubbs-tickets-45296969455"
+    },
+    {
+     "text": "April 25, 2018: FGM/C in Sudan with Dr. Samira Amin",
+     "url": "https://www.eventbrite.com/e/fgmc-in-sudan-with-dr-samira-amin-tickets-45387530325"
+    },
+    {
+     "text": "Apr. 19, 2018:\u00a0\u201cWhen Elephants Fight\u201d Film Screening",
+     "url": "https://www.eventbrite.com/e/when-elephants-fight-screening-tickets-44935948632"
+    },
+    {
+     "text": "April 19, 2018: Foreign Aid in Africa with Herv\u00e9 Berville, D",
+     "url": "https://www.eventbrite.com/e/foreign-aid-in-africa-with-herve-berville-deputy-french-national-assembly-tickets-45205629254?aff=erelexpmlt"
+    },
+    {
+     "text": "Mar. 30, 2018: Does Stakeholder Engagement Benefit Communiti",
+     "url": "https://www.eventbrite.com/e/does-stakeholder-engagement-benefit-communities-the-case-of-oil-in-western-uganda-tickets-43860109769"
+    },
+    {
+     "text": "Mar. 29, 2018: Africa Speaker Series: Grounding Global Healt",
+     "url": "https://www.eventbrite.com/e/grounding-global-health-work-in-african-knowledge-lessons-learned-tickets-43857198060"
+    },
+    {
+     "text": "Mar. 27, 2018:\u00a0A Resilient Africa and the Role of Higher Edu",
+     "url": "https://www.eventbrite.com/e/a-resilient-africa-and-the-role-of-higher-education-institutions-tickets-42802965823"
+    },
+    {
+     "text": "Mar. 22, 2018: Nelson Mandela: The Aristocrat and the Revolu",
+     "url": "https://www.eventbrite.com/e/nelson-mandela-the-aristocrat-and-the-revolution-a-historical-biography-tickets-43395411845"
+    },
+    {
+     "text": "Mar. 9, 2018: A Conversation with Kennedy Odede, CEO of SHOF",
+     "url": "https://www.eventbrite.com/e/a-conversation-with-kennedy-odede-ceo-of-shofco-tickets-43358384094"
+    }
+   ],
+   "platform": "wordpress eventbrite [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://iafs.elliott.gwu.edu/",
+   "status": 200,
+   "final_url": "https://iafs.elliott.gwu.edu/",
+   "title": "The Institute for African Studies \u2013 at the Elliott School of International Affairs",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://iafs.elliott.gwu.edu/feed/",
+    "https://iafs.elliott.gwu.edu/comments/feed/",
+    "https://iafs.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fiafs.elliott.gwu.edu%2F",
+    "https://iafs.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fiafs.elliott.gwu.edu%2F&format=xml",
+    "https://iafs.elliott.gwu.edu/wp-json/wp/v2/pages/1249",
+    "https://luma.com/9qc5s2lb"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "NEWS & EVENTS",
+     "url": "https://iafs.elliott.gwu.edu/events/"
+    },
+    {
+     "text": "Upcoming Event",
+     "url": "https://connect.gwu.edu/site/Calendar?id=132368&view=Detail"
+    },
+    {
+     "text": "Upcoming Event",
+     "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrvolv374Yr5RcWZmiX7CZxRULpHCq_XyAjuzF0nhCeBoQPg/viewform?usp=header"
+    },
+    {
+     "text": "Upcoming Event",
+     "url": "https://luma.com/9qc5s2lb"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://connect.gwu.edu/site/Calendar?id=122790&view=Detail",
+   "status": 200,
+   "final_url": "https://connect.gwu.edu/site/Calendar?id=122790&view=Detail",
+   "title": "The George Washington University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://connect.gwu.edu/eventrss"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://connect.gwu.edu/eventrss"
+    },
+    {
+     "text": "Events",
+     "url": "https://connect.gwu.edu/site/Calendar?=&mode=list"
+    },
+    {
+     "text": "Current Calendar",
+     "url": "https://connect.gwu.edu/site/Calendar/91682289"
+    },
+    {
+     "text": "Refunds",
+     "url": "https://connect.gwu.edu/site/PageNavigator/Refund_Procedure_Events_Gifts.html"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://iafs.elliott.gwu.edu/calendar_event/science-diplomacy-in-africa-with-cdc-africa-director-dr-john-nkengasong/",
+   "status": 200,
+   "final_url": "https://iafs.elliott.gwu.edu/calendar_event/science-diplomacy-in-africa-with-cdc-africa-director-dr-john-nkengasong/",
+   "title": "Conference: Science Diplomacy in Africa \u2013 The Institute for African Studies",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://iafs.elliott.gwu.edu/feed/",
+    "https://iafs.elliott.gwu.edu/comments/feed/",
+    "https://iafs.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fiafs.elliott.gwu.edu%2Fcalendar_event%2Fscience-diplomacy-in-africa-with-cdc-africa-director-dr-john-nkengasong%2F",
+    "https://iafs.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fiafs.elliott.gwu.edu%2Fcalendar_event%2Fscience-diplomacy-in-africa-with-cdc-africa-director-dr-john-nkengasong%2F&format=xml",
+    "https://iafs.elliott.gwu.edu/wp-json/wp/v2/calendar_event/4452"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "NEWS & EVENTS",
+     "url": "https://iafs.elliott.gwu.edu/events/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://calendar.google.com/calendar/r/eventedit?text=Conference%3A+Science+Diplomacy+in+Africa&details&location&dates=20201113T084500Z/20201113T120000Z"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://iafs.elliott.gwu.edu/2019/04/25/david-h-miller-lecture-series-2019/",
+   "status": 200,
+   "final_url": "https://iafs.elliott.gwu.edu/2019/04/25/david-h-miller-lecture-series-2019/",
+   "title": "David H. Miller Lecture Series 2019 \u2013 The Institute for African Studies",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://iafs.elliott.gwu.edu/feed/",
+    "https://iafs.elliott.gwu.edu/comments/feed/",
+    "https://iafs.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fiafs.elliott.gwu.edu%2F2019%2F04%2F25%2Fdavid-h-miller-lecture-series-2019%2F",
+    "https://iafs.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fiafs.elliott.gwu.edu%2F2019%2F04%2F25%2Fdavid-h-miller-lecture-series-2019%2F&format=xml",
+    "https://iafs.elliott.gwu.edu/wp-json/wp/v2/posts/2002"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "NEWS & EVENTS",
+     "url": "https://iafs.elliott.gwu.edu/events/"
+    },
+    {
+     "text": "Events",
+     "url": "https://iafs.elliott.gwu.edu/category/events/"
+    }
+   ],
+   "platform": "wordpress [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  },
+  {
+   "url": "https://iafs.elliott.gwu.edu/events/",
+   "status": 200,
+   "final_url": "https://iafs.elliott.gwu.edu/events/",
+   "title": "EVENTS \u2013 The Institute for African Studies",
+   "dates": 103,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://iafs.elliott.gwu.edu/feed/",
+    "https://iafs.elliott.gwu.edu/comments/feed/",
+    "https://iafs.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fiafs.elliott.gwu.edu%2Fevents%2F",
+    "https://iafs.elliott.gwu.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fiafs.elliott.gwu.edu%2Fevents%2F&format=xml",
+    "https://iafs.elliott.gwu.edu/wp-json/wp/v2/pages/68",
+    "https://www.eventbrite.com/e/a-conversation-with-tanzanian-opposition-leader-tindu-lissu-tickets-49995574108",
+    "https://www.eventbrite.com/e/idebate-rwanda-tickets-51892371480",
+    "https://www.eventbrite.com/e/upcoming-elections-in-the-democratic-republic-of-congo-with-tom-perriello-tickets-51299495171",
+    "https://www.eventbrite.com/e/film-screening-discussion-in-the-name-of-your-daughter-tickets-51071532328",
+    "https://www.eventbrite.com/e/icwa-fellow-onyinye-edeh-on-enablers-and-barriers-to-girls-education-in-nigeria-tickets-50192279459",
+    "https://www.eventbrite.com/e/brown-bag-lunch-use-of-evidence-to-promote-inclusiveness-in-the-nassp-tickets-48923573726",
+    "https://www.eventbrite.com/e/book-talk-africanistan-development-or-jihad-tickets-46770071543",
+    "https://www.eventbrite.com/e/the-changing-nature-of-work-economic-growth-and-talent-management-in-nigeria-tickets-50369807450",
+    "https://www.eventbrite.com/e/a-conversation-with-kenyas-minister-of-foreign-affairs-amb-monica-juma-tickets-49216848920",
+    "https://www.eventbrite.com/e/equality-its-all-in-the-family-film-screening-discussion-tickets-48731729916",
+    "https://www.eventbrite.com/e/how-to-rig-an-election-talk-us-book-launch-tickets-44796321002",
+    "https://www.eventbrite.com/e/world-without-borders-and-women-rise-tickets-44308414661",
+    "https://www.eventbrite.com/e/beautiful-africa-east-to-west-photo-exhibit-reception-by-photographer-johnette-iris-stubbs-tickets-45296969455",
+    "https://www.eventbrite.com/e/fgmc-in-sudan-with-dr-samira-amin-tickets-45387530325",
+    "https://www.eventbrite.com/e/when-elephants-fight-screening-tickets-44935948632",
+    "https://www.eventbrite.com/e/foreign-aid-in-africa-with-herve-berville-deputy-french-national-assembly-tickets-45205629254?aff=erelexpmlt",
+    "https://www.eventbrite.com/e/does-stakeholder-engagement-benefit-communities-the-case-of-oil-in-western-uganda-tickets-43860109769",
+    "https://www.eventbrite.com/e/grounding-global-health-work-in-african-knowledge-lessons-learned-tickets-43857198060",
+    "https://www.eventbrite.com/e/a-resilient-africa-and-the-role-of-higher-education-institutions-tickets-42802965823",
+    "https://www.eventbrite.com/e/nelson-mandela-the-aristocrat-and-the-revolution-a-historical-biography-tickets-43395411845"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "More Information",
+     "url": "https://connect.gwu.edu/site/Calendar?id=122790&view=Detail"
+    },
+    {
+     "text": "See event page for details.",
+     "url": "https://iafs.elliott.gwu.edu/calendar_event/science-diplomacy-in-africa-with-cdc-africa-director-dr-john-nkengasong/"
+    },
+    {
+     "text": "David H. Miller Lecture Series 2019",
+     "url": "https://iafs.elliott.gwu.edu/2019/04/25/david-h-miller-lecture-series-2019/"
+    },
+    {
+     "text": "February 5, 2019: Tanzania\u2019s Democratic Challenge: A Convers",
+     "url": "https://www.eventbrite.com/e/a-conversation-with-tanzanian-opposition-leader-tindu-lissu-tickets-49995574108"
+    },
+    {
+     "text": "November 2, 2018: Confronting a Post-Genocide Society: iDeba",
+     "url": "https://www.eventbrite.com/e/idebate-rwanda-tickets-51892371480"
+    },
+    {
+     "text": "October 29, 2018: \u00a0 The Political Situation in Congo: An Eve",
+     "url": "https://www.eventbrite.com/e/upcoming-elections-in-the-democratic-republic-of-congo-with-tom-perriello-tickets-51299495171"
+    },
+    {
+     "text": "October 24, 2018: \u201cFilm Screening & Discussion: In the Name ",
+     "url": "https://www.eventbrite.com/e/film-screening-discussion-in-the-name-of-your-daughter-tickets-51071532328"
+    },
+    {
+     "text": "October",
+     "url": "https://www.eventbrite.com/e/icwa-fellow-onyinye-edeh-on-enablers-and-barriers-to-girls-education-in-nigeria-tickets-50192279459"
+    },
+    {
+     "text": "September 27, 2018: Brown Bag Lunch: Use of Evidence to Prom",
+     "url": "https://www.eventbrite.com/e/brown-bag-lunch-use-of-evidence-to-promote-inclusiveness-in-the-nassp-tickets-48923573726"
+    },
+    {
+     "text": "September 25, 2018: Book Talk: \u201cAfricanistan: Development or",
+     "url": "https://www.eventbrite.com/e/book-talk-africanistan-development-or-jihad-tickets-46770071543"
+    },
+    {
+     "text": "September 19, 2018: The Changing Nature of Work, Economic Gr",
+     "url": "https://www.eventbrite.com/e/the-changing-nature-of-work-economic-growth-and-talent-management-in-nigeria-tickets-50369807450"
+    },
+    {
+     "text": "September 7, 2018: 5th Urbanization and Poverty Reduction Re",
+     "url": "http://www.worldbank.org/en/events/2018/05/02/5th-urbanization-and-poverty-reduction-research-conference"
+    },
+    {
+     "text": "Aug. 24, 2018: A Conversation with Kenya\u2019s Minister of Forei",
+     "url": "https://www.eventbrite.com/e/a-conversation-with-kenyas-minister-of-foreign-affairs-amb-monica-juma-tickets-49216848920"
+    },
+    {
+     "text": "Aug. 22, 2018: \u201cEquality: It\u2019s All in the Family\u201d \u2013 Film Scr",
+     "url": "https://www.eventbrite.com/e/equality-its-all-in-the-family-film-screening-discussion-tickets-48731729916"
+    },
+    {
+     "text": "May 23, 2018: How to Rig an Election: Talk & U.S. Book Launc",
+     "url": "https://www.eventbrite.com/e/how-to-rig-an-election-talk-us-book-launch-tickets-44796321002"
+    },
+    {
+     "text": "May 8, 2018: World Without Borders: \u201cAnd Women Rise\u201d",
+     "url": "https://www.eventbrite.com/e/world-without-borders-and-women-rise-tickets-44308414661"
+    },
+    {
+     "text": "April 30, 2018: Beautiful Africa: East to West (Photo Exhibi",
+     "url": "https://www.eventbrite.com/e/beautiful-africa-east-to-west-photo-exhibit-reception-by-photographer-johnette-iris-stubbs-tickets-45296969455"
+    },
+    {
+     "text": "April 25, 2018: FGM/C in Sudan with Dr. Samira Amin",
+     "url": "https://www.eventbrite.com/e/fgmc-in-sudan-with-dr-samira-amin-tickets-45387530325"
+    },
+    {
+     "text": "Apr. 19, 2018:\u00a0\u201cWhen Elephants Fight\u201d Film Screening",
+     "url": "https://www.eventbrite.com/e/when-elephants-fight-screening-tickets-44935948632"
+    },
+    {
+     "text": "April 19, 2018: Foreign Aid in Africa with Herv\u00e9 Berville, D",
+     "url": "https://www.eventbrite.com/e/foreign-aid-in-africa-with-herve-berville-deputy-french-national-assembly-tickets-45205629254?aff=erelexpmlt"
+    },
+    {
+     "text": "Mar. 30, 2018: Does Stakeholder Engagement Benefit Communiti",
+     "url": "https://www.eventbrite.com/e/does-stakeholder-engagement-benefit-communities-the-case-of-oil-in-western-uganda-tickets-43860109769"
+    },
+    {
+     "text": "Mar. 29, 2018: Africa Speaker Series: Grounding Global Healt",
+     "url": "https://www.eventbrite.com/e/grounding-global-health-work-in-african-knowledge-lessons-learned-tickets-43857198060"
+    },
+    {
+     "text": "Mar. 27, 2018:\u00a0A Resilient Africa and the Role of Higher Edu",
+     "url": "https://www.eventbrite.com/e/a-resilient-africa-and-the-role-of-higher-education-institutions-tickets-42802965823"
+    },
+    {
+     "text": "Mar. 22, 2018: Nelson Mandela: The Aristocrat and the Revolu",
+     "url": "https://www.eventbrite.com/e/nelson-mandela-the-aristocrat-and-the-revolution-a-historical-biography-tickets-43395411845"
+    },
+    {
+     "text": "Mar. 9, 2018: A Conversation with Kennedy Odede, CEO of SHOF",
+     "url": "https://www.eventbrite.com/e/a-conversation-with-kennedy-odede-ceo-of-shofco-tickets-43358384094"
+    }
+   ],
+   "platform": "wordpress eventbrite [GW Blogs 7.0.9 - https://blogs.gwu.edu/]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://iafs.elliott.gwu.edu/events"
+}

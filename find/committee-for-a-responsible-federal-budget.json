@@ -1,0 +1,225 @@
+{
+ "row": "28",
+ "name": "Committee for a Responsible Federal Budget",
+ "seed_url": "https://crfb.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:14Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131675b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.crfb.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.crfb.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"description\" content=\"Events The Committee for a Responsible Federal Budget hosts various events to educate the public about various policy issues. Below is a list of our upco"
+  },
+  {
+   "url": "https://www.crfb.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"description\" content=\"The Committee for a Responsible Federal Budget is a nonpartisan, non-profit organization committed to educating the public on issues with significant fis"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://crfb.org/events",
+   "status": 200,
+   "final_url": "https://www.crfb.org/events",
+   "title": "Events | Committee for a Responsible Federal Budget",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "11/17 Event: 5th Annual Health Solutions Summit",
+     "url": "https://www.crfb.org/events/1117-event-5th-annual-health-solutions-summit"
+    },
+    {
+     "text": "6/10 Event: Checking in on the Social Security & Medicare Tr",
+     "url": "https://www.crfb.org/events/610-event-checking-social-security-medicare-trust-funds"
+    },
+    {
+     "text": "4/8 Event: Boomerang: Wealth, Retirement, and the Generation",
+     "url": "https://www.crfb.org/events/48-event-boomerang-wealth-retirement-and-generational-divide"
+    },
+    {
+     "text": "2/25 Event \u2013 Social Security: Just the Facts",
+     "url": "https://www.crfb.org/events/225-event-social-security-just-facts"
+    },
+    {
+     "text": "The February 2026 CBO Baseline: What It Says (and What It Me",
+     "url": "https://www.crfb.org/events/february-2026-cbo-baseline-what-it-says-and-what-it-means"
+    },
+    {
+     "text": "Current page\n             1",
+     "url": "https://www.crfb.org/events?page=0"
+    },
+    {
+     "text": "Page\n             2",
+     "url": "https://www.crfb.org/events?page=1"
+    },
+    {
+     "text": "Page\n             3",
+     "url": "https://www.crfb.org/events?page=2"
+    },
+    {
+     "text": "Page\n             4",
+     "url": "https://www.crfb.org/events?page=3"
+    },
+    {
+     "text": "Page\n             5",
+     "url": "https://www.crfb.org/events?page=4"
+    },
+    {
+     "text": "Page\n             6",
+     "url": "https://www.crfb.org/events?page=5"
+    },
+    {
+     "text": "Page\n             7",
+     "url": "https://www.crfb.org/events?page=6"
+    },
+    {
+     "text": "Page\n             8",
+     "url": "https://www.crfb.org/events?page=7"
+    },
+    {
+     "text": "Page\n             9",
+     "url": "https://www.crfb.org/events?page=8"
+    },
+    {
+     "text": "Last page \n Last \u00bb",
+     "url": "https://www.crfb.org/events?page=23"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.crfb.org/",
+   "status": 200,
+   "final_url": "https://www.crfb.org/",
+   "title": "Committee for a Responsible Federal Budget",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.crfb.org/events"
+    },
+    {
+     "text": "Event Recap: Fifth Annual Health Solutions Summit",
+     "url": "https://www.crfb.org/blogs/event-recap-fifth-annual-health-solutions-summit"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.crfb.org/events/1117-event-5th-annual-health-solutions-summit",
+   "status": 200,
+   "final_url": "https://www.crfb.org/events/1117-event-5th-annual-health-solutions-summit",
+   "title": "Event - 11/17 Event: 5th Annual Health Solutions Summit",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.crfb.org/events"
+    },
+    {
+     "text": "fireside chat",
+     "url": "https://www.c-span.org/program/public-affairs-event/mark-cuban-on-health-care-policy/688050"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.crfb.org/events/610-event-checking-social-security-medicare-trust-funds",
+   "status": 200,
+   "final_url": "https://www.crfb.org/events/610-event-checking-social-security-medicare-trust-funds",
+   "title": "Event - 6/10 Event: Checking in on the Social Security & Medicare Trust Funds",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/7qvDcpBrE84?si=_h4PK-GyswD2doYQ"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.crfb.org/events"
+    },
+    {
+     "text": "CRFB Releases and Events",
+     "url": "https://www.crfb.org/issue-area/crfb-releases-and-events"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.crfb.org/events/48-event-boomerang-wealth-retirement-and-generational-divide",
+   "status": 200,
+   "final_url": "https://www.crfb.org/events/48-event-boomerang-wealth-retirement-and-generational-divide",
+   "title": "Event - 4/8 Event: Boomerang: Wealth, Retirement, and the Generational Divide",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://cdn.jwplayer.com/players/Ne4DYk1O-xS4RtpB7.html"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.crfb.org/events"
+    },
+    {
+     "text": "here",
+     "url": "https://www.c-span.org/program/public-affairs-event/discussion-on-retirement-and-the-generational-wealth-divide/677024"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.crfb.org/events/225-event-social-security-just-facts",
+   "status": 200,
+   "final_url": "https://www.crfb.org/events/225-event-social-security-just-facts",
+   "title": "Event - 2/25 Event \u2013 Social Security: Just the Facts",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/8tKiW_cYpnQ?si=RxovLzRG7tcoh1o6",
+    "https://www.canva.com/design/DAHCWBX3Bgk/HrfWnRyR-W3RxxdEE4F9RQ/watch?embed&autoplay=1&loop=1"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.crfb.org/events"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.crfb.org/"
+}

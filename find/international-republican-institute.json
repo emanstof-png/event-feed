@@ -1,0 +1,100 @@
+{
+ "row": "60",
+ "name": "International Republican Institute",
+ "seed_url": "https://iri.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:34Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131056b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.iri.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.iri.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" class=\"no-js\">\n<head>\n<script type=\"text/javascript\"> document.documentElement.className = document.documentElement.className.replace(/\\bno-js\\b/, 'js'); </script>\n<meta charset=\"UTF-8\">\n<meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\">\n<meta name=\"viewport\" co"
+  },
+  {
+   "url": "https://www.iri.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en-US\" class=\"no-js\">\n<head>\n<script type=\"text/javascript\"> document.documentElement.className = document.documentElement.className.replace(/\\bno-js\\b/, 'js'); </script>\n<meta charset=\"UTF-8\">\n<meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\">\n<meta name=\"viewport\" co"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://iri.org",
+   "status": 200,
+   "final_url": "https://www.iri.org/",
+   "title": "Welcome to IRI",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.iri.org/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Conflict Prevention and Stabilization",
+     "url": "https://www.iri.org/technical_area/conflict-prevention-and-stabilization/"
+    },
+    {
+     "text": "Center for Insights in Survey Research",
+     "url": "https://www.iri.org/what-we-do/programs/center-for-insights-in-survey-research-cisr/"
+    }
+   ],
+   "platform": "wordpress hubspot [Site Kit by Google 1.189.0]",
+   "error": ""
+  },
+  {
+   "url": "https://www.iri.org/technical_area/conflict-prevention-and-stabilization/",
+   "status": 200,
+   "final_url": "https://www.iri.org/technical_area/conflict-prevention-and-stabilization/",
+   "title": "Conflict Prevention and Stabilization | International Republican Institute",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.iri.org/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "View All Conflict Prevention and Stabilization News",
+     "url": "https://www.iri.org/news/?_technical_area=conflict-prevention-and-stabilization"
+    },
+    {
+     "text": "Conflict Prevention and Stabilization",
+     "url": "https://www.iri.org/technical_area/conflict-prevention-and-stabilization/"
+    },
+    {
+     "text": "Center for Insights in Survey Research",
+     "url": "https://www.iri.org/what-we-do/programs/center-for-insights-in-survey-research-cisr/"
+    }
+   ],
+   "platform": "wordpress hubspot [Site Kit by Google 1.189.0]",
+   "error": ""
+  },
+  {
+   "url": "https://www.iri.org/what-we-do/programs/center-for-insights-in-survey-research-cisr/",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  }
+ ],
+ "best_page": "https://iri.org"
+}

@@ -1,0 +1,176 @@
+{
+ "row": "166",
+ "name": "CNA",
+ "seed_url": "https://cna.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:44Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133616b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.cna.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.cna.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.cna.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\r\n<!DOCTYPE html>\r\n\r\n<html lang=\"en-us\">\r\n<head>\r\n    <meta charset=\"utf-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width\" />\r\n    <!-- homepage -->\r\n    \r\n    <!-- /images/layout/cna-logo-open-graph.png -->\r\n    <!-- /images/layout/cna-logo-open-graph.png -->\r\n    <meta name=\"description\""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://cna.org",
+   "status": 200,
+   "final_url": "https://www.cna.org/",
+   "title": "CNA | National Security Analysis",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/4zSr-TXvcjI?si=lUxG-8wiaJfoSL-t"
+   ],
+   "event_links": [
+    {
+     "text": "Internship Program",
+     "url": "https://www.cna.org/careers/internship"
+    },
+    {
+     "text": "The Nuclear Programs of Russia, China, North Korea, and Iran",
+     "url": "https://www.cna.org/analyses/2024/01/the-nuclear-programs-of-russia-china-north-korea-and-iran"
+    },
+    {
+     "text": "Podcast \n Drone as First Responder Programs: Do They Work?  ",
+     "url": "https://www.cna.org/our-media/podcasts/cna-talks/2026/10/drone-as-first-responder-programs-do-they-work"
+    },
+    {
+     "text": "Field Program \n \n        Run by CNA's Operations Evaluation ",
+     "url": "https://www.cna.org/centers-and-divisions/cna/special-programs/operations-evaluation/field-program"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cna.org/careers/internship",
+   "status": 200,
+   "final_url": "https://www.cna.org/careers/internship",
+   "title": "Internship Program | CNA",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/0M3HZ84B92E?si=aLE6j80HVFxQAmOM",
+    "https://www.youtube.com/embed/q9UzxnRpE1w?si=k1z6xmDY4uEIN4y2",
+    "https://www.youtube.com/embed/DW7olMZU0TY?si=VARxpou-iyi6wqRE"
+   ],
+   "event_links": [
+    {
+     "text": "Internship Program",
+     "url": "https://www.cna.org/careers/internship"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cna.org/analyses/2024/01/the-nuclear-programs-of-russia-china-north-korea-and-iran",
+   "status": 200,
+   "final_url": "https://www.cna.org/analyses/2024/01/the-nuclear-programs-of-russia-china-north-korea-and-iran",
+   "title": "The Nuclear Programs of Russia, China, North Korea, and Iran | CNA",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "skip to main content",
+     "url": "https://www.cna.org/analyses/2024/01/the-nuclear-programs-of-russia-china-north-korea-and-iran#main-content"
+    },
+    {
+     "text": "Internship Program",
+     "url": "https://www.cna.org/careers/internship"
+    },
+    {
+     "text": "The Nuclear Programs of Russia, China, North Korea, and Iran",
+     "url": "https://www.cna.org/reports/2024/01/The-Nuclear-Programs-of-Russia-China-North-Korea-and-Iran.pdf"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cna.org/our-media/podcasts/cna-talks/2026/10/drone-as-first-responder-programs-do-they-work",
+   "status": 200,
+   "final_url": "https://www.cna.org/our-media/podcasts/cna-talks/2026/10/drone-as-first-responder-programs-do-they-work",
+   "title": "Drone as First Responder Programs: Do They Work?  | CNA",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://html5-player.libsyn.com/embed/episode/id/43311539/height/90/theme/custom/thumbnail/no/direction/backward/render-playlist/no/custom-color/87A93A/"
+   ],
+   "event_links": [
+    {
+     "text": "skip to main content",
+     "url": "https://www.cna.org/our-media/podcasts/cna-talks/2026/10/drone-as-first-responder-programs-do-they-work#main-content"
+    },
+    {
+     "text": "Internship Program",
+     "url": "https://www.cna.org/careers/internship"
+    },
+    {
+     "text": "Drone As First Responder Programs",
+     "url": "https://www.cna.org/our-media/podcasts/cna-talks/2025/09/drone-as-first-responder-programs"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.cna.org/centers-and-divisions/cna/special-programs/operations-evaluation/field-program",
+   "status": 200,
+   "final_url": "https://www.cna.org/centers-and-divisions/cna/special-programs/operations-evaluation/field-program",
+   "title": "Field Program | CNA",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/4zSr-TXvcjI"
+   ],
+   "event_links": [
+    {
+     "text": "skip to main content",
+     "url": "https://www.cna.org/centers-and-divisions/cna/special-programs/operations-evaluation/field-program#main-content"
+    },
+    {
+     "text": "Community",
+     "url": "https://www.cna.org/centers-and-divisions/cna/special-programs/operations-evaluation/careers/community"
+    },
+    {
+     "text": "Internship Program",
+     "url": "https://www.cna.org/careers/internship"
+    },
+    {
+     "text": "< Back to Operations Evaluation Group",
+     "url": "https://www.cna.org/centers-and-divisions/cna/special-programs/operations-evaluation"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.cna.org/analyses/2024/01/the-nuclear-programs-of-russia-china-north-korea-and-iran"
+}

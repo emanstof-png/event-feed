@@ -1,0 +1,430 @@
+{
+ "row": "2",
+ "name": "AcademyHealth",
+ "seed_url": "https://academyhealth.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:09Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15144b); www.bing.com 0 hits (200, 130885b); lite.duckduckgo.com 0 hits (202, 15150b)",
+ "probes": [
+  {
+   "url": "https://academyhealth.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://academyhealth.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"Generator\" content=\"Drupal 11 (https://www.drupal.org)\" />\n<meta name=\"MobileOptimized\" content=\"width\" />\n<meta name=\"HandheldFriendly\" content=\"true\" />\n<meta name=\"viewport\" content=\"width=device-width, i"
+  },
+  {
+   "url": "https://academyhealth.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"Generator\" content=\"Drupal 11 (https://www.drupal.org)\" />\n<meta name=\"MobileOptimized\" content=\"width\" />\n<meta name=\"HandheldFriendly\" content=\"true\" />\n<meta name=\"viewport\" content=\"width=device-width, i"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://academyhealth.org/events",
+   "status": 200,
+   "final_url": "https://academyhealth.org/events",
+   "title": "Upcoming Events | AcademyHealth",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://academyhealth.org/events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://academyhealth.org/events/archive"
+    },
+    {
+     "text": "The Blueprint",
+     "url": "https://academyhealth.org/about/programs/modernizing-federal-health-evidence-blueprint"
+    },
+    {
+     "text": "The Evidence Effect",
+     "url": "https://academyhealth.org/about/programs/evidence-effect-health-services-research-real-world"
+    },
+    {
+     "text": "Programs",
+     "url": "https://academyhealth.org/about/program"
+    },
+    {
+     "text": "",
+     "url": "https://academyhealth.org/events/2026-12/19th-annual-conference-science-dissemination-and-implementation-health"
+    },
+    {
+     "text": "Communicating for Impact - Flexible Learning Experience",
+     "url": "https://academyhealth.org/events/2026-12/communicating-impact-flexible-learning-experience"
+    },
+    {
+     "text": "Creating a Research Brief that Drives Decision-Making",
+     "url": "https://academyhealth.org/events/2026-12/creating-research-brief-drives-decision-making"
+    },
+    {
+     "text": "",
+     "url": "https://academyhealth.org/events/ARM2027"
+    },
+    {
+     "text": "Health Datapalooza",
+     "url": "https://academyhealth.org/events/2026-09/2026-health-datapalooza"
+    },
+    {
+     "text": "Leveraging AI for High-Impact Health Research",
+     "url": "https://academyhealth.org/events/2024-10/leveraging-ai-high-impact-health-research"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://academyhealth.org/",
+   "status": 200,
+   "final_url": "https://academyhealth.org/",
+   "title": "AcademyHealth | AcademyHealth",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://academyhealth.org/events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://academyhealth.org/events/archive"
+    },
+    {
+     "text": "The Blueprint",
+     "url": "https://academyhealth.org/about/programs/modernizing-federal-health-evidence-blueprint"
+    },
+    {
+     "text": "The Evidence Effect",
+     "url": "https://academyhealth.org/about/programs/evidence-effect-health-services-research-real-world"
+    },
+    {
+     "text": "Programs",
+     "url": "https://academyhealth.org/about/program"
+    },
+    {
+     "text": "2027 Annual Research Meeting",
+     "url": "https://academyhealth.org/events/ARM2027"
+    },
+    {
+     "text": "",
+     "url": "https://academyhealth.org/events/2026-12/19th-annual-conference-science-dissemination-and-implementation-health"
+    },
+    {
+     "text": "Communicating for Impact - Flexible Learning Experience",
+     "url": "https://academyhealth.org/events/2026-12/communicating-impact-flexible-learning-experience"
+    },
+    {
+     "text": "Creating a Research Brief that Drives Decision-Making",
+     "url": "https://academyhealth.org/events/2026-12/creating-research-brief-drives-decision-making"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://academyhealth.org/events/archive",
+   "status": 200,
+   "final_url": "https://academyhealth.org/events/archive",
+   "title": "Past Events | AcademyHealth",
+   "dates": 220,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://academyhealth.org/events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://academyhealth.org/events/archive"
+    },
+    {
+     "text": "The Blueprint",
+     "url": "https://academyhealth.org/about/programs/modernizing-federal-health-evidence-blueprint"
+    },
+    {
+     "text": "The Evidence Effect",
+     "url": "https://academyhealth.org/about/programs/evidence-effect-health-services-research-real-world"
+    },
+    {
+     "text": "Programs",
+     "url": "https://academyhealth.org/about/program"
+    },
+    {
+     "text": "Webinar: The Health Data for Action Legacy of Partnerships, ",
+     "url": "https://academyhealth.org/events/2026-10/webinar-health-data-action-legacy-partnerships-data-access-and-real-world-impact"
+    },
+    {
+     "text": "",
+     "url": "https://academyhealth.org/events/2026-10/2026-health-policy-orientation"
+    },
+    {
+     "text": "",
+     "url": "https://academyhealth.org/events/2026-09/2026-health-datapalooza"
+    },
+    {
+     "text": "Webinar: Sustaining Meaningful Family Engagement - Lessons L",
+     "url": "https://academyhealth.org/events/2026-06/webinar-sustaining-meaningful-family-engagement-lessons-learned-and-lasting-impact"
+    },
+    {
+     "text": "",
+     "url": "https://academyhealth.org/events/2026-06/2026-annual-research-meeting"
+    },
+    {
+     "text": "Webinar: Experiences of People with Disabilities in Emergenc",
+     "url": "https://academyhealth.org/events/2026-05/webinar-experiences-people-disabilities-emergency-departments"
+    },
+    {
+     "text": "Webinar: Advancing Cancer Prevention and Control Through Com",
+     "url": "https://academyhealth.org/events/2026-04/webinar-advancing-cancer-prevention-and-control-through-community-engaged-strategies"
+    },
+    {
+     "text": "Webinar: Who Gets to Doula? An Examination of the Social Con",
+     "url": "https://academyhealth.org/events/2026-03/webinar-who-gets-doula-examination-social-construction-doula-workforce"
+    },
+    {
+     "text": "AcademyHealth Townhall",
+     "url": "https://academyhealth.org/events/2026-03/academyhealth-townhall"
+    },
+    {
+     "text": "Webinar: Understanding Breast Cancer Screening Access Throug",
+     "url": "https://academyhealth.org/events/2026-02/webinar-understanding-breast-cancer-screening-access-through-rural-community-partnerships"
+    },
+    {
+     "text": "AcademyHealth Town Hall Meeting",
+     "url": "https://academyhealth.org/events/2026-02/academyhealth-town-hall-meeting"
+    },
+    {
+     "text": "Applied Implementation Science Fellowship Informational Webi",
+     "url": "https://academyhealth.org/events/2026-01/applied-implementation-science-fellowship-informational-webinar"
+    },
+    {
+     "text": "Webinar: Understanding How Structural Racism Shapes Cancer O",
+     "url": "https://academyhealth.org/events/2026-01/webinar-understanding-how-structural-racism-shapes-cancer-outcomes"
+    },
+    {
+     "text": "",
+     "url": "https://academyhealth.org/events/2025-12/18th-annual-conference-science-dissemination-and-implementation-health"
+    },
+    {
+     "text": "Webinar: Understanding Cancer Care Quality for People with H",
+     "url": "https://academyhealth.org/events/2025-12/webinar-understanding-cancer-care-quality-people-hiv-us"
+    },
+    {
+     "text": "Webinar: Rare but Not Invisible: Lifting Up Marginalized Voi",
+     "url": "https://academyhealth.org/events/2025-11/webinar-rare-not-invisible-lifting-marginalized-voices-rare-disease"
+    },
+    {
+     "text": "2025 AcademyHealth Meeting of Members",
+     "url": "https://academyhealth.org/events/2025-11/2025-academyhealth-meeting-members"
+    },
+    {
+     "text": "Webinar: Advancing School-Based Mental Health for Children w",
+     "url": "https://academyhealth.org/events/2025-11/webinar-advancing-school-based-mental-health-children-health-needs"
+    },
+    {
+     "text": "",
+     "url": "https://academyhealth.org/events/2025-10/communicating-build-trust"
+    },
+    {
+     "text": "",
+     "url": "https://academyhealth.org/events/2025-10/2025-health-policy-orientation"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://academyhealth.org/about/programs/modernizing-federal-health-evidence-blueprint",
+   "status": 200,
+   "final_url": "https://academyhealth.org/about/programs/modernizing-federal-health-evidence-blueprint",
+   "title": "Modernizing Federal Health Evidence: A Blueprint | AcademyHealth",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://academyhealth.org/events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://academyhealth.org/events/archive"
+    },
+    {
+     "text": "The Evidence Effect",
+     "url": "https://academyhealth.org/about/programs/evidence-effect-health-services-research-real-world"
+    },
+    {
+     "text": "Programs",
+     "url": "https://academyhealth.org/about/program"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://academyhealth.org/about/programs/evidence-effect-health-services-research-real-world",
+   "status": 200,
+   "final_url": "https://academyhealth.org/about/programs/evidence-effect-health-services-research-real-world",
+   "title": "The Evidence Effect: Health Services Research in the Real World | AcademyHealth",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://academyhealth.org/events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://academyhealth.org/events/archive"
+    },
+    {
+     "text": "The Blueprint",
+     "url": "https://academyhealth.org/about/programs/modernizing-federal-health-evidence-blueprint"
+    },
+    {
+     "text": "Programs",
+     "url": "https://academyhealth.org/about/program"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://academyhealth.org/about/program",
+   "status": 200,
+   "final_url": "https://academyhealth.org/about/program",
+   "title": "Programs | AcademyHealth",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://academyhealth.org/events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://academyhealth.org/events/archive"
+    },
+    {
+     "text": "The Blueprint",
+     "url": "https://academyhealth.org/about/programs/modernizing-federal-health-evidence-blueprint"
+    },
+    {
+     "text": "The Evidence Effect",
+     "url": "https://academyhealth.org/about/programs/evidence-effect-health-services-research-real-world"
+    },
+    {
+     "text": "Programs",
+     "url": "https://academyhealth.org/about/program"
+    },
+    {
+     "text": "A Decisionmaker's Guide to Competing Health Evidence",
+     "url": "https://academyhealth.org/about/programs/decisionmakers-guide-competing-health-evidence"
+    },
+    {
+     "text": "Access, Affordability and Insurance Design",
+     "url": "https://academyhealth.org/about/programs/access-affordability-and-insurance-design"
+    },
+    {
+     "text": "Advancing Research on High-Value, Equitable Care",
+     "url": "https://academyhealth.org/about/programs/advancing-research-high-value-equitable-care"
+    },
+    {
+     "text": "Advancing Research to Reduce Low-Value Care",
+     "url": "https://academyhealth.org/about/programs/advancing-research-reduce-low-value-care-0"
+    },
+    {
+     "text": "Advancing Trust: A Focus on Medical Debt",
+     "url": "https://academyhealth.org/about/programs/advancing-trust-focus-medical-debt"
+    },
+    {
+     "text": "Adverse Childhood Experiences (ACEs)",
+     "url": "https://academyhealth.org/about/programs/adverse-childhood-experiences-aces"
+    },
+    {
+     "text": "Analysis of Use of Non-Opioid Controlled Substances and Trea",
+     "url": "https://academyhealth.org/about/programs/analysis-use-non-opioid-controlled-substances-and-treatment-non-opioid-substances-use-disorders-among-medicaid-beneficiaries"
+    },
+    {
+     "text": "Analyzing Rates of Congenital Syphilis Screening among Pregn",
+     "url": "https://academyhealth.org/about/programs/analyzing-rates-congenital-syphilis-screening-among-pregnant-medicaid-enrollees-three-southern-states"
+    },
+    {
+     "text": "Analyzing Sexually Transmitted Disease Testing in Medicaid P",
+     "url": "https://academyhealth.org/about/programs/analyzing-sexually-transmitted-disease-testing-medicaid-populations"
+    },
+    {
+     "text": "Applied Implementation Science Fellowship Program",
+     "url": "https://academyhealth.org/about/programs/applied-implementation-science-fellowship-program"
+    },
+    {
+     "text": "Page\n             1",
+     "url": "https://academyhealth.org/about/program?page=0"
+    },
+    {
+     "text": "Page\n             2",
+     "url": "https://academyhealth.org/about/program?page=1"
+    },
+    {
+     "text": "Page\n             3",
+     "url": "https://academyhealth.org/about/program?page=2"
+    },
+    {
+     "text": "Page\n             4",
+     "url": "https://academyhealth.org/about/program?page=3"
+    },
+    {
+     "text": "Page\n             5",
+     "url": "https://academyhealth.org/about/program?page=4"
+    },
+    {
+     "text": "Page\n             6",
+     "url": "https://academyhealth.org/about/program?page=5"
+    },
+    {
+     "text": "Page\n             7",
+     "url": "https://academyhealth.org/about/program?page=6"
+    },
+    {
+     "text": "Page\n             8",
+     "url": "https://academyhealth.org/about/program?page=7"
+    },
+    {
+     "text": "Page\n             9",
+     "url": "https://academyhealth.org/about/program?page=8"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://academyhealth.org/events/archive"
+}

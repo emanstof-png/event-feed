@@ -1,0 +1,360 @@
+{
+ "row": "89",
+ "name": "The Asia Foundation",
+ "seed_url": "https://asiafoundation.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:54Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 125391b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://asiafoundation.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "{\"events\":[],\"rest_url\":\"https:\\/\\/asiafoundation.org\\/wp-json\\/tribe\\/events\\/v1\\/events\\/?page=1&per_page=10&start_date=2026-11-27 00:00:00&end_date=2028-11-28 23:59:59&status=publish\",\"total\":0,\"total_pages\":0}"
+  },
+  {
+   "url": "https://asiafoundation.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  },
+  {
+   "url": "https://asiafoundation.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://asiafoundation.org/events",
+   "status": 200,
+   "final_url": "https://asiafoundation.org/events/",
+   "title": "Upcoming Events | The Asia Foundation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://asiafoundation.org/events/feed/",
+    "https://asiafoundation.org/wp-json/tribe/events/v1/",
+    "webcal://asiafoundation.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://asiafoundation.org/events/list/?ical=1",
+    "https://asiafoundation.org/events/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "List",
+     "url": "https://asiafoundation.org/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://asiafoundation.org/events/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://asiafoundation.org/events/today/"
+    },
+    {
+     "text": "Today",
+     "url": "https://asiafoundation.org/events/list/?posts_per_page=11"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fasiafoundation.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://asiafoundation.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://asiafoundation.org/events/list/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://asiafoundation.org/events/list/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.187.0]",
+   "error": ""
+  },
+  {
+   "url": "https://asiafoundation.org/",
+   "status": 200,
+   "final_url": "https://asiafoundation.org/",
+   "title": "Home | The Asia Foundation",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://asiafoundation.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fasiafoundation.org%2F",
+    "https://asiafoundation.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fasiafoundation.org%2F&format=xml",
+    "https://asiafoundation.org/wp-json/wp/v2/pages/2",
+    "https://asiafoundation.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://asiafoundation.org/program/apac-cybersecurity-fund-acf/"
+    },
+    {
+     "text": "",
+     "url": "https://asiafoundation.org/program/leadex/"
+    },
+    {
+     "text": "",
+     "url": "https://asiafoundation.org/program/lets-read/"
+    },
+    {
+     "text": "",
+     "url": "https://asiafoundation.org/program/setapak/"
+    },
+    {
+     "text": "",
+     "url": "https://asiafoundation.org/all-programs/"
+    },
+    {
+     "text": "",
+     "url": "https://asiafoundation.org/insight/strengthening-local-conflict-prevention-in-asia-and-the-pacific/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.187.0]",
+   "error": ""
+  },
+  {
+   "url": "https://asiafoundation.org/events/list/",
+   "status": 200,
+   "final_url": "https://asiafoundation.org/events/list/",
+   "title": "Upcoming Events | The Asia Foundation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://asiafoundation.org/events/feed/",
+    "https://asiafoundation.org/wp-json/tribe/events/v1/",
+    "webcal://asiafoundation.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://asiafoundation.org/events/list/?ical=1",
+    "https://asiafoundation.org/events/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "List",
+     "url": "https://asiafoundation.org/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://asiafoundation.org/events/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://asiafoundation.org/events/today/"
+    },
+    {
+     "text": "Today",
+     "url": "https://asiafoundation.org/events/list/?posts_per_page=11"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fasiafoundation.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://asiafoundation.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://asiafoundation.org/events/list/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://asiafoundation.org/events/list/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.187.0]",
+   "error": ""
+  },
+  {
+   "url": "https://asiafoundation.org/events/month/",
+   "status": 200,
+   "final_url": "https://asiafoundation.org/events/month/",
+   "title": "Events for November 2026 | The Asia Foundation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://asiafoundation.org/events/feed/",
+    "https://asiafoundation.org/wp-json/tribe/events/v1/",
+    "webcal://asiafoundation.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://asiafoundation.org/events/month/?ical=1",
+    "https://asiafoundation.org/events/month/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "List",
+     "url": "https://asiafoundation.org/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://asiafoundation.org/events/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://asiafoundation.org/events/today/"
+    },
+    {
+     "text": "",
+     "url": "https://asiafoundation.org/events/month/2026-10/"
+    },
+    {
+     "text": "",
+     "url": "https://asiafoundation.org/events/month/2026-12/"
+    },
+    {
+     "text": "This Month",
+     "url": "https://asiafoundation.org/events/month/?posts_per_page=12"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fasiafoundation.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://asiafoundation.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://asiafoundation.org/events/month/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://asiafoundation.org/events/month/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.187.0]",
+   "error": ""
+  },
+  {
+   "url": "https://asiafoundation.org/events/today/",
+   "status": 200,
+   "final_url": "https://asiafoundation.org/events/today/",
+   "title": "Events for November 28, 2026 | The Asia Foundation",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://asiafoundation.org/events/feed/",
+    "https://asiafoundation.org/wp-json/tribe/events/v1/",
+    "webcal://asiafoundation.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://asiafoundation.org/events/today/?ical=1",
+    "https://asiafoundation.org/events/today/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "List",
+     "url": "https://asiafoundation.org/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://asiafoundation.org/events/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://asiafoundation.org/events/today/"
+    },
+    {
+     "text": "",
+     "url": "https://asiafoundation.org/events/2026-11-27/"
+    },
+    {
+     "text": "",
+     "url": "https://asiafoundation.org/events/2026-11-29/"
+    },
+    {
+     "text": "Today",
+     "url": "https://asiafoundation.org/events/today/?posts_per_page=-1"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fasiafoundation.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://asiafoundation.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://asiafoundation.org/events/today/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://asiafoundation.org/events/today/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.187.0]",
+   "error": ""
+  },
+  {
+   "url": "https://asiafoundation.org/events/list/?posts_per_page=11",
+   "status": 200,
+   "final_url": "https://asiafoundation.org/events/list/?posts_per_page=11",
+   "title": "Upcoming Events | The Asia Foundation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://asiafoundation.org/events/feed/",
+    "https://asiafoundation.org/wp-json/tribe/events/v1/",
+    "webcal://asiafoundation.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://asiafoundation.org/events/list/?ical=1",
+    "https://asiafoundation.org/events/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "List",
+     "url": "https://asiafoundation.org/events/list/"
+    },
+    {
+     "text": "Month",
+     "url": "https://asiafoundation.org/events/month/"
+    },
+    {
+     "text": "Day",
+     "url": "https://asiafoundation.org/events/today/"
+    },
+    {
+     "text": "Today",
+     "url": "https://asiafoundation.org/events/list/?posts_per_page=12"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fasiafoundation.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://asiafoundation.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://asiafoundation.org/events/list/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://asiafoundation.org/events/list/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [Site Kit by Google 1.187.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://asiafoundation.org/events/today/"
+}

@@ -1,0 +1,401 @@
+{
+ "row": "77",
+ "name": "Peterson Institute for International Economics",
+ "seed_url": "https://piie.com",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:46Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 119526b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.piie.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.piie.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\n\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\" class=\"no-js\">\n  <head>\n    <meta charset=\"utf-8\" />\n<link rel=\"canonical\" href=\"https://www.piie.com/events\" />\n<meta property=\"og:site_name\" content=\"PIIE\" />\n<meta property=\"og:url\" content=\"https://www.piie.com/events\" "
+  },
+  {
+   "url": "https://www.piie.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\n\n<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\" class=\"no-js\">\n  <head>\n    <meta charset=\"utf-8\" />\n<meta name=\"description\" content=\"The Peterson Institute for International Economics (PIIE) is an independent nonprofit, nonpartisan research organization dedicated to st"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://piie.com",
+   "status": 200,
+   "final_url": "https://www.piie.com/",
+   "title": "Peterson Institute for International Economics",
+   "dates": 21,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://clicks.piie.com/l/709263/2024-10-28/45tzrf",
+    "https://clicks.piie.com/l/709263/2019-11-06/7qhq2"
+   ],
+   "event_links": [
+    {
+     "text": "PIIE Insider LIVE",
+     "url": "https://www.piie.com/event-series/piie-insider-live"
+    },
+    {
+     "text": "What Now, Europe?",
+     "url": "https://www.piie.com/event-series/what-now-europe"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.piie.com/events"
+    },
+    {
+     "text": "Wartime central banking in a European democracy",
+     "url": "https://www.piie.com/events/2026/wartime-central-banking-european-democracy"
+    },
+    {
+     "text": "Chrystia Freeland on power, politics, and the future of demo",
+     "url": "https://www.piie.com/events/2026/chrystia-freeland-power-politics-and-future-democracy"
+    },
+    {
+     "text": "Global Economic Prospects",
+     "url": "https://www.piie.com/event-series/global-economic-prospects"
+    },
+    {
+     "text": "Richard N. Cooper Memorial Lecture Series",
+     "url": "https://www.piie.com/event-series/richard-n-cooper-lecture"
+    },
+    {
+     "text": "Trade Winds",
+     "url": "https://www.piie.com/event-series/trade-winds"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.piie.com/event-series/piie-insider-live",
+   "status": 200,
+   "final_url": "https://www.piie.com/event-series/piie-insider-live",
+   "title": "PIIE Insider LIVE | PIIE",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://clicks.piie.com/l/709263/2019-11-06/7qhq2"
+   ],
+   "event_links": [
+    {
+     "text": "What Now, Europe?",
+     "url": "https://www.piie.com/event-series/what-now-europe"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.piie.com/events"
+    },
+    {
+     "text": "What economic vibes say about reality: Jason Furman on consu",
+     "url": "https://www.piie.com/events/2026/what-economic-vibes-say-about-reality-jason-furman-consumer-sentiment-recession"
+    },
+    {
+     "text": "Inu Manak on the future of North American economic integrati",
+     "url": "https://www.piie.com/events/2026/inu-manak-future-north-american-economic-integration"
+    },
+    {
+     "text": "Mary E.  Lovely on what's really going on with global supply",
+     "url": "https://www.piie.com/events/2026/mary-e-lovely-whats-really-going-global-supply-chains"
+    },
+    {
+     "text": "All things US trade with Jeffrey J. Schott",
+     "url": "https://www.piie.com/events/2026/all-things-us-trade-jeffrey-j-schott"
+    },
+    {
+     "text": "Understanding China's economy and the housing bust, with Tia",
+     "url": "https://www.piie.com/events/2026/understanding-chinas-economy-and-housing-bust-tianlei-huang"
+    },
+    {
+     "text": "Warwick McKibbin on building economic projections for better",
+     "url": "https://www.piie.com/events/2026/warwick-mckibbin-building-economic-projections-better-policy"
+    },
+    {
+     "text": "Olivier Blanchard on Eurobonds and optimism for Europe's fut",
+     "url": "https://www.piie.com/events/2026/olivier-blanchard-eurobonds-and-optimism-europes-future"
+    },
+    {
+     "text": "Can global cooperation survive a fragmenting world?",
+     "url": "https://www.piie.com/events/2026/can-global-cooperation-survive-fragmenting-world"
+    },
+    {
+     "text": "Douglas Irwin on tariffs in America and the Supreme Court ca",
+     "url": "https://www.piie.com/events/2026/douglas-irwin-tariffs-america-and-supreme-court-case"
+    },
+    {
+     "text": "Monica de Bolle on Latin America's changing role in the glob",
+     "url": "https://www.piie.com/events/2025/monica-de-bolle-latin-americas-changing-role-global-economy"
+    },
+    {
+     "text": "Page\n               2",
+     "url": "https://www.piie.com/event-series/piie-insider-live?page=1"
+    },
+    {
+     "text": "Page\n               3",
+     "url": "https://www.piie.com/event-series/piie-insider-live?page=2"
+    },
+    {
+     "text": "Global Economic Prospects",
+     "url": "https://www.piie.com/event-series/global-economic-prospects"
+    },
+    {
+     "text": "Richard N. Cooper Memorial Lecture Series",
+     "url": "https://www.piie.com/event-series/richard-n-cooper-lecture"
+    },
+    {
+     "text": "Trade Winds",
+     "url": "https://www.piie.com/event-series/trade-winds"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.piie.com/event-series/what-now-europe",
+   "status": 200,
+   "final_url": "https://www.piie.com/event-series/what-now-europe",
+   "title": "What Now, Europe? | PIIE",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://clicks.piie.com/l/709263/2019-11-06/7qhq2"
+   ],
+   "event_links": [
+    {
+     "text": "PIIE Insider LIVE",
+     "url": "https://www.piie.com/event-series/piie-insider-live"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.piie.com/events"
+    },
+    {
+     "text": "Wartime central banking in a European democracy",
+     "url": "https://www.piie.com/events/2026/wartime-central-banking-european-democracy"
+    },
+    {
+     "text": "The upcoming 2027 French election cycle and political discon",
+     "url": "https://www.piie.com/events/2026/upcoming-2027-french-election-cycle-and-political-discontent"
+    },
+    {
+     "text": "The birth of the EU Anti\u2013Money Laundering Authority",
+     "url": "https://www.piie.com/events/2026/birth-eu-anti-money-laundering-authority"
+    },
+    {
+     "text": "The state of the transatlantic security partnership",
+     "url": "https://www.piie.com/events/2026/state-transatlantic-security-partnership"
+    },
+    {
+     "text": "Are Trump administration policies catalyzing European unity?",
+     "url": "https://www.piie.com/events/2026/are-trump-administration-policies-catalyzing-european-unity"
+    },
+    {
+     "text": "Ukraine's fiscal and financial challenges",
+     "url": "https://www.piie.com/events/2026/ukraines-fiscal-and-financial-challenges"
+    },
+    {
+     "text": "What does it mean to be \"European\" today?",
+     "url": "https://www.piie.com/events/2026/what-does-it-mean-be-european-today"
+    },
+    {
+     "text": "Implementing the digital euro project",
+     "url": "https://www.piie.com/events/2026/implementing-digital-euro-project"
+    },
+    {
+     "text": "The geopolitics of EU enlargement",
+     "url": "https://www.piie.com/events/2026/geopolitics-eu-enlargement"
+    },
+    {
+     "text": "Will Europe ever get its defense act together?",
+     "url": "https://www.piie.com/events/2026/will-europe-ever-get-its-defense-act-together"
+    },
+    {
+     "text": "Page\n               2",
+     "url": "https://www.piie.com/event-series/what-now-europe?page=1"
+    },
+    {
+     "text": "Global Economic Prospects",
+     "url": "https://www.piie.com/event-series/global-economic-prospects"
+    },
+    {
+     "text": "Richard N. Cooper Memorial Lecture Series",
+     "url": "https://www.piie.com/event-series/richard-n-cooper-lecture"
+    },
+    {
+     "text": "Trade Winds",
+     "url": "https://www.piie.com/event-series/trade-winds"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.piie.com/events",
+   "status": 200,
+   "final_url": "https://www.piie.com/events",
+   "title": "Events | PIIE",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://clicks.piie.com/l/709263/2019-11-06/7qhq2"
+   ],
+   "event_links": [
+    {
+     "text": "PIIE Insider LIVE",
+     "url": "https://www.piie.com/event-series/piie-insider-live"
+    },
+    {
+     "text": "What Now, Europe?",
+     "url": "https://www.piie.com/event-series/what-now-europe"
+    },
+    {
+     "text": "Global Economic Prospects",
+     "url": "https://www.piie.com/event-series/global-economic-prospects"
+    },
+    {
+     "text": "Spring",
+     "url": "https://www.piie.com/event-series/piie-spring-meetings"
+    },
+    {
+     "text": "Fall",
+     "url": "https://www.piie.com/event-series/piie-fall-meetings"
+    },
+    {
+     "text": "Richard N. Cooper Memorial Lecture Series",
+     "url": "https://www.piie.com/event-series/richard-n-cooper-lecture"
+    },
+    {
+     "text": "Trade Winds",
+     "url": "https://www.piie.com/event-series/trade-winds"
+    },
+    {
+     "text": "All series",
+     "url": "https://www.piie.com/event-series"
+    },
+    {
+     "text": "Next steps for the USMCA and US trade laws: A post-election ",
+     "url": "https://www.piie.com/events/2026/next-steps-usmca-and-us-trade-laws-post-election-review"
+    },
+    {
+     "text": "The upcoming 2027 French election cycle and political discon",
+     "url": "https://www.piie.com/events/2026/upcoming-2027-french-election-cycle-and-political-discontent"
+    },
+    {
+     "text": "Labor markets and structural transformation in times of chan",
+     "url": "https://www.piie.com/events/2026/labor-markets-and-structural-transformation-times-change-ai-and-demographic-shifts"
+    },
+    {
+     "text": "What economic vibes say about reality: Jason Furman on consu",
+     "url": "https://www.piie.com/events/2026/what-economic-vibes-say-about-reality-jason-furman-consumer-sentiment-recession"
+    },
+    {
+     "text": "Fourth annual Richard N. Cooper Memorial Lecture featuring M",
+     "url": "https://www.piie.com/events/2026/fourth-annual-richard-n-cooper-memorial-lecture-featuring-maurice-obstfeld"
+    },
+    {
+     "text": "2026 midterm election debrief",
+     "url": "https://www.piie.com/events/2026/2026-midterm-election-debrief"
+    },
+    {
+     "text": "Wartime central banking in a European democracy",
+     "url": "https://www.piie.com/events/2026/wartime-central-banking-european-democracy"
+    },
+    {
+     "text": "Register",
+     "url": "https://petersoninstituteforinternationaleconomics.formtitan.com/ftproject/event-registration-form?campaignid=701iM00000Hffa5QAB&type=wne"
+    },
+    {
+     "text": "Add to Calendar",
+     "url": "https://www.piie.com/ics/node/field_date_range/19094"
+    },
+    {
+     "text": "Chrystia Freeland on power, politics, and the future of demo",
+     "url": "https://www.piie.com/events/2026/chrystia-freeland-power-politics-and-future-democracy"
+    },
+    {
+     "text": "Register",
+     "url": "https://petersoninstituteforinternationaleconomics.formtitan.com/ftproject/Event-Registration-Form-Virtual?campaignid=701iM00000EZiu9QAD"
+    },
+    {
+     "text": "Add to Calendar",
+     "url": "https://www.piie.com/ics/node/field_date_range/19070"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.piie.com/events/2026/wartime-central-banking-european-democracy",
+   "status": 200,
+   "final_url": "https://www.piie.com/events/2026/wartime-central-banking-european-democracy",
+   "title": "Wartime central banking in a European democracy | Event | PIIE",
+   "dates": 1,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Wartime central banking in a European democracy",
+     "start": "2026-12-09T09:00:00-0500",
+     "url": "https://www.piie.com/events/2026/wartime-central-banking-european-democracy"
+    }
+   ],
+   "hints": [],
+   "iframes": [
+    "https://www.piie.com/media/oembed?url=https%3A//youtube.com/live/tvUtqGW4YNA&max_width=0&max_height=0&hash=J2LpdVUuB3wsFRQM-m5y6H4ylMMzr_HFKqvTW7BLBKc",
+    "https://clicks.piie.com/l/709263/2019-11-06/7qhq2"
+   ],
+   "event_links": [
+    {
+     "text": "PIIE Insider LIVE",
+     "url": "https://www.piie.com/event-series/piie-insider-live"
+    },
+    {
+     "text": "What Now, Europe?",
+     "url": "https://www.piie.com/event-series/what-now-europe"
+    },
+    {
+     "text": "Events",
+     "url": "https://www.piie.com/events"
+    },
+    {
+     "text": "Register",
+     "url": "https://petersoninstituteforinternationaleconomics.formtitan.com/ftproject/event-registration-form?campaignid=701iM00000Hffa5QAB&type=wne"
+    },
+    {
+     "text": "Add to Calendar",
+     "url": "https://www.piie.com/ics/node/field_date_range/19094"
+    },
+    {
+     "text": "Global Economic Prospects",
+     "url": "https://www.piie.com/event-series/global-economic-prospects"
+    },
+    {
+     "text": "Richard N. Cooper Memorial Lecture Series",
+     "url": "https://www.piie.com/event-series/richard-n-cooper-lecture"
+    },
+    {
+     "text": "Trade Winds",
+     "url": "https://www.piie.com/event-series/trade-winds"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://piie.com"
+}

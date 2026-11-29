@@ -1,0 +1,247 @@
+{
+ "row": "55",
+ "name": "Institute for Security and Conflict Studies (GWU)",
+ "seed_url": "https://iscs.elliott.gwu.edu/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:31Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133566b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://iscs.elliott.gwu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://iscs.elliott.gwu.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioc"
+  },
+  {
+   "url": "https://iscs.elliott.gwu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\" prefix=\"content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioc"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://iscs.elliott.gwu.edu/events",
+   "status": 200,
+   "final_url": "https://iscs.elliott.gwu.edu/events",
+   "title": "Events | Institute for Security and Conflict Studies | Elliott School of International Affairs | The George Washington U",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events Archive",
+     "url": "https://iscs.elliott.gwu.edu/events-archive"
+    },
+    {
+     "text": "Programs",
+     "url": "https://iscs.elliott.gwu.edu/programs"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://iscs.elliott.gwu.edu/",
+   "status": 200,
+   "final_url": "https://iscs.elliott.gwu.edu/",
+   "title": "Institute for Security and Conflict Studies | Elliott School of International Affairs | The George Washington University",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://iscs.elliott.gwu.edu/events"
+    },
+    {
+     "text": "Events Archive",
+     "url": "https://iscs.elliott.gwu.edu/events-archive"
+    },
+    {
+     "text": "Programs",
+     "url": "https://iscs.elliott.gwu.edu/programs"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.defensepriorities.org/events/perils-of-regime-change-in-venezuela-and-beyond/"
+    },
+    {
+     "text": "See All Upcoming Events",
+     "url": "https://elliott.gwu.edu/event-calendar"
+    }
+   ],
+   "platform": "drupal localist [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://iscs.elliott.gwu.edu/events-archive",
+   "status": 200,
+   "final_url": "https://iscs.elliott.gwu.edu/events-archive",
+   "title": "Events Archive | Institute for Security and Conflict Studies | Elliott School of International Affairs | The George Wash",
+   "dates": 25,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://iscs.elliott.gwu.edu/events"
+    },
+    {
+     "text": "Programs",
+     "url": "https://iscs.elliott.gwu.edu/programs"
+    },
+    {
+     "text": "Iran and the Bomb: The United States, Iran, and the Nuclear ",
+     "url": "https://www.cato.org/events/iran-bomb?utm_campaign=Event_Invitation&utm_medium=email&utm_source=Cato_Email"
+    },
+    {
+     "text": "2",
+     "url": "https://iscs.elliott.gwu.edu/events-archive?page=1"
+    },
+    {
+     "text": "3",
+     "url": "https://iscs.elliott.gwu.edu/events-archive?page=2"
+    },
+    {
+     "text": "Last \u00bb \n Last page",
+     "url": "https://iscs.elliott.gwu.edu/events-archive?page=12"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://iscs.elliott.gwu.edu/programs",
+   "status": 200,
+   "final_url": "https://iscs.elliott.gwu.edu/programs",
+   "title": "Programs | Institute for Security and Conflict Studies | Elliott School of International Affairs | The George Washington",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://iscs.elliott.gwu.edu/events"
+    },
+    {
+     "text": "Events Archive",
+     "url": "https://iscs.elliott.gwu.edu/events-archive"
+    },
+    {
+     "text": "Master of Arts Security Policy Studies Program",
+     "url": "https://elliott.gwu.edu/security-policy-studies"
+    },
+    {
+     "text": "National Security Studies Program",
+     "url": "https://nssp.elliott.gwu.edu/"
+    }
+   ],
+   "platform": "drupal [Varbase]",
+   "error": ""
+  },
+  {
+   "url": "https://elliott.gwu.edu/event-calendar",
+   "status": 200,
+   "final_url": "https://elliott.gwu.edu/event-calendar",
+   "title": "Event Calendar | Elliott School of International Affairs | The George Washington University",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "News & Events",
+     "url": "https://elliott.gwu.edu/news-events"
+    },
+    {
+     "text": "Master's Programs",
+     "url": "https://elliott.gwu.edu/masters-programs"
+    },
+    {
+     "text": "International Affairs Program of Study",
+     "url": "https://elliott.gwu.edu/international-affairs-program-study"
+    },
+    {
+     "text": "International Economic Policy (Former 40-Credit Program)",
+     "url": "https://elliott.gwu.edu/international-economic-policy-40-credits"
+    },
+    {
+     "text": "Combined Bachelor's/Master's Degrees",
+     "url": "https://elliott.gwu.edu/combined-bachelorsmasters-program"
+    },
+    {
+     "text": "Graduate Certificate Programs",
+     "url": "https://elliott.gwu.edu/graduate-certificate-programs"
+    },
+    {
+     "text": "The National Security Studies Program",
+     "url": "https://blogs.gwu.edu/elliott-nssp/"
+    },
+    {
+     "text": "National Security Studies Program",
+     "url": "https://nssp.elliott.gwu.edu/"
+    },
+    {
+     "text": "Short-Term Abroad Programs",
+     "url": "https://elliott.gwu.edu/short-term-abroad-programs"
+    },
+    {
+     "text": "Short-Term Abroad Programs: Student Stories",
+     "url": "https://elliott.gwu.edu/short-term-abroad-programs-student-stories"
+    },
+    {
+     "text": "U.S. Foreign Policy Summer Program",
+     "url": "https://elliott.gwu.edu/usfps"
+    },
+    {
+     "text": "Dean's Scholars Program",
+     "url": "https://elliott.gwu.edu/deans-scholars-program"
+    },
+    {
+     "text": "Career Development Programs",
+     "url": "https://elliott.gwu.edu/graduate-career-development-programs"
+    },
+    {
+     "text": "Add Your Event to the Calendar",
+     "url": "https://calendar.gwu.edu/event/create"
+    },
+    {
+     "text": "View all upcoming Elliott School events",
+     "url": "http://calendar.gwu.edu/elliott"
+    },
+    {
+     "text": "",
+     "url": "https://www.gwu.edu/academic-calendar"
+    },
+    {
+     "text": "",
+     "url": "https://secure2.convio.net/gwu/site/Calendar;jsessionid=00000000.app20111a?&amp;mode=list&amp;NONCE_TOKEN=6019F0C38089C24861F539685B369907"
+    },
+    {
+     "text": "Alumni Calendar",
+     "url": "https://secure2.convio.net/gwu/site/Calendar;jsessionid=00000000.app20111a?&mode=list&NONCE_TOKEN=6019F0C38089C24861F539685B369907"
+    }
+   ],
+   "platform": "drupal localist [Varbase]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://iscs.elliott.gwu.edu/events-archive"
+}

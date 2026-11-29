@@ -1,0 +1,406 @@
+{
+ "row": "51",
+ "name": "Hoover Institution Washington DC office",
+ "seed_url": "https://hoover.org/dc/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:28Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 124063b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.hoover.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.hoover.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\"> \n<head><script>(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push(i)})(window,'GTM-PBSG44','google_tags_first_party');</script><script>(function(w,d,s,l){w[l]=w[l]||[];var f=d.getElementsByTagName(s)[0],"
+  },
+  {
+   "url": "https://www.hoover.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\"> \n<head><script>(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push(i)})(window,'GTM-PBSG44','google_tags_first_party');</script><script>(function(w,d,s,l){w[l]=w[l]||[];var f=d.getElementsByTagName(s)[0],"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hoover.org/dc/events",
+   "status": 200,
+   "final_url": "https://www.hoover.org/dc/events",
+   "title": "DC Events | Hoover Institution",
+   "dates": 459,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.hoover.org/events"
+    },
+    {
+     "text": "Research Programs",
+     "url": "https://www.hoover.org/about/who-we-are/research-team"
+    },
+    {
+     "text": "D.C. Film Screening: The Barbie Tapes",
+     "url": "https://www.hoover.org/events/dc-film-screening-barbie-tapes"
+    },
+    {
+     "text": "Ideas Uncorked | The Billionaire Tax Act: From California To",
+     "url": "https://www.hoover.org/events/ideas-uncorked-billionaire-tax-act-california-capitol-hill"
+    },
+    {
+     "text": "Ideas Uncorked | China After Communism: Preparing For What C",
+     "url": "https://www.hoover.org/events/ideas-uncorked-china-after-communism-preparing-what-comes-next"
+    },
+    {
+     "text": "Book Talk: \"The Troika: The Troika: A Story Of Three Familie",
+     "url": "https://www.hoover.org/events/book-talk-troika-troika-story-three-families-friendship-and-cold-war"
+    },
+    {
+     "text": "Ideas Uncorked: Reclaiming Liberal Education In America Book",
+     "url": "https://www.hoover.org/events/ideas-uncorked-reclaiming-liberal-education-america-book-launch"
+    },
+    {
+     "text": "Ideas Uncorked: National Treasure Book Launch",
+     "url": "https://www.hoover.org/events/ideas-uncorked-national-treasure-book-launch"
+    },
+    {
+     "text": "America, War And The World: Applying History To Contemporary",
+     "url": "https://www.hoover.org/events/america-war-and-world-applying-history-contemporary-strategic-challenges"
+    },
+    {
+     "text": "Regulating Transportation Networks: Opportunities And Challe",
+     "url": "https://www.hoover.org/events/regulating-transportation-networks-opportunities-and-challenges-federal-regulatory-policy"
+    },
+    {
+     "text": "Ideas Uncorked: One Year After Pahalgam",
+     "url": "https://www.hoover.org/events/ideas-uncorked-one-year-after-pahalgam"
+    },
+    {
+     "text": "Competing Systems: US Strategy In The Age Of Chinese Authori",
+     "url": "https://www.hoover.org/events/competing-systems-us-strategy-age-chinese-authoritarianism"
+    },
+    {
+     "text": "Defending Taiwan: A Strategy To Prevent War With China",
+     "url": "https://www.hoover.org/events/defending-taiwan-strategy-prevent-war-china-0"
+    },
+    {
+     "text": "Defending Taiwan: A Strategy To Prevent War With China",
+     "url": "https://www.hoover.org/events/defending-taiwan-strategy-prevent-war-china"
+    },
+    {
+     "text": "Ideas Uncorked: Tribal Sovereignty And Economic Freedom",
+     "url": "https://www.hoover.org/events/ideas-uncorked-tribal-sovereignty-and-economic-freedom"
+    },
+    {
+     "text": "The Stanford Emerging Tech Review 2026",
+     "url": "https://www.hoover.org/events/stanford-emerging-tech-review-2026"
+    },
+    {
+     "text": "Where Politics Meets Policy: Health Care and the 2026 Midter",
+     "url": "https://www.hoover.org/events/where-politics-meets-policy-health-care-and-2026-midterm-elections"
+    },
+    {
+     "text": "The Arsenal Of Democracy: Technology, Industry, And Deterren",
+     "url": "https://www.hoover.org/events/arsenal-democracy-technology-industry-and-deterrence-an-age-hard-choices"
+    },
+    {
+     "text": "Ideas Uncorked: Biosecurity Really",
+     "url": "https://www.hoover.org/events/ideas-uncorked-biosecurity-really"
+    },
+    {
+     "text": "Ideas Uncorked: Jews Vs. Rome Book Launch",
+     "url": "https://www.hoover.org/events/ideas-uncorked-jews-vs-rome-book-launch"
+    },
+    {
+     "text": "Digital Flashpoint: AI And The Future Of US-China Crises",
+     "url": "https://www.hoover.org/events/digital-flashpoint-ai-and-future-us-china-crises"
+    },
+    {
+     "text": "Explaining Israel: The Jewish State, The Middle East, And Am",
+     "url": "https://www.hoover.org/events/explaining-israel-jewish-state-middle-east-and-america"
+    },
+    {
+     "text": "The Arsenal Of Democracy: Technology, Industry, And Deterren",
+     "url": "https://www.hoover.org/events/arsenal-democracy-technology-industry-and-deterrence-age-hard-choices"
+    },
+    {
+     "text": "Ideas Uncorked: The Future Of US-European Relations",
+     "url": "https://www.hoover.org/events/ideas-uncorked-us-european-relations"
+    },
+    {
+     "text": "Ideas Uncorked: Reimagining Strategic Depth",
+     "url": "https://www.hoover.org/events/ideas-uncorked-reimagining-strategic-depth"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.hoover.org/",
+   "status": 200,
+   "final_url": "https://www.hoover.org/",
+   "title": "Hoover Institution",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.hoover.org/events"
+    },
+    {
+     "text": "Research Programs",
+     "url": "https://www.hoover.org/about/who-we-are/research-team"
+    },
+    {
+     "text": "Learn More",
+     "url": "https://www.hoover.org/library-archives/engage/exhibitions"
+    },
+    {
+     "text": "Fellowship Programs",
+     "url": "https://www.hoover.org/about/connect-with-us/fellowship-opportunities"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.hoover.org/events",
+   "status": 200,
+   "final_url": "https://www.hoover.org/events",
+   "title": "Events | Hoover Institution",
+   "dates": 23,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Research Programs",
+     "url": "https://www.hoover.org/about/who-we-are/research-team"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/events/securing-freedom-innovation-industry-and-future-deterrence"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/events/ideas-uncorked-billionaire-tax-act-california-capitol-hill"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/events/strengthening-american-institutions-next-250-years"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/events/25-years-after-911-history-and-future-surveillance-technology-and-democracy"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/events/american-presidency-250-year-perspective"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/events/ideas-uncorked-china-after-communism-preparing-what-comes-next"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/events/ideas-uncorked-reclaiming-liberal-education-america-book-launch"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/events/book-talk-troika-troika-story-three-families-friendship-and-cold-war"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/events/bathist-iraq-through-archives-reflections-explorations-and-opportunities-book-talk"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/events/ideas-uncorked-national-treasure-book-launch"
+    },
+    {
+     "text": "Choosing Freedom: Lives That Defied Tyranny",
+     "url": "https://www.hoover.org/events/choosing-freedom-lives-defied-tyranny"
+    },
+    {
+     "text": "Taiwan's 2026 Local Elections: Assessing The Results",
+     "url": "https://www.hoover.org/index%2Ephp/events/taiwans-2026-local-elections-assessing-results"
+    },
+    {
+     "text": "Higher Education, Research Investment, And The Public Intere",
+     "url": "https://www.hoover.org/events/higher-education-research-investment-and-public-interest"
+    },
+    {
+     "text": "Securing Freedom: Innovation, Industry, And The Future Of De",
+     "url": "https://www.hoover.org/index%2ephp/events/securing-freedom-innovation-industry-and-future-deterrence"
+    },
+    {
+     "text": "Coffee, Donuts, & Doughboys At Hoover Tower",
+     "url": "https://www.hoover.org/index%2ephp/events/coffee-donuts-doughboys-hoover-tower"
+    },
+    {
+     "text": "Strengthening American Institutions For The Next 250 Years",
+     "url": "https://www.hoover.org/index%2ephp/events/strengthening-american-institutions-next-250-years"
+    },
+    {
+     "text": "The World Trading System: A View from the WTO",
+     "url": "https://www.hoover.org/index%2ephp/events/world-trading-system-view-wto"
+    },
+    {
+     "text": "D.C. Film Screening: The Barbie Tapes",
+     "url": "https://www.hoover.org/events/dc-film-screening-barbie-tapes"
+    },
+    {
+     "text": "Unsettled Foundations: Greek and Roman Classics in Civic Lif",
+     "url": "https://www.hoover.org/events/unsettled-foundations-greek-and-roman-classics-civic-life"
+    },
+    {
+     "text": "Bio-Strategies & Leadership Congressional Leadership Acceler",
+     "url": "https://www.hoover.org/events/bio-strategies-leadership-congressional-leadership-accelerator-biotechnology"
+    },
+    {
+     "text": "Fellowship Programs",
+     "url": "https://www.hoover.org/about/connect-with-us/fellowship-opportunities"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.hoover.org/about/who-we-are/research-team",
+   "status": 200,
+   "final_url": "https://www.hoover.org/about/who-we-are/research-team",
+   "title": "Research Programs | Hoover Institution",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.hoover.org/events"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/research-teams/hoover-program-foundations-economic-prosperity"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/research-teams/program-free-expression"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/research-teams/tennenbaum-program-fact-based-policy"
+    },
+    {
+     "text": "Read More",
+     "url": "https://www.hoover.org/research-teams/program-us-china-world"
+    },
+    {
+     "text": "Fellowship Programs",
+     "url": "https://www.hoover.org/about/connect-with-us/fellowship-opportunities"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.hoover.org/events/dc-film-screening-barbie-tapes",
+   "status": 200,
+   "final_url": "https://www.hoover.org/events/dc-film-screening-barbie-tapes",
+   "title": "D.C. Film Screening: The Barbie Tapes | Hoover Institution",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eventbrite.com/e/the-barbie-tapes-film-screening-and-discussion-tickets-2003985614920?aff=oddtdtcreator&utm_medium=email&_hsenc=p2ANqtz-84mRRzZ5jf7nmvjwvFflfhBEfmlu0Y16qdrsA62cim5uBt1zv9ZTiNJ9RHulRCBkboQip6iZtiMXpCdOzPtbsiNOWACA&_hsmi=2&utm_content=2&utm_source=hs_email"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.hoover.org/library-archives/events"
+    },
+    {
+     "text": "Exhibitions",
+     "url": "https://www.hoover.org/library-archives/engage/exhibitions"
+    },
+    {
+     "text": "In Person",
+     "url": "https://www.eventbrite.com/e/the-barbie-tapes-film-screening-and-discussion-tickets-2003985614920?aff=oddtdtcreator&utm_medium=email&_hsenc=p2ANqtz-84mRRzZ5jf7nmvjwvFflfhBEfmlu0Y16qdrsA62cim5uBt1zv9ZTiNJ9RHulRCBkboQip6iZtiMXpCdOzPtbsiNOWACA&_hsmi=2&utm_content=2&utm_source=hs_email"
+    },
+    {
+     "text": "",
+     "url": "https://www.hoover.org/events/taiwans-2026-local-elections-assessing-results"
+    },
+    {
+     "text": "",
+     "url": "https://www.hoover.org/events/higher-education-research-investment-and-public-interest"
+    },
+    {
+     "text": "",
+     "url": "https://www.hoover.org/events/securing-freedom-innovation-industry-and-future-deterrence"
+    }
+   ],
+   "platform": "drupal eventbrite",
+   "error": ""
+  },
+  {
+   "url": "https://www.hoover.org/events/ideas-uncorked-billionaire-tax-act-california-capitol-hill",
+   "status": 200,
+   "final_url": "https://www.hoover.org/events/ideas-uncorked-billionaire-tax-act-california-capitol-hill",
+   "title": "Ideas Uncorked | The Billionaire Tax Act: From California To Capitol Hill | Hoover Institution",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eventbrite.com/e/ideas-uncorked-the-billionaire-tax-act-from-california-to-capitol-hill-tickets-2003713416768?aff=oddtdtcreator"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.hoover.org/events"
+    },
+    {
+     "text": "Research Programs",
+     "url": "https://www.hoover.org/about/who-we-are/research-team"
+    },
+    {
+     "text": "Register to Attend",
+     "url": "https://www.eventbrite.com/e/ideas-uncorked-the-billionaire-tax-act-from-california-to-capitol-hill-tickets-2003713416768?aff=oddtdtcreator"
+    },
+    {
+     "text": "",
+     "url": "https://www.hoover.org/events/taiwans-2026-local-elections-assessing-results"
+    },
+    {
+     "text": "",
+     "url": "https://www.hoover.org/events/higher-education-research-investment-and-public-interest"
+    },
+    {
+     "text": "",
+     "url": "https://www.hoover.org/events/securing-freedom-innovation-industry-and-future-deterrence"
+    },
+    {
+     "text": "Fellowship Programs",
+     "url": "https://www.hoover.org/about/connect-with-us/fellowship-opportunities"
+    }
+   ],
+   "platform": "drupal eventbrite",
+   "error": ""
+  }
+ ],
+ "best_page": "https://hoover.org/dc/events"
+}

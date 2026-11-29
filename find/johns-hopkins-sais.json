@@ -1,0 +1,528 @@
+{
+ "row": "61",
+ "name": "Johns Hopkins SAIS",
+ "seed_url": "https://sais.jhu.edu/events-space-rentals",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:35Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 117607b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://sais.jhu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://sais.jhu.edu/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://sais.jhu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\nj=d.createElement(s),dl=l!='dataLayer'?'&amp;l"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://sais.jhu.edu/events-space-rentals",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  },
+  {
+   "url": "https://sais.jhu.edu/",
+   "status": 200,
+   "final_url": "https://sais.jhu.edu/",
+   "title": "School of Advanced International Studies | Johns Hopkins SAIS",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Master's Degrees",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees"
+    },
+    {
+     "text": "Certificate & Other Programs",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs"
+    },
+    {
+     "text": "Individual Courses",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/individual-courses-washington"
+    },
+    {
+     "text": "Dual Degree & Exchange Programs",
+     "url": "https://sais.jhu.edu/academics/master-degrees/dual-degree-and-exchange-programs"
+    },
+    {
+     "text": "Summer Programs",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/summer-programs"
+    },
+    {
+     "text": "Academic Calendars",
+     "url": "https://sais.jhu.edu/academics/academic-calendars"
+    },
+    {
+     "text": "Programs for JHU Undergraduates",
+     "url": "https://sais.jhu.edu/programs-jhu-undergraduates"
+    },
+    {
+     "text": "Doctoral Programs Admissions",
+     "url": "https://sais.jhu.edu/admissions-aid/doctoral-program-admissions"
+    },
+    {
+     "text": "Certificate & Non-Degree Program Admissions",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/individual-courses-washington-dc/how-apply"
+    },
+    {
+     "text": "Summer Program Admissions",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/summer-programs/how-apply-summer-programs"
+    },
+    {
+     "text": "Direct Admissions",
+     "url": "https://sais.jhu.edu/jhu-direct-admission-masters-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://sais.jhu.edu/news-events"
+    },
+    {
+     "text": "Master's Degrees",
+     "url": "https://sais.jhu.edu/academics/degrees-programs?search=&degree=Master"
+    },
+    {
+     "text": "Doctoral Degrees",
+     "url": "https://sais.jhu.edu/academics/degrees-programs?search=&degree=Doctoral"
+    },
+    {
+     "text": "Certificate Programs",
+     "url": "https://sais.jhu.edu/academics/degrees-programs?search=&degree=Certificate"
+    },
+    {
+     "text": "View All Recent Guest Speakers",
+     "url": "https://sais.jhu.edu/news-press/event-recap"
+    },
+    {
+     "text": "2026 Transatlantic Bridge Conference",
+     "url": "https://sais.jhu.edu/news-press/event-recaps/2026-transatlantic-bridge-conference"
+    },
+    {
+     "text": "Diploma, Certificate, and Non-Degree Programs",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees",
+   "status": 200,
+   "final_url": "https://sais.jhu.edu/academics/degree-programs/master-degrees",
+   "title": "Master's Degrees | Johns Hopkins SAIS",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Certificate & Other Programs",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs"
+    },
+    {
+     "text": "Individual Courses",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/individual-courses-washington"
+    },
+    {
+     "text": "Dual Degree & Exchange Programs",
+     "url": "https://sais.jhu.edu/academics/master-degrees/dual-degree-and-exchange-programs"
+    },
+    {
+     "text": "Summer Programs",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/summer-programs"
+    },
+    {
+     "text": "Academic Calendars",
+     "url": "https://sais.jhu.edu/academics/academic-calendars"
+    },
+    {
+     "text": "Programs for JHU Undergraduates",
+     "url": "https://sais.jhu.edu/programs-jhu-undergraduates"
+    },
+    {
+     "text": "Doctoral Programs Admissions",
+     "url": "https://sais.jhu.edu/admissions-aid/doctoral-program-admissions"
+    },
+    {
+     "text": "Certificate & Non-Degree Program Admissions",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/individual-courses-washington-dc/how-apply"
+    },
+    {
+     "text": "Summer Program Admissions",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/summer-programs/how-apply-summer-programs"
+    },
+    {
+     "text": "Direct Admissions",
+     "url": "https://sais.jhu.edu/jhu-direct-admission-masters-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://sais.jhu.edu/news-events"
+    },
+    {
+     "text": "Master of Arts in International Relations",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/master-arts-international-relations-mair"
+    },
+    {
+     "text": "Master of Arts in International Affairs",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees/master-arts-international-affairs-maia"
+    },
+    {
+     "text": "Master of Arts in International Economics and Finance",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees/master-international-economics-and-finance-mief"
+    },
+    {
+     "text": "Master of Arts in Strategy, Cybersecurity, and Intelligence",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/master-arts-strategy-cybersecurity-and-intelligence-masci"
+    },
+    {
+     "text": "Master of Arts in Technology and Policy",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/master-arts-technology-and-policy-matp"
+    },
+    {
+     "text": "Master of Arts in European Public Policy",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/master-arts-european-public-policy-mepp"
+    },
+    {
+     "text": "Master of International Public Policy",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees/master-international-public-policy-mipp"
+    },
+    {
+     "text": "Master of Arts in Global Policy",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/master-arts-global-policy-magp"
+    },
+    {
+     "text": "Master of Arts in International Studies",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees/master-arts-international-studies-mais"
+    },
+    {
+     "text": "Master of Arts in Global Risk",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees/master-arts-global-risk"
+    },
+    {
+     "text": "Program Finder",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/"
+    },
+    {
+     "text": "Diploma, Certificate, and Non-Degree Programs",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs",
+   "status": 200,
+   "final_url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs",
+   "title": "Certificate, Summer, and Non-Degree Programs | Johns Hopkins SAIS",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Master's Degrees",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees"
+    },
+    {
+     "text": "Individual Courses",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/individual-courses-washington"
+    },
+    {
+     "text": "Dual Degree & Exchange Programs",
+     "url": "https://sais.jhu.edu/academics/master-degrees/dual-degree-and-exchange-programs"
+    },
+    {
+     "text": "Summer Programs",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/summer-programs"
+    },
+    {
+     "text": "Academic Calendars",
+     "url": "https://sais.jhu.edu/academics/academic-calendars"
+    },
+    {
+     "text": "Programs for JHU Undergraduates",
+     "url": "https://sais.jhu.edu/programs-jhu-undergraduates"
+    },
+    {
+     "text": "Doctoral Programs Admissions",
+     "url": "https://sais.jhu.edu/admissions-aid/doctoral-program-admissions"
+    },
+    {
+     "text": "Certificate & Non-Degree Program Admissions",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/individual-courses-washington-dc/how-apply"
+    },
+    {
+     "text": "Summer Program Admissions",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/summer-programs/how-apply-summer-programs"
+    },
+    {
+     "text": "Direct Admissions",
+     "url": "https://sais.jhu.edu/jhu-direct-admission-masters-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://sais.jhu.edu/news-events"
+    },
+    {
+     "text": "Four-Course Certificates | Washington DC",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/four-course-certificates"
+    },
+    {
+     "text": "Diploma | SAIS Europe",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/diploma-international-studies"
+    },
+    {
+     "text": "Certificate in Chinese and American Studies | Hopkins-Nanjin",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/certificate-chinese-american-studies"
+    },
+    {
+     "text": "Summer Academies",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/summer-academies"
+    },
+    {
+     "text": "Principles of Economics",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/principles-economics"
+    },
+    {
+     "text": "View All",
+     "url": "https://sais.jhu.edu/admissions-slate-events"
+    },
+    {
+     "text": "Diploma, Certificate, and Non-Degree Programs",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/individual-courses-washington",
+   "status": 200,
+   "final_url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/individual-courses-washington",
+   "title": "Individual Courses | Washington DC | Johns Hopkins SAIS",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Master's Degrees",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees"
+    },
+    {
+     "text": "Certificate & Other Programs",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs"
+    },
+    {
+     "text": "Dual Degree & Exchange Programs",
+     "url": "https://sais.jhu.edu/academics/master-degrees/dual-degree-and-exchange-programs"
+    },
+    {
+     "text": "Summer Programs",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/summer-programs"
+    },
+    {
+     "text": "Academic Calendars",
+     "url": "https://sais.jhu.edu/academics/academic-calendars"
+    },
+    {
+     "text": "Programs for JHU Undergraduates",
+     "url": "https://sais.jhu.edu/programs-jhu-undergraduates"
+    },
+    {
+     "text": "Doctoral Programs Admissions",
+     "url": "https://sais.jhu.edu/admissions-aid/doctoral-program-admissions"
+    },
+    {
+     "text": "Certificate & Non-Degree Program Admissions",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/individual-courses-washington-dc/how-apply"
+    },
+    {
+     "text": "Summer Program Admissions",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/summer-programs/how-apply-summer-programs"
+    },
+    {
+     "text": "Direct Admissions",
+     "url": "https://sais.jhu.edu/jhu-direct-admission-masters-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://sais.jhu.edu/news-events"
+    },
+    {
+     "text": "Degrees & Programs",
+     "url": "https://sais.jhu.edu/academics/degrees-programs"
+    },
+    {
+     "text": "Four-Course Certificates",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/four-course-certificates"
+    },
+    {
+     "text": "Summer Academies",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/summer-academies"
+    },
+    {
+     "text": "Tuition and Financial Aid | Four-Course Certificates and Non",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/tuition-financial-aid"
+    },
+    {
+     "text": "Diploma in International Studies",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/diploma-international-studies"
+    },
+    {
+     "text": "Certificate In Chinese And American Studies",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/certificate-chinese-american-studies"
+    },
+    {
+     "text": "Diploma, Certificate, and Non-Degree Programs",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://sais.jhu.edu/academics/master-degrees/dual-degree-and-exchange-programs",
+   "status": 200,
+   "final_url": "https://sais.jhu.edu/academics/master-degrees/dual-degree-and-exchange-programs",
+   "title": "Dual Degree and Exchange Programs | Johns Hopkins SAIS",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Master's Degrees",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees"
+    },
+    {
+     "text": "Certificate & Other Programs",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs"
+    },
+    {
+     "text": "Individual Courses",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/certificate-summer-and-non-degree-programs/individual-courses-washington"
+    },
+    {
+     "text": "Summer Programs",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/summer-programs"
+    },
+    {
+     "text": "Academic Calendars",
+     "url": "https://sais.jhu.edu/academics/academic-calendars"
+    },
+    {
+     "text": "Programs for JHU Undergraduates",
+     "url": "https://sais.jhu.edu/programs-jhu-undergraduates"
+    },
+    {
+     "text": "Doctoral Programs Admissions",
+     "url": "https://sais.jhu.edu/admissions-aid/doctoral-program-admissions"
+    },
+    {
+     "text": "Certificate & Non-Degree Program Admissions",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/individual-courses-washington-dc/how-apply"
+    },
+    {
+     "text": "Summer Program Admissions",
+     "url": "https://sais.jhu.edu/academics/certificate-summer-non-degree-programs/summer-programs/how-apply-summer-programs"
+    },
+    {
+     "text": "Direct Admissions",
+     "url": "https://sais.jhu.edu/jhu-direct-admission-masters-programs"
+    },
+    {
+     "text": "Events",
+     "url": "https://sais.jhu.edu/news-events"
+    },
+    {
+     "text": "Degrees & Programs",
+     "url": "https://sais.jhu.edu/academics/degrees-programs"
+    },
+    {
+     "text": "Certificate in Chinese and American Studies + MAIR",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees/certificate-chinese-and-american-studies-mair"
+    },
+    {
+     "text": "Certificate in Chinese and American Studies + Master of Arts",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/certificate-chinese-and-american-studies-master-arts-international-affairs"
+    },
+    {
+     "text": "Tuition and Financial Aid",
+     "url": "https://sais.jhu.edu/academics/master-degrees/dual-degree-and-exchange-programs/tuition-and-financial-aid-dual-degree"
+    },
+    {
+     "text": "Johns Hopkins SAIS \u2013 Tsinghua",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/dual-degree-and-exchange-programs/johns-hopkins-sais-tsinghua-dual-degree-program"
+    },
+    {
+     "text": "Master of Arts in European Public Policy (MEPP)",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/master-arts-european-public-policy-mepp"
+    },
+    {
+     "text": "Master of Arts in Global Policy (MAGP)",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/master-arts-global-policy-magp"
+    },
+    {
+     "text": "Master of Arts in Global Risk (MAGR)",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees/master-arts-global-risk"
+    },
+    {
+     "text": "Master of Arts in International Affairs (MAIA)",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees/master-arts-international-affairs-maia"
+    },
+    {
+     "text": "Master of Arts in International Economics and Finance (MIEF)",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees/master-international-economics-and-finance-mief"
+    },
+    {
+     "text": "Master of Arts in International Relations (MAIR)",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/master-arts-international-relations-mair"
+    },
+    {
+     "text": "Master of Arts in International Studies (MAIS)",
+     "url": "https://sais.jhu.edu/academics/degree-programs/master-degrees/master-arts-international-studies-mais"
+    },
+    {
+     "text": "Master of Arts in Strategy, Cybersecurity, and Intelligence ",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/master-arts-strategy-cybersecurity-and-intelligence-masci"
+    },
+    {
+     "text": "Master of Arts in Technology and Policy (MATP)",
+     "url": "https://sais.jhu.edu/academics/degrees-programs/master-degrees/master-arts-technology-and-policy-matp"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://sais.jhu.edu/"
+}

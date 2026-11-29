@@ -1,0 +1,282 @@
+{
+ "row": "76",
+ "name": "Partnership for Public Service",
+ "seed_url": "https://ourpublicservice.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:45Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 124701b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://ourpublicservice.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "{\"events\":[],\"rest_url\":\"https:\\/\\/ourpublicservice.org\\/wp-json\\/tribe\\/events\\/v1\\/events\\/?page=1&per_page=10&start_date=2026-11-27 00:00:00&end_date=2028-11-28 23:59:59&status=publish\",\"total\":0,\"total_pages\":0}"
+  },
+  {
+   "url": "https://ourpublicservice.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  },
+  {
+   "url": "https://ourpublicservice.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ourpublicservice.org/events",
+   "status": 200,
+   "final_url": "https://ourpublicservice.org/events",
+   "title": "Upcoming Events \u2013 Partnership for Public Service",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ourpublicservice.org/feed",
+    "https://ourpublicservice.org/events/?ical=1",
+    "https://ourpublicservice.org/events/feed/",
+    "https://ourpublicservice.org/wp-json/tribe/events/v1/",
+    "webcal://ourpublicservice.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://ourpublicservice.org/events/list/?ical=1",
+    "https://ourpublicservice.org/events/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "List",
+     "url": "https://ourpublicservice.org/events/list/"
+    },
+    {
+     "text": "",
+     "url": "https://ourpublicservice.org/events/list/?eventDisplay=past"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fourpublicservice.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://ourpublicservice.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://ourpublicservice.org/events/list/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://ourpublicservice.org/events/list/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events hubspot [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://ourpublicservice.org/",
+   "status": 200,
+   "final_url": "https://ourpublicservice.org/",
+   "title": "Partnership for Public Service",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ourpublicservice.org/feed",
+    "https://ourpublicservice.org/comments/feed",
+    "https://ourpublicservice.org/events/?ical=1",
+    "https://ourpublicservice.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fourpublicservice.org%2F",
+    "https://ourpublicservice.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fourpublicservice.org%2F&format=xml",
+    "https://ourpublicservice.org/wp-json/wp/v2/pages/2859",
+    "https://ourpublicservice.org/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [],
+   "platform": "wordpress tribe-events hubspot [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://ourpublicservice.org/events/list/",
+   "status": 200,
+   "final_url": "https://ourpublicservice.org/events/list",
+   "title": "Upcoming Events \u2013 Partnership for Public Service",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://ourpublicservice.org/feed",
+    "https://ourpublicservice.org/events/?ical=1",
+    "https://ourpublicservice.org/events/feed/",
+    "https://ourpublicservice.org/wp-json/tribe/events/v1/",
+    "webcal://ourpublicservice.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://ourpublicservice.org/events/list/?ical=1",
+    "https://ourpublicservice.org/events/list/?outlook-ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "List",
+     "url": "https://ourpublicservice.org/events/list/"
+    },
+    {
+     "text": "",
+     "url": "https://ourpublicservice.org/events/list/?eventDisplay=past"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fourpublicservice.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://ourpublicservice.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://ourpublicservice.org/events/list/?ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://ourpublicservice.org/events/list/?outlook-ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events hubspot [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://ourpublicservice.org/events/list/?eventDisplay=past",
+   "status": 200,
+   "final_url": "https://ourpublicservice.org/events/list?eventDisplay=past",
+   "title": "Past Events from June 18 \u2013 November 4 \u2013 Partnership for Public Service",
+   "dates": 21,
+   "jsonld": 9,
+   "jsonld_samples": [
+    {
+     "name": "SAGE Induction Ceremony",
+     "start": "2026-11-04T15:30:00-05:00",
+     "url": "https://ourpublicservice.org/events/sage-induction-ceremony/"
+    },
+    {
+     "name": "Virtual Donor Briefing with our Public Policy and Stakeholder Engagement team",
+     "start": "2026-10-29T11:00:00-04:00",
+     "url": "https://ourpublicservice.org/events/virtual-donor-briefing-with-our-public-policy-and-stakeholder-engagement-team/"
+    },
+    {
+     "name": "Guest Registration for EIG Fall 2025 Celebration",
+     "start": "2026-09-17T12:00:00-04:00",
+     "url": "https://ourpublicservice.org/events/guest-registration-for-eig-fall-2025-celebration/"
+    },
+    {
+     "name": "GovHR Conference 2026",
+     "start": "2026-09-15T09:00:00-04:00",
+     "url": "https://ourpublicservice.org/events/govhr-conference-2026/"
+    },
+    {
+     "name": "Framework for AI Ready Data: 2026 Federal Data Excellence Roundtable",
+     "start": "2026-08-26T09:00:00-04:00",
+     "url": "https://ourpublicservice.org/events/framework-for-ai-ready-data-2026-federal-data-excellence-roundtable/"
+    }
+   ],
+   "hints": [
+    "https://ourpublicservice.org/feed",
+    "https://ourpublicservice.org/events/?ical=1",
+    "https://ourpublicservice.org/events/feed/",
+    "https://ourpublicservice.org/wp-json/tribe/events/v1/",
+    "webcal://ourpublicservice.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://ourpublicservice.org/events/list/?eventDisplay=past&ical=1",
+    "https://ourpublicservice.org/events/list/?eventDisplay=past&outlook-ical=1#038;ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "List",
+     "url": "https://ourpublicservice.org/events/list/"
+    },
+    {
+     "text": "AI Use Case Showcase:\u00a0Navigating Privacy and Information Sec",
+     "url": "https://ourpublicservice.org/events/ai-use-case-showcase-navigating-privacy-and-information-security"
+    },
+    {
+     "text": "Leading Across Multiple Roles: Practical Strategies for Mana",
+     "url": "https://ourpublicservice.org/events/leading-across-multiple-roles-practical-strategies-for-managing-competing-priorities-2"
+    },
+    {
+     "text": "Graduation Ceremony \u2013 Winter 2026 Foundations in Public Serv",
+     "url": "https://ourpublicservice.org/events/graduation-ceremony-winter-2026-foundations-in-public-service-leadership-program"
+    },
+    {
+     "text": "Reporting on the Federal Government: A Field Guide for Local",
+     "url": "https://ourpublicservice.org/events/reporting-on-the-federal-government-a-field-guide-for-local-newsrooms"
+    },
+    {
+     "text": "Framework for AI Ready Data: 2026 Federal Data Excellence Ro",
+     "url": "https://ourpublicservice.org/events/framework-for-ai-ready-data-2026-federal-data-excellence-roundtable"
+    },
+    {
+     "text": "GovHR Conference 2026",
+     "url": "https://ourpublicservice.org/events/govhr-conference-2026"
+    },
+    {
+     "text": "Guest Registration for EIG Fall 2025 Celebration",
+     "url": "https://ourpublicservice.org/events/guest-registration-for-eig-fall-2025-celebration"
+    },
+    {
+     "text": "Virtual Donor Briefing with our Public Policy and Stakeholde",
+     "url": "https://ourpublicservice.org/events/virtual-donor-briefing-with-our-public-policy-and-stakeholder-engagement-team"
+    },
+    {
+     "text": "SAGE Induction Ceremony",
+     "url": "https://ourpublicservice.org/events/sage-induction-ceremony"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fourpublicservice.org%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://ourpublicservice.org/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://ourpublicservice.org/events/list/?eventDisplay=past&ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://ourpublicservice.org/events/list/?eventDisplay=past&outlook-ical=1#038;ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events hubspot [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "webcal://ourpublicservice.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "InvalidSchema: Failed to perform, curl: (1) Protocol \"webcal\" not supported. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  },
+  {
+   "url": "https://ourpublicservice.org/events/list/?ical=1",
+   "status": 200,
+   "final_url": "https://ourpublicservice.org/events/list?ical=1",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://ourpublicservice.org/events/list/?eventDisplay=past"
+}

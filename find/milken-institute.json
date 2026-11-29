@@ -1,0 +1,613 @@
+{
+ "row": "69",
+ "name": "Milken Institute",
+ "seed_url": "https://milkeninstitute.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:40Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 133907b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://milkeninstitute.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://milkeninstitute.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\" class=\"\" id=\"top\" lang=\"en-GB\">\n  <head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    "
+  },
+  {
+   "url": "https://milkeninstitute.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\" class=\"\" id=\"top\" lang=\"en-GB\">\n  <head>\n    <!-- Google Tag Manager -->\n    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\n    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\n    "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://milkeninstitute.org/events",
+   "status": 200,
+   "final_url": "https://milkeninstitute.org/events",
+   "title": "Events | Milken Institute",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Prevention of Chronic Diseases",
+     "url": "https://milkeninstitute.org/topics/health/prevention-chronic-diseases"
+    },
+    {
+     "text": "Middle East and Africa Summit 2026",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026"
+    },
+    {
+     "text": "Host Your Event at The Milken Center",
+     "url": "https://milkeninstitute.org/host-your-event-milken-center"
+    },
+    {
+     "text": "Future of Health Summit 2026",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026"
+    },
+    {
+     "text": "Global Investors' Symposium Mexico City 2026",
+     "url": "https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2026"
+    },
+    {
+     "text": "Asia Summit 2026",
+     "url": "https://milkeninstitute.org/events/asia-summit-2026"
+    },
+    {
+     "text": "Global Conference 2026",
+     "url": "https://milkeninstitute.org/events/global-conference-2026"
+    },
+    {
+     "text": "Global Investors' Symposium Hong Kong 2026",
+     "url": "https://milkeninstitute.org/events/global-investors-symposium-hong-kong-2026"
+    },
+    {
+     "text": "Future of Finance 2026",
+     "url": "https://milkeninstitute.org/events/future-finance-2026"
+    },
+    {
+     "text": "Event Panels",
+     "url": "https://milkeninstitute.org/content-hub/event-panels"
+    },
+    {
+     "text": "Project Prevent",
+     "url": "https://milkeninstitute.org/health/fastercures/advancing-health-around-world/project-prevent"
+    },
+    {
+     "text": "Chronic Disease Prevention",
+     "url": "https://milkeninstitute.org/health/public-health/chronic-disease-prevention"
+    },
+    {
+     "text": "HBCU Strategic Initiative and Fellowship Program",
+     "url": "https://milkeninstitute.org/finance/pathways-capital/inclusive-capitalism/hbcu-strategic-initiative-and-fellowship-program"
+    },
+    {
+     "text": "Gun Violence Prevention Initiative",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/gun-violence-prevention-initiative"
+    },
+    {
+     "text": "Innovation Prize Programs",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/innovation-prize-programs"
+    },
+    {
+     "text": "Milken\u2013Motsepe Innovation Prize Program",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/innovation-prize-programs/milken-motsepe-innovation-prize-program"
+    },
+    {
+     "text": "Ann Theodore Sarcoidosis Breakthrough Initiative Grant Progr",
+     "url": "https://milkeninstitute.org/philanthropy/science-philanthropy-accelerator-research-and-collaboration-sparc/immunology/ann-theodore-sarcoidosis-breakthrough-initiative-grant-program"
+    },
+    {
+     "text": "Kissick Family Foundation FTD Grant Program",
+     "url": "https://milkeninstitute.org/philanthropy/science-philanthropy-accelerator-research-and-collaboration-sparc/neuroscience/frontotemporal-dementia/kissick-family-foundation-ftd-grant-program"
+    },
+    {
+     "text": "Global Financial Scholars Program Supporters",
+     "url": "https://milkeninstitute.org/international/africa/global-financial-scholars-program-supporters"
+    },
+    {
+     "text": "Global Financial Scholars Programs",
+     "url": "https://milkeninstitute.org/international/africa/global-financial-scholars-programs"
+    },
+    {
+     "text": "Explore event spaces",
+     "url": "https://milkeninstitute.org/node/22017/"
+    },
+    {
+     "text": "Future of Health Summit 2026",
+     "url": "https://milkeninstitute.org/index%2ephp/events/future-health-summit-2026"
+    },
+    {
+     "text": "Global Investors' Symposium Mexico City 2026",
+     "url": "https://milkeninstitute.org/index%2ephp/events/global-investors-symposium-mexico-city-2026"
+    },
+    {
+     "text": "Future of Finance 2026",
+     "url": "https://milkeninstitute.org/index%2ephp/events/future-finance-2026"
+    },
+    {
+     "text": "Middle East and Africa Summit 2025",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2025"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://milkeninstitute.org/",
+   "status": 200,
+   "final_url": "https://milkeninstitute.org/",
+   "title": "Milken Institute: Catalyzing Solutions. Building Meaningful Lives.",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Prevention of Chronic Diseases",
+     "url": "https://milkeninstitute.org/topics/health/prevention-chronic-diseases"
+    },
+    {
+     "text": "Events",
+     "url": "https://milkeninstitute.org/events"
+    },
+    {
+     "text": "Middle East and Africa Summit 2026",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026"
+    },
+    {
+     "text": "Host Your Event at The Milken Center",
+     "url": "https://milkeninstitute.org/host-your-event-milken-center"
+    },
+    {
+     "text": "Future of Health Summit 2026",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026"
+    },
+    {
+     "text": "Global Investors' Symposium Mexico City 2026",
+     "url": "https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2026"
+    },
+    {
+     "text": "Asia Summit 2026",
+     "url": "https://milkeninstitute.org/events/asia-summit-2026"
+    },
+    {
+     "text": "Global Conference 2026",
+     "url": "https://milkeninstitute.org/events/global-conference-2026"
+    },
+    {
+     "text": "Global Investors' Symposium Hong Kong 2026",
+     "url": "https://milkeninstitute.org/events/global-investors-symposium-hong-kong-2026"
+    },
+    {
+     "text": "Future of Finance 2026",
+     "url": "https://milkeninstitute.org/events/future-finance-2026"
+    },
+    {
+     "text": "Event Panels",
+     "url": "https://milkeninstitute.org/content-hub/event-panels"
+    },
+    {
+     "text": "Project Prevent",
+     "url": "https://milkeninstitute.org/health/fastercures/advancing-health-around-world/project-prevent"
+    },
+    {
+     "text": "Chronic Disease Prevention",
+     "url": "https://milkeninstitute.org/health/public-health/chronic-disease-prevention"
+    },
+    {
+     "text": "HBCU Strategic Initiative and Fellowship Program",
+     "url": "https://milkeninstitute.org/finance/pathways-capital/inclusive-capitalism/hbcu-strategic-initiative-and-fellowship-program"
+    },
+    {
+     "text": "Gun Violence Prevention Initiative",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/gun-violence-prevention-initiative"
+    },
+    {
+     "text": "Innovation Prize Programs",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/innovation-prize-programs"
+    },
+    {
+     "text": "Milken\u2013Motsepe Innovation Prize Program",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/innovation-prize-programs/milken-motsepe-innovation-prize-program"
+    },
+    {
+     "text": "Ann Theodore Sarcoidosis Breakthrough Initiative Grant Progr",
+     "url": "https://milkeninstitute.org/philanthropy/science-philanthropy-accelerator-research-and-collaboration-sparc/immunology/ann-theodore-sarcoidosis-breakthrough-initiative-grant-program"
+    },
+    {
+     "text": "Kissick Family Foundation FTD Grant Program",
+     "url": "https://milkeninstitute.org/philanthropy/science-philanthropy-accelerator-research-and-collaboration-sparc/neuroscience/frontotemporal-dementia/kissick-family-foundation-ftd-grant-program"
+    },
+    {
+     "text": "Global Financial Scholars Program Supporters",
+     "url": "https://milkeninstitute.org/international/africa/global-financial-scholars-program-supporters"
+    },
+    {
+     "text": "Global Financial Scholars Programs",
+     "url": "https://milkeninstitute.org/international/africa/global-financial-scholars-programs"
+    },
+    {
+     "text": "Middle East and Africa Summit 2026 | 7\u20138 December",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026/program"
+    },
+    {
+     "text": "Explore Essays",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026/power-ideas"
+    },
+    {
+     "text": "Milken Scholars Program",
+     "url": "https://www.milkenscholars.org/"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://milkeninstitute.org/topics/health/prevention-chronic-diseases",
+   "status": 200,
+   "final_url": "https://milkeninstitute.org/topics/health/prevention-chronic-diseases",
+   "title": "Prevention of Chronic Diseases | Milken Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://milkeninstitute.org/events"
+    },
+    {
+     "text": "Middle East and Africa Summit 2026",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026"
+    },
+    {
+     "text": "Host Your Event at The Milken Center",
+     "url": "https://milkeninstitute.org/host-your-event-milken-center"
+    },
+    {
+     "text": "Future of Health Summit 2026",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026"
+    },
+    {
+     "text": "Global Investors' Symposium Mexico City 2026",
+     "url": "https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2026"
+    },
+    {
+     "text": "Asia Summit 2026",
+     "url": "https://milkeninstitute.org/events/asia-summit-2026"
+    },
+    {
+     "text": "Global Conference 2026",
+     "url": "https://milkeninstitute.org/events/global-conference-2026"
+    },
+    {
+     "text": "Global Investors' Symposium Hong Kong 2026",
+     "url": "https://milkeninstitute.org/events/global-investors-symposium-hong-kong-2026"
+    },
+    {
+     "text": "Future of Finance 2026",
+     "url": "https://milkeninstitute.org/events/future-finance-2026"
+    },
+    {
+     "text": "Event Panels",
+     "url": "https://milkeninstitute.org/content-hub/event-panels"
+    },
+    {
+     "text": "Project Prevent",
+     "url": "https://milkeninstitute.org/health/fastercures/advancing-health-around-world/project-prevent"
+    },
+    {
+     "text": "Chronic Disease Prevention",
+     "url": "https://milkeninstitute.org/health/public-health/chronic-disease-prevention"
+    },
+    {
+     "text": "HBCU Strategic Initiative and Fellowship Program",
+     "url": "https://milkeninstitute.org/finance/pathways-capital/inclusive-capitalism/hbcu-strategic-initiative-and-fellowship-program"
+    },
+    {
+     "text": "Gun Violence Prevention Initiative",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/gun-violence-prevention-initiative"
+    },
+    {
+     "text": "Innovation Prize Programs",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/innovation-prize-programs"
+    },
+    {
+     "text": "Milken\u2013Motsepe Innovation Prize Program",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/innovation-prize-programs/milken-motsepe-innovation-prize-program"
+    },
+    {
+     "text": "Ann Theodore Sarcoidosis Breakthrough Initiative Grant Progr",
+     "url": "https://milkeninstitute.org/philanthropy/science-philanthropy-accelerator-research-and-collaboration-sparc/immunology/ann-theodore-sarcoidosis-breakthrough-initiative-grant-program"
+    },
+    {
+     "text": "Kissick Family Foundation FTD Grant Program",
+     "url": "https://milkeninstitute.org/philanthropy/science-philanthropy-accelerator-research-and-collaboration-sparc/neuroscience/frontotemporal-dementia/kissick-family-foundation-ftd-grant-program"
+    },
+    {
+     "text": "Global Financial Scholars Program Supporters",
+     "url": "https://milkeninstitute.org/international/africa/global-financial-scholars-program-supporters"
+    },
+    {
+     "text": "Global Financial Scholars Programs",
+     "url": "https://milkeninstitute.org/international/africa/global-financial-scholars-programs"
+    },
+    {
+     "text": "Milken Scholars Program",
+     "url": "https://www.milkenscholars.org/"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026",
+   "status": 200,
+   "final_url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026",
+   "title": "Middle East and Africa Summit 2026 | Milken Institute",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Middle East and Africa Summit 2026",
+     "start": "2026-12-07T08:00:00+00:00",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026"
+    }
+   ],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Prevention of Chronic Diseases",
+     "url": "https://milkeninstitute.org/topics/health/prevention-chronic-diseases"
+    },
+    {
+     "text": "Events",
+     "url": "https://milkeninstitute.org/events"
+    },
+    {
+     "text": "Host Your Event at The Milken Center",
+     "url": "https://milkeninstitute.org/host-your-event-milken-center"
+    },
+    {
+     "text": "Future of Health Summit 2026",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026"
+    },
+    {
+     "text": "Global Investors' Symposium Mexico City 2026",
+     "url": "https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2026"
+    },
+    {
+     "text": "Asia Summit 2026",
+     "url": "https://milkeninstitute.org/events/asia-summit-2026"
+    },
+    {
+     "text": "Global Conference 2026",
+     "url": "https://milkeninstitute.org/events/global-conference-2026"
+    },
+    {
+     "text": "Global Investors' Symposium Hong Kong 2026",
+     "url": "https://milkeninstitute.org/events/global-investors-symposium-hong-kong-2026"
+    },
+    {
+     "text": "Future of Finance 2026",
+     "url": "https://milkeninstitute.org/events/future-finance-2026"
+    },
+    {
+     "text": "Event Panels",
+     "url": "https://milkeninstitute.org/content-hub/event-panels"
+    },
+    {
+     "text": "Project Prevent",
+     "url": "https://milkeninstitute.org/health/fastercures/advancing-health-around-world/project-prevent"
+    },
+    {
+     "text": "Chronic Disease Prevention",
+     "url": "https://milkeninstitute.org/health/public-health/chronic-disease-prevention"
+    },
+    {
+     "text": "HBCU Strategic Initiative and Fellowship Program",
+     "url": "https://milkeninstitute.org/finance/pathways-capital/inclusive-capitalism/hbcu-strategic-initiative-and-fellowship-program"
+    },
+    {
+     "text": "Gun Violence Prevention Initiative",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/gun-violence-prevention-initiative"
+    },
+    {
+     "text": "Innovation Prize Programs",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/innovation-prize-programs"
+    },
+    {
+     "text": "Milken\u2013Motsepe Innovation Prize Program",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/innovation-prize-programs/milken-motsepe-innovation-prize-program"
+    },
+    {
+     "text": "Ann Theodore Sarcoidosis Breakthrough Initiative Grant Progr",
+     "url": "https://milkeninstitute.org/philanthropy/science-philanthropy-accelerator-research-and-collaboration-sparc/immunology/ann-theodore-sarcoidosis-breakthrough-initiative-grant-program"
+    },
+    {
+     "text": "Kissick Family Foundation FTD Grant Program",
+     "url": "https://milkeninstitute.org/philanthropy/science-philanthropy-accelerator-research-and-collaboration-sparc/neuroscience/frontotemporal-dementia/kissick-family-foundation-ftd-grant-program"
+    },
+    {
+     "text": "Global Financial Scholars Program Supporters",
+     "url": "https://milkeninstitute.org/international/africa/global-financial-scholars-program-supporters"
+    },
+    {
+     "text": "Global Financial Scholars Programs",
+     "url": "https://milkeninstitute.org/international/africa/global-financial-scholars-programs"
+    },
+    {
+     "text": "Program",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026/program"
+    },
+    {
+     "text": "Private Sessions",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026/private-sessions"
+    },
+    {
+     "text": "Speakers",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026/speakers"
+    },
+    {
+     "text": "Sponsors",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026/sponsors"
+    },
+    {
+     "text": "Middle East and Africa Summit 2025 \n \n \n \n \n Middle East and",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2025"
+    }
+   ],
+   "platform": "drupal cvent",
+   "error": ""
+  },
+  {
+   "url": "https://milkeninstitute.org/host-your-event-milken-center",
+   "status": 200,
+   "final_url": "https://milkeninstitute.org/host-your-event-milken-center",
+   "title": "Host Your Event at The Milken Center",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://milkeninstitute.org/events/future-health-summit-2026",
+   "status": 200,
+   "final_url": "https://milkeninstitute.org/events/future-health-summit-2026",
+   "title": "Future of Health Summit 2026 | Milken Institute",
+   "dates": 3,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Future of Health Summit 2026",
+     "start": "2026-11-11T16:00:00+00:00",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026"
+    }
+   ],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Prevention of Chronic Diseases",
+     "url": "https://milkeninstitute.org/topics/health/prevention-chronic-diseases"
+    },
+    {
+     "text": "Events",
+     "url": "https://milkeninstitute.org/events"
+    },
+    {
+     "text": "Middle East and Africa Summit 2026",
+     "url": "https://milkeninstitute.org/events/middle-east-and-africa-summit-2026"
+    },
+    {
+     "text": "Host Your Event at The Milken Center",
+     "url": "https://milkeninstitute.org/host-your-event-milken-center"
+    },
+    {
+     "text": "Global Investors' Symposium Mexico City 2026",
+     "url": "https://milkeninstitute.org/events/global-investors-symposium-mexico-city-2026"
+    },
+    {
+     "text": "Asia Summit 2026",
+     "url": "https://milkeninstitute.org/events/asia-summit-2026"
+    },
+    {
+     "text": "Global Conference 2026",
+     "url": "https://milkeninstitute.org/events/global-conference-2026"
+    },
+    {
+     "text": "Global Investors' Symposium Hong Kong 2026",
+     "url": "https://milkeninstitute.org/events/global-investors-symposium-hong-kong-2026"
+    },
+    {
+     "text": "Future of Finance 2026",
+     "url": "https://milkeninstitute.org/events/future-finance-2026"
+    },
+    {
+     "text": "Event Panels",
+     "url": "https://milkeninstitute.org/content-hub/event-panels"
+    },
+    {
+     "text": "Project Prevent",
+     "url": "https://milkeninstitute.org/health/fastercures/advancing-health-around-world/project-prevent"
+    },
+    {
+     "text": "Chronic Disease Prevention",
+     "url": "https://milkeninstitute.org/health/public-health/chronic-disease-prevention"
+    },
+    {
+     "text": "HBCU Strategic Initiative and Fellowship Program",
+     "url": "https://milkeninstitute.org/finance/pathways-capital/inclusive-capitalism/hbcu-strategic-initiative-and-fellowship-program"
+    },
+    {
+     "text": "Gun Violence Prevention Initiative",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/gun-violence-prevention-initiative"
+    },
+    {
+     "text": "Innovation Prize Programs",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/innovation-prize-programs"
+    },
+    {
+     "text": "Milken\u2013Motsepe Innovation Prize Program",
+     "url": "https://milkeninstitute.org/philanthropy/environmental-and-social-innovation/innovation-prize-programs/milken-motsepe-innovation-prize-program"
+    },
+    {
+     "text": "Ann Theodore Sarcoidosis Breakthrough Initiative Grant Progr",
+     "url": "https://milkeninstitute.org/philanthropy/science-philanthropy-accelerator-research-and-collaboration-sparc/immunology/ann-theodore-sarcoidosis-breakthrough-initiative-grant-program"
+    },
+    {
+     "text": "Kissick Family Foundation FTD Grant Program",
+     "url": "https://milkeninstitute.org/philanthropy/science-philanthropy-accelerator-research-and-collaboration-sparc/neuroscience/frontotemporal-dementia/kissick-family-foundation-ftd-grant-program"
+    },
+    {
+     "text": "Global Financial Scholars Program Supporters",
+     "url": "https://milkeninstitute.org/international/africa/global-financial-scholars-program-supporters"
+    },
+    {
+     "text": "Global Financial Scholars Programs",
+     "url": "https://milkeninstitute.org/international/africa/global-financial-scholars-programs"
+    },
+    {
+     "text": "Watch On Demand",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026/livestream"
+    },
+    {
+     "text": "Program",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026/program"
+    },
+    {
+     "text": "Private Sessions",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026/private-sessions"
+    },
+    {
+     "text": "Speakers",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026/speakers"
+    },
+    {
+     "text": "Power of Ideas",
+     "url": "https://milkeninstitute.org/events/future-health-summit-2026/power-ideas"
+    }
+   ],
+   "platform": "drupal cvent",
+   "error": ""
+  }
+ ],
+ "best_page": "https://milkeninstitute.org/events/future-health-summit-2026"
+}

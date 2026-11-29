@@ -1,0 +1,224 @@
+{
+ "row": "36",
+ "name": "Environmental and Energy Study Institute",
+ "seed_url": "https://eesi.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:19Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131095b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.eesi.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.eesi.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.eesi.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\n<!DOCTYPE html>\n<html lang=\"en\">\n    <head>\n\n        <meta charset=\"utf-8\">\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n        <meta name=\"description\" content=\"The Environmental and Energy Study Institute (EESI) advances science-based solutions for climate chan"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://eesi.org",
+   "status": 200,
+   "final_url": "https://www.eesi.org/",
+   "title": "Environmental and Energy Study Institute | Ideas. Insights. Sustainable Solutions.",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eesi.org/rss/all"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.eesi.org/eesi-programs"
+    },
+    {
+     "text": "Briefing Series",
+     "url": "https://www.eesi.org/briefing-series"
+    },
+    {
+     "text": "Article Series",
+     "url": "https://www.eesi.org/article-series"
+    },
+    {
+     "text": "",
+     "url": "https://www.eesi.org/articles/view/whats-on-the-menu-for-the-un-climate-summit"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.eesi.org/eesi-programs",
+   "status": 200,
+   "final_url": "https://www.eesi.org/eesi-programs",
+   "title": "EESI Programs | EESI",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eesi.org/rss/all"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.eesi.org/eesi-programs"
+    },
+    {
+     "text": "Briefing Series",
+     "url": "https://www.eesi.org/briefing-series"
+    },
+    {
+     "text": "Article Series",
+     "url": "https://www.eesi.org/article-series"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.eesi.org/briefing-series",
+   "status": 200,
+   "final_url": "https://www.eesi.org/briefing-series",
+   "title": "Briefing Series | EESI",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eesi.org/rss/all"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.eesi.org/eesi-programs"
+    },
+    {
+     "text": "Briefing Series",
+     "url": "https://www.eesi.org/briefing-series"
+    },
+    {
+     "text": "Article Series",
+     "url": "https://www.eesi.org/article-series"
+    },
+    {
+     "text": "upcoming briefings here",
+     "url": "https://www.eesi.org/briefings/upcoming"
+    },
+    {
+     "text": "Rapid Readout Series: Updates from Antalya (COP31)",
+     "url": "https://www.eesi.org/cop31update"
+    },
+    {
+     "text": "",
+     "url": "https://www.eesi.org/climate-adaptation-data-week-series"
+    },
+    {
+     "text": "Environmental justice perspectives on the Clean Power Plan",
+     "url": "https://www.eesi.org/2016ejbriefingseries"
+    },
+    {
+     "text": "Local Resilience Efforts Across the Country",
+     "url": "https://www.eesi.org/localresilienceseries"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.eesi.org/article-series",
+   "status": 200,
+   "final_url": "https://www.eesi.org/article-series",
+   "title": "Article Series | EESI",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eesi.org/rss/all"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.eesi.org/eesi-programs"
+    },
+    {
+     "text": "Briefing Series",
+     "url": "https://www.eesi.org/briefing-series"
+    },
+    {
+     "text": "Article Series",
+     "url": "https://www.eesi.org/article-series"
+    },
+    {
+     "text": "",
+     "url": "https://www.eesi.org/2022-u.n-climate-conference-article-series"
+    },
+    {
+     "text": "",
+     "url": "https://www.eesi.org/agriculture-and-climate-series"
+    },
+    {
+     "text": "",
+     "url": "https://www.eesi.org/federalresilienceprograms"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.eesi.org/articles/view/whats-on-the-menu-for-the-un-climate-summit",
+   "status": 200,
+   "final_url": "https://www.eesi.org/articles/view/whats-on-the-menu-for-the-un-climate-summit",
+   "title": "What\u2019s on the Menu for the UN Climate Summit? | Article | EESI",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eesi.org/rss/all"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.eesi.org/eesi-programs"
+    },
+    {
+     "text": "Briefing Series",
+     "url": "https://www.eesi.org/briefing-series"
+    },
+    {
+     "text": "Article Series",
+     "url": "https://www.eesi.org/article-series"
+    },
+    {
+     "text": "COP23",
+     "url": "https://council.science/events/un-climate-change-conference-cop23/"
+    },
+    {
+     "text": "voluntary program",
+     "url": "https://cop31.tr/assets/docs/action-agenda/cop31-marine-litter-action-platform-invitation-letter.pdf"
+    },
+    {
+     "text": "hosted",
+     "url": "https://www.pm.gov.au/media/pre-cop-leaders-event-fiji-and-tuvalu"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://eesi.org"
+}

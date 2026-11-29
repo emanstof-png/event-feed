@@ -1,0 +1,294 @@
+{
+ "row": "73",
+ "name": "New Lines Institute for Strategy and Policy",
+ "seed_url": "https://newlinesinstitute.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:43Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131923b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://newlinesinstitute.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://newlinesinstitute.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n\t<meta charset=\"UTF-8\">\r\n\t<title>Events - New Lines Institute</title>\r\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=5.0\"/>\r\n    <meta name=\"mobile-web-app-capable\" content=\"yes\">\r\n\t<meta name=\"forma"
+  },
+  {
+   "url": "https://newlinesinstitute.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n\t<meta charset=\"UTF-8\">\r\n\t<title>Home - New Lines Institute</title>\r\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=5.0\"/>\r\n    <meta name=\"mobile-web-app-capable\" content=\"yes\">\r\n\t<meta name=\"format-"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://newlinesinstitute.org/events",
+   "status": 200,
+   "final_url": "https://newlinesinstitute.org/events/",
+   "title": "Events - New Lines Institute",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Launching The Four Seas Initiative",
+     "url": "https://newlinesinstitute.org/event/launching-the-four-seas-initiative/"
+    },
+    {
+     "text": "Launch of the Silk Seven Plus (S7+) Initiative",
+     "url": "https://newlinesinstitute.org/event/launch-of-the-silk-seven-plus-s7-initiative/"
+    },
+    {
+     "text": "Mafiacracies Project Launch",
+     "url": "https://newlinesinstitute.org/event/mafiacracies-project-launch/"
+    },
+    {
+     "text": "Intent to Destroy: Confronting Russia\u2019s Campaign to Erase Uk",
+     "url": "https://newlinesinstitute.org/event/intent-to-destroy-confronting-russias-campaign-to-erase-ukraine-and-its-people/"
+    },
+    {
+     "text": "Beyond Tariffs: Resilience of a US-India Partnership",
+     "url": "https://newlinesinstitute.org/event/beyond-tariffs-resilience-of-a-us-india-partnership/"
+    },
+    {
+     "text": "Left Behind: Uyghur and Tibetan Diasporas Under the New Admi",
+     "url": "https://newlinesinstitute.org/event/left-behind-uyghur-and-tibetan-diasporas-under-the-new-administration/"
+    },
+    {
+     "text": "Inside Syria\u2019s Northeast: Negotiations, Governance, & Kurdis",
+     "url": "https://newlinesinstitute.org/event/inside-syrias-northeast-negotiations-governance-kurdish-unity/"
+    },
+    {
+     "text": "Assessing America\u2019s Role in Countering Transnational\u202fRepress",
+     "url": "https://newlinesinstitute.org/event/assessing-americas-role-in-countering-transnational-repression-and-interpol-abuse/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://newlinesinstitute.org/",
+   "status": 200,
+   "final_url": "https://newlinesinstitute.org/",
+   "title": "Home - New Lines Institute",
+   "dates": 24,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "See all",
+     "url": "https://newlinesinstitute.org/events/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/launching-the-four-seas-initiative/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/launch-of-the-silk-seven-plus-s7-initiative/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/mafiacracies-project-launch/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/intent-to-destroy-confronting-russias-campaign-to-erase-ukraine-and-its-people/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/intl-law-peace/new-lines-institute-launches-scholarly-working-group-on-transnational-repression-with-event-on-capitol-hill/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://newlinesinstitute.org/event/launching-the-four-seas-initiative/",
+   "status": 200,
+   "final_url": "https://newlinesinstitute.org/event/launching-the-four-seas-initiative/",
+   "title": "Launching The Four Seas Initiative - New Lines Institute",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eventbrite.com/e/launch-of-the-four-seas-initiative-tickets-1990582493824?aff=oddtdtcreator"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://newlinesinstitute.org/events/"
+    },
+    {
+     "text": "Register Here!",
+     "url": "https://www.eventbrite.com/e/launch-of-the-four-seas-initiative-tickets-1990582493824?aff=oddtdtcreator"
+    },
+    {
+     "text": "See all",
+     "url": "https://nisapstage.wpengine.com/events/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/beyond-tariffs-resilience-of-a-us-india-partnership/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/multilateral-asset-transfer-a-proposal-for-ensuring-reparations-for-ukraine/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/mwi-war-council-conflict-termination-withdrawal-lessons-for-the-future/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/bidens-new-gendered-approach-to-domestic-and-foreign-policy/"
+    }
+   ],
+   "platform": "wordpress eventbrite [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://newlinesinstitute.org/event/launch-of-the-silk-seven-plus-s7-initiative/",
+   "status": 200,
+   "final_url": "https://newlinesinstitute.org/event/launch-of-the-silk-seven-plus-s7-initiative/",
+   "title": "Launch of the Silk Seven Plus (S7+) Initiative - New Lines Institute",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eventbrite.com/e/launch-of-the-silk-seven-plus-s7-initiative-tickets-1986642570407?aff=oddtdtcreator"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://newlinesinstitute.org/events/"
+    },
+    {
+     "text": "Register Now!",
+     "url": "https://www.eventbrite.com/e/launch-of-the-silk-seven-plus-s7-initiative-tickets-1986642570407?aff=oddtdtcreator"
+    },
+    {
+     "text": "See all",
+     "url": "https://nisapstage.wpengine.com/events/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/beyond-tariffs-resilience-of-a-us-india-partnership/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/book-talk-with-gayle-lemmon-the-daughters-of-kobani/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/mwi-war-council-conflict-termination-withdrawal-lessons-for-the-future/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/left-behind-uyghur-and-tibetan-diasporas-under-the-new-administration/"
+    }
+   ],
+   "platform": "wordpress eventbrite [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://newlinesinstitute.org/event/mafiacracies-project-launch/",
+   "status": 200,
+   "final_url": "https://newlinesinstitute.org/event/mafiacracies-project-launch/",
+   "title": "Mafiacracies Project Launch - New Lines Institute",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.eventbrite.com/e/new-lines-institute-mafiacracies-project-launch-tickets-1984488916771?aff=oddtdtcreator"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://newlinesinstitute.org/events/"
+    },
+    {
+     "text": "REGISTER FOR THE EVENT",
+     "url": "https://www.eventbrite.com/e/new-lines-institute-mafiacracies-project-launch-tickets-1984488916771?aff=oddtdtcreator"
+    },
+    {
+     "text": "See all",
+     "url": "https://nisapstage.wpengine.com/events/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/anti-government-militias-a-u-s-national-security-threat-2/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/the-international-court-of-justice-and-the-duty-to-prevent-and-punish-the-rohingya-genocide/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/six-years-since-operation-decisive-storm-on-yemen-what-has-been-achieved/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/the-turkish-kurdish-conflict-through-a-gendered-lens/"
+    }
+   ],
+   "platform": "wordpress eventbrite [Site Kit by Google 1.192.0]",
+   "error": ""
+  },
+  {
+   "url": "https://newlinesinstitute.org/event/intent-to-destroy-confronting-russias-campaign-to-erase-ukraine-and-its-people/",
+   "status": 200,
+   "final_url": "https://newlinesinstitute.org/event/intent-to-destroy-confronting-russias-campaign-to-erase-ukraine-and-its-people/",
+   "title": "Intent to Destroy: Confronting Russia\u2019s Campaign to Erase Ukraine and Its People - New Lines Institute",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/9XZoefPpBuU?feature=oembed"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://newlinesinstitute.org/events/"
+    },
+    {
+     "text": "See all",
+     "url": "https://nisapstage.wpengine.com/events/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/the-status-and-future-of-us-kazakhstan-relations/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/the-strategic-implications-of-kazakhstans-political-economic-reforms/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/pakistan-the-u-s-strategy-for-south-asia-in-the-2020s/"
+    },
+    {
+     "text": "",
+     "url": "https://newlinesinstitute.org/event/the-xinjiang-papers-how-xi-jinping-commands-policy-in-the-prc/"
+    }
+   ],
+   "platform": "wordpress [Site Kit by Google 1.192.0]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://newlinesinstitute.org/"
+}

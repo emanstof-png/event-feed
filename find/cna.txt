@@ -1,0 +1,101 @@
+CNA
+best page: https://www.cna.org/analyses/2024/01/the-nuclear-programs-of-russia-china-north-korea-and-iran (status 200, 3 date strings, 0 JSON-LD events)
+fetched 2026-11-29 00:44Z
+
+
+The Nuclear Programs of Russia, China, North Korea, and Iran | CNA
+skip to main content
+Article
+Podcast
+Report
+Summary
+Quick Look
+Quick Look
+Video
+Newsfeed
+triangle
+plus sign
+dropdown arrow
+Case Study
+All
+Search
+X (Twitter)
+Facebook
+LinkedIn
+YouTube
+Bluesky
+Threads
+Instagram
+Right Arrow
+Press Release
+External Report
+Open Quote
+Storymap
+Newsletter
+Website
+About Us
+		What is CNA?
+		Our Leadership
+		Our Experts
+		Our Approach to Research
+		A Brief History of CNA
+		Community
+		Service Award Recipients
+		CNA Contract Vehicles
+Expertise
+		Center for Artificial Intelligence and Autonomy
+		Data and Information Systems
+		Domestic Safety and Security
+		Fleet and Installation Readiness 
+		Force Readiness
+		Future Fleet Concepts
+		Global Security Environment
+		Innovation and Communications 
+		Plans and Strategy
+		Strategic Competition
+		Military and first-responder tactics and operations analysis
+Our Research
+		Analyses
+		Our Case Studies
+		CNAi2
+		Explore All
+Centers and Divisions
+		Center for Naval Analyses
+		Institute for Public Research
+Our Media
+		Blog
+		Podcasts
+		Newsletters
+		News Releases
+Careers
+		Working at CNA
+		Why CNA?
+		Benefits
+		Internship Program
+		Community
+		Open Positions
+Contact
+		Contact Us
+		Privacy Policy
+The Nuclear Programs of Russia, China, North Korea, and Iran
+Anya Fink
+Tim Ditter
+Sarah Vogler
+Elizabeth Lee
+Mike Connell
+Mary Chesnut
+Tim McDonnell
+                        Report     
+In accordance with section 1634 of the fiscal year 2021 National Defense Authorization Act (NDAA), the Deputy Assistant Secretary of Defense for Nuclear and Countering Weapons of Mass Destruction Policy asked CNA to provide an unclassified report on the nuclear programs of four countries: Russia, China, North Korea, and Iran.
+In accordance with NDAA requirements, this report covers the following topics as they pertain to each country’s nuclear program: the factors that drive the country’s nuclear program, including its policies, interests, and threat perceptions; the country’s nuclear command, control, and communications; nuclear program funding and budgeting; the nuclear weapons—related activities of each country, including fissile material production and weapons and delivery system testing and exercises; nuclear weapons—related research and development (R&D); nuclear weapons R&D sites and facilities; the human capital of the scientific and technical workforce involved in nuclear programs, including matters relating to the education, knowledge, and technical capabilities of that workforce; and the country’s nuclear weapons inventory, capabilities, and deployment locations.
+We have attempted to address these questions as uniformly as possible across all four countries. However, the enormous differences among them necessitated flexibility in terms of what information we presented and how we presented it. For example, Russia has a large and diverse nuclear arsenal that has been roughly on par with that of the United States for decades. In contrast, Iran does not have an active nuclear weapons program. In all cases, we have strived to ensure the following:
+The information we provide is drawn from the best, most accurate unclassified open-source research material available.
+We address each question with respect to each country as thoroughly as possible—while acknowledging that in many cases providing definitive answers may be impossible.
+We note areas of uncertainty or scholarly debate.
+Some of these topics, such as arsenal sizes and weapons capabilities, are well documented in existing English-language open-source literature. Other topics, such as education and training of nuclear programs’ scientific personnel, have not been extensively researched—likely because they are inherently difficult to study. In these areas, CNA has carried out focused research using original language sources (Russian, Mandarin Chinese, Korean, and Persian-Farsi) as well as unclassified English-language resources to provide the best available insights. The paper also uses callout boxes, tables, and figures to provide additional background information and context as appropriate.
+The following subsections summarize of our key findings for each country.
+Russia: key findings
+Because of its large arsenal of nuclear weapons, Russia poses an existential threat to the United States. Until recently, the two countries were in a relationship of mutual deterrence and numerical parity buttressed by arms control limits and intrusive monitoring and verification measures on their strategic nuclear forces that began during the Cold War. In addition to a sizeable and modernizing strategic nuclear force, Russia has a nonstrategic nuclear weapons (NSNW) arsenal that is not limited by arms control and has the capability to threaten US allies in Europe. A chief reason that Russia maintains this arsenal is to offset its perceived conventional military inferiority against the United States and NATO in the European theater.
+In the ongoing Russia-Ukraine war, Russian leadership has used nuclear rhetoric to signal the possibility of nuclear escalation and to deter the United States and North Atlantic Treaty Organization (NATO) allies from direct military intervention. Russia’s strategic nuclear triad, NSNWs, and supporting nuclear complex and defense industrial base are undergoing modernization to ensure that Russia’s nuclear capabilities remain a symbol of Russia’s great power status as well as a formidable deterrent to a perceived threat of US and NATO aggression.
+Nuclear weapons as ultimate guarantor of sovereignty and security
+The Soviet Union officially acquired nuclear weapons in 1949 and gradually developed a triad of strategic nuclear forces consisting of strategic bombers, intercontinental ballistic missiles (ICBMs), and nuclear-powered ballistic missile submarines. Russia’s strategic nuclear forces have been steadily modernizing for more than two decades. These efforts have extended to all three legs of the Russian nuclear triad, comm

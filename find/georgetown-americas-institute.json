@@ -1,0 +1,329 @@
+{
+ "row": "44",
+ "name": "Georgetown Americas Institute",
+ "seed_url": "https://americas.georgetown.edu/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:24Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 135017b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://americas.georgetown.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://americas.georgetown.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>\n    Events Calendar\n  </title>\n  \n  \t<meta name=\"author\" content=\"Georgetown Americas Institute\" /"
+  },
+  {
+   "url": "https://americas.georgetown.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>\n    Georgetown Americas Institute\n  </title>\n  \n  \t<meta name=\"author\" content=\"Georgetown America"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://americas.georgetown.edu/events",
+   "status": 200,
+   "final_url": "https://americas.georgetown.edu/events",
+   "title": "Events Calendar",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Espa\u00f1ol",
+     "url": "https://americas.georgetown.edu/es/events"
+    },
+    {
+     "text": "Program Areas",
+     "url": "https://americas.georgetown.edu/programs"
+    },
+    {
+     "text": "Program Areas Home",
+     "url": "https://americas.georgetown.edu/program-areas"
+    },
+    {
+     "text": "Events",
+     "url": "https://americas.georgetown.edu/events"
+    },
+    {
+     "text": "Fellows Program",
+     "url": "https://americas.georgetown.edu/topics/fellows-program"
+    },
+    {
+     "text": "Global Value Chains in the Energy Transition amid a New Geop",
+     "url": "https://americas.georgetown.edu/events/global-value-chains-in-the-energy-transition-amid-a-new-geopolitical-landscape"
+    },
+    {
+     "text": "Spotlight on the Americas",
+     "url": "https://americas.georgetown.edu/series/spotlight-on-the-americas"
+    },
+    {
+     "text": "Conversations with Leaders",
+     "url": "https://americas.georgetown.edu/series/conversations-with-leaders"
+    },
+    {
+     "text": "Conferences",
+     "url": "https://americas.georgetown.edu/series/conferences"
+    },
+    {
+     "text": "Latin America and the Geopolitical and Economic Transition: ",
+     "url": "https://americas.georgetown.edu/series/latin-america-and-the-geopolitical-and-economic-transition-how-to-harness-the-revolution"
+    },
+    {
+     "text": "Challenges to Democracy: The Latin American Landscape",
+     "url": "https://americas.georgetown.edu/series/challenges-to-democracy-the-latin-american-landscape"
+    },
+    {
+     "text": "GEO-LAC: Latin America in the New Geoeconomic Order",
+     "url": "https://americas.georgetown.edu/series/geo-lac-latin-america-in-the-new-geoeconomic-order"
+    },
+    {
+     "text": "Latin America in the Global Economy",
+     "url": "https://americas.georgetown.edu/series/latin-america-in-the-global-economy"
+    },
+    {
+     "text": "Americas Forum",
+     "url": "https://americas.georgetown.edu/series/americas-forum"
+    },
+    {
+     "text": "Latin America Leadership Program",
+     "url": "https://lalp.georgetown.edu/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://americas.georgetown.edu/",
+   "status": 200,
+   "final_url": "https://americas.georgetown.edu/",
+   "title": "Georgetown Americas Institute",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Program Areas",
+     "url": "https://americas.georgetown.edu/programs"
+    },
+    {
+     "text": "Program Areas Home",
+     "url": "https://americas.georgetown.edu/program-areas"
+    },
+    {
+     "text": "Events",
+     "url": "https://americas.georgetown.edu/events"
+    },
+    {
+     "text": "Fellows Program",
+     "url": "https://americas.georgetown.edu/topics/fellows-program"
+    },
+    {
+     "text": "The Americas and the World Forum 2026",
+     "url": "https://americas.georgetown.edu/events/the-americas-and-the-world-forum-2026"
+    },
+    {
+     "text": "From Global Uncertainty to Regional Opportunity",
+     "url": "https://americas.georgetown.edu/events/from-global-uncertainty-to-regional-opportunity"
+    },
+    {
+     "text": "Book Talk: Human Capital for Humans",
+     "url": "https://americas.georgetown.edu/events/book-talk-human-capital-for-humans"
+    },
+    {
+     "text": "Global Value Chains in the Energy Transition amid a New Geop",
+     "url": "https://americas.georgetown.edu/events/global-value-chains-in-the-energy-transition-amid-a-new-geopolitical-landscape"
+    },
+    {
+     "text": "Brazil: What Comes After the Vote?  Event",
+     "url": "https://americas.georgetown.edu/events/brazil-what-comes-after-the-vote"
+    },
+    {
+     "text": "From Ecuador to Venezuela: The Andean Arc of Crisis  Event",
+     "url": "https://americas.georgetown.edu/events/from-ecuador-to-venezuela-the-andean-arc-of-crisis"
+    },
+    {
+     "text": "Latin America Leadership Program",
+     "url": "https://lalp.georgetown.edu/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://americas.georgetown.edu/es/events",
+   "status": 200,
+   "final_url": "https://americas.georgetown.edu/es/events",
+   "title": "Calendario de Eventos",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "English",
+     "url": "https://americas.georgetown.edu/events"
+    },
+    {
+     "text": "\u00c1reas del Programa",
+     "url": "https://americas.georgetown.edu/es/programs"
+    },
+    {
+     "text": "\u00c1reas del Programa",
+     "url": "https://americas.georgetown.edu/es/program-areas"
+    },
+    {
+     "text": "Eventos",
+     "url": "https://americas.georgetown.edu/es/events"
+    },
+    {
+     "text": "Programa de Fellows",
+     "url": "https://americas.georgetown.edu/es/topics/fellows-program"
+    },
+    {
+     "text": "Cadenas de valor globales en la transici\u00f3n energ\u00e9tica en un ",
+     "url": "https://americas.georgetown.edu/es/events/global-value-chains-in-the-energy-transition-amid-a-new-geopolitical-landscape"
+    },
+    {
+     "text": "Am\u00e9ricas bajo el foco",
+     "url": "https://americas.georgetown.edu/series/spotlight-on-the-americas"
+    },
+    {
+     "text": "Conversaci\u00f3nes con lideres",
+     "url": "https://americas.georgetown.edu/series/conversations-with-leaders"
+    },
+    {
+     "text": "Conferencias",
+     "url": "https://americas.georgetown.edu/series/conferences"
+    },
+    {
+     "text": "Am\u00e9rica Latina ante nuevas corrientes geopol\u00edticas y econ\u00f3mi",
+     "url": "https://americas.georgetown.edu/series/latin-america-and-the-geopolitical-and-economic-transition-how-to-harness-the-revolution"
+    },
+    {
+     "text": "Desaf\u00edos a la democracia: el panorama latinoamericano",
+     "url": "https://americas.georgetown.edu/series/challenges-to-democracy-the-latin-american-landscape"
+    },
+    {
+     "text": "GEO-LAC: Am\u00e9rica Latina en el nuevo orden geoecon\u00f3mico",
+     "url": "https://americas.georgetown.edu/series/geo-lac-latin-america-in-the-new-geoeconomic-order"
+    },
+    {
+     "text": "Am\u00e9rica Latina en la econom\u00eda global",
+     "url": "https://americas.georgetown.edu/series/latin-america-in-the-global-economy"
+    },
+    {
+     "text": "Americas Forum",
+     "url": "https://americas.georgetown.edu/series/americas-forum"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://americas.georgetown.edu/programs",
+   "status": null,
+   "final_url": "",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": "HTTPError: HTTP Error 404: "
+  },
+  {
+   "url": "https://americas.georgetown.edu/program-areas",
+   "status": 200,
+   "final_url": "https://americas.georgetown.edu/program-areas",
+   "title": "Program Areas",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Espa\u00f1ol",
+     "url": "https://americas.georgetown.edu/es/program-areas"
+    },
+    {
+     "text": "Program Areas",
+     "url": "https://americas.georgetown.edu/programs"
+    },
+    {
+     "text": "Program Areas Home",
+     "url": "https://americas.georgetown.edu/program-areas"
+    },
+    {
+     "text": "Events",
+     "url": "https://americas.georgetown.edu/events"
+    },
+    {
+     "text": "Fellows Program",
+     "url": "https://americas.georgetown.edu/topics/fellows-program"
+    },
+    {
+     "text": "Latin America Leadership Program",
+     "url": "https://lalp.georgetown.edu/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://americas.georgetown.edu/topics/fellows-program",
+   "status": 200,
+   "final_url": "https://americas.georgetown.edu/topics/fellows-program",
+   "title": "Fellows Program",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Espa\u00f1ol",
+     "url": "https://americas.georgetown.edu/es/topics/fellows-program"
+    },
+    {
+     "text": "Program Areas",
+     "url": "https://americas.georgetown.edu/programs"
+    },
+    {
+     "text": "Program Areas Home",
+     "url": "https://americas.georgetown.edu/program-areas"
+    },
+    {
+     "text": "Events",
+     "url": "https://americas.georgetown.edu/events"
+    },
+    {
+     "text": "Fellows Program",
+     "url": "https://americas.georgetown.edu/topics/fellows-program"
+    },
+    {
+     "text": "Latin America Leadership Program",
+     "url": "https://lalp.georgetown.edu/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://americas.georgetown.edu/events"
+}

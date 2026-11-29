@@ -1,0 +1,119 @@
+{
+ "row": "122",
+ "name": "Truman National Security Project",
+ "seed_url": "https://trumanproject.org/news/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:15Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131490b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.trumanproject.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.trumanproject.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.trumanproject.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><!-- Last Published: Mon Nov 23 2026 18:54:28 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain=\"www.trumanproject.org\" data-wf-page=\"5fd3b7c95310a017e156a3b4\" data-wf-site=\"5fd3b7c941d20b2d6b4f88d7\"><head><meta charset=\"utf-8\"/><link href=\"https://cdn.prod.website-files.c"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://trumanproject.org/news/events",
+   "status": 200,
+   "final_url": "https://www.trumanproject.org/news/events",
+   "title": "The Truman National Security Project | Events",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.trumanproject.org/news/events"
+    },
+    {
+     "text": "Event",
+     "url": "https://www.trumanproject.org/blog-categories/event"
+    }
+   ],
+   "platform": "webflow",
+   "error": ""
+  },
+  {
+   "url": "https://www.trumanproject.org/",
+   "status": 200,
+   "final_url": "https://www.trumanproject.org/",
+   "title": "The Truman National Security Project | Home",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.trumanproject.org/news/events"
+    }
+   ],
+   "platform": "webflow",
+   "error": ""
+  },
+  {
+   "url": "https://www.trumanproject.org/news/events",
+   "status": 200,
+   "final_url": "https://www.trumanproject.org/news/events",
+   "title": "The Truman National Security Project | Events",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.trumanproject.org/news/events"
+    },
+    {
+     "text": "Event",
+     "url": "https://www.trumanproject.org/blog-categories/event"
+    }
+   ],
+   "platform": "webflow",
+   "error": ""
+  },
+  {
+   "url": "https://www.trumanproject.org/blog-categories/event",
+   "status": 200,
+   "final_url": "https://www.trumanproject.org/blog-categories/event",
+   "title": "The Truman National Security Project | Event",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.trumanproject.org/news/events"
+    },
+    {
+     "text": "Event",
+     "url": "https://www.trumanproject.org/blog-categories/event"
+    }
+   ],
+   "platform": "webflow",
+   "error": ""
+  }
+ ],
+ "best_page": "https://trumanproject.org/news/events"
+}

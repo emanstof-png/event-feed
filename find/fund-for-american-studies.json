@@ -1,0 +1,209 @@
+{
+ "row": "111",
+ "name": "Fund for American Studies",
+ "seed_url": "https://alumni.tfas.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:08Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129994b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://alumni.tfas.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://alumni.tfas.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\n\n\n\n\n<!DOCTYPE html>\n<html lang=\"en-us\">\n<head>\n\n  \n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"description\" content=\"Discover and participate at events organized on TFAS Alumni Connect\"><meta property=\"og:description\" content=\"Discover and participate at even"
+  },
+  {
+   "url": "https://alumni.tfas.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n\n\n\n\n\n<!DOCTYPE html>\n<html lang=\"en-us\">\n<head>\n\n  \n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><meta name=\"description\" content=\"Official website of TFAS Alumni Connect\"><meta property=\"og:description\" content=\"Official website of TFAS Alumni Connect\"><meta property=\"o"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://alumni.tfas.org/events",
+   "status": 200,
+   "final_url": "https://alumni.tfas.org/events",
+   "title": "Events - TFAS Alumni Connect",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Happenings",
+     "url": "https://alumni.tfas.org/events"
+    },
+    {
+     "text": "Meet Program Staff",
+     "url": "https://alumni.tfas.org/page/meet-program-staff"
+    },
+    {
+     "text": "",
+     "url": "https://alumni.tfas.org/e/tacos-with-tfas-a-d-c-alumni-event"
+    },
+    {
+     "text": "",
+     "url": "https://alumni.tfas.org/e/liberty-the-future-nyc-lecture-series"
+    },
+    {
+     "text": "",
+     "url": "https://alumni.tfas.org/e/virtual-event-laura-vanderkam-06"
+    },
+    {
+     "text": "",
+     "url": "https://alumni.tfas.org/e/virtual-event-jakub-kulh\u00e1nek-07"
+    },
+    {
+     "text": "",
+     "url": "https://alumni.tfas.org/e/virtual-event-david-bahnsen-on-the-state-of-the-u-s-economy"
+    },
+    {
+     "text": "",
+     "url": "https://alumni.tfas.org/e/virtual-event-expert-opinions-on-the-midterm-elections"
+    },
+    {
+     "text": "",
+     "url": "https://alumni.tfas.org/e/alumni-event-discussion-and-reception-with-the-polish-ambassador-at-the-embassy"
+    },
+    {
+     "text": "",
+     "url": "https://alumni.tfas.org/e/alumni-event-a-night-at-the-nationals-game"
+    },
+    {
+     "text": "",
+     "url": "https://alumni.tfas.org/e/reunion-class-of-1989-event"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://alumni.tfas.org/",
+   "status": 200,
+   "final_url": "https://alumni.tfas.org/",
+   "title": "TFAS Alumni Connect\n            Website",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://alumni.tfas.org/s/feed"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Happenings",
+     "url": "https://alumni.tfas.org/events"
+    },
+    {
+     "text": "Meet Program Staff",
+     "url": "https://alumni.tfas.org/page/meet-program-staff"
+    },
+    {
+     "text": "Communications and Program Manager \n Council of American Amb",
+     "url": "https://alumni.tfas.org/jobs/communications-and-program-manager-council-of-american-ambassadors"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://alumni.tfas.org/page/meet-program-staff",
+   "status": 200,
+   "final_url": "https://alumni.tfas.org/page/meet-program-staff",
+   "title": "Meet Program Staff -\n        TFAS Alumni Connect",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Happenings",
+     "url": "https://alumni.tfas.org/events"
+    },
+    {
+     "text": "Meet Program Staff",
+     "url": "https://alumni.tfas.org/page/meet-program-staff"
+    },
+    {
+     "text": "South America",
+     "url": "https://tfas.org/programs/international-programs/santiago-chile/"
+    },
+    {
+     "text": "Europe",
+     "url": "https://tfas.org/programs/international-programs/prague-czech-republic/"
+    },
+    {
+     "text": "Asia",
+     "url": "https://www.tfasinternational.org/program/asia/"
+    },
+    {
+     "text": "Public Policy Fellowship",
+     "url": "https://tfas.org/programs/ppf/"
+    },
+    {
+     "text": "Robert Novak Journalism Fellowship",
+     "url": "https://tfas.org/programs/robert-novak-journalism-fellowship/"
+    },
+    {
+     "text": "Joseph Rago Memorial Fellowship for Excellence in Journalism",
+     "url": "https://tfas.org/programs/joseph-rago-memorial-fellowship-for-excellence-in-journalism/"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://alumni.tfas.org/e/tacos-with-tfas-a-d-c-alumni-event",
+   "status": 200,
+   "final_url": "https://alumni.tfas.org/e/tacos-with-tfas-a-d-c-alumni-event",
+   "title": "Taco Tuesday with TFAS! A D.C. Alumni Event - TFAS Alumni Connect",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "blackbaud",
+   "error": ""
+  },
+  {
+   "url": "https://alumni.tfas.org/e/liberty-the-future-nyc-lecture-series",
+   "status": 200,
+   "final_url": "https://alumni.tfas.org/e/liberty-the-future-nyc-lecture-series",
+   "title": "Liberty + The Future NYC Lecture Series - TFAS Alumni Connect",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "blackbaud",
+   "error": ""
+  },
+  {
+   "url": "https://alumni.tfas.org/e/virtual-event-laura-vanderkam-06",
+   "status": 200,
+   "final_url": "https://alumni.tfas.org/e/virtual-event-laura-vanderkam-06",
+   "title": "Virtual Event: Author and Alumna Laura Vanderkam '06 on her latest book, \"Tranquility by Tuesday\" - TFAS Alumni Connect",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "blackbaud",
+   "error": ""
+  }
+ ],
+ "best_page": "https://alumni.tfas.org/"
+}

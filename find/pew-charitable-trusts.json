@@ -1,0 +1,165 @@
+{
+ "row": "78",
+ "name": "Pew Charitable Trusts",
+ "seed_url": "https://pewtrusts.org/en/about/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:47Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129620b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.pew.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.pew.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.pew.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\r\n<!DOCTYPE html>\r\n<html prefix=\"og: http://ogp.me/ns#\" lang=\"en\" data-onetrust-enabled=\"true\" data-onetrust-sitecore-analytics-category=\"C0002\" data-onetrust-youtube-category=\"C0004\">\r\n<head>\r\n\t<title>The Pew Charitable Trusts | The Pew Charitable Trusts</title>\r\n\r\n\t<meta charset=\"UTF-8\" />\r\n\t<meta"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://pewtrusts.org/en/about/events",
+   "status": 200,
+   "final_url": "https://www.pew.org/en/about/events",
+   "title": "Events | The Pew Charitable Trusts",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.pew.org/",
+   "status": 200,
+   "final_url": "https://www.pew.org/en/",
+   "title": "The Pew Charitable Trusts | The Pew Charitable Trusts",
+   "dates": 59,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Louisiana Law Helps Opioid Treatment Programs Provide Care",
+     "url": "https://www.pew.org/en/research-and-analysis/articles/2026/11/24/louisiana-law-helps-opioid-treatment-programs-provide-care"
+    },
+    {
+     "text": "The Power of Meaningful Mentorship in Science",
+     "url": "https://www.pew.org/en/research-and-analysis/articles/2026/11/12/through-mentorship-program-pew-scientists-cultivate-community-and-career-growth"
+    },
+    {
+     "text": "Prevent Overfishing Through Robust Fisheries Management",
+     "url": "https://www.pew.org/en/research-and-analysis/articles/2025/06/30/prevent-overfishing-through-robust-fisheries-management"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.pew.org/en/research-and-analysis/articles/2026/11/24/louisiana-law-helps-opioid-treatment-programs-provide-care",
+   "status": 200,
+   "final_url": "https://www.pew.org/en/research-and-analysis/articles/2026/11/24/louisiana-law-helps-opioid-treatment-programs-provide-care",
+   "title": "Louisiana Law Helps Opioid Treatment Programs Provide Care | The Pew Charitable Trusts",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Substance Use Prevention and Treatment",
+     "url": "https://www.pew.org/en/projects/substance-use-prevention-and-treatment-initiative"
+    },
+    {
+     "text": "Andrew Whitacre",
+     "url": "https://www.pew.org/en/projects/substance-use-prevention-and-treatment-initiative/meet-the-team"
+    },
+    {
+     "text": "11 OTPs",
+     "url": "https://www.samhsa.gov/find-help/locators/opioid-treatment-program-directory?state=Louisiana"
+    },
+    {
+     "text": "the delivery of lifesaving addiction care",
+     "url": "https://www.pew.org/en/research-and-analysis/issue-briefs/2022/09/overview-of-opioid-treatment-program-regulations-by-state"
+    },
+    {
+     "text": "permanently loosened some restrictions on OTPs",
+     "url": "https://www.samhsa.gov/substance-use/treatment/opioid-treatment-program/42-cfr-part-8"
+    },
+    {
+     "text": "required a facility   need review or certificate of need for",
+     "url": "https://www.pew.org/en/research-and-analysis/data-visualizations/2022/state-opioid-treatment-program-regulations-put-evidence-based-care-out-of-reach-for-many?view=State&state=Louisiana"
+    },
+    {
+     "text": "Prevent Overfishing Through Robust Fisheries Management",
+     "url": "https://www.pew.org/en/research-and-analysis/articles/2025/06/30/prevent-overfishing-through-robust-fisheries-management"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.pew.org/en/research-and-analysis/articles/2026/11/12/through-mentorship-program-pew-scientists-cultivate-community-and-career-growth",
+   "status": 200,
+   "final_url": "https://www.pew.org/en/research-and-analysis/articles/2026/11/12/through-mentorship-program-pew-scientists-cultivate-community-and-career-growth",
+   "title": "Through Mentorship Program, Pew Scientists Cultivate Community and Career Growth | The Pew Charitable Trusts",
+   "dates": 16,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Pew Scholars Program in the Biomedical Sciences",
+     "url": "https://www.pew.org/en/projects/pew-biomedical-scholars"
+    },
+    {
+     "text": "Pew Latin American Fellows Program in the Biomedical Science",
+     "url": "https://www.pew.org/en/projects/pew-latin-american-fellows"
+    },
+    {
+     "text": "Pew-Stewart Scholars Program for Cancer Research",
+     "url": "https://www.pew.org/en/projects/pew-stewart-scholars-for-cancer-research"
+    },
+    {
+     "text": "FAQ About the Pew Latin American Fellows Program",
+     "url": "https://www.pew.org/en/research-and-analysis/fact-sheets/2018/04/frequently-asked-questions-about-the-pew-latin-american-fellows-program"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.pew.org/en/research-and-analysis/articles/2025/06/30/prevent-overfishing-through-robust-fisheries-management",
+   "status": 200,
+   "final_url": "https://www.pew.org/en/research-and-analysis/articles/2025/06/30/prevent-overfishing-through-robust-fisheries-management",
+   "title": "Prevent Overfishing Through Robust Fisheries Management | The Pew Charitable Trusts",
+   "dates": 20,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Electronic Monitoring Programs for Global Fisheries",
+     "url": "https://www.pew.org/en/research-and-analysis/articles/2020/07/27/electronic-monitoring-programs-for-global-fisheries"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.pew.org/"
+}

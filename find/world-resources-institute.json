@@ -1,0 +1,117 @@
+{
+ "row": "96",
+ "name": "World Resources Institute",
+ "seed_url": "https://wri.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:58Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130216b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.wri.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.wri.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.wri.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\" prefix=\"og: https://ogp.me/ns#\" class=\"html-homepage\">\n  <head>\n        <script>\n      window.dataLayer = window.dataLayer ||[];\n      function gtag(){dataLayer.push(arguments);}\n      gtag('consent','default',{\n        'ad_storage':'denied',\n        'analyt"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://wri.org",
+   "status": 200,
+   "final_url": "https://www.wri.org/",
+   "title": "World Resources Institute - Research for People & Planet",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.wri.org/events"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.wri.org/events",
+   "status": 200,
+   "final_url": "https://www.wri.org/events",
+   "title": "Events | World Resources Institute",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Energy",
+     "url": "https://www.wri.org/events/topic/energy-222"
+    },
+    {
+     "text": "Forests",
+     "url": "https://www.wri.org/events/topic/forests-73"
+    },
+    {
+     "text": "Freshwater",
+     "url": "https://www.wri.org/events/topic/freshwater-56"
+    },
+    {
+     "text": "In-Person",
+     "url": "https://www.wri.org/events/subtype/person-33"
+    },
+    {
+     "text": "Webinar",
+     "url": "https://www.wri.org/events/subtype/webinar-32"
+    },
+    {
+     "text": "Regulating Data Centers for Emissions and Affordability",
+     "url": "https://hub.wri.org/events/2026/11/regulating-data-centers-emissions-and-affordability?returnTo="
+    },
+    {
+     "text": "Register",
+     "url": "https://hub.wri.org/events/2026/11/regulating-data-centers-emissions-and-affordability#register"
+    },
+    {
+     "text": "COP31 Impasse: What\u2019s Next for Climate Diplomacy After Antal",
+     "url": "https://hub.wri.org/events/2026/12/cop-31-impasse-what-s-next-climate-diplomacy-after-antalya?returnTo="
+    },
+    {
+     "text": "Register",
+     "url": "https://hub.wri.org/events/2026/12/cop-31-impasse-what-s-next-climate-diplomacy-after-antalya#register"
+    },
+    {
+     "text": "Connecting Satellite Alerts to Conservation Action: Integrat",
+     "url": "https://hub.wri.org/events/2026/12/connecting-satellite-alerts-conservation-action-integrating-global-nature-watch?returnTo="
+    },
+    {
+     "text": "Register",
+     "url": "https://hub.wri.org/events/2026/12/connecting-satellite-alerts-conservation-action-integrating-global-nature-watch#register"
+    },
+    {
+     "text": "An Open Foundation for Water Cycle Intelligence",
+     "url": "https://hub.wri.org/events/2026/12/open-foundation-water-cycle-intelligence?returnTo="
+    },
+    {
+     "text": "Building Healthy, Heat-Resilient Communities: Lessons from B",
+     "url": "https://hub.wri.org/events/2026/12/building-healthy-heat-resilient-communities-lessons-brazilian-cities?returnTo="
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://wri.org"
+}

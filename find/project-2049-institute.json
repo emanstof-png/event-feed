@@ -1,0 +1,459 @@
+{
+ "row": "160",
+ "name": "Project 2049 Institute",
+ "seed_url": "https://project2049.net/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:41Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 130964b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://project2049.net/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 200,
+   "events": 0,
+   "head": "{\"events\":[],\"rest_url\":\"https:\\/\\/project2049.net\\/wp-json\\/tribe\\/events\\/v1\\/events\\/?page=1&per_page=10&start_date=2026-11-28 00:00:00&end_date=2028-11-29 23:59:59&status=publish\",\"total\":0,\"total_pages\":0}"
+  },
+  {
+   "url": "https://project2049.net/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  },
+  {
+   "url": "https://project2049.net/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": ""
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://project2049.net/events",
+   "status": 200,
+   "final_url": "https://project2049.net/events/",
+   "title": "Upcoming Events \u2013 Project 2049 Institute",
+   "dates": 6,
+   "jsonld": 3,
+   "jsonld_samples": [
+    {
+     "name": "Outcomes of the Biden-Kishida Summit  &#038;  the Future of the U.S.-Japan Alliance",
+     "start": "2024-05-09T11:15:00-04:00",
+     "url": "https://project2049.net/event/outcomes-of-the-biden-kishida-summit-the-future-of-the-us-japan-alliance/"
+    },
+    {
+     "name": "Under Pressure: China&#8217;s Coercive Campaign in the Taiwan Strait",
+     "start": "2024-06-10T13:00:00-04:00",
+     "url": "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/"
+    },
+    {
+     "name": "Evolving Partnerships: U.S. Alliances and the Pacific Islands",
+     "start": "2025-02-19T11:00:00-05:00",
+     "url": "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/"
+    }
+   ],
+   "hints": [
+    "https://project2049.net/events/",
+    "https://project2049.net/feed/",
+    "https://project2049.net/comments/feed/",
+    "https://project2049.net/events/?ical=1",
+    "https://project2049.net/events/feed/",
+    "https://project2049.net/wp-json/tribe/tickets/v1/",
+    "https://project2049.net/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://project2049.net/events"
+    },
+    {
+     "text": "List",
+     "url": "https://project2049.net/events/list/"
+    },
+    {
+     "text": "",
+     "url": "https://project2049.net/events/list/?eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/"
+    },
+    {
+     "text": "",
+     "url": "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/"
+    },
+    {
+     "text": "Outcomes of the Biden-Kishida Summit  &  the Future of the U",
+     "url": "https://project2049.net/event/outcomes-of-the-biden-kishida-summit-the-future-of-the-us-japan-alliance/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://project2049.net/",
+   "status": 200,
+   "final_url": "https://project2049.net/",
+   "title": "Project 2049 Institute",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://project2049.net/",
+    "https://project2049.net/feed/",
+    "https://project2049.net/comments/feed/",
+    "https://project2049.net/events/?ical=1",
+    "https://project2049.net/home/feed/",
+    "https://project2049.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fproject2049.net%2F",
+    "https://project2049.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fproject2049.net%2F&format=xml",
+    "https://project2049.net/wp-json/wp/v2/pages/92",
+    "https://project2049.net/wp-json/tribe/tickets/v1/",
+    "https://project2049.net/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://project2049.net/events"
+    }
+   ],
+   "platform": "wordpress tribe-events [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://project2049.net/events/list/",
+   "status": 200,
+   "final_url": "https://project2049.net/events/list/",
+   "title": "Upcoming Events \u2013 Project 2049 Institute",
+   "dates": 6,
+   "jsonld": 3,
+   "jsonld_samples": [
+    {
+     "name": "Outcomes of the Biden-Kishida Summit  &#038;  the Future of the U.S.-Japan Alliance",
+     "start": "2024-05-09T11:15:00-04:00",
+     "url": "https://project2049.net/event/outcomes-of-the-biden-kishida-summit-the-future-of-the-us-japan-alliance/"
+    },
+    {
+     "name": "Under Pressure: China&#8217;s Coercive Campaign in the Taiwan Strait",
+     "start": "2024-06-10T13:00:00-04:00",
+     "url": "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/"
+    },
+    {
+     "name": "Evolving Partnerships: U.S. Alliances and the Pacific Islands",
+     "start": "2025-02-19T11:00:00-05:00",
+     "url": "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/"
+    }
+   ],
+   "hints": [
+    "https://project2049.net/events/list/",
+    "https://project2049.net/feed/",
+    "https://project2049.net/comments/feed/",
+    "https://project2049.net/events/?ical=1",
+    "https://project2049.net/events/feed/",
+    "https://project2049.net/wp-json/tribe/tickets/v1/",
+    "https://project2049.net/wp-json/tribe/events/v1/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://project2049.net/events"
+    },
+    {
+     "text": "",
+     "url": "https://project2049.net/events/list/?eventDisplay=past"
+    },
+    {
+     "text": "",
+     "url": "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/"
+    },
+    {
+     "text": "",
+     "url": "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/"
+    },
+    {
+     "text": "Outcomes of the Biden-Kishida Summit  &  the Future of the U",
+     "url": "https://project2049.net/event/outcomes-of-the-biden-kishida-summit-the-future-of-the-us-japan-alliance/"
+    }
+   ],
+   "platform": "wordpress tribe-events [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://project2049.net/events/list/?eventDisplay=past",
+   "status": 200,
+   "final_url": "https://project2049.net/events/list/?eventDisplay=past",
+   "title": "Past Events from June 21, 2022 \u2013 February 19, 2025 \u2013 Project 2049 Institute",
+   "dates": 25,
+   "jsonld": 12,
+   "jsonld_samples": [
+    {
+     "name": "Evolving Partnerships: U.S. Alliances and the Pacific Islands",
+     "start": "2025-02-19T11:00:00-05:00",
+     "url": "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/"
+    },
+    {
+     "name": "Under Pressure: China&#8217;s Coercive Campaign in the Taiwan Strait",
+     "start": "2024-06-10T13:00:00-04:00",
+     "url": "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/"
+    },
+    {
+     "name": "Outcomes of the Biden-Kishida Summit  &#038;  the Future of the U.S.-Japan Alliance",
+     "start": "2024-05-09T11:15:00-04:00",
+     "url": "https://project2049.net/event/outcomes-of-the-biden-kishida-summit-the-future-of-the-us-japan-alliance/"
+    },
+    {
+     "name": "Biden-Kishida Summit: A Conversation with the Hon. Richard Armitage on What to Expect for the U.S.-Japan Alliance",
+     "start": "2024-04-04T10:00:00-04:00",
+     "url": "https://project2049.net/event/biden-kishida-summit-a-conversation-with-the-hon-richard-armitage-on-what-to-expect-for-the-u-s-japan-alliance/"
+    },
+    {
+     "name": "A Perfect Storm: Managing Conflict in the Taiwan Strait",
+     "start": "2023-10-13T10:30:00-04:00",
+     "url": "https://project2049.net/event/a-perfect-storm-managing-conflict-in-the-taiwan-strait/"
+    }
+   ],
+   "hints": [
+    "https://project2049.net/events/list/?eventDisplay=past",
+    "https://project2049.net/feed/",
+    "https://project2049.net/comments/feed/",
+    "https://project2049.net/events/?ical=1",
+    "https://project2049.net/events/feed/",
+    "https://project2049.net/wp-json/tribe/tickets/v1/",
+    "https://project2049.net/wp-json/tribe/events/v1/",
+    "webcal://project2049.net/?post_type=tribe_events&ical=1&eventDisplay=list",
+    "https://project2049.net/events/list/?eventDisplay=past&ical=1",
+    "https://project2049.net/events/list/?eventDisplay=past&outlook-ical=1#038;ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://project2049.net/events"
+    },
+    {
+     "text": "List",
+     "url": "https://project2049.net/events/list/"
+    },
+    {
+     "text": "",
+     "url": "https://project2049.net/events/list/page/2/?eventDisplay=past"
+    },
+    {
+     "text": "\u201cThe Final Struggle: Inside China\u2019s Global Strategy\u201d Book La",
+     "url": "https://project2049.net/event/the-final-struggle-inside-chinas-global-strategy-book-launch-event/"
+    },
+    {
+     "text": "Chairman Randall G. Schriver and Dan Blumenthal: A Turning P",
+     "url": "https://project2049.net/event/chairman-randall-g-schriver-and-dan-blumenthal-a-turning-point-in-competition-with-china/"
+    },
+    {
+     "text": "Chairman Randall G. Schriver & Congressman Rob Wittman | Nav",
+     "url": "https://project2049.net/event/chairman-randall-g-schriver-congressman-rob-wittman-navigating-2023-and-beyond-u-s-china-strategic-competition/"
+    },
+    {
+     "text": "Chairman Randall G. Schriver & Congressman Adam Smith | The ",
+     "url": "https://project2049.net/event/chairman-randall-g-schriver-congressman-adam-smith-the-peoples-house-v-the-chinese-communist-party-trials-ahead-for-the-118th-congress/"
+    },
+    {
+     "text": "Chairman Randall G. Schriver & Senator Dan Sullivan | Why We",
+     "url": "https://project2049.net/event/chairman-randall-g-schriver-senator-dan-sullivan-why-we-stand-with-taiwan-and-allies-in-the-indo-pacific/"
+    },
+    {
+     "text": "Taiwan 101: Executive Leadership Education Course",
+     "url": "https://project2049.net/event/taiwan-101/"
+    },
+    {
+     "text": "Before Zero Day: Taiwan\u2019s Evolving Defense Strategy and the ",
+     "url": "https://project2049.net/event/before-zero-day-taiwans-evolving-defense-strategy-and-the-struggle-for-peace/"
+    },
+    {
+     "text": "A Perfect Storm: Managing Conflict in the Taiwan Strait",
+     "url": "https://project2049.net/event/a-perfect-storm-managing-conflict-in-the-taiwan-strait/"
+    },
+    {
+     "text": "Biden-Kishida Summit: A Conversation with the Hon. Richard A",
+     "url": "https://project2049.net/event/biden-kishida-summit-a-conversation-with-the-hon-richard-armitage-on-what-to-expect-for-the-u-s-japan-alliance/"
+    },
+    {
+     "text": "Outcomes of the Biden-Kishida Summit  &  the Future of the U",
+     "url": "https://project2049.net/event/outcomes-of-the-biden-kishida-summit-the-future-of-the-us-japan-alliance/"
+    },
+    {
+     "text": "Under Pressure: China\u2019s Coercive Campaign in the Taiwan Stra",
+     "url": "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/"
+    },
+    {
+     "text": "Evolving Partnerships: U.S. Alliances and the Pacific Island",
+     "url": "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/render?cid=webcal%3A%2F%2Fproject2049.net%2F%3Fpost_type%3Dtribe_events%26ical%3D1%26eventDisplay%3Dlist"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://project2049.net/?post_type=tribe_events&ical=1&eventDisplay=list"
+    },
+    {
+     "text": "Export .ics file",
+     "url": "https://project2049.net/events/list/?eventDisplay=past&ical=1"
+    },
+    {
+     "text": "Export Outlook .ics file",
+     "url": "https://project2049.net/events/list/?eventDisplay=past&outlook-ical=1#038;ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/",
+   "status": 200,
+   "final_url": "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/",
+   "title": "Evolving Partnerships: U.S. Alliances and the Pacific Islands \u2013 Project 2049 Institute",
+   "dates": 5,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Evolving Partnerships: U.S. Alliances and the Pacific Islands",
+     "start": "2025-02-19T11:00:00-05:00",
+     "url": "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/"
+    }
+   ],
+   "hints": [
+    "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/",
+    "https://project2049.net/feed/",
+    "https://project2049.net/comments/feed/",
+    "https://project2049.net/events/?ical=1",
+    "https://project2049.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fproject2049.net%2Fevent%2Fevolving-partnerships-u-s-alliances-and-the-pacific-islands%2F",
+    "https://project2049.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fproject2049.net%2Fevent%2Fevolving-partnerships-u-s-alliances-and-the-pacific-islands%2F&format=xml",
+    "https://project2049.net/wp-json/wp/v2/tribe_events/7838",
+    "https://project2049.net/wp-json/tribe/tickets/v1/",
+    "https://project2049.net/wp-json/tribe/events/v1/events/7838",
+    "https://www.eventbrite.com/e/evolving-partnerships-us-alliances-and-the-pacific-islands-tickets-1238149651939?aff=oddtdtcreator",
+    "webcal://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://project2049.net/events"
+    },
+    {
+     "text": "\u00ab All Events",
+     "url": "https://project2049.net/events/"
+    },
+    {
+     "text": "\u00ab  Under Pressure: China\u2019s Coercive Campaign in the Taiwan S",
+     "url": "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/"
+    },
+    {
+     "text": "HERE",
+     "url": "https://www.eventbrite.com/e/evolving-partnerships-us-alliances-and-the-pacific-islands-tickets-1238149651939?aff=oddtdtcreator"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20250219T110000/20250219T120000&text=Evolving%20Partnerships%3A%20U.S.%20Alliances%20and%20the%20Pacific%20Islands&details=%3Cb%3E19+February%2C+2025%3C%2Fb%3E%3Cb%3E%3C%2Fb%3E%3Cb%3E11%3A00+am+%E2%80%93+12%3A00+pm+%28U.S.+ET%29%3C%2Fb%3E%3Cb%3E%3C%2Fb%3E%3Cb%3E2300+Clarendon+Blvd+%7C+Arlington%2C+VA+%7C+22201%3C%2Fb%3E%3Cb%3E%3C%2Fb%3E%3Cb%3ECourthouse+Conference+Room+%282nd+Floor%29%3C%2Fb%3E%3Cspan+style%3D%22font-weight%3A+400%3B%22%3EThe+Project+2049+Institute+is+pleased+to+invite+you+to+an+event+launching+our+latest+publication%2C+%3Cem%3EEvolving+Partnerships%3A+U.S.+Alliances+and+the+Pacific+Islands%3C%2Fem%3E%2C+featuring+a+timely+discussion+on+cooperation+in+development+and+security+aid+between+the+United+States%2C+Japan%2C+Australia%2C+and+New+Zealand+in+the+Pacific+Islands+region.%3C%2Fspan%3E%3Cspan+style%3D%22font-weight%3A+400%3B%22%3EPacific+Island+countries+have+long+attracted+development+and+security+assistance+from+these+traditional+partner+states%2C+but+China+is+actively+vying+for+predominant+influence+in+the+region.+This+trend+poses+challenges+to+the+strategic+interests+of+both+partner+states+and+Pacific+Island+countries.%3C%2Fspan%3E%3Cspan+style%3D%22font-weight%3A+400%3B%22%3EThe+discussion+will+center+around+the+role+that+developm%3C%2Fspan%3E+%28View+Full+event+Description+Here%3A+https%3A%2F%2Fproject2049.net%2Fevent%2Fevolving-partnerships-u-s-alliances-and-the-pacific-islands%2F%29&location=2300%20Clarendon%20Blvd,%202300%20Clarendon%20Blvd,%20Arlington,%20VA,%2022201,%20United%20States&trp=false&ctz=America/New_York&sprop=website:https://project2049.net"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/?ical=1"
+    },
+    {
+     "text": "Australia",
+     "url": "https://project2049.net/events/tag/australia/"
+    },
+    {
+     "text": "China",
+     "url": "https://project2049.net/events/tag/china/"
+    },
+    {
+     "text": "Japan",
+     "url": "https://project2049.net/events/tag/japan/"
+    },
+    {
+     "text": "New Zealand",
+     "url": "https://project2049.net/events/tag/new-zealand/"
+    },
+    {
+     "text": "Pacific Islands",
+     "url": "https://project2049.net/events/tag/pacific-islands/"
+    },
+    {
+     "text": "Security",
+     "url": "https://project2049.net/events/tag/security/"
+    },
+    {
+     "text": "United States",
+     "url": "https://project2049.net/events/tag/united-states/"
+    }
+   ],
+   "platform": "wordpress tribe-events eventbrite [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  },
+  {
+   "url": "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/",
+   "status": 200,
+   "final_url": "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/",
+   "title": "Under Pressure: China\u2019s Coercive Campaign in the Taiwan Strait \u2013 Project 2049 Institute",
+   "dates": 7,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Under Pressure: China&#8217;s Coercive Campaign in the Taiwan Strait",
+     "start": "2024-06-10T13:00:00-04:00",
+     "url": "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/"
+    }
+   ],
+   "hints": [
+    "https://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/",
+    "https://project2049.net/feed/",
+    "https://project2049.net/comments/feed/",
+    "https://project2049.net/events/?ical=1",
+    "https://project2049.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fproject2049.net%2Fevent%2Funder-pressure-chinas-coercive-campaign-in-the-taiwan-strait%2F",
+    "https://project2049.net/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fproject2049.net%2Fevent%2Funder-pressure-chinas-coercive-campaign-in-the-taiwan-strait%2F&format=xml",
+    "https://project2049.net/wp-json/wp/v2/tribe_events/7356",
+    "https://project2049.net/wp-json/tribe/tickets/v1/",
+    "https://project2049.net/wp-json/tribe/events/v1/events/7356",
+    "https://www.eventbrite.com/e/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait-tickets-914676099837",
+    "webcal://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/?ical=1"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://project2049.net/events"
+    },
+    {
+     "text": "\u00ab All Events",
+     "url": "https://project2049.net/events/"
+    },
+    {
+     "text": "\u00ab  Outcomes of the Biden-Kishida Summit  &  the Future of th",
+     "url": "https://project2049.net/event/outcomes-of-the-biden-kishida-summit-the-future-of-the-us-japan-alliance/"
+    },
+    {
+     "text": "Evolving Partnerships: U.S. Alliances and the Pacific Island",
+     "url": "https://project2049.net/event/evolving-partnerships-u-s-alliances-and-the-pacific-islands/"
+    },
+    {
+     "text": "https://www.eventbrite.com/e/under-pressure-chinas-coercive-",
+     "url": "https://www.eventbrite.com/e/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait-tickets-914676099837"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "https://www.google.com/calendar/event?action=TEMPLATE&dates=20240610T130000/20240610T140000&text=Under%20Pressure%3A%20China%26%238217%3Bs%20Coercive%20Campaign%20in%20the%20Taiwan%20Strait&details=%3Cstrong%3EMonday%2C+June+10%2C+2024%3C%2Fstrong%3E%3Cstrong%3E1%3A00+pm+-+2%3A00+pm+%28U.S.+ET%29%3C%2Fstrong%3E%3Cstrong%3E2300+Clarendon+Blvd+%7C+Arlington%2C+VA+%7C+22201%3C%2Fstrong%3E%3Cstrong%3ECourthouse+Conference+Room+%282nd+Floor%29%3C%2Fstrong%3EThe+Project+2049+Institute+cordially+invites+you+to+a+timely+discussion+on+China%E2%80%99s+coercive+campaign+against+Taiwan.On+May+23%2C+2024%2C+China+launched+large-scale+military+drills+around+Taiwan.+The+People%E2%80%99s+Liberation+Army+described+the+exercises%2C+which+came+days+after+the+inauguration+of+new+Taiwan+president+Lai+Ching-te%2C+as+%E2%80%9Ca+strong+punishment.%E2%80%9D+Chinese+military+activities+near+Taiwan+in+recent+years+have+been+eye-opening%2C+but+Beijing%E2%80%99s+coercive+approaches+have+been+many+and+varied.+Taipei+has+grappled+with+sustained+economic%2C+legal%2C+and+political+warfare.+China+has+sought+to+sow+societal+divisions%2C+undermine+faith+in+Taiwan%E2%80%99s+democratic+institutions%2C+and+diplomatically+isolate+Taiwan%E2%80%94all+at+a+time+when+the+American-led%2C+post-Cold+War+order+is+under+significant+%28View+Full+event+Description+Here%3A+https%3A%2F%2Fproject2049.net%2Fevent%2Funder-pressure-chinas-coercive-campaign-in-the-taiwan-strait%2F%29&location=The%20Project%202049%20Institute,%20Second%20Floor,%202300%20Clarendon%20Blvd,%20Arlington,%20VA,%2022201,%20United%20States&trp=false&ctz=America/New_York&sprop=website:https://project2049.net"
+    },
+    {
+     "text": "iCalendar",
+     "url": "webcal://project2049.net/event/under-pressure-chinas-coercive-campaign-in-the-taiwan-strait/?ical=1"
+    }
+   ],
+   "platform": "wordpress tribe-events eventbrite [Powered by WPBakery Page Builder - drag ]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://project2049.net/events/list/?eventDisplay=past"
+}

@@ -1,0 +1,322 @@
+{
+ "row": "18",
+ "name": "Center for American Progress",
+ "seed_url": "https://americanprogress.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:11Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com 0 hits (202, 15168b); www.bing.com 0 hits (200, 118707b); lite.duckduckgo.com 0 hits (202, 15174b)",
+ "probes": [
+  {
+   "url": "https://www.americanprogress.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.americanprogress.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head> <script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventListener(\"DOMContentLoaded\",func"
+  },
+  {
+   "url": "https://www.americanprogress.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head> <script>\nvar gform;gform||(document.addEventListener(\"gform_main_scripts_loaded\",function(){gform.scriptsLoaded=!0}),document.addEventListener(\"gform/theme/scripts_loaded\",function(){gform.themeScriptsLoaded=!0}),window.addEventListener(\"DOMContentLoaded\",func"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://americanprogress.org/events",
+   "status": 200,
+   "final_url": "https://www.americanprogress.org/events/",
+   "title": "Events - Center for American Progress",
+   "dates": 30,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.americanprogress.org/feed/",
+    "https://www.americanprogress.org/comments/feed/",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2Fevents%2F&lang=en",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2Fevents%2F&format=xml&lang=en",
+    "https://www.americanprogress.org/wp-json/wp/v2/pages/65022"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Event Space Rentals",
+     "url": "https://www.americanprogress.org/event-space-rentals/"
+    },
+    {
+     "text": "Past",
+     "url": "https://www.americanprogress.org/events/?events=past"
+    },
+    {
+     "text": "Preparing for What\u2019s Next: Lessons From Implementing the Nat",
+     "url": "https://www.americanprogress.org/events/preparing-for-whats-next-lessons-from-implementing-the-nations-largest-climate-bill/"
+    },
+    {
+     "text": "Forced To Go Hungry: How the Big Beautiful Bill Strips Stude",
+     "url": "https://www.americanprogress.org/events/forced-to-go-hungry-how-the-big-beautiful-bill-strips-students-of-meals/"
+    },
+    {
+     "text": "Combating Corruption: New Priorities for a\u00a0New Congress",
+     "url": "https://www.americanprogress.org/events/combating-corruption-new-priorities-for-a-new-congress/"
+    },
+    {
+     "text": "Profiles in Cowardice: A\u00a0Study of Collaboration in the Trump",
+     "url": "https://www.americanprogress.org/events/profiles-in-cowardice-a-study-of-collaboration-in-the-trump-era/"
+    },
+    {
+     "text": "Small but Mighty: The Path to Prosperity Starts With America",
+     "url": "https://www.americanprogress.org/events/small-but-mighty-the-path-to-prosperity-starts-with-americas-small-businesses/"
+    },
+    {
+     "text": "I Disagree: Winning Arguments Without Losing Friends",
+     "url": "https://www.americanprogress.org/events/i-disagree-winning-arguments-without-losing-friends/"
+    },
+    {
+     "text": "Beyond Billionaires: Small Business, Taxes, and Who\u2019s Rich i",
+     "url": "https://www.americanprogress.org/events/beyond-billionaires-small-business-taxes-and-whos-rich-in-america/"
+    },
+    {
+     "text": "Investing in Families, Investing in the Future: A\u00a0Conversati",
+     "url": "https://www.americanprogress.org/events/investing-in-families-investing-in-the-future-a-conversation-with-gov-michelle-lujan-grisham/"
+    },
+    {
+     "text": "Down to the Roots: Building Rural Policy Around Rural Needs",
+     "url": "https://www.americanprogress.org/events/down-to-the-roots-building-rural-policy-around-rural-needs/"
+    },
+    {
+     "text": "Protecting the 2026 Midterm Elections: The Role of Key State",
+     "url": "https://www.americanprogress.org/events/protecting-the-2026-midterm-elections-the-role-of-key-state-officials/"
+    },
+    {
+     "text": "Show More",
+     "url": "https://www.americanprogress.org/events/?pg=2&events=past"
+    }
+   ],
+   "platform": "wordpress hubspot [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.americanprogress.org/",
+   "status": 200,
+   "final_url": "https://www.americanprogress.org/",
+   "title": "Center for American Progress",
+   "dates": 96,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.americanprogress.org/",
+    "https://www.americanprogress.org/es/",
+    "https://www.americanprogress.org/feed/",
+    "https://www.americanprogress.org/comments/feed/",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2F&lang=en",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2F&format=xml&lang=en",
+    "https://www.americanprogress.org/wp-json/wp/v2/pages/65018"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.americanprogress.org/events/"
+    },
+    {
+     "text": "Event Space Rentals",
+     "url": "https://www.americanprogress.org/event-space-rentals/"
+    },
+    {
+     "text": "Preparing for What\u2019s Next: Lessons From Implementing the Nat",
+     "url": "https://www.americanprogress.org/events/preparing-for-whats-next-lessons-from-implementing-the-nations-largest-climate-bill/"
+    }
+   ],
+   "platform": "wordpress hubspot [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.americanprogress.org/event-space-rentals/",
+   "status": 200,
+   "final_url": "https://www.americanprogress.org/event-space-rentals/",
+   "title": "Event Space Rentals - Center for American Progress",
+   "dates": 10,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.americanprogress.org/feed/",
+    "https://www.americanprogress.org/comments/feed/",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2Fevent-space-rentals%2F&lang=en",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2Fevent-space-rentals%2F&format=xml&lang=en",
+    "https://www.americanprogress.org/wp-json/wp/v2/pages/147200"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.americanprogress.org/events/"
+    }
+   ],
+   "platform": "wordpress hubspot [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.americanprogress.org/events/?events=past",
+   "status": 200,
+   "final_url": "https://www.americanprogress.org/events/?events=past",
+   "title": "Events - Center for American Progress",
+   "dates": 30,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.americanprogress.org/feed/",
+    "https://www.americanprogress.org/comments/feed/",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2Fevents%2F&lang=en",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2Fevents%2F&format=xml&lang=en",
+    "https://www.americanprogress.org/wp-json/wp/v2/pages/65022"
+   ],
+   "iframes": [
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Event Space Rentals",
+     "url": "https://www.americanprogress.org/event-space-rentals/"
+    },
+    {
+     "text": "Past",
+     "url": "https://www.americanprogress.org/events/?events=past"
+    },
+    {
+     "text": "Preparing for What\u2019s Next: Lessons From Implementing the Nat",
+     "url": "https://www.americanprogress.org/events/preparing-for-whats-next-lessons-from-implementing-the-nations-largest-climate-bill/"
+    },
+    {
+     "text": "Forced To Go Hungry: How the Big Beautiful Bill Strips Stude",
+     "url": "https://www.americanprogress.org/events/forced-to-go-hungry-how-the-big-beautiful-bill-strips-students-of-meals/"
+    },
+    {
+     "text": "Combating Corruption: New Priorities for a\u00a0New Congress",
+     "url": "https://www.americanprogress.org/events/combating-corruption-new-priorities-for-a-new-congress/"
+    },
+    {
+     "text": "Profiles in Cowardice: A\u00a0Study of Collaboration in the Trump",
+     "url": "https://www.americanprogress.org/events/profiles-in-cowardice-a-study-of-collaboration-in-the-trump-era/"
+    },
+    {
+     "text": "Small but Mighty: The Path to Prosperity Starts With America",
+     "url": "https://www.americanprogress.org/events/small-but-mighty-the-path-to-prosperity-starts-with-americas-small-businesses/"
+    },
+    {
+     "text": "I Disagree: Winning Arguments Without Losing Friends",
+     "url": "https://www.americanprogress.org/events/i-disagree-winning-arguments-without-losing-friends/"
+    },
+    {
+     "text": "Beyond Billionaires: Small Business, Taxes, and Who\u2019s Rich i",
+     "url": "https://www.americanprogress.org/events/beyond-billionaires-small-business-taxes-and-whos-rich-in-america/"
+    },
+    {
+     "text": "Investing in Families, Investing in the Future: A\u00a0Conversati",
+     "url": "https://www.americanprogress.org/events/investing-in-families-investing-in-the-future-a-conversation-with-gov-michelle-lujan-grisham/"
+    },
+    {
+     "text": "Down to the Roots: Building Rural Policy Around Rural Needs",
+     "url": "https://www.americanprogress.org/events/down-to-the-roots-building-rural-policy-around-rural-needs/"
+    },
+    {
+     "text": "Protecting the 2026 Midterm Elections: The Role of Key State",
+     "url": "https://www.americanprogress.org/events/protecting-the-2026-midterm-elections-the-role-of-key-state-officials/"
+    },
+    {
+     "text": "Show More",
+     "url": "https://www.americanprogress.org/events/?pg=2&events=past"
+    }
+   ],
+   "platform": "wordpress hubspot [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.americanprogress.org/events/preparing-for-whats-next-lessons-from-implementing-the-nations-largest-climate-bill/",
+   "status": 200,
+   "final_url": "https://www.americanprogress.org/events/preparing-for-whats-next-lessons-from-implementing-the-nations-largest-climate-bill/",
+   "title": "Preparing for What\u2019s Next: Lessons From Implementing the Nation\u2019s Largest Climate Bill - Center for American Progress",
+   "dates": 15,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Preparing for What\u2019s Next: Lessons From Implementing the Nation\u2019s Largest Climate Bill",
+     "start": "2026-11-18T14:00:00+00:00",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.americanprogress.org/feed/",
+    "https://www.americanprogress.org/comments/feed/",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2Fevents%2Fpreparing-for-whats-next-lessons-from-implementing-the-nations-largest-climate-bill%2F&lang=en",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2Fevents%2Fpreparing-for-whats-next-lessons-from-implementing-the-nations-largest-climate-bill%2F&format=xml&lang=en",
+    "https://www.americanprogress.org/wp-json/wp/v2/event/158690"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/1aNri5gziXA?feature=oembed&rel=0&modestbranding=1",
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.americanprogress.org/events/"
+    },
+    {
+     "text": "Event Space Rentals",
+     "url": "https://www.americanprogress.org/event-space-rentals/"
+    }
+   ],
+   "platform": "wordpress hubspot [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://www.americanprogress.org/events/forced-to-go-hungry-how-the-big-beautiful-bill-strips-students-of-meals/",
+   "status": 200,
+   "final_url": "https://www.americanprogress.org/events/forced-to-go-hungry-how-the-big-beautiful-bill-strips-students-of-meals/",
+   "title": "Forced To Go Hungry: How the Big Beautiful Bill Strips Students of Meals - Center for American Progress",
+   "dates": 14,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Forced To Go Hungry: How the Big Beautiful Bill Strips Students of Meals",
+     "start": "2026-11-17T14:00:00+00:00",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.americanprogress.org/feed/",
+    "https://www.americanprogress.org/comments/feed/",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2Fevents%2Fforced-to-go-hungry-how-the-big-beautiful-bill-strips-students-of-meals%2F&lang=en",
+    "https://www.americanprogress.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.americanprogress.org%2Fevents%2Fforced-to-go-hungry-how-the-big-beautiful-bill-strips-students-of-meals%2F&format=xml&lang=en",
+    "https://www.americanprogress.org/wp-json/wp/v2/event/158008"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/h4gr6mGCttk?feature=oembed&rel=0&modestbranding=1",
+    "about:blank"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.americanprogress.org/events/"
+    },
+    {
+     "text": "Event Space Rentals",
+     "url": "https://www.americanprogress.org/event-space-rentals/"
+    }
+   ],
+   "platform": "wordpress hubspot [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.americanprogress.org/"
+}

@@ -1,0 +1,344 @@
+{
+ "row": "74",
+ "name": "Niskanen Center",
+ "seed_url": "https://niskanencenter.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:44Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132836b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.niskanencenter.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.niskanencenter.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html\n    lang=\"en-US\"\n    x-data=\"vilare\"\n>\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta\n            http-equiv=\"x-ua-compatible\"\n            content=\"ie=edge\"\n        />\n        <meta\n            name=\"viewport\"\n            content=\"width=device-width, initial-scale=1,"
+  },
+  {
+   "url": "https://www.niskanencenter.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html>\n<html\n    lang=\"en-US\"\n    x-data=\"vilare\"\n>\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta\n            http-equiv=\"x-ua-compatible\"\n            content=\"ie=edge\"\n        />\n        <meta\n            name=\"viewport\"\n            content=\"width=device-width, initial-scale=1,"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://niskanencenter.org/events",
+   "status": 200,
+   "final_url": "https://www.niskanencenter.org/events/",
+   "title": "Events - Niskanen Center",
+   "dates": 20,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2Fevents%2F",
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2Fevents%2F&format=xml",
+    "https://www.niskanencenter.org/wp-json/wp/v2/pages/18163"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.niskanencenter.org/events"
+    },
+    {
+     "text": "Social Policy\n     \n \n            Health\n     \n \n \n         ",
+     "url": "https://www.niskanencenter.org/events/more-doctors-where-theyre-needed-a-conversation-on-reforming-medicares-gme-formula/"
+    },
+    {
+     "text": "Social Policy\n     \n \n \n            Webinar: What\u2019s next for",
+     "url": "https://www.niskanencenter.org/events/webinar-whats-next-for-state-pathways-for-internationally-trained-doctors/"
+    },
+    {
+     "text": "Climate and Energy\n     \n \n \n            Webinar: From green",
+     "url": "https://www.niskanencenter.org/events/webinar-from-green-goals-to-black-ink-reforming-carbon-accounting-for-a-new-era-of-competition/"
+    },
+    {
+     "text": "Social Policy\n     \n \n \n            Virtual event: Family be",
+     "url": "https://www.niskanencenter.org/events/virtual-event-family-benefits-in-america-2024-report-card/"
+    },
+    {
+     "text": "Social Policy\n     \n \n \n            WEBINAR: How states can ",
+     "url": "https://www.niskanencenter.org/events/webinar-how-states-can-improve-ui-eligibility-verification/"
+    },
+    {
+     "text": "Climate and Energy\n     \n \n \n            Virtual Event: Unlo",
+     "url": "https://www.niskanencenter.org/events/how-congress-can-enable-a-more-resilient-grid-2/"
+    },
+    {
+     "text": "State Capacity\n     \n \n \n            Event: Still in the DOG",
+     "url": "https://www.niskanencenter.org/events/event-still-in-the-dogehouse-the-bureaucracy-after-elon/"
+    },
+    {
+     "text": "State Capacity\n     \n \n \n            Virtual Event: Moderniz",
+     "url": "https://www.niskanencenter.org/events/virtual-event-modernizing-municipal-code-with-technology-how-the-city-of-san-francisco-used-ai-to-cut-red-tape/"
+    },
+    {
+     "text": "Immigration\n     \n \n            Social Policy\n     \n \n \n    ",
+     "url": "https://www.niskanencenter.org/events/event-breaking-bottlenecks-federal-solutions-to-address-the-u-s-doctor-shortage/"
+    },
+    {
+     "text": "Criminal Justice\n     \n \n \n            Webinar: Ensuring pol",
+     "url": "https://www.niskanencenter.org/events/updating-the-maryland-scientific-methods-scale/"
+    },
+    {
+     "text": "State Capacity\n     \n \n \n            Event: State capacity a",
+     "url": "https://www.niskanencenter.org/events/state-capacity-at-a-crossroads-navigating-an-era-of-disruption/"
+    },
+    {
+     "text": "State Capacity\n     \n \n \n            Virtual event: The \u201chow",
+     "url": "https://www.niskanencenter.org/events/virtual-event-the-how-we-need-now-a-capacity-agenda-for-2025/"
+    },
+    {
+     "text": "Abundance and Dynamism\n     \n \n \n            Law of abundanc",
+     "url": "https://www.niskanencenter.org/events/law-of-abundance-conference-early-2026-a-call-for-papers/"
+    },
+    {
+     "text": "State Capacity\n     \n \n \n            Virtual event: New foun",
+     "url": "https://www.niskanencenter.org/events/virtual-eventnt-new-foundations-for-american-infrastructure/"
+    },
+    {
+     "text": "Political Science\n     \n \n \n            Class, race, gender,",
+     "url": "https://www.niskanencenter.org/events/class-race-gender-and-the-2024-election/"
+    },
+    {
+     "text": "Criminal Justice\n     \n \n \n            Virtual event: The st",
+     "url": "https://www.niskanencenter.org/events/virtual-event-the-status-of-ledta-implementation/"
+    },
+    {
+     "text": "Criminal Justice\n     \n \n \n            Virtual event: What w",
+     "url": "https://www.niskanencenter.org/events/virtual-event-what-works-in-deescalation-and-alternative-responses-the-state-of-the-evidence-so-far/"
+    },
+    {
+     "text": "Social Policy\n     \n \n \n            Virtual event \u2013 Family b",
+     "url": "https://www.niskanencenter.org/events/virtual-event-family-benefits-in-america-2023-report-card/"
+    },
+    {
+     "text": "Virtual event: Economic consequences of weak governance and ",
+     "url": "https://www.niskanencenter.org/events/virtual-event-economic-consequences-of-weak-governance-and-policy-instability/"
+    },
+    {
+     "text": "Virtual event: Does evidence matter in policy making?\n      ",
+     "url": "https://www.niskanencenter.org/events/virtual-event-does-evidence-matter-in-policy-making/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://www.niskanencenter.org/",
+   "status": 200,
+   "final_url": "https://www.niskanencenter.org/",
+   "title": "U.S. Public Policy & News | Immigration, Climate & Social Issues",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2F",
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2F&format=xml",
+    "https://www.niskanencenter.org/wp-json/wp/v2/pages/8"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.niskanencenter.org/events"
+    },
+    {
+     "text": "Commentary\n     \n \n            Criminal Justice\n     \n \n \n  ",
+     "url": "https://www.niskanencenter.org/baltimores-great-homicide-decline-and-a-more-focused-approach-to-crime-prevention/"
+    },
+    {
+     "text": "Media\n     \n \n            Criminal Justice\n     \n \n \n       ",
+     "url": "https://www.niskanencenter.org/event-the-miracle-workers-of-boston/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://www.niskanencenter.org/events",
+   "status": 200,
+   "final_url": "https://www.niskanencenter.org/events/",
+   "title": "Events - Niskanen Center",
+   "dates": 20,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2Fevents%2F",
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2Fevents%2F&format=xml",
+    "https://www.niskanencenter.org/wp-json/wp/v2/pages/18163"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.niskanencenter.org/events"
+    },
+    {
+     "text": "Social Policy\n     \n \n            Health\n     \n \n \n         ",
+     "url": "https://www.niskanencenter.org/events/more-doctors-where-theyre-needed-a-conversation-on-reforming-medicares-gme-formula/"
+    },
+    {
+     "text": "Social Policy\n     \n \n \n            Webinar: What\u2019s next for",
+     "url": "https://www.niskanencenter.org/events/webinar-whats-next-for-state-pathways-for-internationally-trained-doctors/"
+    },
+    {
+     "text": "Climate and Energy\n     \n \n \n            Webinar: From green",
+     "url": "https://www.niskanencenter.org/events/webinar-from-green-goals-to-black-ink-reforming-carbon-accounting-for-a-new-era-of-competition/"
+    },
+    {
+     "text": "Social Policy\n     \n \n \n            Virtual event: Family be",
+     "url": "https://www.niskanencenter.org/events/virtual-event-family-benefits-in-america-2024-report-card/"
+    },
+    {
+     "text": "Social Policy\n     \n \n \n            WEBINAR: How states can ",
+     "url": "https://www.niskanencenter.org/events/webinar-how-states-can-improve-ui-eligibility-verification/"
+    },
+    {
+     "text": "Climate and Energy\n     \n \n \n            Virtual Event: Unlo",
+     "url": "https://www.niskanencenter.org/events/how-congress-can-enable-a-more-resilient-grid-2/"
+    },
+    {
+     "text": "State Capacity\n     \n \n \n            Event: Still in the DOG",
+     "url": "https://www.niskanencenter.org/events/event-still-in-the-dogehouse-the-bureaucracy-after-elon/"
+    },
+    {
+     "text": "State Capacity\n     \n \n \n            Virtual Event: Moderniz",
+     "url": "https://www.niskanencenter.org/events/virtual-event-modernizing-municipal-code-with-technology-how-the-city-of-san-francisco-used-ai-to-cut-red-tape/"
+    },
+    {
+     "text": "Immigration\n     \n \n            Social Policy\n     \n \n \n    ",
+     "url": "https://www.niskanencenter.org/events/event-breaking-bottlenecks-federal-solutions-to-address-the-u-s-doctor-shortage/"
+    },
+    {
+     "text": "Criminal Justice\n     \n \n \n            Webinar: Ensuring pol",
+     "url": "https://www.niskanencenter.org/events/updating-the-maryland-scientific-methods-scale/"
+    },
+    {
+     "text": "State Capacity\n     \n \n \n            Event: State capacity a",
+     "url": "https://www.niskanencenter.org/events/state-capacity-at-a-crossroads-navigating-an-era-of-disruption/"
+    },
+    {
+     "text": "State Capacity\n     \n \n \n            Virtual event: The \u201chow",
+     "url": "https://www.niskanencenter.org/events/virtual-event-the-how-we-need-now-a-capacity-agenda-for-2025/"
+    },
+    {
+     "text": "Abundance and Dynamism\n     \n \n \n            Law of abundanc",
+     "url": "https://www.niskanencenter.org/events/law-of-abundance-conference-early-2026-a-call-for-papers/"
+    },
+    {
+     "text": "State Capacity\n     \n \n \n            Virtual event: New foun",
+     "url": "https://www.niskanencenter.org/events/virtual-eventnt-new-foundations-for-american-infrastructure/"
+    },
+    {
+     "text": "Political Science\n     \n \n \n            Class, race, gender,",
+     "url": "https://www.niskanencenter.org/events/class-race-gender-and-the-2024-election/"
+    },
+    {
+     "text": "Criminal Justice\n     \n \n \n            Virtual event: The st",
+     "url": "https://www.niskanencenter.org/events/virtual-event-the-status-of-ledta-implementation/"
+    },
+    {
+     "text": "Criminal Justice\n     \n \n \n            Virtual event: What w",
+     "url": "https://www.niskanencenter.org/events/virtual-event-what-works-in-deescalation-and-alternative-responses-the-state-of-the-evidence-so-far/"
+    },
+    {
+     "text": "Social Policy\n     \n \n \n            Virtual event \u2013 Family b",
+     "url": "https://www.niskanencenter.org/events/virtual-event-family-benefits-in-america-2023-report-card/"
+    },
+    {
+     "text": "Virtual event: Economic consequences of weak governance and ",
+     "url": "https://www.niskanencenter.org/events/virtual-event-economic-consequences-of-weak-governance-and-policy-instability/"
+    },
+    {
+     "text": "Virtual event: Does evidence matter in policy making?\n      ",
+     "url": "https://www.niskanencenter.org/events/virtual-event-does-evidence-matter-in-policy-making/"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://www.niskanencenter.org/events/more-doctors-where-theyre-needed-a-conversation-on-reforming-medicares-gme-formula/",
+   "status": 200,
+   "final_url": "https://www.niskanencenter.org/events/more-doctors-where-theyre-needed-a-conversation-on-reforming-medicares-gme-formula/",
+   "title": "More doctors where they\u2019re needed: A conversation on reforming Medicare\u2019s GME formula - Niskanen Center",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2Fevents%2Fmore-doctors-where-theyre-needed-a-conversation-on-reforming-medicares-gme-formula%2F",
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2Fevents%2Fmore-doctors-where-theyre-needed-a-conversation-on-reforming-medicares-gme-formula%2F&format=xml",
+    "https://www.niskanencenter.org/wp-json/wp/v2/event/19182"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/LzdAqx-wWes?si=hOYuwMBycm02QwnT"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.niskanencenter.org/events"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://www.niskanencenter.org/events/webinar-whats-next-for-state-pathways-for-internationally-trained-doctors/",
+   "status": 200,
+   "final_url": "https://www.niskanencenter.org/events/webinar-whats-next-for-state-pathways-for-internationally-trained-doctors/",
+   "title": "Webinar: What\u2019s next for state pathways for internationally trained doctors? - Niskanen Center",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2Fevents%2Fwebinar-whats-next-for-state-pathways-for-internationally-trained-doctors%2F",
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2Fevents%2Fwebinar-whats-next-for-state-pathways-for-internationally-trained-doctors%2F&format=xml",
+    "https://www.niskanencenter.org/wp-json/wp/v2/event/17741"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/_HtoVpZ6INE?si=NnRI5B9rQPQg1KlY"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.niskanencenter.org/events"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  },
+  {
+   "url": "https://www.niskanencenter.org/events/webinar-from-green-goals-to-black-ink-reforming-carbon-accounting-for-a-new-era-of-competition/",
+   "status": 200,
+   "final_url": "https://www.niskanencenter.org/events/webinar-from-green-goals-to-black-ink-reforming-carbon-accounting-for-a-new-era-of-competition/",
+   "title": "Webinar: From green goals to black ink: Reforming carbon accounting for a new era of competition - Niskanen Center",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2Fevents%2Fwebinar-from-green-goals-to-black-ink-reforming-carbon-accounting-for-a-new-era-of-competition%2F",
+    "https://www.niskanencenter.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.niskanencenter.org%2Fevents%2Fwebinar-from-green-goals-to-black-ink-reforming-carbon-accounting-for-a-new-era-of-competition%2F&format=xml",
+    "https://www.niskanencenter.org/wp-json/wp/v2/event/17607"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/BVd5IbGjo3o?si=aFnyv1UFThhS0cHJ"
+   ],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://www.niskanencenter.org/events"
+    }
+   ],
+   "platform": "wordpress",
+   "error": ""
+  }
+ ],
+ "best_page": "https://niskanencenter.org/events"
+}

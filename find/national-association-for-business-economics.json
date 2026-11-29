@@ -1,0 +1,274 @@
+{
+ "row": "135",
+ "name": "National Association for Business Economics",
+ "seed_url": "https://nabe.com/NABE/Events/Event_List",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:24Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 122331b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://nabe.com/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://nabe.com/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\r\n\r\n<!DOCTYPE html>\r\n\r\n\r\n\r\n<html id=\"MainHtml\" lang=\"en\">\r\n<head id=\"ctl01_Head1\">\r\n                    <script type=\"text/javascript\">\r\n                        window.AsiAppInsights = {\r\n                            connectionstring: 'InstrumentationKey=3bc65a16-0b49-49fa-9faf-303a01587b8b;Ingestion"
+  },
+  {
+   "url": "https://nabe.com/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\r\n\r\n<!DOCTYPE html>\r\n\r\n\r\n\r\n<html id=\"MainHtml\" lang=\"en\">\r\n<head id=\"ctl01_Head1\">\r\n                    <script type=\"text/javascript\">\r\n                        window.AsiAppInsights = {\r\n                            connectionstring: 'InstrumentationKey=3bc65a16-0b49-49fa-9faf-303a01587b8b;Ingestion"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://nabe.com/NABE/Events/Event_List",
+   "status": 200,
+   "final_url": "https://nabe.com/NABE/Events/Event_List",
+   "title": "Event List",
+   "dates": 142,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Chapter Events",
+     "url": "https://nabe.com/NABE/Events/Chapter_Events/NABE/Events/NABE_Calendar.aspx?hkey=e18eb1d1-ccec-497b-941d-b763cef71c2a"
+    },
+    {
+     "text": "Register",
+     "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=BCS1126&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "Register",
+     "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=OLK112026&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "Register",
+     "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=WEB111926&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "Add to Calendar",
+     "url": "https://calendarlink.com/event/koYvV"
+    },
+    {
+     "text": "Add to Calendar",
+     "url": "https://calendarlink.com/event/fSu1B"
+    },
+    {
+     "text": "Add to Calendar",
+     "url": "https://calendarlink.com/event/6OsZZ"
+    },
+    {
+     "text": "Add to Calendar",
+     "url": "https://calendarlink.com/event/qSYzs"
+    },
+    {
+     "text": "Add to Calendar",
+     "url": "https://calendarlink.com/event/tI5A2"
+    },
+    {
+     "text": "Add to Calendar",
+     "url": "https://calendarlink.com/event/Y64An"
+    },
+    {
+     "text": "Add to Calendar",
+     "url": "https://calendarlink.com/event/YaMHK"
+    },
+    {
+     "text": "Bundle Courses & Save",
+     "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=CPSWSDEC26&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "CBE Exam",
+     "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=CBEXAM&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "Careers in Economic Webinar Series",
+     "url": "https://nabe.com/cbe_webinarseries"
+    },
+    {
+     "text": "\"Policy Options for Sustainable and Inclusive Growth,\"",
+     "url": "https://nabe.com/NABE/Events/PC22/Policy_Conference_2022_Main_Page.aspx?WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32&eb56ef1cf1e3=6#eb56ef1cf1e3"
+    },
+    {
+     "text": "\"2020 Vision: Examining Policy Prescriptions in an Election ",
+     "url": "https://nabe.com/NABE/Events/2020_Economic_Policy_Conference__Feb_23-25__Washington__DC/NABE/Events/PC20/Policy_Conference_2020_Main_Page.aspx?hkey=a31fe196-c38f-4ab4-927e-30256a05adc6"
+    },
+    {
+     "text": "2025 - Washington, DC, July 14-15",
+     "url": "https://nabe.com/NABE/Events/EMS25_Test/EMS_2025_Main_Page.aspx?_gl=1*1g9ok8a*_ga*MTI2MjM3NDc2MC4xNzYxNTk5Njc3*_ga_J48PFZK49C*czE3NzIwNDI2ODUkbzM3NyRnMSR0MTc3MjA1MTAzMCRqMTgkbDAkaDk0MTk0MDIwNg.."
+    },
+    {
+     "text": "2017 - Washington, DC, July 17-18",
+     "url": "https://nabe.com/NABE/Events/EMS17/EMS_2017_Main_Page.aspx"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://nabe.com/",
+   "status": 200,
+   "final_url": "https://nabe.com/",
+   "title": "Home",
+   "dates": 32,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://open.spotify.com/embed/show/0xriu82ZpfLMlhtnaAVivs/video?utm_source=generator",
+    "https://embed.podcasts.apple.com/us/podcast/econ-versations-with-nabe/id1657777323"
+   ],
+   "event_links": [
+    {
+     "text": "",
+     "url": "https://nabe.com/Events"
+    },
+    {
+     "text": "here",
+     "url": "https://www.nabe.com/events"
+    },
+    {
+     "text": "digital archives",
+     "url": "https://nabe.com/NABE/NABE/Events/Podcasts.aspx?hkey=b70fe948-ae02-445d-bfe9-00be1c3fdc3d"
+    },
+    {
+     "text": "",
+     "url": "https://www.nabe.com/Shared_Content/Events/Event_Dashboard.aspx?EventKey=BCS1126&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "Register for the Free Webinar \u2192",
+     "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=BCS1126&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "Register for the Free Webinar \u2192",
+     "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=OLK112026&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "Register for the Webinar\u00a0\u2192",
+     "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=PLSVY92826&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "Submit Your Resume + Learn More \u2192",
+     "url": "https://nabe.com/NABE/Events/TEC26/TEC2026.aspx?eb56ef1cf1e3=6#candidates"
+    },
+    {
+     "text": "About the Scholars Program \u2192",
+     "url": "https://nabe.com/Scholars"
+    },
+    {
+     "text": "Register now\u2192",
+     "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=WEBAUG7&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "Watch the webinar recording\u2192",
+     "url": "https://www.nabe.com/NABE/NABE/Events/Podcasts.aspx?hkey=b70fe948-ae02-445d-bfe9-00be1c3fdc3d"
+    },
+    {
+     "text": "About the Offerings\u2192",
+     "url": "https://www.nabe.com/CBE_Schedule"
+    },
+    {
+     "text": "Register \u2192",
+     "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=WEB102126"
+    },
+    {
+     "text": "Register \u2192",
+     "url": "https://nabe.com/NABE/Events/Event_Display.aspx?EventKey=WEB9226&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    },
+    {
+     "text": "Learn More + Register \u2192",
+     "url": "https://nabe.com/NABE/Events/2026-Econ-Careers-Week/ECW2026.aspx"
+    },
+    {
+     "text": "See All Events \u2192",
+     "url": "https://www.nabe.com/Events"
+    },
+    {
+     "text": "Register for the Series \u2192",
+     "url": "https://www.nabe.com/Event.aspx?EventKey=TECWEB2026&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://nabe.com/NABE/Events/Chapter_Events/NABE/Events/NABE_Calendar.aspx?hkey=e18eb1d1-ccec-497b-941d-b763cef71c2a",
+   "status": 200,
+   "final_url": "https://nabe.com/NABE/Events/Chapter_Events/NABE/Events/NABE_Calendar.aspx?hkey=e18eb1d1-ccec-497b-941d-b763cef71c2a",
+   "title": "NABE Chapter Calendar",
+   "dates": 4,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Charlotte Economics Club",
+     "url": "https://charlotteeconclub.org/event/the-holiday-pour/"
+    },
+    {
+     "text": "Charlotte Economics Club",
+     "url": "https://charlotteeconclub.org/event/the-year-ahead-2027-economic-outlook/"
+    },
+    {
+     "text": "Richmond Association for Business Economics",
+     "url": "https://rabe.wildapricot.org/event-6909467"
+    }
+   ],
+   "platform": "wild apricot",
+   "error": ""
+  },
+  {
+   "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=BCS1126&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32",
+   "status": 200,
+   "final_url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=BCS1126&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32",
+   "title": "NABE 3Q26 Business Conditions Survey Webinar",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=OLK112026&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32",
+   "status": 200,
+   "final_url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=OLK112026&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32",
+   "title": "NABE November 2026 Outlook Survey Results Webinar",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=WEB111926&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32",
+   "status": 200,
+   "final_url": "https://www.nabe.com/NABE/Events/Event_Display.aspx?EventKey=WEB111926&WebsiteKey=91b9e16d-e6fe-4f31-a4af-02c194225c32",
+   "title": "Investing Through Uncertainty",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://nabe.com/NABE/Events/Event_List"
+}

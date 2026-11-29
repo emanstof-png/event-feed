@@ -1,0 +1,299 @@
+{
+ "row": "46",
+ "name": "German Marshall Fund of the United States",
+ "seed_url": "https://gmfus.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:25Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 119468b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.gmfus.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.gmfus.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.gmfus.org/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://gmfus.org",
+   "status": 200,
+   "final_url": "https://www.gmfus.org/",
+   "title": "German Marshall Fund of the United States",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.gmfus.org/programs"
+    },
+    {
+     "text": "Global Power Shifts",
+     "url": "https://www.gmfus.org/programs-grants/geostrategy"
+    },
+    {
+     "text": "Indo-Pacific",
+     "url": "https://www.gmfus.org/global-power-shifts/indo-pacific-program"
+    },
+    {
+     "text": "Innovation and Competitiveness",
+     "url": "https://www.gmfus.org/programs/innovation-and-competitiveness"
+    },
+    {
+     "text": "Technology Program",
+     "url": "https://www.gmfus.org/innovation-competitiveness/gmf-technology"
+    },
+    {
+     "text": "External Relations",
+     "url": "https://www.gmfus.org/programs/external-relations"
+    },
+    {
+     "text": "Leadership Programs",
+     "url": "https://www.gmfus.org/leadership-programs"
+    },
+    {
+     "text": "Strategic Convening",
+     "url": "https://www.gmfus.org/events"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.gmfus.org/programs",
+   "status": 200,
+   "final_url": "https://www.gmfus.org/programs",
+   "title": "Programs | German Marshall Fund of the United States",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Global Power Shifts",
+     "url": "https://www.gmfus.org/programs-grants/geostrategy"
+    },
+    {
+     "text": "Indo-Pacific",
+     "url": "https://www.gmfus.org/global-power-shifts/indo-pacific-program"
+    },
+    {
+     "text": "Innovation and Competitiveness",
+     "url": "https://www.gmfus.org/programs/innovation-and-competitiveness"
+    },
+    {
+     "text": "Technology Program",
+     "url": "https://www.gmfus.org/innovation-competitiveness/gmf-technology"
+    },
+    {
+     "text": "External Relations",
+     "url": "https://www.gmfus.org/programs/external-relations"
+    },
+    {
+     "text": "Leadership Programs",
+     "url": "https://www.gmfus.org/leadership-programs"
+    },
+    {
+     "text": "Strategic Convening",
+     "url": "https://www.gmfus.org/events"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.gmfus.org/programs-grants/geostrategy",
+   "status": 200,
+   "final_url": "https://www.gmfus.org/global-power-shifts",
+   "title": "Global Power Shifts | German Marshall Fund of the United States",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.gmfus.org/media/oembed?url=https%3A//youtu.be/77MpAUWnMKI&max_width=0&max_height=0&hash=qkB2aJ17qeRSS2rKkRMXsnpqER1nRdOcBxuGGNqny8E"
+   ],
+   "iframes": [
+    "https://www.gmfus.org/media/oembed?url=https%3A//youtu.be/77MpAUWnMKI&max_width=0&max_height=0&hash=qkB2aJ17qeRSS2rKkRMXsnpqER1nRdOcBxuGGNqny8E"
+   ],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.gmfus.org/programs"
+    },
+    {
+     "text": "Global Power Shifts",
+     "url": "https://www.gmfus.org/programs-grants/geostrategy"
+    },
+    {
+     "text": "Indo-Pacific",
+     "url": "https://www.gmfus.org/global-power-shifts/indo-pacific-program"
+    },
+    {
+     "text": "Innovation and Competitiveness",
+     "url": "https://www.gmfus.org/programs/innovation-and-competitiveness"
+    },
+    {
+     "text": "Technology Program",
+     "url": "https://www.gmfus.org/innovation-competitiveness/gmf-technology"
+    },
+    {
+     "text": "External Relations",
+     "url": "https://www.gmfus.org/programs/external-relations"
+    },
+    {
+     "text": "Leadership Programs",
+     "url": "https://www.gmfus.org/leadership-programs"
+    },
+    {
+     "text": "Strategic Convening",
+     "url": "https://www.gmfus.org/events"
+    },
+    {
+     "text": "View Program Insights",
+     "url": "https://www.gmfus.org/policy-insights?field_program_target_id%5B188%5D=188"
+    },
+    {
+     "text": "Taiwan-US-Europe Policy Program",
+     "url": "https://www.gmfus.org/taiwan-us-europe-policy-program"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.gmfus.org/global-power-shifts/indo-pacific-program",
+   "status": 200,
+   "final_url": "https://www.gmfus.org/global-power-shifts/indo-pacific-program",
+   "title": "Indo-Pacific Program | German Marshall Fund of the United States",
+   "dates": 15,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://china-global.simplecast.com/episodes/development-finance-in-an-era-of-china-competition"
+   ],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.gmfus.org/programs"
+    },
+    {
+     "text": "Global Power Shifts",
+     "url": "https://www.gmfus.org/programs-grants/geostrategy"
+    },
+    {
+     "text": "Innovation and Competitiveness",
+     "url": "https://www.gmfus.org/programs/innovation-and-competitiveness"
+    },
+    {
+     "text": "Technology Program",
+     "url": "https://www.gmfus.org/innovation-competitiveness/gmf-technology"
+    },
+    {
+     "text": "External Relations",
+     "url": "https://www.gmfus.org/programs/external-relations"
+    },
+    {
+     "text": "Leadership Programs",
+     "url": "https://www.gmfus.org/leadership-programs"
+    },
+    {
+     "text": "Strategic Convening",
+     "url": "https://www.gmfus.org/events"
+    },
+    {
+     "text": "View Program Insights",
+     "url": "https://www.gmfus.org/policy-insights?field_program_target_id%5B82%5D=82"
+    },
+    {
+     "text": "Taiwan-US-Europe Policy Program",
+     "url": "https://www.gmfus.org/taiwan-us-europe-policy-program"
+    },
+    {
+     "text": "Virtual Event\n       \n \n \n \n China-Russia Alignment: A Threa",
+     "url": "https://www.gmfus.org/event/china-russia-alignment-threat-europes-security"
+    },
+    {
+     "text": "Exposing the PRC\u2019s Distortion of UN General Assembly Resolut",
+     "url": "https://www.gmfus.org/event/exposing-prcs-distortion-un-general-assembly-resolution-2758-press-its-claim-over-taiwan"
+    },
+    {
+     "text": "Virtual Event\n       \n \n \n \n The EU CHIPS Act and the Potent",
+     "url": "https://www.gmfus.org/event/eu-chips-act-and-potential-eu-taiwan-cooperation-semiconductor-supply-chains-0"
+    },
+    {
+     "text": "Virtual Event\n       \n \n \n \n Sino-Russian Relations and the ",
+     "url": "https://www.gmfus.org/event/sino-russian-relations-and-war-ukraine-new-phase-chinese-policy"
+    },
+    {
+     "text": "All  Events",
+     "url": "https://www.gmfus.org/events?field_event_topics="
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.gmfus.org/programs/innovation-and-competitiveness",
+   "status": 200,
+   "final_url": "https://www.gmfus.org/programs/innovation-and-competitiveness",
+   "title": "Innovation and Competitiveness | German Marshall Fund of the United States",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Programs",
+     "url": "https://www.gmfus.org/programs"
+    },
+    {
+     "text": "Global Power Shifts",
+     "url": "https://www.gmfus.org/programs-grants/geostrategy"
+    },
+    {
+     "text": "Indo-Pacific",
+     "url": "https://www.gmfus.org/global-power-shifts/indo-pacific-program"
+    },
+    {
+     "text": "Technology Program",
+     "url": "https://www.gmfus.org/innovation-competitiveness/gmf-technology"
+    },
+    {
+     "text": "External Relations",
+     "url": "https://www.gmfus.org/programs/external-relations"
+    },
+    {
+     "text": "Leadership Programs",
+     "url": "https://www.gmfus.org/leadership-programs"
+    },
+    {
+     "text": "Strategic Convening",
+     "url": "https://www.gmfus.org/events"
+    },
+    {
+     "text": "View Program Insights",
+     "url": "https://www.gmfus.org/policy-insights?field_program_target_id%5B187%5D=187"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.gmfus.org/global-power-shifts/indo-pacific-program"
+}

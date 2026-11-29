@@ -1,0 +1,554 @@
+{
+ "row": "141",
+ "name": "SAIS Foreign Policy Institute",
+ "seed_url": "https://fpi.sais.jhu.edu/upcoming-events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:28Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132972b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.fpi.sais.jhu.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.fpi.sais.jhu.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  },
+  {
+   "url": "https://www.fpi.sais.jhu.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html xmlns:og=\"http://opengraphprotocol.org/schema/\" xmlns:fb=\"http://www.facebook.com/2008/fbml\" lang=\"en-US\"  >\n  <head>\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <!-- This is Squ"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://fpi.sais.jhu.edu/upcoming-events",
+   "status": 200,
+   "final_url": "https://www.fpi.sais.jhu.edu/upcoming-events",
+   "title": "Upcoming Events \u2014 SAIS Foreign Policy Institute",
+   "dates": 33,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future?format=ical",
+    "https://www.eventbrite.com/e/ukraine-the-frontline-and-the-future-tickets-2002833077650?aff=fpiweb",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/sais-students-go-to-the-nato-summit-takeaways-and-next-steps?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/the-new-cold-war-at-sea?format=ical",
+    "https://www.eventbrite.com/e/the-new-cold-war-at-sea-tickets-2001647412293?aff=fpiweb",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/the-united-states-at-250-institutions-alliances-and-the-future-of-world-order?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/reinventing-liberalism-for-a-postliberal-world?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age?format=ical",
+    "https://www.eventbrite.com/e/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age-tickets-1987135271088?aff=fpi",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/four-years-on-taking-stock-of-the-renewed-russian-invasion-of-ukraine?format=ical",
+    "https://www.eventbrite.com/e/four-years-on-taking-stock-of-the-renewed-russian-invasion-of-ukraine-tickets-1982544501974?aff=fpi",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/howard-french-2026-betty-lou-hummel?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/albania-the-united-states-and-a-tumultuous-world?format=ical",
+    "https://www.eventbrite.com/e/albania-the-united-states-and-a-tumultuous-world-tickets-1980750536174?aff=fpi",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/montenegro-european-integration-in-times-of-geopolitical-turmoil?format=ical",
+    "https://www.eventbrite.com/e/montenegro-european-integration-in-times-of-geopolitical-turmoil-tickets-1981447044449?aff=fpi",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/securing-space-a-plan-of-action-for-the-us?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/china-and-the-global-economic-order?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/serbias-worsening-crisis-is-there-a-way-out?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/the-joint-security-declaration-of-albania-croatia-and-kosovo?format=ical",
+    "https://www.eventbrite.com/e/the-joint-security-declaration-of-albania-croatia-and-kosovo-tickets-1335825151989?aff=cc",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/us-foreign-policy-in-the-post-post-cold-war-world?format=ical",
+    "https://www.eventbrite.com/e/us-foreign-policy-in-the-post-post-cold-war-world-tickets-1320449603309?aff=fpiweb",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/eu-commissioner-albuquerque-the-future-of-finance?format=ical",
+    "https://www.eventbrite.com/e/eu-commissioner-albuquerque-the-future-of-finance-tickets-1318168339989?aff=fpiweb"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/-_Mbfv-hamY?si=71Fq5v8oMW0ec5Rv"
+   ],
+   "event_links": [
+    {
+     "text": "Past Events",
+     "url": "https://www.fpi.sais.jhu.edu/past-events"
+    },
+    {
+     "text": "Folder: \n Events",
+     "url": "https://www.fpi.sais.jhu.edu/events"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Ukraine%3A%20The%20Frontline%20and%20The%20Future&dates=20261019T160000Z/20261019T173000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future?format=ical"
+    },
+    {
+     "text": "Eventbrite page",
+     "url": "https://www.eventbrite.com/e/ukraine-the-frontline-and-the-future-tickets-2002833077650?aff=fpiweb"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/sais-students-go-to-the-nato-summit-takeaways-and-next-steps"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SAIS%20Students%20Go%20to%20the%20NATO%20Summit%3A%20Takeaways%20and%20Next%20Steps&dates=20260930T160000Z/20260930T173000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/sais-students-go-to-the-nato-summit-takeaways-and-next-steps?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-new-cold-war-at-sea"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20New%20Cold%20War%20at%20Sea&dates=20260929T153000Z/20260929T170000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-new-cold-war-at-sea?format=ical"
+    },
+    {
+     "text": "Eventbrite page",
+     "url": "https://www.eventbrite.com/e/the-new-cold-war-at-sea-tickets-2001647412293?aff=fpiweb"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-united-states-at-250-institutions-alliances-and-the-future-of-world-order"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20United%20States%20at%20250%3A%20Institutions%2C%20Alliances%2C%20and%20the%20Future%20of%20World%20Order&dates=20260925T180000Z/20260925T200000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-united-states-at-250-institutions-alliances-and-the-future-of-world-order?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/reinventing-liberalism-for-a-postliberal-world"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Reinventing%20Liberalism%20For%20a%20Postliberal%20World&dates=20260715T220000Z/20260715T233000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/reinventing-liberalism-for-a-postliberal-world?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Mission%20Impossible%3F%20Bipartisan%20Foreign%20Policy%20in%20a%20Hyperpartisan%20Age&dates=20260422T170000Z/20260422T183000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age?format=ical"
+    },
+    {
+     "text": "Mission Impossible?",
+     "url": "https://www.eventbrite.com/e/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age-tickets-1987135271088?aff=fpi"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/four-years-on-taking-stock-of-the-renewed-russian-invasion-of-ukraine"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Four%20Years%20On%3A%20Taking%20Stock%20of%20the%20Renewed%20Russian%20Invasion%20of%20Ukraine&dates=20260216T170000Z/20260216T190000Z"
+    }
+   ],
+   "platform": "squarespace eventbrite",
+   "error": ""
+  },
+  {
+   "url": "https://www.fpi.sais.jhu.edu/",
+   "status": 200,
+   "final_url": "https://www.fpi.sais.jhu.edu/",
+   "title": "SAIS Foreign Policy Institute",
+   "dates": 36,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.fpi.sais.jhu.edu/past-events"
+    },
+    {
+     "text": "Folder: \n Events",
+     "url": "https://www.fpi.sais.jhu.edu/events"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/past-eventss/h9v9x7vpe5n7r6cl8y2w70clccb1xn"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/past-eventss/eu-commissioner-albuquerque-the-future-of-finance"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/past-eventss/sz94psgbrif9b9l6lewx4ju44n7btd"
+    },
+    {
+     "text": "North Africa Initiative",
+     "url": "https://www.fpi.sais.jhu.edu/past-eventss?tag=North+Africa+Initiative"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/past-eventss/gijtcqfbzcjmy9uqkt1yp6cyg1fmqf"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/past-eventss/8zq0pu8gaqeg2tm4ynyhgpz3rwa0f3"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/past-eventss/serbias-crisis-view-from-dissenting-judge"
+    }
+   ],
+   "platform": "squarespace",
+   "error": ""
+  },
+  {
+   "url": "https://www.fpi.sais.jhu.edu/past-events",
+   "status": 200,
+   "final_url": "https://www.fpi.sais.jhu.edu/past-events",
+   "title": "Past Events \u2014 SAIS Foreign Policy Institute",
+   "dates": 90,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events"
+    },
+    {
+     "text": "Folder: \n Events",
+     "url": "https://www.fpi.sais.jhu.edu/events"
+    },
+    {
+     "text": "Oct \n 19",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future"
+    },
+    {
+     "text": "Sep \n 30",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/sais-students-go-to-the-nato-summit-takeaways-and-next-steps"
+    },
+    {
+     "text": "Sep \n 29",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-new-cold-war-at-sea"
+    },
+    {
+     "text": "Sep \n 25",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-united-states-at-250-institutions-alliances-and-the-future-of-world-order"
+    },
+    {
+     "text": "Jul \n 15",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/reinventing-liberalism-for-a-postliberal-world"
+    },
+    {
+     "text": "Apr \n 22",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age"
+    },
+    {
+     "text": "Feb \n 16",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/four-years-on-taking-stock-of-the-renewed-russian-invasion-of-ukraine"
+    },
+    {
+     "text": "Feb \n 11",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/howard-french-2026-betty-lou-hummel"
+    },
+    {
+     "text": "Feb \n 5",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/albania-the-united-states-and-a-tumultuous-world"
+    },
+    {
+     "text": "Feb \n 3",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/montenegro-european-integration-in-times-of-geopolitical-turmoil"
+    },
+    {
+     "text": "Nov \n 17",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/securing-space-a-plan-of-action-for-the-us"
+    },
+    {
+     "text": "Oct \n 16",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/china-and-the-global-economic-order"
+    },
+    {
+     "text": "Sep \n 9",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/serbias-worsening-crisis-is-there-a-way-out"
+    },
+    {
+     "text": "May \n 1",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-joint-security-declaration-of-albania-croatia-and-kosovo"
+    },
+    {
+     "text": "Apr \n 29",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/us-foreign-policy-in-the-post-post-cold-war-world"
+    },
+    {
+     "text": "Apr \n 24",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/eu-commissioner-albuquerque-the-future-of-finance"
+    },
+    {
+     "text": "Apr \n 24",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/russias-strategic-shift-in-north-africa"
+    },
+    {
+     "text": "Apr \n 7",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/hhd7uymympfptvrm4kwu33yw4kh8zq"
+    },
+    {
+     "text": "Apr \n 1",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/navigating-mediterranean-understanding-na-irregular-migration-to-europe"
+    },
+    {
+     "text": "Mar \n 26",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/far-out-cislunar-research-forum"
+    },
+    {
+     "text": "Nov \n 19",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/economic-growth-challenges-in-north-africa-and-the-middle-east-strategic-implications-from-the-2024-world-bank-and-imf-meetings"
+    },
+    {
+     "text": "Nov \n 14",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/an-end-to-the-cbl-crisis-implications-for-libyas-economic-governance"
+    },
+    {
+     "text": "Oct \n 18",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/north-africa-in-chinas-strategic-thinking"
+    }
+   ],
+   "platform": "squarespace eventbrite",
+   "error": ""
+  },
+  {
+   "url": "https://www.fpi.sais.jhu.edu/events",
+   "status": 200,
+   "final_url": "https://www.fpi.sais.jhu.edu/upcoming-events",
+   "title": "Upcoming Events \u2014 SAIS Foreign Policy Institute",
+   "dates": 33,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future?format=ical",
+    "https://www.eventbrite.com/e/ukraine-the-frontline-and-the-future-tickets-2002833077650?aff=fpiweb",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/sais-students-go-to-the-nato-summit-takeaways-and-next-steps?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/the-new-cold-war-at-sea?format=ical",
+    "https://www.eventbrite.com/e/the-new-cold-war-at-sea-tickets-2001647412293?aff=fpiweb",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/the-united-states-at-250-institutions-alliances-and-the-future-of-world-order?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/reinventing-liberalism-for-a-postliberal-world?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age?format=ical",
+    "https://www.eventbrite.com/e/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age-tickets-1987135271088?aff=fpi",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/four-years-on-taking-stock-of-the-renewed-russian-invasion-of-ukraine?format=ical",
+    "https://www.eventbrite.com/e/four-years-on-taking-stock-of-the-renewed-russian-invasion-of-ukraine-tickets-1982544501974?aff=fpi",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/howard-french-2026-betty-lou-hummel?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/albania-the-united-states-and-a-tumultuous-world?format=ical",
+    "https://www.eventbrite.com/e/albania-the-united-states-and-a-tumultuous-world-tickets-1980750536174?aff=fpi",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/montenegro-european-integration-in-times-of-geopolitical-turmoil?format=ical",
+    "https://www.eventbrite.com/e/montenegro-european-integration-in-times-of-geopolitical-turmoil-tickets-1981447044449?aff=fpi",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/securing-space-a-plan-of-action-for-the-us?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/china-and-the-global-economic-order?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/serbias-worsening-crisis-is-there-a-way-out?format=ical",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/the-joint-security-declaration-of-albania-croatia-and-kosovo?format=ical",
+    "https://www.eventbrite.com/e/the-joint-security-declaration-of-albania-croatia-and-kosovo-tickets-1335825151989?aff=cc",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/us-foreign-policy-in-the-post-post-cold-war-world?format=ical",
+    "https://www.eventbrite.com/e/us-foreign-policy-in-the-post-post-cold-war-world-tickets-1320449603309?aff=fpiweb",
+    "https://www.fpi.sais.jhu.edu/upcoming-events/eu-commissioner-albuquerque-the-future-of-finance?format=ical",
+    "https://www.eventbrite.com/e/eu-commissioner-albuquerque-the-future-of-finance-tickets-1318168339989?aff=fpiweb"
+   ],
+   "iframes": [
+    "https://www.youtube.com/embed/-_Mbfv-hamY?si=71Fq5v8oMW0ec5Rv"
+   ],
+   "event_links": [
+    {
+     "text": "Past Events",
+     "url": "https://www.fpi.sais.jhu.edu/past-events"
+    },
+    {
+     "text": "Folder: \n Events",
+     "url": "https://www.fpi.sais.jhu.edu/events"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Ukraine%3A%20The%20Frontline%20and%20The%20Future&dates=20261019T160000Z/20261019T173000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future?format=ical"
+    },
+    {
+     "text": "Eventbrite page",
+     "url": "https://www.eventbrite.com/e/ukraine-the-frontline-and-the-future-tickets-2002833077650?aff=fpiweb"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/sais-students-go-to-the-nato-summit-takeaways-and-next-steps"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=SAIS%20Students%20Go%20to%20the%20NATO%20Summit%3A%20Takeaways%20and%20Next%20Steps&dates=20260930T160000Z/20260930T173000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/sais-students-go-to-the-nato-summit-takeaways-and-next-steps?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-new-cold-war-at-sea"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20New%20Cold%20War%20at%20Sea&dates=20260929T153000Z/20260929T170000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-new-cold-war-at-sea?format=ical"
+    },
+    {
+     "text": "Eventbrite page",
+     "url": "https://www.eventbrite.com/e/the-new-cold-war-at-sea-tickets-2001647412293?aff=fpiweb"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-united-states-at-250-institutions-alliances-and-the-future-of-world-order"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=The%20United%20States%20at%20250%3A%20Institutions%2C%20Alliances%2C%20and%20the%20Future%20of%20World%20Order&dates=20260925T180000Z/20260925T200000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/the-united-states-at-250-institutions-alliances-and-the-future-of-world-order?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/reinventing-liberalism-for-a-postliberal-world"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Reinventing%20Liberalism%20For%20a%20Postliberal%20World&dates=20260715T220000Z/20260715T233000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/reinventing-liberalism-for-a-postliberal-world?format=ical"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Mission%20Impossible%3F%20Bipartisan%20Foreign%20Policy%20in%20a%20Hyperpartisan%20Age&dates=20260422T170000Z/20260422T183000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age?format=ical"
+    },
+    {
+     "text": "Mission Impossible?",
+     "url": "https://www.eventbrite.com/e/mission-impossible-bipartisan-foreign-policy-in-a-hyperpartisan-age-tickets-1987135271088?aff=fpi"
+    },
+    {
+     "text": "",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/four-years-on-taking-stock-of-the-renewed-russian-invasion-of-ukraine"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Four%20Years%20On%3A%20Taking%20Stock%20of%20the%20Renewed%20Russian%20Invasion%20of%20Ukraine&dates=20260216T170000Z/20260216T190000Z"
+    }
+   ],
+   "platform": "squarespace eventbrite",
+   "error": ""
+  },
+  {
+   "url": "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future",
+   "status": 200,
+   "final_url": "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future",
+   "title": "Ukraine: The Frontline and The Future \u2014 SAIS Foreign Policy Institute",
+   "dates": 2,
+   "jsonld": 1,
+   "jsonld_samples": [
+    {
+     "name": "Ukraine: The Frontline and The Future \u2014 SAIS Foreign Policy Institute",
+     "start": "2026-10-19T12:00:00-0400",
+     "url": null
+    }
+   ],
+   "hints": [
+    "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future?format=ical",
+    "https://www.eventbrite.com/e/ukraine-the-frontline-and-the-future-tickets-2002833077650?aff=fpiweb"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events"
+    },
+    {
+     "text": "Past Events",
+     "url": "https://www.fpi.sais.jhu.edu/past-events"
+    },
+    {
+     "text": "Folder: \n Events",
+     "url": "https://www.fpi.sais.jhu.edu/events"
+    },
+    {
+     "text": "Google Calendar",
+     "url": "http://www.google.com/calendar/event?action=TEMPLATE&text=Ukraine%3A%20The%20Frontline%20and%20The%20Future&dates=20261019T160000Z/20261019T173000Z"
+    },
+    {
+     "text": "ICS",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future?format=ical"
+    },
+    {
+     "text": "Eventbrite page",
+     "url": "https://www.eventbrite.com/e/ukraine-the-frontline-and-the-future-tickets-2002833077650?aff=fpiweb"
+    },
+    {
+     "text": "Previous \n Previous \n September 30 \n SAIS Students Go to the",
+     "url": "https://www.fpi.sais.jhu.edu/upcoming-events/sais-students-go-to-the-nato-summit-takeaways-and-next-steps"
+    }
+   ],
+   "platform": "squarespace eventbrite",
+   "error": ""
+  },
+  {
+   "url": "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future?format=ical",
+   "status": 200,
+   "final_url": "https://www.fpi.sais.jhu.edu/upcoming-events/ukraine-the-frontline-and-the-future?format=ical",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "squarespace",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.fpi.sais.jhu.edu/past-events"
+}

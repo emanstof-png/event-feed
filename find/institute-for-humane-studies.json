@@ -1,0 +1,218 @@
+{
+ "row": "101",
+ "name": "Institute for Humane Studies",
+ "seed_url": "https://theihs.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:02Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118200b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://theihs.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://theihs.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html  lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Events | Institute for Humane Studies</title><script src=\"https://static.cdn.prismic.io/prismic.js?new=true&repo=ihs-public-site\" async defer crossorigin=\"anonymous\""
+  },
+  {
+   "url": "https://theihs.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html  lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Institute for Humane Studies</title><script src=\"https://static.cdn.prismic.io/prismic.js?new=true&repo=ihs-public-site\" async defer crossorigin=\"anonymous\" data-hid"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://theihs.org/events",
+   "status": 200,
+   "final_url": "https://theihs.org/events",
+   "title": "Events | Institute for Humane Studies",
+   "dates": 14,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://theihs.org/feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Fri, Dec 4, 2026 \u2013 Sat, Dec 5, 2026 Stanford, CA Technology ",
+     "url": "https://theihs.org/events/technology-and-authoritarianism-a-graduate-papers-workshop"
+    },
+    {
+     "text": "Thu, Dec 10, 2026 \u2013 Fri, Dec 11, 2026 Columbus, OH Self-Gove",
+     "url": "https://theihs.org/events/self-governance-pluralism-and-cultural-change-a-graduate-papers-workshop"
+    },
+    {
+     "text": "Fri, Jan 29, 2027 \u00b7 5:00 PM \u2013 9:30 PM Zoom Immigration Enfor",
+     "url": "https://theihs.org/events/immigration-enforcement-and-the-workforce-a-proposals-workshop"
+    },
+    {
+     "text": "Fri, Mar 19, 2027 \u2013 Sat, Mar 20, 2027 Chicago, IL Transporta",
+     "url": "https://theihs.org/events/transportation-policy-for-a-mobile-future-a-graduate-papers-workshop"
+    },
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events#calendar"
+    },
+    {
+     "text": "Donor Events",
+     "url": "https://theihs.org/events?filter=Donor#calendar"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://theihs.org/",
+   "status": 200,
+   "final_url": "https://theihs.org/",
+   "title": "Institute for Humane Studies",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://theihs.org/feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events"
+    },
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events#calendar"
+    },
+    {
+     "text": "Donor Events",
+     "url": "https://theihs.org/events?filter=Donor#calendar"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://theihs.org/events/technology-and-authoritarianism-a-graduate-papers-workshop",
+   "status": 200,
+   "final_url": "https://theihs.org/events/technology-and-authoritarianism-a-graduate-papers-workshop",
+   "title": "Technology and Authoritarianism: A Graduate Papers Workshop | Institute for Humane Studies",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://theihs.org/feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events"
+    },
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events#calendar"
+    },
+    {
+     "text": "Donor Events",
+     "url": "https://theihs.org/events?filter=Donor#calendar"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://theihs.org/events/self-governance-pluralism-and-cultural-change-a-graduate-papers-workshop",
+   "status": 200,
+   "final_url": "https://theihs.org/events/self-governance-pluralism-and-cultural-change-a-graduate-papers-workshop",
+   "title": "Self-Governance, Pluralism, and Cultural Change: A Graduate Papers Workshop | Institute for Humane Studies",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://theihs.org/feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events"
+    },
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events#calendar"
+    },
+    {
+     "text": "Donor Events",
+     "url": "https://theihs.org/events?filter=Donor#calendar"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://theihs.org/events/immigration-enforcement-and-the-workforce-a-proposals-workshop",
+   "status": 200,
+   "final_url": "https://theihs.org/events/immigration-enforcement-and-the-workforce-a-proposals-workshop",
+   "title": "Immigration Enforcement and the Workforce: A Proposals Workshop | Institute for Humane Studies",
+   "dates": 2,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://theihs.org/feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events"
+    },
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events#calendar"
+    },
+    {
+     "text": "Donor Events",
+     "url": "https://theihs.org/events?filter=Donor#calendar"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  },
+  {
+   "url": "https://theihs.org/events/transportation-policy-for-a-mobile-future-a-graduate-papers-workshop",
+   "status": 200,
+   "final_url": "https://theihs.org/events/transportation-policy-for-a-mobile-future-a-graduate-papers-workshop",
+   "title": "Transportation Policy for a Mobile Future: A Graduate Papers Workshop | Institute for Humane Studies",
+   "dates": 5,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://theihs.org/feed.xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events"
+    },
+    {
+     "text": "Events",
+     "url": "https://theihs.org/events#calendar"
+    },
+    {
+     "text": "Donor Events",
+     "url": "https://theihs.org/events?filter=Donor#calendar"
+    }
+   ],
+   "platform": "hubspot",
+   "error": ""
+  }
+ ],
+ "best_page": "https://theihs.org/events"
+}

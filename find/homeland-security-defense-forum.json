@@ -1,0 +1,61 @@
+{
+ "row": "50",
+ "name": "Homeland Security & Defense Forum",
+ "seed_url": "https://hsdf.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-28 23:28Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 132584b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://hsdf.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fwp-json%2Ftribe%2Fevents%2Fv1%2Fevents%3Fper_page%3D10&y=ipc:3.42.157.126:1795908493.446\"></meta></head></html><script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js/"
+  },
+  {
+   "url": "https://hsdf.org/events/?ical=1",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fevents%2F%3Fical%3D1&y=ipc:3.42.157.126:1795908493.582\"></meta></head></html><script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301"
+  },
+  {
+   "url": "https://hsdf.org/?ical=1",
+   "status": 202,
+   "events": 0,
+   "head": "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2F%3Fical%3D1&y=ipc:3.42.157.126:1795908493.958\"></meta></head></html><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.create"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://hsdf.org/events",
+   "status": 202,
+   "final_url": "https://hsdf.org/events",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://hsdf.org/",
+   "status": 202,
+   "final_url": "https://hsdf.org/",
+   "title": "",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://hsdf.org/events"
+}

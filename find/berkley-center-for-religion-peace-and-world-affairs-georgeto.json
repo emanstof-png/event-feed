@@ -1,0 +1,327 @@
+{
+ "row": "147",
+ "name": "Berkley Center for Religion, Peace and World Affairs (Georgetown)",
+ "seed_url": "https://berkleycenter.georgetown.edu",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:32Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 129684b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://berkleycenter.georgetown.edu/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://berkleycenter.georgetown.edu/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n  <title>\n    Events\n  </title>\n  \n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"/>\n  \n    <meta name=\"author\" content=\"Berkley Center fo"
+  },
+  {
+   "url": "https://berkleycenter.georgetown.edu/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\n<html lang=\"en\" dir=\"ltr\">\n<head>\n  <title>\n    Berkley Center for Religion, Peace and World Affairs\n  </title>\n  \n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"/>\n  \n    "
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://berkleycenter.georgetown.edu",
+   "status": 200,
+   "final_url": "https://berkleycenter.georgetown.edu/",
+   "title": "Berkley Center for Religion, Peace and World Affairs",
+   "dates": 6,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Advancing Interreligious and Intercultural Dialogue",
+     "url": "https://berkleycenter.georgetown.edu/programs/advancing-interreligious-and-intercultural-dialogue"
+    },
+    {
+     "text": "Linking the Worlds of Religion and Global Development",
+     "url": "https://berkleycenter.georgetown.edu/programs/linking-the-worlds-of-religion-and-global-development"
+    },
+    {
+     "text": "Supporting a Positive Role for Faith in Diplomacy and Politi",
+     "url": "https://berkleycenter.georgetown.edu/programs/supporting-a-positive-role-for-faith-in-diplomacy-and-politics"
+    },
+    {
+     "text": "Understanding the Catholic Church\u2019s Evolving Role in World A",
+     "url": "https://berkleycenter.georgetown.edu/programs/understanding-the-catholic-church-s-evolving-role-in-world-affairs"
+    },
+    {
+     "text": "Advancing Dialogue across Difference in Education",
+     "url": "https://berkleycenter.georgetown.edu/programs/advancing-dialogue-across-difference-in-education"
+    },
+    {
+     "text": "Events",
+     "url": "https://berkleycenter.georgetown.edu/events"
+    },
+    {
+     "text": "IAJU Global Citizenship  Fellows Program",
+     "url": "https://berkleycenter.georgetown.edu/projects/iaju-global-citizenship-fellows-program"
+    },
+    {
+     "text": "Coming Home to the Mother: The Waymarks Toward Reunion Capst",
+     "url": "https://berkleycenter.georgetown.edu/events/coming-home-to-the-mother-the-waymarks-toward-reunion-capstone"
+    },
+    {
+     "text": "Join Us at the Table: A Conversation Across Political Divide",
+     "url": "https://berkleycenter.georgetown.edu/events/join-us-at-the-table-a-conversation-across-political-divides-and-spiritual-traditions"
+    },
+    {
+     "text": "The New Geopolitics of Religion: Sacred Statecraft and World",
+     "url": "https://berkleycenter.georgetown.edu/events/the-new-geopolitics-of-religion-sacred-statecraft-and-world-orders"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://berkleycenter.georgetown.edu/programs/advancing-interreligious-and-intercultural-dialogue",
+   "status": 200,
+   "final_url": "https://berkleycenter.georgetown.edu/programs/advancing-interreligious-and-intercultural-dialogue",
+   "title": "Advancing Interreligious and Intercultural Dialogue",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Advancing Interreligious and Intercultural Dialogue",
+     "url": "https://berkleycenter.georgetown.edu/programs/advancing-interreligious-and-intercultural-dialogue"
+    },
+    {
+     "text": "Linking the Worlds of Religion and Global Development",
+     "url": "https://berkleycenter.georgetown.edu/programs/linking-the-worlds-of-religion-and-global-development"
+    },
+    {
+     "text": "Supporting a Positive Role for Faith in Diplomacy and Politi",
+     "url": "https://berkleycenter.georgetown.edu/programs/supporting-a-positive-role-for-faith-in-diplomacy-and-politics"
+    },
+    {
+     "text": "Understanding the Catholic Church\u2019s Evolving Role in World A",
+     "url": "https://berkleycenter.georgetown.edu/programs/understanding-the-catholic-church-s-evolving-role-in-world-affairs"
+    },
+    {
+     "text": "Advancing Dialogue across Difference in Education",
+     "url": "https://berkleycenter.georgetown.edu/programs/advancing-dialogue-across-difference-in-education"
+    },
+    {
+     "text": "Events",
+     "url": "https://berkleycenter.georgetown.edu/events"
+    },
+    {
+     "text": "IAJU Global Citizenship  Fellows Program",
+     "url": "https://berkleycenter.georgetown.edu/projects/iaju-global-citizenship-fellows-program"
+    },
+    {
+     "text": "Faith and Culture Series",
+     "url": "https://berkleycenter.georgetown.edu/projects/faith-and-culture-series"
+    },
+    {
+     "text": "Nostra Aetate Lecture Series",
+     "url": "https://berkleycenter.georgetown.edu/projects/nostra-aetate-lecture-series"
+    },
+    {
+     "text": "Buddhism and Science Lecture Series",
+     "url": "https://berkleycenter.georgetown.edu/projects/buddhism-and-science-lecture-series"
+    },
+    {
+     "text": "Religion and Religions Seminar Series",
+     "url": "https://berkleycenter.georgetown.edu/projects/religion-and-religions-seminar-series"
+    },
+    {
+     "text": "Coming Home to the Mother: The Waymarks Toward Reunion Capst",
+     "url": "https://berkleycenter.georgetown.edu/events/coming-home-to-the-mother-the-waymarks-toward-reunion-capstone"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://berkleycenter.georgetown.edu/programs/linking-the-worlds-of-religion-and-global-development",
+   "status": 200,
+   "final_url": "https://berkleycenter.georgetown.edu/programs/linking-the-worlds-of-religion-and-global-development",
+   "title": "Linking the Worlds of Religion and Global Development",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Advancing Interreligious and Intercultural Dialogue",
+     "url": "https://berkleycenter.georgetown.edu/programs/advancing-interreligious-and-intercultural-dialogue"
+    },
+    {
+     "text": "Linking the Worlds of Religion and Global Development",
+     "url": "https://berkleycenter.georgetown.edu/programs/linking-the-worlds-of-religion-and-global-development"
+    },
+    {
+     "text": "Supporting a Positive Role for Faith in Diplomacy and Politi",
+     "url": "https://berkleycenter.georgetown.edu/programs/supporting-a-positive-role-for-faith-in-diplomacy-and-politics"
+    },
+    {
+     "text": "Understanding the Catholic Church\u2019s Evolving Role in World A",
+     "url": "https://berkleycenter.georgetown.edu/programs/understanding-the-catholic-church-s-evolving-role-in-world-affairs"
+    },
+    {
+     "text": "Advancing Dialogue across Difference in Education",
+     "url": "https://berkleycenter.georgetown.edu/programs/advancing-dialogue-across-difference-in-education"
+    },
+    {
+     "text": "Events",
+     "url": "https://berkleycenter.georgetown.edu/events"
+    },
+    {
+     "text": "IAJU Global Citizenship  Fellows Program",
+     "url": "https://berkleycenter.georgetown.edu/projects/iaju-global-citizenship-fellows-program"
+    },
+    {
+     "text": "interview series",
+     "url": "https://berkleycenter.georgetown.edu/projects/practitioners-and-faith-inspired-development-interview-series"
+    },
+    {
+     "text": "Anthropology of Religion and Gender Lecture Series",
+     "url": "https://berkleycenter.georgetown.edu/projects/anthropology-of-religion-and-gender-lecture-series"
+    },
+    {
+     "text": "Anthropology of Religion and the Economy Lecture Series",
+     "url": "https://berkleycenter.georgetown.edu/projects/anthropology-of-religion-and-the-economy-lecture-series"
+    },
+    {
+     "text": "Safety, Agency, and Belonging",
+     "url": "https://berkleycenter.georgetown.edu/events/safety-agency-and-belonging"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://berkleycenter.georgetown.edu/programs/supporting-a-positive-role-for-faith-in-diplomacy-and-politics",
+   "status": 200,
+   "final_url": "https://berkleycenter.georgetown.edu/programs/supporting-a-positive-role-for-faith-in-diplomacy-and-politics",
+   "title": "Supporting a Positive Role for Faith in Diplomacy and Politics",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Advancing Interreligious and Intercultural Dialogue",
+     "url": "https://berkleycenter.georgetown.edu/programs/advancing-interreligious-and-intercultural-dialogue"
+    },
+    {
+     "text": "Linking the Worlds of Religion and Global Development",
+     "url": "https://berkleycenter.georgetown.edu/programs/linking-the-worlds-of-religion-and-global-development"
+    },
+    {
+     "text": "Supporting a Positive Role for Faith in Diplomacy and Politi",
+     "url": "https://berkleycenter.georgetown.edu/programs/supporting-a-positive-role-for-faith-in-diplomacy-and-politics"
+    },
+    {
+     "text": "Understanding the Catholic Church\u2019s Evolving Role in World A",
+     "url": "https://berkleycenter.georgetown.edu/programs/understanding-the-catholic-church-s-evolving-role-in-world-affairs"
+    },
+    {
+     "text": "Advancing Dialogue across Difference in Education",
+     "url": "https://berkleycenter.georgetown.edu/programs/advancing-dialogue-across-difference-in-education"
+    },
+    {
+     "text": "Events",
+     "url": "https://berkleycenter.georgetown.edu/events"
+    },
+    {
+     "text": "IAJU Global Citizenship  Fellows Program",
+     "url": "https://berkleycenter.georgetown.edu/projects/iaju-global-citizenship-fellows-program"
+    },
+    {
+     "text": "Religious Freedom Project",
+     "url": "https://berkleycenter.georgetown.edu/programs/religious-freedom-project"
+    },
+    {
+     "text": "government outreach programs",
+     "url": "https://berkleycenter.georgetown.edu/projects/government-outreach"
+    },
+    {
+     "text": "Religion and the Future of Global Engagement",
+     "url": "https://berkleycenter.georgetown.edu/programs/religion-and-the-future-of-global-engagement"
+    },
+    {
+     "text": "Religion and Global Affairs Event Series",
+     "url": "https://berkleycenter.georgetown.edu/projects/religion-and-global-affairs-event-series"
+    },
+    {
+     "text": "Religion, Identity, and Race Lecture Series",
+     "url": "https://berkleycenter.georgetown.edu/projects/religion-identity-and-race-lecture-series"
+    },
+    {
+     "text": "The New Geopolitics of Religion: Sacred Statecraft and World",
+     "url": "https://berkleycenter.georgetown.edu/events/the-new-geopolitics-of-religion-sacred-statecraft-and-world-orders"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://berkleycenter.georgetown.edu/programs/understanding-the-catholic-church-s-evolving-role-in-world-affairs",
+   "status": 200,
+   "final_url": "https://berkleycenter.georgetown.edu/programs/understanding-the-catholic-church-s-evolving-role-in-world-affairs",
+   "title": "Understanding the Catholic Church\u2019s Evolving Role in World Affairs",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Advancing Interreligious and Intercultural Dialogue",
+     "url": "https://berkleycenter.georgetown.edu/programs/advancing-interreligious-and-intercultural-dialogue"
+    },
+    {
+     "text": "Linking the Worlds of Religion and Global Development",
+     "url": "https://berkleycenter.georgetown.edu/programs/linking-the-worlds-of-religion-and-global-development"
+    },
+    {
+     "text": "Supporting a Positive Role for Faith in Diplomacy and Politi",
+     "url": "https://berkleycenter.georgetown.edu/programs/supporting-a-positive-role-for-faith-in-diplomacy-and-politics"
+    },
+    {
+     "text": "Understanding the Catholic Church\u2019s Evolving Role in World A",
+     "url": "https://berkleycenter.georgetown.edu/programs/understanding-the-catholic-church-s-evolving-role-in-world-affairs"
+    },
+    {
+     "text": "Advancing Dialogue across Difference in Education",
+     "url": "https://berkleycenter.georgetown.edu/programs/advancing-dialogue-across-difference-in-education"
+    },
+    {
+     "text": "Events",
+     "url": "https://berkleycenter.georgetown.edu/events"
+    },
+    {
+     "text": "IAJU Global Citizenship  Fellows Program",
+     "url": "https://berkleycenter.georgetown.edu/projects/iaju-global-citizenship-fellows-program"
+    },
+    {
+     "text": "Faith and Culture Series",
+     "url": "https://berkleycenter.georgetown.edu/projects/faith-and-culture-series"
+    },
+    {
+     "text": "Keeping the Humanities Magnificent in the Age of AI",
+     "url": "https://berkleycenter.georgetown.edu/events/keeping-the-humanities-magnificent-in-the-age-of-ai"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://berkleycenter.georgetown.edu"
+}

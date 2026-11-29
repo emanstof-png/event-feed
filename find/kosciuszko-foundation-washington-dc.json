@@ -1,0 +1,337 @@
+{
+ "row": "155",
+ "name": "Kosciuszko Foundation (Washington DC)",
+ "seed_url": "https://thekf.org/event",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:37Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 115145b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://thekf.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://thekf.org/events/?ical=1",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://thekf.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!doctype html>\r\n<html lang=\"en-US\" prefix=\"og: https://ogp.me/ns#\">\r\n\r\n<head>\r\n\t<meta charset=\"UTF-8\">\r\n\r\n\t<title data-head-title>The Kosciuszko Foundation</title>\r\n\t<meta name=\"Copyright\" content=\"Copyright &copy; The Kosciuszko Foundation 2026. All Rights Reserved.\">\r\n\t<meta name=\"viewport\" conte"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://thekf.org/event",
+   "status": 200,
+   "final_url": "https://thekf.org/event/",
+   "title": "Kosciuszko Foundation Events | Concerts, Lectures & Cultural Programs",
+   "dates": 103,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://thekf.org/feed/",
+    "https://thekf.org/comments/feed/",
+    "https://thekf.org/event/feed/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Local, Washington DC \n \n \n 04/01/2027 6:00 PM \n Save the Dat",
+     "url": "https://thekf.org/event/save-the-dates-the-4th-edition-of-the-kf-washington-dc-polish-film-festival-returns-april-1-4-2027/"
+    },
+    {
+     "text": "Washington DC \n Live Music, Polish Diaspora \n \n 12/19/2026 5",
+     "url": "https://thekf.org/event/traditional-singalong-of-polish-and-american-christmas-carols-at-the-kf-washington-dc/"
+    },
+    {
+     "text": "Washington DC \n Lecture \n \n 12/11/2026 6:00 PM \n 911 Medical",
+     "url": "https://thekf.org/event/911-medical-emergencies-know-when-to-call-a-presentation-at-kfdc-by-robert-trzepizur-paramedic/"
+    },
+    {
+     "text": "Washington DC \n Literature, Talks \n \n 12/05/2026 5:00 PM \n A",
+     "url": "https://thekf.org/event/an-evening-with-ivan-cox-the-author-of-blood-pudding-confessions-of-an-immigrant-boy-pittsburgh-1920/"
+    },
+    {
+     "text": "New York \n Talks \n \n 11/18/2026 7:30 PM \n Europe\u2019s New Front",
+     "url": "https://thekf.org/event/europes-new-frontline-poland-hybrid-threats-and-the-future-of-transatlantic-security-a-talk/"
+    },
+    {
+     "text": "Local, Washington DC \n Live Music \n \n 11/14/2026 5:00 PM \n B",
+     "url": "https://thekf.org/event/between-folk-magic-and-sonorism-the-kf-washington-dc-next-gen-event/"
+    },
+    {
+     "text": "Washington DC \n Film, Live Music, Talks \n \n 11/09/2026 7:00 ",
+     "url": "https://thekf.org/event/singing-up-the-past-an-evening-with-film-conversation-and-music-at-the-edcjcc-in-washington-dc/"
+    },
+    {
+     "text": "New York \n Live Music \n \n 11/08/2026 5:00 PM \n Final Round o",
+     "url": "https://thekf.org/event/10781/"
+    },
+    {
+     "text": "Washington DC \n Talks \n \n 11/05/2026 6:00 PM \n The Polish Li",
+     "url": "https://thekf.org/event/the-polish-library-in-washington-dc-presents-how-do-we-build-a-just-society-in-times-of-change/"
+    },
+    {
+     "text": "Washington DC \n Special Events, Talks \n \n 10/30/2026 6:30 PM",
+     "url": "https://thekf.org/event/america-250-recognition-of-polish-heroes-of-the-american-revolution-a-reception-at-kf-washington-dc/"
+    },
+    {
+     "text": "Chicago \n Polish Diaspora \n \n 10/30/2026 6:00 PM \n Tadeusz K",
+     "url": "https://thekf.org/event/tadeusz-kosciuszkos-imieniny-name-day-celebration-by-the-kf-chicago-chapter/"
+    },
+    {
+     "text": "Washington DC \n Literature, Talks \n \n 10/29/2026 6:30 PM \n M",
+     "url": "https://thekf.org/event/meeting-with-patrycja-dolowy-author-of-back-before-you-wake-at-the-kf-washington-dc/"
+    },
+    {
+     "text": "Florida, Local \n Live Music \n \n 10/25/2026 5:00 PM \n Chopin,",
+     "url": "https://thekf.org/event/chopin-champagne-chocolate-tribute-to-polands-musical-legacy-reception-candlelight-concert-by-the-kf-florida-chapter/"
+    },
+    {
+     "text": "Local, New York \n History, Polish Diaspora, Polish Roots, Sp",
+     "url": "https://thekf.org/event/1926-the-polish-declarations-of-admiration-and-friendship-for-the-united-states-panel-discussion/"
+    },
+    {
+     "text": "Local, Washington DC \n Lecture \n \n 10/17/2026 5:00 PM \n The ",
+     "url": "https://thekf.org/event/the-enigma-of-post-covid-syndrome-a-lecture-by-dr-marek-maria-pienkowski-at-kfdc/"
+    },
+    {
+     "text": "Local, New York \n Kids' event, Polish Diaspora \n \n 10/10/202",
+     "url": "https://thekf.org/event/the-islands-of-bergamuty-a-musical-poetry-adventure-by-the-polish-theater-institute-in-the-usa/"
+    },
+    {
+     "text": "Local, New York \n Talks, Visual arts \n \n 10/07/2026 7:30 PM ",
+     "url": "https://thekf.org/event/artist-talk-with-marianna-stuhr/"
+    },
+    {
+     "text": "Webinar \n \n 10/07/2026 12:00 PM \n The KF Exchange to the US ",
+     "url": "https://thekf.org/event/the-kf-exchange-to-the-us-program-info-webinar/"
+    },
+    {
+     "text": "Local, New York \n Visual arts \n \n 10/06/2026 7:00 PM \n Exhib",
+     "url": "https://thekf.org/event/exhibition-opening-marianna-stuhr-in-betweenness-landscapes-of-suspension/"
+    },
+    {
+     "text": "Local, New England \n Film \n \n 10/04/2026 2:00 PM \n The 2026 ",
+     "url": "https://thekf.org/event/the-2026-annual-polish-film-festival-by-the-kf-new-england-chapter/"
+    },
+    {
+     "text": "Local, New York \n Live Music \n \n 10/01/2026 7:30 PM \n Recita",
+     "url": "https://thekf.org/event/recital-the-kosciuszko-triad-music-of-poland-america-and-france/"
+    },
+    {
+     "text": "Local, Washington DC \n Live Music \n \n 09/19/2026 5:00 PM \n C",
+     "url": "https://thekf.org/event/chopin-meets-jazz-three-brians-in-concert-at-the-kf-washington-dc/"
+    },
+    {
+     "text": "Washington DC \n Lecture \n \n 08/27/2026 6:30 PM \n Women\u2019s Hea",
+     "url": "https://thekf.org/event/womens-health-through-the-years/"
+    },
+    {
+     "text": "History, Lecture, Talks \n \n 08/17/2026 6:00 PM \n Guardians o",
+     "url": "https://thekf.org/event/guardians-of-heritage-diaspora-communities-in-the-us-and-the-meaning-of-citizenship/"
+    },
+    {
+     "text": "Washington DC \n Live Music \n \n 08/08/2026 1:00 PM \n Semifina",
+     "url": "https://thekf.org/event/semifinals-of-the-2026-wipac-piano-competition/"
+    }
+   ],
+   "platform": " [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://thekf.org/",
+   "status": 200,
+   "final_url": "https://thekf.org/",
+   "title": "The Kosciuszko Foundation",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://thekf.org/feed/",
+    "https://thekf.org/comments/feed/",
+    "https://thekf.org/homepage/feed/",
+    "https://thekf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekf.org%2F",
+    "https://thekf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekf.org%2F&format=xml",
+    "https://thekf.org/wp-json/wp/v2/pages/2"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://thekf.org/event/"
+    },
+    {
+     "text": "2027/2028 Exchange Program to the U.S. \u2013 Applications Now Op",
+     "url": "https://thekf.org/scholarship/exchange-program-to-the-us-grants-and-fellowships/"
+    },
+    {
+     "text": "2027/2028 KF Exchange Programs to Poland Are Open.  Apply No",
+     "url": "https://thekf.org/2027-2028-kf-exchange-programs-to-poland-are-open-apply-for-your-scholarship-now/"
+    },
+    {
+     "text": "Volunteer Program",
+     "url": "https://thekf.org/about-us/volunteer-program/"
+    }
+   ],
+   "platform": " [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://thekf.org/event/save-the-dates-the-4th-edition-of-the-kf-washington-dc-polish-film-festival-returns-april-1-4-2027/",
+   "status": 200,
+   "final_url": "https://thekf.org/event/save-the-dates-the-4th-edition-of-the-kf-washington-dc-polish-film-festival-returns-april-1-4-2027/",
+   "title": "Save The Dates! The 4th Edition Of The KF Washington DC Polish Film Festival Returns April 1\u20134, 2027 | The Kosciuszko Fo",
+   "dates": 12,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://thekf.org/feed/",
+    "https://thekf.org/comments/feed/",
+    "https://thekf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekf.org%2Fevent%2Fsave-the-dates-the-4th-edition-of-the-kf-washington-dc-polish-film-festival-returns-april-1-4-2027%2F",
+    "https://thekf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekf.org%2Fevent%2Fsave-the-dates-the-4th-edition-of-the-kf-washington-dc-polish-film-festival-returns-april-1-4-2027%2F&format=xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://thekf.org/event/"
+    },
+    {
+     "text": "11/18/2026 \n 2027/2028 KF Exchange Programs to Poland Are Op",
+     "url": "https://thekf.org/2027-2028-kf-exchange-programs-to-poland-are-open-apply-for-your-scholarship-now/"
+    },
+    {
+     "text": "Volunteer Program",
+     "url": "https://thekf.org/about-us/volunteer-program/"
+    },
+    {
+     "text": "",
+     "url": "https://thekf.org/event/save-the-dates-the-4th-edition-of-the-kf-washington-dc-polish-film-festival-returns-april-1-4-2027/1252, 1252, The KF Donation Form, donation-form.pdf, 70507, https:/thekf.org/app/uploads/2023/01/donation-form.pdf, https:/thekf.org/donation-form/, , 2, , , donation-form, inherit, 0, 2023-01-05 17:05:04, 2023-01-05 17:05:11, 0, application/pdf, application, pdf, https:/thekf.org/wp/wp-includes/images/media/document.png"
+    }
+   ],
+   "platform": " [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://thekf.org/event/traditional-singalong-of-polish-and-american-christmas-carols-at-the-kf-washington-dc/",
+   "status": 200,
+   "final_url": "https://thekf.org/event/traditional-singalong-of-polish-and-american-christmas-carols-at-the-kf-washington-dc/",
+   "title": "Traditional Sing-Along Of Polish And American Christmas Carols At The KF Washington, DC | The Kosciuszko Foundation",
+   "dates": 9,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://thekf.org/feed/",
+    "https://thekf.org/comments/feed/",
+    "https://thekf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekf.org%2Fevent%2Ftraditional-singalong-of-polish-and-american-christmas-carols-at-the-kf-washington-dc%2F",
+    "https://thekf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekf.org%2Fevent%2Ftraditional-singalong-of-polish-and-american-christmas-carols-at-the-kf-washington-dc%2F&format=xml",
+    "https://www.eventbrite.com/e/traditional-singalong-of-polish-and-american-christmas-carols-at-kfdc-tickets-2004965731475"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://thekf.org/event/"
+    },
+    {
+     "text": "HERE",
+     "url": "https://www.eventbrite.com/e/traditional-singalong-of-polish-and-american-christmas-carols-at-kfdc-tickets-2004965731475"
+    },
+    {
+     "text": "11/18/2026 \n 2027/2028 KF Exchange Programs to Poland Are Op",
+     "url": "https://thekf.org/2027-2028-kf-exchange-programs-to-poland-are-open-apply-for-your-scholarship-now/"
+    },
+    {
+     "text": "Volunteer Program",
+     "url": "https://thekf.org/about-us/volunteer-program/"
+    },
+    {
+     "text": "",
+     "url": "https://thekf.org/event/traditional-singalong-of-polish-and-american-christmas-carols-at-the-kf-washington-dc/1252, 1252, The KF Donation Form, donation-form.pdf, 70507, https:/thekf.org/app/uploads/2023/01/donation-form.pdf, https:/thekf.org/donation-form/, , 2, , , donation-form, inherit, 0, 2023-01-05 17:05:04, 2023-01-05 17:05:11, 0, application/pdf, application, pdf, https:/thekf.org/wp/wp-includes/images/media/document.png"
+    }
+   ],
+   "platform": "eventbrite [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://thekf.org/event/911-medical-emergencies-know-when-to-call-a-presentation-at-kfdc-by-robert-trzepizur-paramedic/",
+   "status": 200,
+   "final_url": "https://thekf.org/event/911-medical-emergencies-know-when-to-call-a-presentation-at-kfdc-by-robert-trzepizur-paramedic/",
+   "title": "911 Medical Emergencies: Know When To Call\u2014A Presentation At KFDC By Robert Trzepizur, Paramedic | The Kosciuszko Founda",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://thekf.org/feed/",
+    "https://thekf.org/comments/feed/",
+    "https://thekf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekf.org%2Fevent%2F911-medical-emergencies-know-when-to-call-a-presentation-at-kfdc-by-robert-trzepizur-paramedic%2F",
+    "https://thekf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekf.org%2Fevent%2F911-medical-emergencies-know-when-to-call-a-presentation-at-kfdc-by-robert-trzepizur-paramedic%2F&format=xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://thekf.org/event/"
+    },
+    {
+     "text": "11/18/2026 \n 2027/2028 KF Exchange Programs to Poland Are Op",
+     "url": "https://thekf.org/2027-2028-kf-exchange-programs-to-poland-are-open-apply-for-your-scholarship-now/"
+    },
+    {
+     "text": "Volunteer Program",
+     "url": "https://thekf.org/about-us/volunteer-program/"
+    },
+    {
+     "text": "",
+     "url": "https://thekf.org/event/911-medical-emergencies-know-when-to-call-a-presentation-at-kfdc-by-robert-trzepizur-paramedic/1252, 1252, The KF Donation Form, donation-form.pdf, 70507, https:/thekf.org/app/uploads/2023/01/donation-form.pdf, https:/thekf.org/donation-form/, , 2, , , donation-form, inherit, 0, 2023-01-05 17:05:04, 2023-01-05 17:05:11, 0, application/pdf, application, pdf, https:/thekf.org/wp/wp-includes/images/media/document.png"
+    }
+   ],
+   "platform": " [WordPress 7.1.5]",
+   "error": ""
+  },
+  {
+   "url": "https://thekf.org/event/an-evening-with-ivan-cox-the-author-of-blood-pudding-confessions-of-an-immigrant-boy-pittsburgh-1920/",
+   "status": 200,
+   "final_url": "https://thekf.org/event/an-evening-with-ivan-cox-the-author-of-blood-pudding-confessions-of-an-immigrant-boy-pittsburgh-1920/",
+   "title": "An Evening With Ivan Cox, The Author Of Blood Pudding: Confessions Of An Immigrant Boy, Pittsburgh, 1920 | The Kosciuszk",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://thekf.org/feed/",
+    "https://thekf.org/comments/feed/",
+    "https://thekf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekf.org%2Fevent%2Fan-evening-with-ivan-cox-the-author-of-blood-pudding-confessions-of-an-immigrant-boy-pittsburgh-1920%2F",
+    "https://thekf.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekf.org%2Fevent%2Fan-evening-with-ivan-cox-the-author-of-blood-pudding-confessions-of-an-immigrant-boy-pittsburgh-1920%2F&format=xml"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events",
+     "url": "https://thekf.org/event/"
+    },
+    {
+     "text": "11/18/2026 \n 2027/2028 KF Exchange Programs to Poland Are Op",
+     "url": "https://thekf.org/2027-2028-kf-exchange-programs-to-poland-are-open-apply-for-your-scholarship-now/"
+    },
+    {
+     "text": "Volunteer Program",
+     "url": "https://thekf.org/about-us/volunteer-program/"
+    },
+    {
+     "text": "",
+     "url": "https://thekf.org/event/an-evening-with-ivan-cox-the-author-of-blood-pudding-confessions-of-an-immigrant-boy-pittsburgh-1920/1252, 1252, The KF Donation Form, donation-form.pdf, 70507, https:/thekf.org/app/uploads/2023/01/donation-form.pdf, https:/thekf.org/donation-form/, , 2, , , donation-form, inherit, 0, 2023-01-05 17:05:04, 2023-01-05 17:05:11, 0, application/pdf, application, pdf, https:/thekf.org/wp/wp-includes/images/media/document.png"
+    }
+   ],
+   "platform": " [WordPress 7.1.5]",
+   "error": ""
+  }
+ ],
+ "best_page": "https://thekf.org/event"
+}

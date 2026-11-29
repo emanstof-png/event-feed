@@ -1,0 +1,597 @@
+{
+ "row": "131",
+ "name": "Simon-Skjodt Center for the Prevention of Genocide (USHMM)",
+ "seed_url": "https://ushmm.org",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:21Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131487b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.ushmm.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.ushmm.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html  dir=\"ltr\" lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Upcoming Events Calendar - United States Holocaust Memorial Museum</title><script data-hid=\"gtm-init\">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.st"
+  },
+  {
+   "url": "https://www.ushmm.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "<!DOCTYPE html><html  dir=\"ltr\" lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>United States Holocaust Memorial Museum</title><script data-hid=\"gtm-init\">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),e"
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://ushmm.org",
+   "status": 200,
+   "final_url": "https://www.ushmm.org/",
+   "title": "United States Holocaust Memorial Museum",
+   "dates": 3,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.ushmm.org/tr/",
+    "https://www.ushmm.org/ar/",
+    "https://www.ushmm.org/el/",
+    "https://www.ushmm.org/es/",
+    "https://www.ushmm.org/fa/",
+    "https://www.ushmm.org/fr/",
+    "https://www.ushmm.org/hu/",
+    "https://www.ushmm.org/id/",
+    "https://www.ushmm.org/it/",
+    "https://www.ushmm.org/ja/",
+    "https://www.ushmm.org/ko/",
+    "https://www.ushmm.org/pt-BR/",
+    "https://www.ushmm.org/ru/",
+    "https://www.ushmm.org/ur/",
+    "https://www.ushmm.org/zh/"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Tickets",
+     "url": "https://www.ushmm.org/information/visit-the-museum/admission-tickets"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.ushmm.org/online-calendar"
+    },
+    {
+     "text": "Current Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions"
+    },
+    {
+     "text": "Traveling Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/traveling-exhibitions"
+    },
+    {
+     "text": "Online Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/online-exhibitions"
+    },
+    {
+     "text": "Learn About Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities/what-is-genocide"
+    },
+    {
+     "text": "About the Simon-Skjodt Center",
+     "url": "https://www.ushmm.org/genocide-prevention/simon-skjodt-center"
+    },
+    {
+     "text": "Learn About Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities"
+    },
+    {
+     "text": "Genocide Prevention",
+     "url": "https://www.ushmm.org/genocide-prevention"
+    },
+    {
+     "text": "Education Resources on Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/genocide-mass-atrocities-education-resources"
+    },
+    {
+     "text": "Country Case Studies",
+     "url": "https://www.ushmm.org/genocide-prevention/countries"
+    },
+    {
+     "text": "Reports and Resources",
+     "url": "https://www.ushmm.org/genocide-prevention/reports-and-resources"
+    },
+    {
+     "text": "Announcements and Recent Analysis",
+     "url": "https://www.ushmm.org/genocide-prevention/blog"
+    },
+    {
+     "text": "Take Action",
+     "url": "https://www.ushmm.org/genocide-prevention/take-action"
+    },
+    {
+     "text": "Outreach Programs",
+     "url": "https://www.ushmm.org/outreach-programs"
+    },
+    {
+     "text": "Military",
+     "url": "https://www.ushmm.org/outreach-programs/military"
+    },
+    {
+     "text": "Law Enforcement",
+     "url": "https://www.ushmm.org/outreach-programs/law-enforcement"
+    },
+    {
+     "text": "Judiciary",
+     "url": "https://www.ushmm.org/outreach-programs/judiciary"
+    },
+    {
+     "text": "Students",
+     "url": "https://www.ushmm.org/outreach-programs/students"
+    },
+    {
+     "text": "International Audiences",
+     "url": "https://www.ushmm.org/outreach-programs/international"
+    },
+    {
+     "text": "Call for Applications: 2027\u20132028 Museum Teacher Fellowship P",
+     "url": "https://www.ushmm.org/online-calendar/event/liheconf10727"
+    },
+    {
+     "text": "2027 South Florida Dinner",
+     "url": "https://www.ushmm.org/online-calendar/2027-south-florida-dinner"
+    },
+    {
+     "text": "2027 Western Region Tribute Dinner",
+     "url": "https://www.ushmm.org/online-calendar/2027-western-region-tribute-dinner"
+    },
+    {
+     "text": "Acclaimed Special Exhibition \u201cAuschwitz. Not Long Ago. Not F",
+     "url": "https://www.ushmm.org/information/press/press-releases/acclaimed-special-exhibition-auschwitz-not-long-ago-not-far-away-coming-to"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.ushmm.org/information/visit-the-museum/admission-tickets",
+   "status": 200,
+   "final_url": "https://www.ushmm.org/information/visit-the-museum/admission-tickets",
+   "title": "Admission and Tickets - United States Holocaust Memorial Museum",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.ushmm.org/en/information/visit-the-museum/admission-tickets"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.ushmm.org/online-calendar"
+    },
+    {
+     "text": "Current Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions"
+    },
+    {
+     "text": "Traveling Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/traveling-exhibitions"
+    },
+    {
+     "text": "Online Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/online-exhibitions"
+    },
+    {
+     "text": "Learn About Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities/what-is-genocide"
+    },
+    {
+     "text": "About the Simon-Skjodt Center",
+     "url": "https://www.ushmm.org/genocide-prevention/simon-skjodt-center"
+    },
+    {
+     "text": "Learn About Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities"
+    },
+    {
+     "text": "Genocide Prevention",
+     "url": "https://www.ushmm.org/genocide-prevention"
+    },
+    {
+     "text": "Education Resources on Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/genocide-mass-atrocities-education-resources"
+    },
+    {
+     "text": "Country Case Studies",
+     "url": "https://www.ushmm.org/genocide-prevention/countries"
+    },
+    {
+     "text": "Reports and Resources",
+     "url": "https://www.ushmm.org/genocide-prevention/reports-and-resources"
+    },
+    {
+     "text": "Announcements and Recent Analysis",
+     "url": "https://www.ushmm.org/genocide-prevention/blog"
+    },
+    {
+     "text": "Take Action",
+     "url": "https://www.ushmm.org/genocide-prevention/take-action"
+    },
+    {
+     "text": "Outreach Programs",
+     "url": "https://www.ushmm.org/outreach-programs"
+    },
+    {
+     "text": "Military",
+     "url": "https://www.ushmm.org/outreach-programs/military"
+    },
+    {
+     "text": "Law Enforcement",
+     "url": "https://www.ushmm.org/outreach-programs/law-enforcement"
+    },
+    {
+     "text": "Judiciary",
+     "url": "https://www.ushmm.org/outreach-programs/judiciary"
+    },
+    {
+     "text": "Students",
+     "url": "https://www.ushmm.org/outreach-programs/students"
+    },
+    {
+     "text": "International Audiences",
+     "url": "https://www.ushmm.org/outreach-programs/international"
+    },
+    {
+     "text": "Auschwitz. Not long ago. Not far away.",
+     "url": "https://www.ushmm.org/online-calendar/event/marcomexhi11026"
+    },
+    {
+     "text": "Request Tickets",
+     "url": "https://www.ushmm.org/information/visit-the-museum/plan-your-visit/youth-and-community-group-visits"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.ushmm.org/online-calendar",
+   "status": 200,
+   "final_url": "https://www.ushmm.org/online-calendar",
+   "title": "Upcoming Events Calendar - United States Holocaust Memorial Museum",
+   "dates": 15,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Tickets",
+     "url": "https://www.ushmm.org/information/visit-the-museum/admission-tickets"
+    },
+    {
+     "text": "Current Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions"
+    },
+    {
+     "text": "Traveling Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/traveling-exhibitions"
+    },
+    {
+     "text": "Online Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/online-exhibitions"
+    },
+    {
+     "text": "Learn About Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities/what-is-genocide"
+    },
+    {
+     "text": "About the Simon-Skjodt Center",
+     "url": "https://www.ushmm.org/genocide-prevention/simon-skjodt-center"
+    },
+    {
+     "text": "Learn About Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities"
+    },
+    {
+     "text": "Genocide Prevention",
+     "url": "https://www.ushmm.org/genocide-prevention"
+    },
+    {
+     "text": "Education Resources on Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/genocide-mass-atrocities-education-resources"
+    },
+    {
+     "text": "Country Case Studies",
+     "url": "https://www.ushmm.org/genocide-prevention/countries"
+    },
+    {
+     "text": "Reports and Resources",
+     "url": "https://www.ushmm.org/genocide-prevention/reports-and-resources"
+    },
+    {
+     "text": "Announcements and Recent Analysis",
+     "url": "https://www.ushmm.org/genocide-prevention/blog"
+    },
+    {
+     "text": "Take Action",
+     "url": "https://www.ushmm.org/genocide-prevention/take-action"
+    },
+    {
+     "text": "Outreach Programs",
+     "url": "https://www.ushmm.org/outreach-programs"
+    },
+    {
+     "text": "Military",
+     "url": "https://www.ushmm.org/outreach-programs/military"
+    },
+    {
+     "text": "Law Enforcement",
+     "url": "https://www.ushmm.org/outreach-programs/law-enforcement"
+    },
+    {
+     "text": "Judiciary",
+     "url": "https://www.ushmm.org/outreach-programs/judiciary"
+    },
+    {
+     "text": "Students",
+     "url": "https://www.ushmm.org/outreach-programs/students"
+    },
+    {
+     "text": "International Audiences",
+     "url": "https://www.ushmm.org/outreach-programs/international"
+    },
+    {
+     "text": "Call for Applications: 2027\u20132028 Museum Teacher Fellowship P",
+     "url": "https://www.ushmm.org/online-calendar/event/liheconf10727"
+    },
+    {
+     "text": "2027 South Florida Dinner",
+     "url": "https://www.ushmm.org/online-calendar/2027-south-florida-dinner"
+    },
+    {
+     "text": "Auschwitz. Not long ago. Not far away.",
+     "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions/auschwitz-not-long-ago-not-far-away"
+    },
+    {
+     "text": "2027 Western Region Tribute Dinner",
+     "url": "https://www.ushmm.org/online-calendar/2027-western-region-tribute-dinner"
+    },
+    {
+     "text": "Auschwitz. Not long ago. Not far away.",
+     "url": "https://www.ushmm.org/online-calendar/event/marcomexhi11026"
+    },
+    {
+     "text": "Permanent Exhibition:  The Holocaust",
+     "url": "https://www.ushmm.org/online-calendar/event/medmexhi11025"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions",
+   "status": 200,
+   "final_url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions",
+   "title": "Current Museum Exhibitions - United States Holocaust Memorial Museum",
+   "dates": 1,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.ushmm.org/en/information/exhibitions/museum-exhibitions"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Tickets",
+     "url": "https://www.ushmm.org/information/visit-the-museum/admission-tickets"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.ushmm.org/online-calendar"
+    },
+    {
+     "text": "Traveling Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/traveling-exhibitions"
+    },
+    {
+     "text": "Online Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/online-exhibitions"
+    },
+    {
+     "text": "Learn About Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities/what-is-genocide"
+    },
+    {
+     "text": "About the Simon-Skjodt Center",
+     "url": "https://www.ushmm.org/genocide-prevention/simon-skjodt-center"
+    },
+    {
+     "text": "Learn About Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities"
+    },
+    {
+     "text": "Genocide Prevention",
+     "url": "https://www.ushmm.org/genocide-prevention"
+    },
+    {
+     "text": "Education Resources on Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/genocide-mass-atrocities-education-resources"
+    },
+    {
+     "text": "Country Case Studies",
+     "url": "https://www.ushmm.org/genocide-prevention/countries"
+    },
+    {
+     "text": "Reports and Resources",
+     "url": "https://www.ushmm.org/genocide-prevention/reports-and-resources"
+    },
+    {
+     "text": "Announcements and Recent Analysis",
+     "url": "https://www.ushmm.org/genocide-prevention/blog"
+    },
+    {
+     "text": "Take Action",
+     "url": "https://www.ushmm.org/genocide-prevention/take-action"
+    },
+    {
+     "text": "Outreach Programs",
+     "url": "https://www.ushmm.org/outreach-programs"
+    },
+    {
+     "text": "Military",
+     "url": "https://www.ushmm.org/outreach-programs/military"
+    },
+    {
+     "text": "Law Enforcement",
+     "url": "https://www.ushmm.org/outreach-programs/law-enforcement"
+    },
+    {
+     "text": "Judiciary",
+     "url": "https://www.ushmm.org/outreach-programs/judiciary"
+    },
+    {
+     "text": "Students",
+     "url": "https://www.ushmm.org/outreach-programs/students"
+    },
+    {
+     "text": "International Audiences",
+     "url": "https://www.ushmm.org/outreach-programs/international"
+    },
+    {
+     "text": "Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions"
+    },
+    {
+     "text": "",
+     "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions/permanent"
+    },
+    {
+     "text": "",
+     "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions/remember-the-children-daniels-story"
+    },
+    {
+     "text": "",
+     "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions/blue-skies"
+    },
+    {
+     "text": "",
+     "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions/antisemitism-ancient-hatred-modern-violence"
+    },
+    {
+     "text": "",
+     "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions/auschwitz-not-long-ago-not-far-away"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  },
+  {
+   "url": "https://www.ushmm.org/information/exhibitions/traveling-exhibitions",
+   "status": 200,
+   "final_url": "https://www.ushmm.org/information/exhibitions/traveling-exhibitions",
+   "title": "Traveling Exhibitions - United States Holocaust Memorial Museum",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [
+    "https://www.ushmm.org/en/information/exhibitions/traveling-exhibitions"
+   ],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Tickets",
+     "url": "https://www.ushmm.org/information/visit-the-museum/admission-tickets"
+    },
+    {
+     "text": "Upcoming Events",
+     "url": "https://www.ushmm.org/online-calendar"
+    },
+    {
+     "text": "Current Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/museum-exhibitions"
+    },
+    {
+     "text": "Online Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions/online-exhibitions"
+    },
+    {
+     "text": "Learn About Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities/what-is-genocide"
+    },
+    {
+     "text": "About the Simon-Skjodt Center",
+     "url": "https://www.ushmm.org/genocide-prevention/simon-skjodt-center"
+    },
+    {
+     "text": "Learn About Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/learn-about-genocide-and-other-mass-atrocities"
+    },
+    {
+     "text": "Genocide Prevention",
+     "url": "https://www.ushmm.org/genocide-prevention"
+    },
+    {
+     "text": "Education Resources on Genocide and Mass Atrocities",
+     "url": "https://www.ushmm.org/genocide-prevention/genocide-mass-atrocities-education-resources"
+    },
+    {
+     "text": "Country Case Studies",
+     "url": "https://www.ushmm.org/genocide-prevention/countries"
+    },
+    {
+     "text": "Reports and Resources",
+     "url": "https://www.ushmm.org/genocide-prevention/reports-and-resources"
+    },
+    {
+     "text": "Announcements and Recent Analysis",
+     "url": "https://www.ushmm.org/genocide-prevention/blog"
+    },
+    {
+     "text": "Take Action",
+     "url": "https://www.ushmm.org/genocide-prevention/take-action"
+    },
+    {
+     "text": "Outreach Programs",
+     "url": "https://www.ushmm.org/outreach-programs"
+    },
+    {
+     "text": "Military",
+     "url": "https://www.ushmm.org/outreach-programs/military"
+    },
+    {
+     "text": "Law Enforcement",
+     "url": "https://www.ushmm.org/outreach-programs/law-enforcement"
+    },
+    {
+     "text": "Judiciary",
+     "url": "https://www.ushmm.org/outreach-programs/judiciary"
+    },
+    {
+     "text": "Students",
+     "url": "https://www.ushmm.org/outreach-programs/students"
+    },
+    {
+     "text": "International Audiences",
+     "url": "https://www.ushmm.org/outreach-programs/international"
+    },
+    {
+     "text": "Exhibitions",
+     "url": "https://www.ushmm.org/information/exhibitions"
+    },
+    {
+     "text": "",
+     "url": "https://www.ushmm.org/information/exhibitions/traveling-exhibitions/americans-and-the-holocaust"
+    },
+    {
+     "text": "",
+     "url": "https://www.ushmm.org/information/exhibitions/traveling-exhibitions/some-were-neighbors"
+    }
+   ],
+   "platform": "",
+   "error": ""
+  }
+ ],
+ "best_page": "https://www.ushmm.org/online-calendar"
+}

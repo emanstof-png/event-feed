@@ -1,0 +1,416 @@
+{
+ "row": "171",
+ "name": "Arms Control Association",
+ "seed_url": "https://armscontrol.org/events",
+ "programs": "",
+ "access": "",
+ "found": "2026-11-29 00:48Z",
+ "search_hits": [],
+ "search_error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 118058b); lite.duckduckgo.com Timeout",
+ "probes": [
+  {
+   "url": "https://www.armscontrol.org/wp-json/tribe/events/v1/events?per_page=10",
+   "status": "HTTPError",
+   "events": 0
+  },
+  {
+   "url": "https://www.armscontrol.org/events/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-5QQ3LCNDWX\" type=\"2ba7cc03842d3aded3f8f6e4-text/javascript\"></script>\n<script type=\"2ba7cc03842d3aded3f8f6e4-text/javascript\">window.dataLayer = window."
+  },
+  {
+   "url": "https://www.armscontrol.org/?ical=1",
+   "status": 200,
+   "events": 0,
+   "head": "\n<!DOCTYPE html>\n<html  lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-5QQ3LCNDWX\" type=\"484d14e97d43de05a2b84fc9-text/javascript\"></script>\n<script type=\"484d14e97d43de05a2b84fc9-text/javascript\">window.dataLayer = window."
+  }
+ ],
+ "pages": [
+  {
+   "url": "https://armscontrol.org/events",
+   "status": 200,
+   "final_url": "https://www.armscontrol.org/events",
+   "title": "Events and Remarks | Arms Control Association",
+   "dates": 36,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Special Projects",
+     "url": "https://www.armscontrol.org/2019-03/special-projects-and-programs"
+    },
+    {
+     "text": "Events & Remarks",
+     "url": "https://www.armscontrol.org/events"
+    },
+    {
+     "text": "Virtual Briefing: The Erosion of Independent Health and Safe",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-10/virtual-briefing-erosion-independent-health-and-safety-oversight-us"
+    },
+    {
+     "text": "The CTBT at 30: Reinforcing the Norm Against Testing",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-10/ctbt-30-reinforcing-norm-against-testing"
+    },
+    {
+     "text": "Letter from Nonproliferation Experts on the Flawed U.S. Saud",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/letter-nonproliferation-experts-flawed-us-saudi-nuclear-cooperation-deal"
+    },
+    {
+     "text": "Virtual Briefing: Syria's Chemical Weapons Legacy: Current I",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-08/virtual-briefing-syrias-chemical-weapons-legacy"
+    },
+    {
+     "text": "Lt. Gen Jack Shanahan Remarks on Mitigating the Risks of AI ",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/lt-gen-jack-shanahan-remarks-mitigating-risks-ai-integration-nuclear"
+    },
+    {
+     "text": "Mitigating the Risks of AI in Nuclear Operations",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-08/mitigating-risks-ai-nuclear-operations"
+    },
+    {
+     "text": "\"The CTBT at 30\"",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/ctbt-30"
+    },
+    {
+     "text": "\"Asserting Human Control to Reduce the Dangers of AI and Nuc",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-07/asserting-human-control-reduce-dangers-ai-and-nuclear-war"
+    },
+    {
+     "text": "The NPT Review Conference Must Address the Disarmament Defic",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-06/npt-review-conference-must-address-disarmament-deficit"
+    },
+    {
+     "text": "Reinforcing the Prohibition on Nuclear Explosive Testing and",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-06/reinforcing-prohibition-nuclear-explosive-testing-and-ctbt"
+    },
+    {
+     "text": "Virtual Briefing: Multilateral Arms Control after New START:",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-03/virtual-briefing-multilateral-arms-control-after-new-start-involving"
+    },
+    {
+     "text": "ACA Joins 36 Organizations To Urge US to Stop Purchase of Cl",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-02/aca-joins-36-organizations-urge-us-stop-purchase-cluster-munitions"
+    },
+    {
+     "text": "Virtual Briefing: New Challenges and Next Steps\u00a0After\u00a0New ST",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-01/virtual-briefing-new-challenges-and-next-steps-after-new-start"
+    },
+    {
+     "text": "Virtual Briefing: Renewed U.S. Nuclear Explosive Testing? Mo",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-11/virtual-briefing-renewed-us-nuclear-explosive-testing-moving-confounding"
+    },
+    {
+     "text": "Remarks at a Joint Briefing at the UNGA First Committee on \"",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-10/remarks-joint-briefing-unga-first-committee-advancing-article-vi-goals"
+    },
+    {
+     "text": "NGO Statement for the 14th meeting of the CTBTO Article XIV ",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-09/ngo-statement-14th-meeting-ctbto-article-xiv-conference"
+    },
+    {
+     "text": "2025 Annual Meeting Remarks by Sen. Chris Van Hollen",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-10/2025-annual-meeting-remarks-sen-chris-van-hollen"
+    },
+    {
+     "text": "Virtual Briefing: Can Trump and Putin Agree on Nuclear Limit",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-03/virtual-briefing-can-trump-and-putin-agree-nuclear-limits-after-new"
+    },
+    {
+     "text": "Remarks by Daryl G. Kimball for the International Civil Soci",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-02/remarks-daryl-g-kimball-international-civil-society-forum-abolish"
+    },
+    {
+     "text": "In Conversation with Jon Finer: Recent Developments in the B",
+     "url": "https://www.armscontrol.org/events/2024-12/conversation-jon-finer-recent-developments-biden-administrations-wmd"
+    },
+    {
+     "text": "Remarks by Daryl G. Kimball for the Japan Campaign to Abolis",
+     "url": "https://www.armscontrol.org/events-and-remarks/2024-09/remarks-daryl-g-kimball-japan-campaign-abolish-nuclear-weapons"
+    },
+    {
+     "text": "Current page\n             1",
+     "url": "https://www.armscontrol.org/events?page=0"
+    },
+    {
+     "text": "Page\n             2",
+     "url": "https://www.armscontrol.org/events?page=1"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.armscontrol.org/",
+   "status": 200,
+   "final_url": "https://www.armscontrol.org/",
+   "title": "Arms Control Association | The authoritative source on arms control since 1971.",
+   "dates": 7,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Special Projects",
+     "url": "https://www.armscontrol.org/2019-03/special-projects-and-programs"
+    },
+    {
+     "text": "Events & Remarks",
+     "url": "https://www.armscontrol.org/events"
+    },
+    {
+     "text": "",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-10/virtual-briefing-erosion-independent-health-and-safety-oversight-us"
+    },
+    {
+     "text": "The CTBT at 30: Reinforcing the Norm Against Testing",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-10/ctbt-30-reinforcing-norm-against-testing"
+    },
+    {
+     "text": "Letter from Nonproliferation Experts on the Flawed U.S. Saud",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/letter-nonproliferation-experts-flawed-us-saudi-nuclear-cooperation-deal"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.armscontrol.org/2019-03/special-projects-and-programs",
+   "status": 200,
+   "final_url": "https://www.armscontrol.org/2019-03/special-projects-and-programs",
+   "title": "Special Projects and Programs | Arms Control Association",
+   "dates": 0,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Events & Remarks",
+     "url": "https://www.armscontrol.org/events"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.armscontrol.org/events",
+   "status": 200,
+   "final_url": "https://www.armscontrol.org/events",
+   "title": "Events and Remarks | Arms Control Association",
+   "dates": 36,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Special Projects",
+     "url": "https://www.armscontrol.org/2019-03/special-projects-and-programs"
+    },
+    {
+     "text": "Events & Remarks",
+     "url": "https://www.armscontrol.org/events"
+    },
+    {
+     "text": "Virtual Briefing: The Erosion of Independent Health and Safe",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-10/virtual-briefing-erosion-independent-health-and-safety-oversight-us"
+    },
+    {
+     "text": "The CTBT at 30: Reinforcing the Norm Against Testing",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-10/ctbt-30-reinforcing-norm-against-testing"
+    },
+    {
+     "text": "Letter from Nonproliferation Experts on the Flawed U.S. Saud",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/letter-nonproliferation-experts-flawed-us-saudi-nuclear-cooperation-deal"
+    },
+    {
+     "text": "Virtual Briefing: Syria's Chemical Weapons Legacy: Current I",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-08/virtual-briefing-syrias-chemical-weapons-legacy"
+    },
+    {
+     "text": "Lt. Gen Jack Shanahan Remarks on Mitigating the Risks of AI ",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/lt-gen-jack-shanahan-remarks-mitigating-risks-ai-integration-nuclear"
+    },
+    {
+     "text": "Mitigating the Risks of AI in Nuclear Operations",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-08/mitigating-risks-ai-nuclear-operations"
+    },
+    {
+     "text": "\"The CTBT at 30\"",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/ctbt-30"
+    },
+    {
+     "text": "\"Asserting Human Control to Reduce the Dangers of AI and Nuc",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-07/asserting-human-control-reduce-dangers-ai-and-nuclear-war"
+    },
+    {
+     "text": "The NPT Review Conference Must Address the Disarmament Defic",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-06/npt-review-conference-must-address-disarmament-deficit"
+    },
+    {
+     "text": "Reinforcing the Prohibition on Nuclear Explosive Testing and",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-06/reinforcing-prohibition-nuclear-explosive-testing-and-ctbt"
+    },
+    {
+     "text": "Virtual Briefing: Multilateral Arms Control after New START:",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-03/virtual-briefing-multilateral-arms-control-after-new-start-involving"
+    },
+    {
+     "text": "ACA Joins 36 Organizations To Urge US to Stop Purchase of Cl",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-02/aca-joins-36-organizations-urge-us-stop-purchase-cluster-munitions"
+    },
+    {
+     "text": "Virtual Briefing: New Challenges and Next Steps\u00a0After\u00a0New ST",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-01/virtual-briefing-new-challenges-and-next-steps-after-new-start"
+    },
+    {
+     "text": "Virtual Briefing: Renewed U.S. Nuclear Explosive Testing? Mo",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-11/virtual-briefing-renewed-us-nuclear-explosive-testing-moving-confounding"
+    },
+    {
+     "text": "Remarks at a Joint Briefing at the UNGA First Committee on \"",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-10/remarks-joint-briefing-unga-first-committee-advancing-article-vi-goals"
+    },
+    {
+     "text": "NGO Statement for the 14th meeting of the CTBTO Article XIV ",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-09/ngo-statement-14th-meeting-ctbto-article-xiv-conference"
+    },
+    {
+     "text": "2025 Annual Meeting Remarks by Sen. Chris Van Hollen",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-10/2025-annual-meeting-remarks-sen-chris-van-hollen"
+    },
+    {
+     "text": "Virtual Briefing: Can Trump and Putin Agree on Nuclear Limit",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-03/virtual-briefing-can-trump-and-putin-agree-nuclear-limits-after-new"
+    },
+    {
+     "text": "Remarks by Daryl G. Kimball for the International Civil Soci",
+     "url": "https://www.armscontrol.org/events-and-remarks/2025-02/remarks-daryl-g-kimball-international-civil-society-forum-abolish"
+    },
+    {
+     "text": "In Conversation with Jon Finer: Recent Developments in the B",
+     "url": "https://www.armscontrol.org/events/2024-12/conversation-jon-finer-recent-developments-biden-administrations-wmd"
+    },
+    {
+     "text": "Remarks by Daryl G. Kimball for the Japan Campaign to Abolis",
+     "url": "https://www.armscontrol.org/events-and-remarks/2024-09/remarks-daryl-g-kimball-japan-campaign-abolish-nuclear-weapons"
+    },
+    {
+     "text": "Current page\n             1",
+     "url": "https://www.armscontrol.org/events?page=0"
+    },
+    {
+     "text": "Page\n             2",
+     "url": "https://www.armscontrol.org/events?page=1"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.armscontrol.org/events-and-remarks/2026-10/virtual-briefing-erosion-independent-health-and-safety-oversight-us",
+   "status": 200,
+   "final_url": "https://www.armscontrol.org/events-and-remarks/2026-10/virtual-briefing-erosion-independent-health-and-safety-oversight-us",
+   "title": "Virtual Briefing: The Erosion of Independent Health and Safety Oversight of the U.S. Nuclear Weapons Complex | Arms Cont",
+   "dates": 8,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [
+    "https://www.youtube.com/embed/7Vo0cJCnXEM?si=FYaVe8FkiaNaYhza"
+   ],
+   "event_links": [
+    {
+     "text": "Special Projects",
+     "url": "https://www.armscontrol.org/2019-03/special-projects-and-programs"
+    },
+    {
+     "text": "Events & Remarks",
+     "url": "https://www.armscontrol.org/events"
+    },
+    {
+     "text": "Events and Remarks",
+     "url": "https://www.armscontrol.org/taxonomy/term/4"
+    },
+    {
+     "text": "The CTBT at 30: Reinforcing the Norm Against Testing",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-10/ctbt-30-reinforcing-norm-against-testing"
+    },
+    {
+     "text": "Letter from Nonproliferation Experts on the Flawed U.S. Saud",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/letter-nonproliferation-experts-flawed-us-saudi-nuclear-cooperation-deal"
+    },
+    {
+     "text": "Lt. Gen Jack Shanahan Remarks on Mitigating the Risks of AI ",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/lt-gen-jack-shanahan-remarks-mitigating-risks-ai-integration-nuclear"
+    },
+    {
+     "text": "\"The CTBT at 30\"",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/ctbt-30"
+    },
+    {
+     "text": "Virtual Briefing: Syria's Chemical Weapons Legacy: Current I",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-08/virtual-briefing-syrias-chemical-weapons-legacy"
+    },
+    {
+     "text": "Mitigating the Risks of AI in Nuclear Operations",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-08/mitigating-risks-ai-nuclear-operations"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  },
+  {
+   "url": "https://www.armscontrol.org/events-and-remarks/2026-10/ctbt-30-reinforcing-norm-against-testing",
+   "status": 200,
+   "final_url": "https://www.armscontrol.org/events-and-remarks/2026-10/ctbt-30-reinforcing-norm-against-testing",
+   "title": "The CTBT at 30: Reinforcing the Norm Against Testing | Arms Control Association",
+   "dates": 11,
+   "jsonld": 0,
+   "jsonld_samples": [],
+   "hints": [],
+   "iframes": [],
+   "event_links": [
+    {
+     "text": "Special Projects",
+     "url": "https://www.armscontrol.org/2019-03/special-projects-and-programs"
+    },
+    {
+     "text": "Events & Remarks",
+     "url": "https://www.armscontrol.org/events"
+    },
+    {
+     "text": "Events and Remarks",
+     "url": "https://www.armscontrol.org/taxonomy/term/4"
+    },
+    {
+     "text": "Letter from Nonproliferation Experts on the Flawed U.S. Saud",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/letter-nonproliferation-experts-flawed-us-saudi-nuclear-cooperation-deal"
+    },
+    {
+     "text": "Lt. Gen Jack Shanahan Remarks on Mitigating the Risks of AI ",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/lt-gen-jack-shanahan-remarks-mitigating-risks-ai-integration-nuclear"
+    },
+    {
+     "text": "\"The CTBT at 30\"",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-09/ctbt-30"
+    },
+    {
+     "text": "Virtual Briefing: Syria's Chemical Weapons Legacy: Current I",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-08/virtual-briefing-syrias-chemical-weapons-legacy"
+    },
+    {
+     "text": "Mitigating the Risks of AI in Nuclear Operations",
+     "url": "https://www.armscontrol.org/events-and-remarks/2026-08/mitigating-risks-ai-nuclear-operations"
+    }
+   ],
+   "platform": "drupal",
+   "error": ""
+  }
+ ],
+ "best_page": "https://armscontrol.org/events"
+}
