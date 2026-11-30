@@ -73,7 +73,13 @@
    "about_url": "https://songbyrddc.com/about/",
    "about": "Songbyrd Music House (aka “Songbyrd”) is a 250-capacity live music venue, bar and restaurant in Washington, DC’s Union Market neighborhood and member of the National Independent Venue Association (“NIVA”). The Washington City Paper has named Songbyrd Washington D.C.’s Best New Venue in 2016, Best Place for Dinner and Live Music in 2017, 2018 and 2019 and Best Place to See Up-and-Coming Bands in 2025. Pitchfork named Songbyrd as one of American’s 36 Essential Music Venues and Songbyrd has won the “Wammie” Award for DC’s Best Music Venue in 2023, 2024 and 2026. Songbyrd is rapidly growing market share and building interest from music-forward Washingtonians and beyond. Songbyrd has proven itself as an incubator and launchpad for an eclectic mix of up-and-coming local and national bands looking to gain a foothold in the Washington, D.C. region. Songbyrd has hosted the likes of Khalid, Shaed, Jessie Reyez, Moonchild, Earthgang, Tyler Childers, Big Thief, Homeshake, Tank & the Bangas, Lauv, Lil Peep, Free Nationals, Rapsody, Xavier Omar, The Beths, Coast Modern, Slum Village, Main Source, Laufey and Lola Young, just to name a few of the artists that gave Washington D.C. music lovers their “I saw them when” moment. In addition to all the amazing live music, Songbyrd focuses on bringing intimate alternative music events and experiences to Washington D.C., such as album release events, music trivia nights, day parties, and more. Songbyrd’s regular alternative music event programming includes hip hop x kung fu film mashup series “Can I Kick It?” from the Shaolin Jazz team, Mars Arts D.C. concert series, classic R&B listening series The R&B Club, and others. The Songbyrd bar & kitchen is where music fans of all stripes can fuel up before or during our events and serves as a nightl"
   },
-  "needs_read": false
+  "needs_read": false,
+  "final": {
+   "list": "nightlife",
+   "category": "Live music",
+   "quote": "250-capacity live music venue, bar and restaurant",
+   "by": "keywords"
+  }
  },
  "checked": "2026-11-30 00:18"
 }

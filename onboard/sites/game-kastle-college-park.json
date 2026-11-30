@@ -57,7 +57,13 @@
    "about_url": "https://gamekastle.com/",
    "about": ""
   },
-  "needs_read": false
+  "needs_read": false,
+  "final": {
+   "list": "main",
+   "category": "Games & social play",
+   "quote": "Each of our locations has a set of free games to play!",
+   "by": "keywords"
+  }
  },
  "checked": "2026-11-30 00:21"
 }

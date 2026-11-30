@@ -55,7 +55,13 @@
    "about_url": "",
    "about": ""
   },
-  "needs_read": false
+  "needs_read": false,
+  "final": {
+   "list": "meditation",
+   "category": "Zen",
+   "quote": "Discover martial arts, Zen practices, and community programs at Alexandria Zen Center.",
+   "by": "keywords"
+  }
  },
  "checked": "2026-11-30 00:18"
 }

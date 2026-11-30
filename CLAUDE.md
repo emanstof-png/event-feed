@@ -41,6 +41,13 @@ correct_url; those run again as step 1. No paid search (Perplexity was ruled out
 
 ## Sorting groups into lists (Eric, Nov 29)
 
+How a NEW group's list is decided (Nov 30), only once its website is confirmed (find_site.py calls sort_site.py):
+1 the site's own type label (schema.org: Synagogue, BuddhistTemple, Museum, Embassy, NightClub ...); 2 a short
+snapshot: title, description, top headings, one About page (one plain fetch, no deeper); 3 weighted keywords with
+traps removed; 4 a Haiku read of the snapshot for every group (briefs/SORT_REVIEW.md: list, category from the list's
+existing categories, exact quote). sort_check.py accepts a list only when code and Haiku agree and the quote is in the
+snapshot; anything else goes to Eric. Test Nov 30: 13 known groups, 12 right, 0 wrong, 1 to Eric (Arts Club).
+
 One group, one list; one category, one list. `check.py` fails a group that is in two lists or a category used by two
 lists. Order, first match wins: nightlife (events mostly after 9pm) > elite (embassies and cultural institutes,
 private clubs, museums and galleries, executive networks, chambers and international business, Jewish leadership

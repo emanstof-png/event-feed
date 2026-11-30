@@ -59,7 +59,13 @@
    "about_url": "https://capitaljewishmuseum.org/",
    "about": ""
   },
-  "needs_read": true
+  "needs_read": true,
+  "final": {
+   "list": "elite",
+   "category": "Galleries & museums",
+   "quote": "Visit the Lillian & Albert Small Capital Jewish Museum in DC.",
+   "by": "haiku agrees with code"
+  }
  },
  "checked": "2026-11-30 00:18"
 }

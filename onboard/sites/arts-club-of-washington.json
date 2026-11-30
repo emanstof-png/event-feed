@@ -69,7 +69,14 @@
    "about_url": "https://artsclubofwashington.org/about/",
    "about": "The Arts Club of Washington brings into association and cooperation persons devoted to the arts – architecture, cinematography, dance, drama, literature, music, painting, photography and sculpture – and promote the appreciation of historic preservation through study, restoration and preservation of the James Monroe House. The Arts Club of Washington is located in the historic Monroe House, just a few blocks from the White House, at 2017 I Street, Northwest, Washington, DC. The Club is near the intersection of 21st Street, Northwest and Pennsylvania Avenue, Northwest. A beautifully furnished historic mansion, once the home of President James Monroe with a central and convenient location, just three blocks from the White House. The Arts Club of Washington offers intimate and elegant settings in a gallery style venue with salons on two floors, and an expansive walled garden and terrace. A full-service food, beverage, and event-support operation to provide convenient and efficient event planning. Hospitality, history, and today’s vibrant arts scene are all part of the package at the Arts Club of Washington. Whether you’re hosting a business meeting, conference, reception, dinner, wedding, or another special event, the club is the perfect unique venue that will make your event truly memorable. Capacity:  Conference 100 – Dinner 120 – Cocktail Reception 400 For over a century the Arts Club of Washington has promoted and celebrated the visual, performing, and literary arts in the nation’s capital. Gatherings for members, exhibits and performances for the public, and a range of private events are held in the club’s historic I Street mansion, which was formerly the home of President James Monroe. Arts Club members come from a wide range of artistic disciplines and professional b"
   },
-  "needs_read": true
+  "needs_read": true,
+  "final": {
+   "ask_eric": "code says nightlife (best guess), Haiku says elite",
+   "code_pick": "nightlife",
+   "haiku_pick": "elite",
+   "quote": "brings into association and cooperation persons devoted to the arts",
+   "category": "Private clubs & patrons"
+  }
  },
  "checked": "2026-11-30 00:18"
 }

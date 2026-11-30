@@ -168,6 +168,12 @@
    "about_url": "https://www.hudson.org/about",
    "about": "Hudson Institute is a research organization promoting American leadership for a secure, free, and prosperous future. Founded in 1961 by strategist Herman Kahn, Hudson Institute challenges conventional thinking and helps manage strategic transitions through interdisciplinary studies in defense, international relations, economics, energy, technology, culture, and law. Hudson guides policymakers and global leaders in government and business through a robust program of publications, conferences, policy briefings, and recommendations. Hudson's leadership team has decades of experience from government, academia, and the private sector. They manage and guide the institute's research agenda and staff. Hudson experts guide policymakers and global leaders in government and business through a robust program of publications, conferences, briefings, and recommendations. Hudson Institute is a 501(c)(3) organization supported by tax deductible contributions from private individuals, corporations, and foundations, as well as by government grants. Senior policymakers, both at home and abroad, seek out Hudson Institute research and analysis. Headquartered in Washington, DC, Hudson Institute convenes leading officials with policy experts to deliberate on today's most pressing issues on foreign and domestic policy, national security, economics, and international relations. In an era of sharp partisan divides, Hudson works across the aisle to address challenges. Hudson Institute's governance is overseen by a board of trustees comprising distinguished individuals from government, business, and philanthropy who generously support Hudson Institute through their time and investment. Hudson Institute produces public policy research of unmatched quality, integrity, and practical relevance. Since "
   },
-  "needs_read": true
+  "needs_read": true,
+  "final": {
+   "list": "thinktanks",
+   "category": "Foreign policy / security",
+   "quote": "Hudson Institute is a research organization",
+   "by": "haiku agrees with code"
+  }
  }
 }
