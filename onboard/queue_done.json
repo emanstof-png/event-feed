@@ -1,12 +1,12 @@
 {
- "id": "2026-11-30-intake-test-4",
+ "id": "2026-11-30-own-page-1",
  "mode": "find_site",
  "batches": [],
- "finished": "2026-11-30T07:30Z",
- "seconds": 43,
+ "finished": "2026-11-30T23:07Z",
+ "seconds": 28,
  "summary": {
   "sites": {
-   "FOUND": 1
+   "NOT_FOUND": 1
   }
  }
 }
