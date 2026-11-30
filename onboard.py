@@ -276,7 +276,8 @@ def jsonld_upcoming(html, base):
 def schedule_sentences(text):
     """'Every Thursday at 6:45pm', 'first and third Sundays', 'Wednesdays 7:30 PM' -> (quote, rule)."""
     out = []
-    for m in REC_RE.finditer(text or ""):
+    text = re.sub(r"[\s\u200b]+", " ", text or "")      # a schedule often spans lines: "Wednesday morning, / 10:30am"
+    for m in REC_RE.finditer(text):
         q = re.sub(r"\s+", " ", m.group(0)).strip()
         tm = _hhmm(q)
         if m.group("d1") or m.group("d3") or m.group("d4"):
@@ -538,8 +539,11 @@ def find_page(row, br, deadline, log):
             lvl1 += follow(links_of(g["html"], g["url"], org_dom), ["given address"], False, 3)
         for c1 in lvl1:
             if c1["html"] and not c1["blocked"]:
-                follow(links_of(c1["html"], c1["url"], org_dom), c1["via"], c1["from_home"],
-                       0 if any(e["upcoming"] for e in c1["events"]) else 3)
+                lvl2 = follow(links_of(c1["html"], c1["url"], org_dom), c1["via"], c1["from_home"],
+                              0 if any(e["upcoming"] for e in c1["events"]) else 3)
+                for c2 in lvl2:                    # a third click only credits pages already fetched (no new fetches)
+                    if c2["html"] and not c2["blocked"]:
+                        follow(links_of(c2["html"], c2["url"], org_dom), c2["via"], c2["from_home"], 0)
 
     # pages reached both ways count as linked from the org
     home_urls = {canon(c["url"]) for c in cands if c["from_home"]} | {canon(c["asked"]) for c in cands if c["from_home"]}
