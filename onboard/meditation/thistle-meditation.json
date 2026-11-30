@@ -1,0 +1,35 @@
+{
+ "list": "meditation",
+ "row": "124",
+ "name": "Thistle Meditation",
+ "org_url": "https://thistlemeditation.com",
+ "checked": "2026-11-29 19:34",
+ "verdict": "NEEDS_ERIC",
+ "method": "none",
+ "feed_url": "",
+ "event_page": "",
+ "linked_via": [],
+ "checks": {},
+ "tried": [],
+ "samples": [],
+ "upcoming": 0,
+ "thin": false,
+ "why": "no events page of its own found within 2 clicks of the homepage",
+ "candidates": [],
+ "pages_checked": [
+  {
+   "url": "https://www.thistlemeditation.com/",
+   "via": "homepage",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": true
+  }
+ ],
+ "seconds": 8.7,
+ "previous_tag": {
+  "method": "recurring",
+  "feed_url": "weekly; wed; 10:30; Mary Riley Styles Library Falls Church; Thistle Meditation Class",
+  "status": "RECURRING: rule read from saved page Nov 28"
+ }
+}

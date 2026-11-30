@@ -1,0 +1,40 @@
+{
+ "id": "2026-11-29-pilot-2",
+ "mode": "onboard",
+ "batches": [
+  {
+   "list": "main",
+   "names": [
+    "Game Kastle (College Park)",
+    "GatherDC",
+    "CSIS"
+   ]
+  },
+  {
+   "list": "thinktanks",
+   "names": [
+    "AcademyHealth"
+   ]
+  },
+  {
+   "list": "meditation",
+   "names": [
+    "Thistle Meditation"
+   ]
+  }
+ ],
+ "finished": "2026-11-30T00:35Z",
+ "seconds": 51,
+ "summary": {
+  "main": {
+   "UNSURE": 2,
+   "PROVEN": 1
+  },
+  "thinktanks": {
+   "BLOCKED": 1
+  },
+  "meditation": {
+   "NEEDS_ERIC": 1
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "list": "thinktanks",
+ "row": "2",
+ "name": "AcademyHealth",
+ "org_url": "https://academyhealth.org/events",
+ "checked": "2026-11-29 19:34",
+ "verdict": "BLOCKED",
+ "method": "none",
+ "feed_url": "",
+ "event_page": "",
+ "linked_via": [],
+ "checks": {},
+ "tried": [],
+ "samples": [],
+ "upcoming": 0,
+ "thin": false,
+ "why": "the site refused every request, plain and browser",
+ "candidates": [],
+ "pages_checked": [
+  {
+   "url": "https://academyhealth.org/",
+   "via": "homepage",
+   "status": 403,
+   "blocked": true,
+   "upcoming": 0,
+   "rendered": true
+  },
+  {
+   "url": "https://academyhealth.org/events",
+   "via": "given address",
+   "status": 403,
+   "blocked": true,
+   "upcoming": 0,
+   "rendered": true
+  }
+ ],
+ "seconds": 16.1,
+ "previous_tag": {
+  "method": "browser",
+  "feed_url": "",
+  "status": "NEEDS BROWSER: calendar is a widget or blocked on plain fetch (2026-11-28); render not yet run"
+ }
+}

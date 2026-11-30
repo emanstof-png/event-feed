@@ -3,7 +3,7 @@
  "row": "62",
  "name": "CSIS",
  "org_url": "https://www.csis.org/events",
- "checked": "2026-11-29 19:11",
+ "checked": "2026-11-29 19:34",
  "verdict": "PROVEN",
  "method": "html",
  "feed_url": "",
@@ -174,7 +174,7 @@
   }
  ],
  "clue": "dated events in the raw page text",
- "seconds": 3.7,
+ "seconds": 3.5,
  "previous_tag": {
   "method": "html",
   "feed_url": "",
