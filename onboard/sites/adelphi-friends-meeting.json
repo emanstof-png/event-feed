@@ -1,0 +1,75 @@
+{
+ "name": "Adelphi Friends Meeting",
+ "tried": [
+  {
+   "url": "https://adelphifriends.org/",
+   "ok": true,
+   "reason": "site identity matches: adelphi, friends, meeting; DC area: MD",
+   "title": "Adelphi Friends Meeting Adelphi Friends Meeting Adelphi Friends Meeting",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.adelphifriends.org/",
+   "dc_area": "MD",
+   "source": "eric"
+  }
+ ],
+ "steps_run": [
+  "eric"
+ ],
+ "verdict": "FOUND",
+ "url": "https://www.adelphifriends.org/",
+ "source": "eric",
+ "list": "meditation",
+ "sort": {
+  "labels": [
+   "BreadcrumbList",
+   "EntryPoint",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "PropertyValueSpecification",
+   "ReadAction",
+   "SearchAction",
+   "SiteNavigationElement",
+   "WPFooter",
+   "WPHeader",
+   "WebPage",
+   "WebSite"
+  ],
+  "label_lists": [],
+  "scores": {
+   "nightlife": 0,
+   "elite": 0,
+   "jewish": 0,
+   "meditation": 8,
+   "thinktanks": 0
+  },
+  "words": {
+   "nightlife": [],
+   "elite": [],
+   "jewish": [],
+   "meditation": [
+    "friends meeting",
+    "quaker"
+   ],
+   "thinktanks": []
+  },
+  "code_pick": "meditation",
+  "decided": "meditation",
+  "by": "keywords",
+  "why": "only meditation words: friends meeting, quaker",
+  "snapshot": {
+   "top": "Adelphi Friends Meeting Adelphi Friends Meeting We are a Quaker Meeting (church) in Adelphi, MD (near College Park), quietly worshipping and loudly supporting justice in the world. We are LGBTQ-affirming. We are a Quaker Meeting (church) in Adelphi, MD (near College Park), quietly worshipping and loudly supporting justice in the world. We are LGBTQ-affirming.",
+   "headings": [
+    "Let's seek the Spirit together",
+    "Silent Announcements",
+    ""
+   ],
+   "body": "Adelphi Friends Meeting\nSkip to content\nEspañol\nHome\nI’m New\nWho We Are\nChildren\nFaith in Action\nGive\nHub\nMenu Toggle\nHome\nI’m New\nWho We Are\nChildren\nFaith in Action\nGive\nHub\nIMPORTANT: \ndue to renovations, we are currently meeting at \nFriends Community School\n, and we will \nNOT\n be having Strawberry Festival this year.\nNEWS:\n We have filed suit to keep immigration agents out of houses of worship. \nRead more about our lawsuit\nLet's seek the Spirit together\nSundays at 10am\nFind out more\nMeetings for Worship\nSunday at 10am \non Zoom\n or at Friends Community School\nWednesday at 4 pm \non Zoom\nBible Study\nWednesday at 7:30pm \non Zoom\nWe follow along with the \nIlluminate series from Barclay Press\n🏳️‍🌈🏳️‍⚧️\nSilent Announcements\nView Previous Announcements\nSubscribe\nOur Leadings on Peace and Social Justice\nAdelphi Meetings Peace Minute on the Conflict in Israel and Palestine\n (2024)\nCommitment to Anti-Racism\n (2022)\nOn Reproductive Justice\n (2022)\nOn Civil and Human Rights of Transgender People\n (2018)\nGun Violence, Hate Crimes and Racism\n (2016)\nOn Transgender Inclusion\n (2013)\nLetter to Other Quakers on LGBTQ Inclusion\n (2012)\nSustainability\n (2007)\nLesbian and Gay Relationships\n (1991)\nWeekly Schedule\nSunday\n9:45 singing\n10:00 worship\n11:15 lunch break\n12:15 second hour program\nWednesday\n12:00 worship\n7:30 Bible study\nContact\n📍 2303 Metzerott Rd\nAdelphi, MD 20783\n📱 \n(301) 445-1114\n📧 \nclerk@adelphifriends.org\nFacebook\nInstagram\nYouTube\nMembers & Attenders\nHub\nDirectory (Breeze)\nArc",
+   "about_url": "https://www.adelphifriends.org/who-we-are/",
+   "about": "We believe that in the quiet stillness of meeting for worship, we can hear messages from God. Each of us has direct access to the Divine through the Light that enlightens every person who comes into the world. If we listen, we can be faithful to what we are being called or led to do. For more details, see the \"Faith\" section of our Faith & Practice . Gender, sexual, and romantic minorities of all stripes are welcome here. We believe all are equal. Couples of the same gender go through the same marriage clearness process as couples of different genders. Our restrooms are all gender neutral. Our testimonies of equality and community confirm that when we embrace that of God in everyone, including the full spectrum of gender identities in our Meeting, our worship deepens and our community is enriched. So if you're looking for a \"gay-friendly church,\" you've found one. We are members of the Religious Society of Friends—Quakers. We take our name from something Jesus says in the Gospel of John: I do not call you servants any longer, because the servant does not know what the master is doing; but I have called you friends, because I have made known to you everything that I have heard from my Father. We're generally considered a liberal church, though we prefer the term \"meeting\" since what we do is meet for worship. We are part of a larger regional grouping of Quakers, Baltimore Yearly Meeting , which is associated with both Friends General Conference and Friends United Meeting . If you're interested, you can look into our history . 9:45 singing 10:00 worship 11:15 lunch break 12:15 second hour program"
+  },
+  "needs_read": false
+ },
+ "checked": "2026-11-30 00:18"
+}

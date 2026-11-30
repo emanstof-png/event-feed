@@ -11,11 +11,23 @@
    "final": "https://www.hudson.org/",
    "dc_area": "Washington, DC.",
    "source": "searxng"
+  },
+  {
+   "url": "https://www.hudson.org/",
+   "ok": true,
+   "reason": "site identity matches: hudson; DC area: Washington, DC.",
+   "title": "Hudson Institute Thanksgiving: The History of America’s Civic Holiday",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.hudson.org/",
+   "dc_area": "Washington, DC.",
+   "source": "eric"
   }
  ],
  "steps_run": [
   "github",
-  "searxng"
+  "searxng",
+  "eric"
  ],
  "queries": [
   {
@@ -111,8 +123,51 @@
  ],
  "verdict": "FOUND",
  "url": "https://www.hudson.org/",
- "source": "searxng",
+ "source": "eric",
  "list": "thinktanks",
  "type": "think tank",
- "checked": "2026-11-29 23:26"
+ "checked": "2026-11-30 00:18",
+ "sort": {
+  "labels": [
+   "Organization",
+   "WebSite"
+  ],
+  "label_lists": [],
+  "scores": {
+   "nightlife": 0,
+   "elite": 0,
+   "jewish": 0,
+   "meditation": 0,
+   "thinktanks": 3
+  },
+  "words": {
+   "nightlife": [],
+   "elite": [],
+   "jewish": [],
+   "meditation": [],
+   "thinktanks": [
+    "policy brief",
+    "public policy",
+    "senior fellow",
+    "testimony"
+   ]
+  },
+  "code_pick": "thinktanks",
+  "decided": "",
+  "by": "",
+  "why": "mixed or weak words: thinktanks 3",
+  "snapshot": {
+   "top": "Hudson Institute",
+   "headings": [
+    "Thanksgiving: The History of America’s Civic Holiday",
+    "Social Media Footer",
+    "Footer",
+    "Social Media Footer"
+   ],
+   "body": "Hudson Institute\n      Skip to main content\nHome\nTopics\nCaption\nA soldier prepares 155 mm shells to fire at Russian positions in Ukraine’s Donetsk Oblast on January 23, 2026. (Getty Images)\nNational Security and Defense\nThe US Must Reject Russian Narratives on Ukraine\nRebeccah L. Heinrichs\n          Senior Fellow and Director, Keystone Defense Initiative\nRebeccah L. Heinrichs\n                      Commentary\nNov 9, 2026\nCommentary\n                    6\n Min Read\nNational Security & Defense\nForeign Policy\nEconomics\nEnergy\nHuman Rights\nDomestic Policy\nTechnology\nTrade\nView All\nOpen Submenu\nRegions\nCaption\nA one Euro coin is seen on August 31, 2026, in Frankfurt am Main, Germany, in front of the city’s banking district skyline. (Getty Images)\nEconomics\nThe Transatlantic Alliance Needs a Capital Pillar\nPeter Rough\n          Senior Fellow and Director, Center on Europe and Eurasia\n          Jan Růžiĉka\nPeter Rough\n & Jan Růžiĉka\n                      Reports\nNov 9, 2026\nReports\n                    Long Read\nIndo-Pacific\nMiddle East\nEurope & Central Asia\nSouth Asia\nAfrica\nAmericas\nOpen Submenu\nPolicy Centers\nCaption\nA Vantor satellite image shows the Kerch Strait Bridge crossing between Crimea and the Taman Peninsula, with a visible interruption in one bridge section and linear structures in the adjacent water. (Satellite image (c) 2026 Vantor)\n  Event\nAfter the Kerch Bridge: What Ukraine’s Strike Means for the War\nCan Kasapoğlu\n,                  \nLieutenant General (Ret.) Ben Hod",
+   "about_url": "https://www.hudson.org/about",
+   "about": "Hudson Institute is a research organization promoting American leadership for a secure, free, and prosperous future. Founded in 1961 by strategist Herman Kahn, Hudson Institute challenges conventional thinking and helps manage strategic transitions through interdisciplinary studies in defense, international relations, economics, energy, technology, culture, and law. Hudson guides policymakers and global leaders in government and business through a robust program of publications, conferences, policy briefings, and recommendations. Hudson's leadership team has decades of experience from government, academia, and the private sector. They manage and guide the institute's research agenda and staff. Hudson experts guide policymakers and global leaders in government and business through a robust program of publications, conferences, briefings, and recommendations. Hudson Institute is a 501(c)(3) organization supported by tax deductible contributions from private individuals, corporations, and foundations, as well as by government grants. Senior policymakers, both at home and abroad, seek out Hudson Institute research and analysis. Headquartered in Washington, DC, Hudson Institute convenes leading officials with policy experts to deliberate on today's most pressing issues on foreign and domestic policy, national security, economics, and international relations. In an era of sharp partisan divides, Hudson works across the aisle to address challenges. Hudson Institute's governance is overseen by a board of trustees comprising distinguished individuals from government, business, and philanthropy who generously support Hudson Institute through their time and investment. Hudson Institute produces public policy research of unmatched quality, integrity, and practical relevance. Since "
+  },
+  "needs_read": true
+ }
 }

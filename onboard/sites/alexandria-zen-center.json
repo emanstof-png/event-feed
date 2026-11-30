@@ -1,0 +1,61 @@
+{
+ "name": "Alexandria Zen Center",
+ "tried": [
+  {
+   "url": "https://alxzen.com/",
+   "ok": true,
+   "reason": "site identity matches: alexandria, zen; DC area: Alexandria",
+   "title": "Alexandria Zen Center | Join, Learn, Grow Today Alexandria Zen Center Alexandria Zen Center | Join, Learn, Grow Today Alexandria Zen Center | Join, Learn, Grow ",
+   "status": 200,
+   "how": "plain",
+   "final": "https://alxzen.com/",
+   "dc_area": "Alexandria",
+   "source": "eric"
+  }
+ ],
+ "steps_run": [
+  "eric"
+ ],
+ "verdict": "FOUND",
+ "url": "https://alxzen.com/",
+ "source": "eric",
+ "list": "meditation",
+ "sort": {
+  "labels": [
+   "WebSite"
+  ],
+  "label_lists": [],
+  "scores": {
+   "nightlife": 0,
+   "elite": 0,
+   "jewish": 0,
+   "meditation": 5,
+   "thinktanks": 0
+  },
+  "words": {
+   "nightlife": [],
+   "elite": [],
+   "jewish": [],
+   "meditation": [
+    "meditat",
+    "mindfulness"
+   ],
+   "thinktanks": []
+  },
+  "code_pick": "meditation",
+  "decided": "meditation",
+  "by": "keywords",
+  "why": "only meditation words: meditat, mindfulness",
+  "snapshot": {
+   "top": "Alexandria Zen Center Alexandria Zen Center | Join, Learn, Grow Today Discover martial arts, Zen practices, and community programs at Alexandria Zen Center. Join us for classes in Aikido, Youth Martial Arts, Zen meditation, and crafts in Alexandria, VA. Discover martial arts, Zen practices, and community programs at Alexandria Zen Center. Join us for classes in Aikido, Youth Martial Arts, Zen meditation, and crafts in Alexandria, VA.",
+   "headings": [
+    "Martial Arts & Zen"
+   ],
+   "body": "Alexandria Zen Center | Join, Learn, Grow Today\n        Skip to Content\nOpen Menu\nClose Menu\n        Services\n        Contact\n0\n0\n0\n0\n        Services\n        Contact\nOpen Menu\nClose Menu\n                  Services\n                  Contact\nMartial Arts & Zen\nTraditional Practice \nin Old Town Alexandria\nBeginners are Welcome!\nWhat are you seeking today?\nAdult Aikido\nBeginners welcome.\nAge 14+.\n3 session intro.\nYouth Aikido\nAge 7-13.\nCooperative training.\nFree trial.\nZen Practice\nMeditation instruction.\nTeacher guidance.\nCommunity.\nZen Crafternoons\nAchievable DIY with Zen mindfulness and culture.\nBegin your journey within a like-minded community.\n“At Alexandria Zen Center, we build wellness through community. Individual growth and collective progress go hand-in-hand. Our instructors meet you where you are, whether you are a complete beginner or ready to dive back in.”\n-Alison & Greg, Owners and Lead Instructors\nReviews\n“This community is deeply committed to practice. It has been inspiring toward my own practice”\nAli\n“I feel good about what I am accomplishing here and the progress that I’ve made.”\nBrian\n“As a parent, Aikido resonates with the values that we have in our family. Particularly, trying to neutralize the attacker without causing harm.”\nPiriya\nPERSONAL INSTRUCTION.\nESTABLISHED TRADITIONS.\nONGOING COMMUNITY.\nAlexandria Zen Center\n1501 Duke Street, Suite 150\ninfo@ALXZen.com",
+   "about_url": "",
+   "about": ""
+  },
+  "needs_read": false
+ },
+ "checked": "2026-11-30 00:18"
+}

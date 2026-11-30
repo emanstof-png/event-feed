@@ -1,0 +1,107 @@
+{
+ "name": "Game Kastle (College Park)",
+ "tried": [
+  {
+   "url": "https://gamekastle.com/",
+   "ok": false,
+   "reason": "parent 'College Park' or program 'Game Kastle' not found on the site",
+   "title": "\n    Game Kastle\n   Game Kastle Game Kastle Game Kastle",
+   "status": 200,
+   "how": "plain",
+   "final": "https://gamekastle.com/",
+   "dc_area": "College Park",
+   "source": "eric"
+  },
+  {
+   "url": "https://gamekastle.com/pages/college-park-md",
+   "ok": true,
+   "reason": "parent site matches (college, park) and page names Game Kastle",
+   "title": "\n    Game Kastle College Park\n   Game Kastle Game Kastle College Park Game Kastle College Park",
+   "status": 200,
+   "how": "plain",
+   "final": "https://gamekastle.com/pages/college-park-md",
+   "dc_area": "College Park",
+   "source": "github"
+  }
+ ],
+ "steps_run": [
+  "eric",
+  "github"
+ ],
+ "queries": [
+  {
+   "q": "\"Game Kastle\" \"College Park\"",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15148b); www.bing.com 0 hits (200, 132849b); lite.duckduckgo.com 0 hits (202, 15154b)"
+  },
+  {
+   "q": "\"Game Kastle\" official site",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15138b); www.bing.com 0 hits (200, 132720b); lite.duckduckgo.com 0 hits (202, 15144b)"
+  },
+  {
+   "q": "\"Game Kastle\" events calendar",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15142b); www.bing.com 0 hits (200, 130081b); lite.duckduckgo.com 0 hits (202, 15136b)"
+  },
+  {
+   "q": "College Park Game Kastle",
+   "hits": [
+    "https://gamekastle.com/pages/college-park-md",
+    "https://gamekastle.com/pages/college-park-md-event-calendar",
+    "https://tabletopmuster.com/stores/game-kastle-college-park/",
+    "https://visit.collegepark.life/stay-eat-play/p/game-kastle-college-park-69d508c660e8033e32797a26/",
+    "https://cardshophub.com/states/md/college-park/game-kastle-college-park/",
+    "https://players.gudnak.com/stores/54"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Game Kastle Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15098b); www.bing.com 0 hits (200, 132351b); lite.duckduckgo.com 0 hits (202, 15104b)"
+  }
+ ],
+ "verdict": "FOUND",
+ "url": "https://gamekastle.com/pages/college-park-md",
+ "source": "github",
+ "list": "main",
+ "sort": {
+  "labels": [
+   "Organization"
+  ],
+  "label_lists": [],
+  "scores": {
+   "nightlife": 0,
+   "elite": 0,
+   "jewish": 1,
+   "meditation": 0,
+   "thinktanks": 0
+  },
+  "words": {
+   "nightlife": [],
+   "elite": [],
+   "jewish": [
+    "hebrew"
+   ],
+   "meditation": [],
+   "thinktanks": []
+  },
+  "code_pick": "main",
+  "decided": "main",
+  "by": "keywords",
+  "why": "no words for nightlife, elite, jewish, meditation or think tanks",
+  "snapshot": {
+   "top": "Game Kastle Game Kastle College Park  Game Kastle",
+   "headings": [
+    "game kastle college park",
+    "visit our store"
+   ],
+   "body": "Game Kastle College Park\nSkip to content\nContinue shopping\nYour Order\nYou have no items in your cart\nLocations\nFremont, CA\nRedwood City, CA\nSacramento, CA\nSanta Clara, CA\nCollege Park, MD\nReno, NV\nGreenville, SC\nAustin, TX\nOrange Beach, AL\nEvent Calendar\nAbout\nOur Story\nGallery\nStore Benefits\nCareers\nPartner with Us\nFranchising\nFranchise with Us\nFounder Message\nRequest for Consideration\nHow It Works\nWhy It Works\nFAQ\nLET'S GET STARTED!\nShop\n×\n         Close\n                game kastle college park\nEvent Request\nFind an Event\nMessage Us\n            visit our store\n4748 Cherry Hill Rd\nCollege Park, MD 20740\n(301) 477-3524\nSun, 9am - 10pm\nMon-Thurs, 12pm - 10pm\nFri, 12pm - 11pm\nSat, 9am - 11pm\n            Directions\n★★★★★\n                    phenomenal staff. great space for creative collaboration and group gaming. table reservations went amazing. public restroom on site. staff very knowledgeable about products and friendly.\n                    Michael, Google Review\n★★★★★\n                    an excellent game store, the location is fair, with decent parking. but the space available inside is great. constant games, and people going on, the weekends are busy with warhammer tournaments, and a growing battletech group. they even have some public painting, and do not change for tables.\n                    Space Wolf, Google Review\n★★★★★\n                    awesome place for warhammer 40k, magic: the gathering, dungeons & dragons plus more! the owner and manager are friendly, great fo",
+   "about_url": "https://gamekastle.com/pages/college-park-md",
+   "about": ""
+  },
+  "needs_read": false
+ },
+ "checked": "2026-11-30 00:19"
+}

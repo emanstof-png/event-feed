@@ -1,0 +1,71 @@
+{
+ "name": "Flash",
+ "tried": [
+  {
+   "url": "https://www.flashdc.com/",
+   "ok": true,
+   "reason": "site identity matches: flash; DC area: Washington DC",
+   "title": "Flash: Nightclub and Bar - Washington DC Schedule",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.flashdc.com/",
+   "dc_area": "Washington DC",
+   "source": "eric"
+  }
+ ],
+ "steps_run": [
+  "eric"
+ ],
+ "verdict": "FOUND",
+ "url": "https://www.flashdc.com/",
+ "source": "eric",
+ "list": "nightlife",
+ "sort": {
+  "labels": [
+   "Event",
+   "NightClub",
+   "Offer",
+   "Place",
+   "PostalAddress"
+  ],
+  "label_lists": [
+   "nightlife"
+  ],
+  "scores": {
+   "nightlife": 9,
+   "elite": 0,
+   "jewish": 0,
+   "meditation": 0,
+   "thinktanks": 0
+  },
+  "words": {
+   "nightlife": [
+    "bar",
+    "cocktails",
+    "dance floor",
+    "dj",
+    "lounge",
+    "nightclub"
+   ],
+   "elite": [],
+   "jewish": [],
+   "meditation": [],
+   "thinktanks": []
+  },
+  "code_pick": "nightlife",
+  "decided": "nightlife",
+  "by": "label",
+  "why": "the site labels itself NightClub",
+  "snapshot": {
+   "top": "Flash: Nightclub and Bar - Washington DC Flash is an intimate nightclub and bar created for music lovers, located in the Shaw district of Washington DC.",
+   "headings": [
+    "Schedule"
+   ],
+   "body": "Flash: Nightclub and Bar - Washington DC\nSchedule\nCalendar\nAbout\nFAQ\nParking\nMerch\nSunday Love\nBerhta\nPrivate Event\nAbout \nFlash Nightclub\nSign up for updates\nEmail address\nSubscribe\nSchedule\nFriday\nDec\n4\nMaxime dB\n// Club Level //\nMaxime dB\n (Airfunk Records | Paris)\nMartino Boga\n// Green Room: Radial Dance Room //\nHouse Twelve\nRambleLon\nOdessian\n// Flash Bar: Legal Aliens //\nD.O.S.\nDJ Brew\nNUVÓ\nDOORS: \n10:00PM\nGet Tickets »\nVIP Reservations »\nSaturday\nDec\n5\nTakuya Nakamura\n// Club Level //\nTakuya Nakamura \n(Brooklyn/Tokyo)\n// Green Room //\nLisgood\nB33\n// Flash Bar: Essential Bass //\nProxxy\nJulez\nDub Science\nPussyMagnet\nSpades\nDOORS: \n10:00PM\nGet Tickets »\nVIP Reservations »\nThursday\nDec\n10\nCadence Presents LSB & Technimatic\n// Club Level //\nTechnimatic \n(Technimatic Music | UK)\nLSB\n (Footnotes | UK)\nSlee-P\nDOORS: \n10:00PM\nGet Tickets »\nVIP Reservations »\nFriday\nDec\n11\nPara & Sessions Present: Vincent Antone\n// Club Level //\nVincent Antone\nDOORS: \n6:00PM\nGet Tickets »\nVIP Reservations »\nFriday\nDec\n11\nFOCUS: Boston 168 - NIQI\n// Club Level //\nBoston 168\n (Italy)\nNIQI \n(Los Angeles)\n// Green Room //\nGianni V\nEdo\n// Flash Bar: House Rhythms //\nPiranesi\nIsidora Echenique\nVictor Frankleen\nTSA + JMK\nDOORS: \n10:00PM\nGet Tickets »\nVIP Reservations »\nSaturday\nDec\n12\nAntal - X & Ivy\n// Club Level //\nAntal\n (Rush Hour | Amsterdam)\nPhilip Goyette\n// Green Room //\nX & Ivy \n(UK)\nChehade Grooves\n// Flash Bar: The Real Housewives //\nDJ Duchess\nFox\nKayAura\nDOORS: \n10:00PM\nGet Tickets »\nVIP R",
+   "about_url": "https://www.flashdc.com/about",
+   "about": "Address 645 Florida Avenue NW Washington DC 20001 get directions Metro Shaw / Howard University station - 2 minute walk U Street/African-American Civil War Memorial/Cardozo station - 5 minute walk Parking 2204 Georgia Ave NW - 2 minute walk to 24/7 secure parking lot Street parking is limited Map View large map Flash opened its doors in June of 2013 as a collaboration between long-time lovers of music, former DJ’s, and music industry vets. Their goal was to present an intimate space where artists can express themselves clearly and fans can hear their favorite artists in an ideal setting. The Club Level features an acoustically treated studio-quality room showcasing a custom Funktion One sound system and a next-generation lighting rig designed to heighten the experience. It provides a balance between dance floor, fully stocked bar and wall-to-wall bench seating. The ground floor, appropriately named Flash Bar, features a separate dance floor and DJ area, coat check, ATM, additional restrooms, and a fully stocked bar specializing in a wide selection of liquor and hand-crafted cocktails. The rooftop, aka Green Room, features a third DJ booth, dancefloor, and a fully retractable top and bi-fold doors to enjoy the open air. The dancefloor is surrounded by greenery, lounge seating and views of DC. The extended bar menu on the roof features frozen cocktails, organic juices, and kombucha. Flash is open every Friday and Saturday night with headlining national and international DJ talents covering a wide spectrum of house music, from deep to techno. Other styles of music are also presented numerous nights per week. Please check the events page for the latest list of events."
+  },
+  "needs_read": false
+ },
+ "checked": "2026-11-30 00:18"
+}

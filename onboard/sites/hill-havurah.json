@@ -11,11 +11,23 @@
    "final": "https://www.hillhavurah.org/",
    "dc_area": "Capitol Hill",
    "source": "searxng"
+  },
+  {
+   "url": "https://www.hillhavurah.org/",
+   "ok": true,
+   "reason": "site identity matches: hill, havurah; DC area: Capitol Hill",
+   "title": "Hill Havurah - An Independent Congregation on Capitol Hill Hill Havurah | An Independent Congregation on Capitol Hill Hill Havurah Hill Havurah - An Independent",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.hillhavurah.org/",
+   "dc_area": "Capitol Hill",
+   "source": "eric"
   }
  ],
  "steps_run": [
   "github",
-  "searxng"
+  "searxng",
+  "eric"
  ],
  "queries": [
   {
@@ -111,8 +123,61 @@
  ],
  "verdict": "FOUND",
  "url": "https://www.hillhavurah.org/",
- "source": "searxng",
+ "source": "eric",
  "list": "jewish",
  "type": "havurah",
- "checked": "2026-11-29 23:26"
+ "checked": "2026-11-30 00:18",
+ "sort": {
+  "labels": [
+   "BreadcrumbList",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "label_lists": [],
+  "scores": {
+   "nightlife": 0,
+   "elite": 0,
+   "jewish": 8,
+   "meditation": 0,
+   "thinktanks": 0
+  },
+  "words": {
+   "nightlife": [],
+   "elite": [],
+   "jewish": [
+    "havurah",
+    "jewish",
+    "kabbalat",
+    "mitzvah",
+    "rabbi",
+    "shabbat",
+    "tikkun",
+    "torah"
+   ],
+   "meditation": [],
+   "thinktanks": []
+  },
+  "code_pick": "jewish",
+  "decided": "jewish",
+  "by": "keywords",
+  "why": "only jewish words: havurah, jewish, kabbalat, mitzvah, rabbi",
+  "snapshot": {
+   "top": "Hill Havurah | An Independent Congregation on Capitol Hill Hill Havurah - An Independent Congregation on Capitol Hill",
+   "headings": [
+    "Welcome to Hill Havurah",
+    "Join Us for Services",
+    "Coming Up",
+    "Find Your People",
+    "Young Families",
+    "Teens"
+   ],
+   "body": "Hill Havurah - An Independent Congregation on Capitol Hill\nGo\nClose\nContact Us\nCalendar\nDonate\nMember Login\nToggle navigation\nAbout Us \nAbout\nOur Rabbi & Staff\nLeadership & Governance\nShmoozy News\nHill Havurahdcast Podcast\nJewish Life \nShabbat\nRabbi Hannah’s Divrei Torah\n2026/5787 High Holidays\nLife Cycle Events\nHill Havurah at Congressional Cemetery\nYouth \nTeens\n10th Grade Chizuk Program\nTiny Torah Early Learning Program\nYavneh Religious School\nB’Mitzvah Program\nJewish Kids Club\nGan Shalom Summer Camp\nGet Involved \nCalendar of Events\nAdult Programming\nSAGES (Senior Programming)\nCommittees\nChesed/Caring Committee\nTikkun Olam Committee\nVolunteer\nJoin Us \nMembership Information\nGiving & Support \nDonating to Hill Havurah\nAnnual Gala\n(202) 729-3515\nEmail Us\nContact Us\nCalendar\nDonate\nMember Login\nWelcome to Hill Havurah\nAn Independent Congregation on Capitol Hill\nHill Havurah is an independent Jewish congregation based on Capitol Hill serving people from across the Washington, DC metropolitan area. Our mission is to anticipate and meet the spiritual, educational, religious, cultural, and life cycle needs of a growing and evolving Jewish community.\nOur many activities support our members’ interests in advancing Jewish culture, identity, education, and a commitment to community service. A warm, inclusive, and informal spirit is part of what has made Hill Havurah so special for more than two decades.\nBecome Part of Our Community\nJoin Us for Services\nKabbalat Shabbat\n3rd Fridays at 6",
+   "about_url": "https://www.hillhavurah.org/about-us/",
+   "about": "Hill Havurah is an independent, member-driven Jewish community rooted in Capitol Hill. We come together to create meaningful Jewish life – grounded in tradition, responsive to the present, and shaped by those who gather here. At our core, we are a community built on connection: to one another, to Jewish practice, and to the world around us. Hill Havurah began as a small group of Jewish neighbors on Capitol Hill coming together to build something meaningful – an independent, community-driven congregation rooted in connection and shared responsibility. What started as a handful of committed “pioneers” has grown over more than two decades into a vibrant and evolving community serving people across Washington DC. Today, we remain grounded in that same spirit: shaped by our members, responsive to change, and committed to creating Jewish life that feels welcoming and relevant. We believe Jewish life should be accessible, inclusive, and deeply human. We value learning and curiosity, tradition alongside innovation, and the idea that belonging does not require prior knowledge or a particular path. Our community is strengthened by the diversity of those who walk through our doors. Here, community isn’t something you join – it’s something you build. Copyright © 2026 Hill Havurah. All rights reserved. Website designed by Addicott Web ."
+  },
+  "needs_read": false
+ }
 }

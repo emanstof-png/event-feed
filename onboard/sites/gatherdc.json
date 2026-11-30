@@ -10,14 +10,176 @@
    "how": "plain",
    "final": "https://gatherdc.org/",
    "source": "eric"
+  },
+  {
+   "url": "https://gatherdc.org/",
+   "ok": true,
+   "reason": "site identity matches: gatherdc; DC area: DC",
+   "title": "GatherDC | Find Your People & Place in Jewish DC GatherDC GatherDC | Find Your People & Place in Jewish DC GatherDC | Find Your People & Place in Jewish DC Find",
+   "status": 200,
+   "how": "plain",
+   "final": "https://gatherdc.org/",
+   "dc_area": "DC",
+   "source": "searxng"
   }
  ],
  "steps_run": [
-  "eric"
+  "eric",
+  "github",
+  "searxng"
  ],
  "verdict": "FOUND",
  "url": "https://gatherdc.org/",
- "source": "eric",
+ "source": "searxng",
  "list": "jewish",
- "checked": "2026-11-29 23:20"
+ "checked": "2026-11-30 00:18",
+ "queries": [
+  {
+   "q": "\"GatherDC\" Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15128b); www.bing.com 0 hits (200, 131085b); lite.duckduckgo.com 0 hits (202, 15115b)"
+  },
+  {
+   "q": "\"GatherDC\" official site",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15137b); www.bing.com 0 hits (200, 136097b); lite.duckduckgo.com 0 hits (202, 15137b)"
+  },
+  {
+   "q": "\"GatherDC\" events calendar",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15136b); www.bing.com 0 hits (200, 123770b); lite.duckduckgo.com 0 hits (202, 15136b)"
+  },
+  {
+   "q": "GatherDC DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15082b); www.bing.com 0 hits (200, 127613b); lite.duckduckgo.com 0 hits (202, 15088b)"
+  },
+  {
+   "q": "GatherDC Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15110b); www.bing.com 0 hits (200, 121095b); lite.duckduckgo.com 0 hits (202, 15104b)"
+  },
+  {
+   "q": "\"GatherDC\" Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://gatherdc.org/",
+    "https://gatherdc.org/about/",
+    "https://gatherdc.org/calendar/",
+    "https://www.facebook.com/GatherDCJewishDMV/",
+    "https://gatherdc.org/get-involved/",
+    "https://www.instagram.com/gather_dc/?hl=en"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"GatherDC\" official site",
+   "engine": "searxng",
+   "hits": [
+    "https://gatherdc.org/calendar/",
+    "https://gatherdc.org/frequently-asked-questions/",
+    "https://gatherdc.org/2020/03/06/not-being-alone-in-our-loneliness-why-we-need-to-take-conversation-outside-the-jewish-world/",
+    "https://gatherdc.org/organization/development-corporation-for-israelisrael-bonds/",
+    "https://gatherdc.org/2022/02/23/living-a-year-of-shabbat-how-gatherdc-is-embracing-rest-and-how-you-can-too/",
+    "https://gatherdc.org/2023/07/26/tisha-bav-schicksalstag/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"GatherDC\" events calendar",
+   "engine": "searxng",
+   "hits": [
+    "https://gatherdc.org/calendar/",
+    "https://gatherdc.org/calendar-recurring-events/",
+    "https://gatherdc.org/calendar/tag/culture/",
+    "https://gatherdc.org/calendar/category/social/",
+    "https://gatherdc.org/calendar/tag/30s/",
+    "https://www.instagram.com/p/Dblt_XZjMLT/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "GatherDC DC",
+   "engine": "searxng",
+   "hits": [
+    "https://gatherdc.org/",
+    "https://gatherdc.org/about/",
+    "https://www.shalomdc.org/venue/gatherdc/",
+    "https://www.facebook.com/GatherDCJewishDMV/",
+    "https://gatherdc.org/calendar/",
+    "https://www.linkedin.com/company/gatherdc"
+   ],
+   "error": ""
+  },
+  {
+   "q": "GatherDC Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://gatherdc.org/",
+    "https://gatherdc.org/about/",
+    "https://www.facebook.com/GatherDCJewishDMV/",
+    "https://www.shalomdc.org/venue/gatherdc/",
+    "https://www.linkedin.com/company/gatherdc",
+    "https://gatherdc.org/calendar/"
+   ],
+   "error": ""
+  }
+ ],
+ "sort": {
+  "labels": [
+   "BreadcrumbList",
+   "EntryPoint",
+   "ImageObject",
+   "ListItem",
+   "Organization",
+   "PropertyValueSpecification",
+   "ReadAction",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "label_lists": [],
+  "scores": {
+   "nightlife": 1,
+   "elite": 0,
+   "jewish": 14,
+   "meditation": 0,
+   "thinktanks": 0
+  },
+  "words": {
+   "nightlife": [
+    "happy hour"
+   ],
+   "elite": [],
+   "jewish": [
+    "jewish",
+    "judaism",
+    "kosher",
+    "rabbi",
+    "shabbat",
+    "synagogue"
+   ],
+   "meditation": [],
+   "thinktanks": []
+  },
+  "code_pick": "jewish",
+  "decided": "jewish",
+  "by": "keywords",
+  "why": "only jewish words: jewish, judaism, kosher, rabbi, shabbat",
+  "snapshot": {
+   "top": "GatherDC GatherDC | Find Your People & Place in Jewish DC GatherDC helps Jewish 20s and 30s connect to Jewish life. We're excited to help you find your people and place in the DMV! GatherDC helps Jewish 20s/30s connect to Jewish life. Whether you’re looking for Jewish events, people, housing, jobs, rabbis, kosher food – we connect you.",
+   "headings": [
+    "Find your people & place in the Jewish DMV",
+    "GatherDC helps Jewish 20s and 30s connect to Jewish life and to each other.",
+    "Let US treat you to a cup of coffee (or tea!) and help point you in the right direction so you can find your people and ",
+    "What's going on in Jewish DMV life?",
+    "What's new on the blog?",
+    "Follow us on Instagram @gather_dc to stay up-to-date on all things local Jewish life!"
+   ],
+   "body": "GatherDC | Find Your People & Place in Jewish DC\nSkip to content\nAbout Us \nWhat We Do\nWho We Are\nFAQs\nOur Impact\nIn the News\nRacial Justice Commitment\nDMV Hanukkah Guide\nGet Involved \nGrab Coffee\nNewsletter\nNew to the DMV?\nNoVA\nJewish Holidays\nHappy Hour\nJewish Learning\nOpen Doors Fellowship\nBeyond the Tent Retreat\nHineni Circle\nResources \nRabbis of the DMV\nDMV Jewish Organizations\nKosher Food Finder\nShabbat Guide\nJobs and Housing Boards\nVolunteer in the DMV\nCOVID Guidelines\nCalendar \nSubmit Event\nEvent Listing Policy\nBlog \nJewish Person of the Week\nSpotted in Jewish DMV\nCommunity Blogs\nContact \nGet in Touch with Us\nAdvertise With Us\nSubmit an Incident Report\nDonate\nSearch for:\nFind your \npeople \n& place\nin the Jewish DMV\nGatherDC helps Jewish 20s and 30s connect to Jewish life and to each other.\nWe are here to make it easy for you to find your people and place in DC, \nNoVA\n, and Maryland Jewish life. Whether you’re looking for Jewish \nevents\n, \npeople\n, \nhousing\n, \njobs\n, \nrabbis\n, \nkosher food\n, or anything else — we’ll connect you!\nLet US treat you to a cup of coffee (or tea!) and help point you in the right direction so you can \nfind your people and your place.\nLet's Grab Coffee\nWhat's going on in Jewish DMV life?\nEvents\nFind a local event and connect with Jewish 20s and 30s across DC, NoVA, and Maryland.\nFind Events\nWhat's new on the blog?\nMeet Rebecca, Jewish Digital Health Worker of the Week\nNovember 25, 2026\nby Samuel Milligan\nSee Blog\nMeet Aly, Jewish Economist of th",
+   "about_url": "https://gatherdc.org/about/",
+   "about": "We envision a future where Jewish life adds unique value to every Jewish 20- and 30-something in the DMV. We form personal relationships with thousands of 20s and 30s and introduce them to a vast network of DC-area young adults. We create curated experiences to reach young adults across the Jewish DMV, particularly for folks seeking more personally relevant ways to engage with their Jewishness. We lead thought-provoking Jewish learning experiences that inspire a relevant, active, and meaningful connection to Judaism. We meet young Jewish adults where they are , regardless of their future plans for marriage, children, or synagogue. We serve as the pulse of the community , connecting 20s and 30s to the Jewish life that is right for them . We provide a comprehensive online list of local events , jobs , kosher food , housing , rabbis and more that make it easy for young adults to find their fit in the Jewish community. “Thanks again for all the help! The 30 minute call was more informative than all my cumulative previous Googling. Looking forward to getting plugged into the Jewish community here.” – Jake W., 20s, February 2026 “GatherDC has been my anchor since I moved to Washington, D.C. It’s where I found real connection, meaningful Jewish engagement, and a community that made a big city feel personal. What makes GatherDC so special is how it meets people exactly where they are—whether you’re new to town, rediscovering your Jewish roots, or looking to deepen your spiritual life—and helps you build something authentic.” – Trey M., 30s, June 2025 “I think that people tend to know Gather for their 1-on-1 coffees and the (epic) happy hours. For me, though, what keeps me coming back over and over to Gather [is] the small group learning cohorts. I’ve participated in at least ha"
+  },
+  "needs_read": false
+ }
 }

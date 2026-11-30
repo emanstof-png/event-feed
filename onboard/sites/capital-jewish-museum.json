@@ -1,0 +1,65 @@
+{
+ "name": "Capital Jewish Museum",
+ "tried": [
+  {
+   "url": "https://capitaljewishmuseum.org/",
+   "ok": true,
+   "reason": "site identity matches: capital, jewish, museum; DC area: Washington DC",
+   "title": "Capital Jewish Museum in Washington DC | History Museum Capital Jewish Museum",
+   "status": 200,
+   "how": "plain",
+   "final": "https://capitaljewishmuseum.org/",
+   "dc_area": "Washington DC",
+   "source": "eric"
+  }
+ ],
+ "steps_run": [
+  "eric"
+ ],
+ "verdict": "FOUND",
+ "url": "https://capitaljewishmuseum.org/",
+ "source": "eric",
+ "list": "elite",
+ "sort": {
+  "labels": [],
+  "label_lists": [],
+  "scores": {
+   "nightlife": 0,
+   "elite": 6,
+   "jewish": 6,
+   "meditation": 0,
+   "thinktanks": 0
+  },
+  "words": {
+   "nightlife": [],
+   "elite": [
+    "museum"
+   ],
+   "jewish": [
+    "jewish"
+   ],
+   "meditation": [],
+   "thinktanks": []
+  },
+  "code_pick": "elite",
+  "decided": "",
+  "by": "",
+  "why": "mixed or weak words: elite 6; jewish 6",
+  "snapshot": {
+   "top": "Capital Jewish Museum in Washington DC | History Museum Visit the Lillian & Albert Small Capital Jewish Museum in DC. View upcoming special exhibits & participate in community programs, history tours, events, & more.",
+   "headings": [
+    "Capital Jewish Museum",
+    "Exhibitions",
+    "Upcoming Programs",
+    "Support Our Work",
+    "Site Footer",
+    "E-Newsletter"
+   ],
+   "body": "Capital Jewish Museum in Washington DC | History Museum\nSkip to content\nMembership\nTickets\nDonate\nMembership\nTickets\nDonate\nSearch for:\nMenu\nClose\nVisit\nPlan Your Visit\nGroup Tours\nSecurity Procedures\nAccessibility\nPrograms\nExhibitions\nEducation\nSchool Group Visits\nEducator Resources\nCollections\nExplore the Collection\nDonate Items to the Collection\nSupport\nMembership\nWays to Give\n2026 Gala\nOur Supporters\nAbout\nMission & Values\nOur History\nLeadership & Staff\nPress\nAnnual Reports\nVolunteer\nOpportunities\nContact Us\nRentals\nShop\nSearch\nNovember 30\n575 3rd Street, NW Washington, DC\nCapital Jewish Museum\nPhotographing the Homefront | Now on View\nPlan Your Visit\nExhibitions\nView All\nHugh and Lynn Massman sightseeing on their first day in Washington, December 1943. Photograph by Esther Bubley, Farm Security Administration - Office of War Information photograph collection. Courtesy of the Library of Congress.\nEsther Bubley: Photographing the Homefront\nThrough February 28, 2027\n      Ongoing      Exhibition\nWhat is Jewish Washington?\nOn View\n      Ongoing      Exhibition\nConnect. Reflect. Act.\nOn View\nHistoric Sanctuary, Summer 2023. Photo: Imagine Photography\n      Ongoing      Exhibition\nThe Historic Sanctuary\nOn View\nUpcoming Programs\nView All\n      Public      Program\nFree Public Tour of the Ongoing Exhibitions\nSundays from 2-2:45 pm\n      Public      Program\nThe Promise and Perils of Public Art: Ben Shahn’s Murals on Social Security\nThursday, December 3, 2026 6:30pm–8 pm\n      Pub",
+   "about_url": "https://capitaljewishmuseum.org/",
+   "about": ""
+  },
+  "needs_read": true
+ },
+ "checked": "2026-11-30 00:18"
+}

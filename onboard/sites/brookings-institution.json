@@ -1,0 +1,74 @@
+{
+ "name": "Brookings Institution",
+ "tried": [
+  {
+   "url": "https://www.brookings.edu/",
+   "ok": true,
+   "reason": "the page names 'Brookings Institution' (renamed or umbrella site); DC area: Washington DC",
+   "title": "Brookings - Quality. Independence. Impact. Brookings Brookings - Quality. Independence. Impact.",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.brookings.edu/",
+   "dc_area": "Washington DC",
+   "source": "eric"
+  }
+ ],
+ "steps_run": [
+  "eric"
+ ],
+ "verdict": "FOUND",
+ "url": "https://www.brookings.edu/",
+ "source": "eric",
+ "list": "thinktanks",
+ "sort": {
+  "labels": [
+   "BreadcrumbList",
+   "EntryPoint",
+   "ListItem",
+   "PropertyValueSpecification",
+   "ReadAction",
+   "SearchAction",
+   "WebPage",
+   "WebSite"
+  ],
+  "label_lists": [],
+  "scores": {
+   "nightlife": 0,
+   "elite": 0,
+   "jewish": 0,
+   "meditation": 0,
+   "thinktanks": 6
+  },
+  "words": {
+   "nightlife": [],
+   "elite": [],
+   "jewish": [],
+   "meditation": [],
+   "thinktanks": [
+    "nonpartisan",
+    "public policy",
+    "scholars"
+   ]
+  },
+  "code_pick": "thinktanks",
+  "decided": "thinktanks",
+  "by": "keywords",
+  "why": "only thinktanks words: nonpartisan, public policy, scholars",
+  "snapshot": {
+   "top": "Brookings Brookings - Quality. Independence. Impact. The Brookings Institution is a nonprofit public policy organization based in Washington, DC. Our mission is to conduct in-depth research that leads to new ideas for solving problems facing society at the local, national and global level. The Brookings Institution is a nonprofit public policy organization based in Washington, DC. Our mission is to conduct in-depth research that leads to new ideas for solving problems facing society at the local, national and global level.",
+   "headings": [
+    "Advancing ideas that matter",
+    "Midterm Elections",
+    "International Affairs",
+    "Artificial Intelligence",
+    "Brookings Brief",
+    "Brookings Podcast Network"
+   ],
+   "body": "Brookings - Quality. Independence. Impact.\nExperts\nEvents\nResearch Programs\nResearch & Commentary\nNewsletters\nFor Media\nAbout Us\nLeadership\nCareers\nOur Commitments\nOur Finances\nDiversity, Equity, and Inclusion\nBI Press\nDonate\nHome\nCampaigns & Elections\nInternational Affairs\nArtificial Intelligence\nU.S. Economy\nEducation\nTopics\nBusiness & Workforce\nCities & Communities\nClimate & Energy\nDefense & Security\nEducation\nGlobal Economy & Development\nHealth Care\nInternational Affairs\nSociety & Culture\nTechnology & Information\nU.S. Economy\nU.S. Government & Politics\nRegions\nAfrica\nAsia & the Pacific\nEurope & Eurasia\nLatin America & the Caribbean\nMiddle East & North Africa\nNorth America\nSearch\nHome\nCampaigns & Elections\nInternational Affairs\nArtificial Intelligence\nU.S. Economy\nEducation\nAll Topics\nAll Regions\nExperts\nEvents\nResearch Programs\nAbout Us\nResearch & Commentary\nNewsletters\nCareers\nFor Media\nSearch\nRead Brookings statement on the passing of former President Strobe Talbott\n        Read Brookings statement on the passing of former President Strobe Talbott\n            November 27, 2026\nThe forces affecting America’s fiscal future: Introduction and overview\n        The forces affecting America’s fiscal future: Introduction and overview\n\t\t  \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tWilliam G. Gale, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tAdam Looney, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tElena Patel, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tLouise Sheiner, \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tDavid Wessel\t\t\t\t\t\t\t\t\t\t\t\t\t\t            \n            November 17, 2026\nHow states can org",
+   "about_url": "https://www.brookings.edu/about-us/",
+   "about": "To advance our mission, we are committed to the following four goals: At the core of our mission is the quality, independence, and impact of our research. We are dedicated to finding bold, pragmatic solutions for societal challenges through open-minded inquiry, diverse perspectives, and holding ourselves to the highest standards of scholastic rigor. Because of this, Brookings has been at the forefront of public policy for more than a century. Learn more about the history and impact of our work Learn more about new Brookings President Cecilia Rouse, our Board of Trustees and co-chairs Glenn Hutchins and Suzanne Nora Johnson, and our leadership team. We convene experts in research, government, and academia to deliver rigorous analysis and evidence-based recommendations on a wide range of public policy issues. Our staff is integral to everything we do at Brookings—shaping our culture, upholding our reputation for excellence, and ensuring success in our mission. Brookings’ research is rigorous, evidence-based, and driven by a commitment to inclusivity and open-mindedness. We aim to generate new insights to address pressing policy issues. Engage with leaders, experts, and policy-wonks from around the globe in-person or online at our thought-provoking panel discussions, book talks, film screenings, and more. Books published by Brookings experts provide in-depth explorations of the issues that matter most to policymakers and the public alike. From amplifying the voices of rural Americans to providing in-depth explanations about climate change, Brookings’ podcasts offer insightful perspectives on important topics. Brookings experts testify before Congress and engage with government officials in the U.S. and abroad, always striving to set an example of nonpartisanship and civil "
+  },
+  "needs_read": false
+ },
+ "checked": "2026-11-30 00:18"
+}
