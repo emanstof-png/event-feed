@@ -1,0 +1,118 @@
+{
+ "name": "Hill Havurah",
+ "tried": [
+  {
+   "url": "https://hillhavurah.org/",
+   "ok": true,
+   "reason": "site identity matches: hill, havurah; DC area: Capitol Hill",
+   "title": "Hill Havurah - An Independent Congregation on Capitol Hill Hill Havurah | An Independent Congregation on Capitol Hill Hill Havurah Hill Havurah - An Independent",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.hillhavurah.org/",
+   "dc_area": "Capitol Hill",
+   "source": "searxng"
+  }
+ ],
+ "steps_run": [
+  "github",
+  "searxng"
+ ],
+ "queries": [
+  {
+   "q": "\"Hill Havurah\" Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15124b); www.bing.com 0 hits (200, 133049b); lite.duckduckgo.com 0 hits (202, 15124b)"
+  },
+  {
+   "q": "\"Hill Havurah\" havurah",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15127b); www.bing.com 0 hits (200, 128507b); lite.duckduckgo.com 0 hits (202, 15128b)"
+  },
+  {
+   "q": "\"Hill Havurah\" events calendar",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15144b); www.bing.com 0 hits (200, 121371b); lite.duckduckgo.com 0 hits (202, 15138b)"
+  },
+  {
+   "q": "Hill Havurah DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15096b); www.bing.com 0 hits (200, 132178b); lite.duckduckgo.com 0 hits (202, 15071b)"
+  },
+  {
+   "q": "Hill Havurah havurah Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15116b); www.bing.com 0 hits (200, 132980b); lite.duckduckgo.com 0 hits (202, 15116b)"
+  },
+  {
+   "q": "\"Hill Havurah\" Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://www.hillhavurah.org/",
+    "https://www.hillhavurah.org/get-involved/calendar-of-events/",
+    "https://www.hillhavurah.org/about-us/welcome-to-hill-havurah/",
+    "https://www.instagram.com/hillhavurah/",
+    "https://www.hillhavurah.org/contact-us/",
+    "https://the-hill-havurahdcast.simplecast.com/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"Hill Havurah\" havurah",
+   "engine": "searxng",
+   "hits": [
+    "https://www.hillhavurah.org/",
+    "https://www.hillhavurah.org/about-us/welcome-to-hill-havurah/",
+    "https://www.hillhavurah.org/join-us/membership-information/",
+    "https://www.hillhavurah.org/get-involved/adult-programming/",
+    "https://www.instagram.com/hillhavurah/",
+    "https://www.hillhavurah.org/get-involved/calendar-of-events/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"Hill Havurah\" events calendar",
+   "engine": "searxng",
+   "hits": [
+    "https://www.hillhavurah.org/get-involved/calendar-of-events/",
+    "https://www.hillhavurah.org/events/",
+    "https://www.hillhavurah.org/",
+    "https://www.hillhavurah.org/get-involved/adult-programming/",
+    "https://www.hillhavurah.org/events/kabbalat-shabbat-with-student-rabbi-lev/",
+    "https://www.hillhavurah.org/events/yavneh-katan/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Hill Havurah DC",
+   "engine": "searxng",
+   "hits": [
+    "https://www.hillhavurah.org/",
+    "https://www.hillhavurah.org/about-us/welcome-to-hill-havurah/",
+    "https://www.youtube.com/channel/UCUxFPmzfZjPNBAcEYAzxp2g",
+    "https://www.hillhavurah.org/get-involved/calendar-of-events/",
+    "https://www.instagram.com/hillhavurah/",
+    "https://the-hill-havurahdcast.simplecast.com/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Hill Havurah havurah Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://www.hillhavurah.org/",
+    "https://www.hillhavurah.org/about-us/welcome-to-hill-havurah/",
+    "https://www.hillhavurah.org/join-us/membership-information/",
+    "https://www.hillhavurah.org/get-involved/calendar-of-events/",
+    "https://www.instagram.com/hillhavurah/",
+    "https://www.hillhavurah.org/youth/yavneh-religious-school/"
+   ],
+   "error": ""
+  }
+ ],
+ "verdict": "FOUND",
+ "url": "https://www.hillhavurah.org/",
+ "source": "searxng",
+ "list": "jewish",
+ "type": "havurah",
+ "checked": "2026-11-29 23:26"
+}

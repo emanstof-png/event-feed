@@ -1,0 +1,119 @@
+{
+ "name": "Silver Spring Zen Center",
+ "tried": [
+  {
+   "url": "https://oneheartsangha.org/",
+   "ok": false,
+   "reason": "site identity 'One Heart Sangha – Zen Meditation Meditate With Us' / oneheartsangha.org does not match Silver Spring Zen Center",
+   "title": "One Heart Sangha – Zen Meditation Meditate With Us",
+   "status": 200,
+   "how": "plain",
+   "final": "https://oneheartsangha.org/",
+   "dc_area": "Silver Spring",
+   "source": "searxng"
+  },
+  {
+   "url": "https://washingtonzen.org/",
+   "ok": false,
+   "reason": "site identity 'Ka Shin Zendo Genzo-Ji - Home Ka Shin Zendo Genzo-Ji Ka Shin Zendo Genzo-Ji' / washingtonzen.org does not match Silver Spring Zen Center",
+   "title": "Ka Shin Zendo Genzo-Ji - Home Ka Shin Zendo Genzo-Ji Ka Shin Zendo Genzo-Ji",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.washingtonzen.org/",
+   "dc_area": "Washington, D.C.",
+   "source": "searxng"
+  },
+  {
+   "url": "https://marylandbuddhistvihara.org/",
+   "ok": false,
+   "reason": "site identity 'Maryland Buddhist Vihara | Join Our Practice Today Maryland Buddhist Vihara Mary' / marylandbuddhistvihara.org does not match Silver Spring Zen Center",
+   "title": "Maryland Buddhist Vihara | Join Our Practice Today Maryland Buddhist Vihara Maryland Buddhist Vihara | Join Our Practice Today Maryland Buddhist Vihara | Join O",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.marylandbuddhistvihara.org/",
+   "dc_area": "Maryland",
+   "source": "searxng"
+  }
+ ],
+ "steps_run": [
+  "github",
+  "searxng"
+ ],
+ "queries": [
+  {
+   "q": "\"Silver Spring Zen Center\" Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15166b); www.bing.com 0 hits (200, 120994b); lite.duckduckgo.com 0 hits (202, 15159b)"
+  },
+  {
+   "q": "\"Silver Spring Zen Center\" zen",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15150b); www.bing.com 0 hits (200, 132181b); lite.duckduckgo.com 0 hits (202, 15138b)"
+  },
+  {
+   "q": "\"Silver Spring Zen Center\" events calendar",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15174b); www.bing.com 0 hits (200, 125279b); lite.duckduckgo.com 0 hits (202, 15180b)"
+  },
+  {
+   "q": "Silver Spring Zen Center DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15120b); www.bing.com 0 hits (200, 131857b); lite.duckduckgo.com 0 hits (202, 15108b)"
+  },
+  {
+   "q": "Silver Spring Zen Center zen Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15138b); www.bing.com 0 hits (200, 135571b); lite.duckduckgo.com 0 hits (202, 15138b)"
+  },
+  {
+   "q": "\"Silver Spring Zen Center\" Washington DC",
+   "engine": "searxng",
+   "hits": [],
+   "error": "0 results (engines that failed: duckduckgo)"
+  },
+  {
+   "q": "\"Silver Spring Zen Center\" zen",
+   "engine": "searxng",
+   "hits": [],
+   "error": "0 results (engines that failed: duckduckgo)"
+  },
+  {
+   "q": "\"Silver Spring Zen Center\" events calendar",
+   "engine": "searxng",
+   "hits": [],
+   "error": "0 results (engines that failed: duckduckgo)"
+  },
+  {
+   "q": "Silver Spring Zen Center DC",
+   "engine": "searxng",
+   "hits": [
+    "https://oneheartsangha.org/",
+    "https://www.openingheartmindfulness.org/dmv-sangha-map",
+    "https://brahmakumaris.us/brahma-kumaris-meditation-museum/",
+    "https://www.meditationmuseum.org/",
+    "https://www.yelp.com/search?cflt=meditationcenters&find_loc=Silver+Spring%2C+MD",
+    "https://nstmyosenji.org/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Silver Spring Zen Center zen Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://oneheartsangha.org/",
+    "https://oneheartsangha.org/practice-schedule/",
+    "https://www.yelp.com/search?find_desc=Zen+Meditation&find_loc=Washington%2C+DC",
+    "https://buddhameditationdc.org/",
+    "https://www.stillwatermpc.org/",
+    "https://www.marylandbuddhistvihara.org/"
+   ],
+   "error": ""
+  }
+ ],
+ "verdict": "NOT_FOUND",
+ "url": "",
+ "next_step": "chat",
+ "list": "meditation",
+ "type": "zen",
+ "checked": "2026-11-29 23:25"
+}

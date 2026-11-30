@@ -1,24 +1,18 @@
-== GatherDC
-    [eric] https://gatherdc.org -> PASS: site identity matches: gatherdc
-   -> FOUND https://gatherdc.org/ via eric
-== Hill Havurah
-    [eric] https://example.com -> fail: site identity 'Example Domain' / example.com does not match Hill Havurah
-    [searxng] https://hillhavurah.org/ -> PASS: site identity matches: hill, havurah
-   -> FOUND https://www.hillhavurah.org/ via searxng
 == Kesher Israel
     [searxng] https://kesher.org/ -> fail: does not load (HTTP 0)
-    [searxng] https://kesherisrael.org/ -> PASS: site identity matches: kesher, israel
-   -> FOUND https://kesherisrael.org/ via searxng
-== Reva (Adas Israel)
-    [github] https://www.adasisrael.org/reva -> PASS: parent site matches (adas, israel) and page names Reva
-   -> FOUND https://www.adasisrael.org/reva via github
+    [searxng] https://kesher-israel.org/ -> fail: no DC-area address, ZIP or town on the page
+    [searxng] https://kesher-israel.shulcloud.com/ -> fail: does not load (HTTP 404)
+   -> NOT_FOUND  via chat
 == Silver Spring Zen Center
-    [searxng] https://allbeingszen.org/ -> fail: site identity 'All Beings Zen Sangha – The All Beings Zen Sangha welcomes and affirms all 
     [searxng] https://oneheartsangha.org/ -> fail: site identity 'One Heart Sangha – Zen Meditation Meditate With Us' / oneheartsangha.org do
-    [searxng] https://brahmakumaris.us/ -> fail: site identity 'Home - Brahma Kumaris USA Brahma Kumaris USA Home - Brahma Kumaris USA Medi
+    [searxng] https://washingtonzen.org/ -> fail: site identity 'Ka Shin Zendo Genzo-Ji - Home Ka Shin Zendo Genzo-Ji Ka Shin Zendo Genzo-Ji
+    [searxng] https://marylandbuddhistvihara.org/ -> fail: site identity 'Maryland Buddhist Vihara | Join Our Practice Today Maryland Buddhist Vihara
    -> NOT_FOUND  via chat
 == Hudson Institute
-    [searxng] https://hudson.org/ -> PASS: site identity matches: hudson
+    [searxng] https://hudson.org/ -> PASS: site identity matches: hudson; DC area: Washington, DC.
    -> FOUND https://www.hudson.org/ via searxng
+== Hill Havurah
+    [searxng] https://hillhavurah.org/ -> PASS: site identity matches: hill, havurah; DC area: Capitol Hill
+   -> FOUND https://www.hillhavurah.org/ via searxng
 needs_eric.csv: 1 group(s) for Eric
-DONE {"id": "2026-11-29-site-pilot-2", "mode": "find_site", "batches": [], "finished": "2026-11-30T04:22Z", "seconds": 113, "summary": {"sites": {"FOUND": 5, "NOT_FOUND": 1}}}
+DONE {"id": "2026-11-29-site-pilot-3", "mode": "find_site", "batches": [], "finished": "2026-11-30T04:26Z", "seconds": 114, "summary": {"sites": {"NOT_FOUND": 2, "FOUND": 2}}}

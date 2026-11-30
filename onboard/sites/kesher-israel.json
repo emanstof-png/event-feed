@@ -1,0 +1,135 @@
+{
+ "name": "Kesher Israel",
+ "tried": [
+  {
+   "url": "https://kesher.org/",
+   "ok": false,
+   "reason": "does not load (HTTP 0)",
+   "title": "",
+   "status": 0,
+   "how": "browser",
+   "source": "searxng"
+  },
+  {
+   "url": "https://kesher-israel.org/",
+   "ok": false,
+   "reason": "no DC-area address, ZIP or town on the page",
+   "title": "Kesher Israel Congregation - Synagogue in West Chester, PA Kesher Israel Congregation Bruchim Habaim - Welcome!",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.kesher-israel.org/",
+   "source": "searxng"
+  },
+  {
+   "url": "https://kesher-israel.shulcloud.com/",
+   "ok": false,
+   "reason": "does not load (HTTP 404)",
+   "title": "",
+   "status": 404,
+   "how": "plain",
+   "source": "searxng"
+  }
+ ],
+ "steps_run": [
+  "github",
+  "searxng"
+ ],
+ "queries": [
+  {
+   "q": "\"Kesher Israel\" Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15144b); www.bing.com 0 hits (200, 131101b); lite.duckduckgo.com 0 hits (202, 15144b)"
+  },
+  {
+   "q": "\"Kesher Israel\" synagogue",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15140b); www.bing.com 0 hits (200, 123033b); lite.duckduckgo.com 0 hits (202, 15115b)"
+  },
+  {
+   "q": "\"Kesher Israel\" events calendar",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15134b); www.bing.com 0 hits (200, 106833b); lite.duckduckgo.com 0 hits (202, 15128b)"
+  },
+  {
+   "q": "Kesher Israel DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15092b); www.bing.com 0 hits (200, 129467b); lite.duckduckgo.com 0 hits (202, 15074b)"
+  },
+  {
+   "q": "Kesher Israel synagogue Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15122b); www.bing.com 0 hits (200, 138712b); lite.duckduckgo.com 0 hits (202, 15134b)"
+  },
+  {
+   "q": "\"Kesher Israel\" Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://www.kesher.org/",
+    "https://www.kesher.org/eventlist",
+    "https://en.wikipedia.org/wiki/Kesher_Israel_(Washington,_D.C.)",
+    "https://www.kesher.org/visitorwelcome",
+    "https://www.kesher.org/staff",
+    "https://www.kesher.org/jewishdc"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"Kesher Israel\" synagogue",
+   "engine": "searxng",
+   "hits": [
+    "https://www.kesher.org/",
+    "https://www.kesher.org/staff",
+    "https://en.wikipedia.org/wiki/Kesher_Israel_(Washington,_D.C.)",
+    "https://www.kesher.org/eventlist",
+    "https://www.kesher.org/high-holiday.html",
+    "https://www.kesher.org/about-us"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"Kesher Israel\" events calendar",
+   "engine": "searxng",
+   "hits": [
+    "https://www.kesher.org/eventlist",
+    "https://www.kesher.org/high-holiday-calendar-2026.html",
+    "https://www.kesher.org/high-holiday.html",
+    "https://www.kesher.org/high-holiday-calendar-202512.html",
+    "https://www.kesher.org/high-holiday-portal-2026.html",
+    "https://www.kesher.org/social"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Kesher Israel DC",
+   "engine": "searxng",
+   "hits": [
+    "https://www.kesher.org/",
+    "https://en.wikipedia.org/wiki/Kesher_Israel_(Washington,_D.C.)",
+    "https://www.kesher.org/visitorwelcome",
+    "https://www.kesher.org/eventlist",
+    "https://www.godaven.com/shul-details/472/kesher-israel",
+    "https://www.findglocal.com/US/Washington-D.C./914021275331864/Kesher-Israel-Congregation"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Kesher Israel synagogue Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://www.kesher.org/",
+    "https://en.wikipedia.org/wiki/Kesher_Israel_(Washington,_D.C.)",
+    "https://www.kesher.org/visitorwelcome",
+    "https://www.kesher.org/eventlist",
+    "https://www.findglocal.com/US/Washington-D.C./914021275331864/Kesher-Israel-Congregation",
+    "https://gatherdc.org/organization/kesher-israel/"
+   ],
+   "error": ""
+  }
+ ],
+ "verdict": "NOT_FOUND",
+ "url": "",
+ "next_step": "chat",
+ "list": "jewish",
+ "type": "synagogue",
+ "checked": "2026-11-29 23:25"
+}

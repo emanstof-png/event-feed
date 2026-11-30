@@ -1,0 +1,118 @@
+{
+ "name": "Hudson Institute",
+ "tried": [
+  {
+   "url": "https://hudson.org/",
+   "ok": true,
+   "reason": "site identity matches: hudson; DC area: Washington, DC.",
+   "title": "Hudson Institute Thanksgiving: The History of America’s Civic Holiday",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.hudson.org/",
+   "dc_area": "Washington, DC.",
+   "source": "searxng"
+  }
+ ],
+ "steps_run": [
+  "github",
+  "searxng"
+ ],
+ "queries": [
+  {
+   "q": "\"Hudson Institute\" Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15144b); www.bing.com 0 hits (200, 131718b); lite.duckduckgo.com 0 hits (202, 15150b)"
+  },
+  {
+   "q": "\"Hudson Institute\" think tank",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15142b); www.bing.com 0 hits (200, 132322b); lite.duckduckgo.com 0 hits (202, 15124b)"
+  },
+  {
+   "q": "\"Hudson Institute\" events calendar",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15152b); www.bing.com 0 hits (200, 128929b); lite.duckduckgo.com 0 hits (202, 15152b)"
+  },
+  {
+   "q": "Hudson Institute DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15091b); www.bing.com 0 hits (200, 131950b); lite.duckduckgo.com 0 hits (202, 15079b)"
+  },
+  {
+   "q": "Hudson Institute think tank Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15142b); www.bing.com 0 hits (200, 129503b); lite.duckduckgo.com 0 hits (202, 15130b)"
+  },
+  {
+   "q": "\"Hudson Institute\" Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://www.hudson.org/about",
+    "https://www.hudson.org/experts",
+    "https://www.linkedin.com/company/hudson-institute",
+    "https://www.facebook.com/HudsonInstitute/",
+    "https://www.hudson.org/about-hudson-institute",
+    "https://www.influencewatch.org/non-profit/hudson-institute/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"Hudson Institute\" think tank",
+   "engine": "searxng",
+   "hits": [
+    "https://www.hudson.org/",
+    "https://en.wikipedia.org/wiki/Hudson_Institute",
+    "https://hudsonpoliticalstudies.org/about",
+    "https://www.c-span.org/organization/hudson-institute/8031/",
+    "https://pac.org/job/government-affairs-associate-19",
+    "https://www.hudson.org/about"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"Hudson Institute\" events calendar",
+   "engine": "searxng",
+   "hits": [
+    "https://www.hudson.org/events",
+    "https://www.hudson.org/events/commanding-autonomous-battlefield",
+    "https://www.hudson.org/events/second-annual-us-china-rivalry-middle-east-conference",
+    "https://www.hudson.org/events/dynamics-implications-us-tariff-policy",
+    "https://www.hudson.org/events/transatlantic-defense-industrial-cooperation-nato-30-conversation-us-ambassador-nato-matthew",
+    "https://www.hudson.org/events/rebuilding-venezuela-progress-challenges"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Hudson Institute DC",
+   "engine": "searxng",
+   "hits": [
+    "https://www.hudson.org/",
+    "https://en.wikipedia.org/wiki/Hudson_Institute",
+    "https://hudsonpoliticalstudies.org/",
+    "https://hudsonpoliticalstudies.org/about",
+    "https://hudsoninstitute.com/",
+    "https://www.politico.com/f/?id=0000018e-bb95-d98b-abde-bf9f21c00000"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Hudson Institute think tank Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://www.hudson.org/",
+    "https://en.wikipedia.org/wiki/Hudson_Institute",
+    "https://hudsonpoliticalstudies.org/about",
+    "https://www.c-span.org/organization/hudson-institute/8031/",
+    "https://www.wikiwand.com/en/Hudson_Institute",
+    "https://thinktankfundingtracker.org/think-tank/hudson-institute/"
+   ],
+   "error": ""
+  }
+ ],
+ "verdict": "FOUND",
+ "url": "https://www.hudson.org/",
+ "source": "searxng",
+ "list": "thinktanks",
+ "type": "think tank",
+ "checked": "2026-11-29 23:26"
+}
