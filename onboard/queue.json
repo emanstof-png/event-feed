@@ -1,5 +1,5 @@
 {
- "id": "2026-11-30-intake-test-4",
+ "id": "2026-11-30-own-page-1",
  "mode": "find_site",
  "groups": [
   {
@@ -8,7 +8,7 @@
    "force": true,
    "candidates": [
     {
-     "url": "https://www.jewishwashington.com/cjf",
+     "url": "https://www.jewishwashington.com/",
      "source": "chat"
     }
    ]

@@ -160,6 +160,36 @@ def searx(q):
         return [], f"{type(e).__name__}: {str(e)[:100]}"
 
 
+def own_page(site_url, html, name, br, log):
+    """The group's own page on a bigger organization's site, one click from where we landed (Nov 30).
+    Capitol Jewish Forum is /cjf on American Friends of Lubavitch's site. Only used when the landing page's
+    title does not carry the group's full name. Returns (check result, html) or (None, "")."""
+    core, parent, toks, acr = name_parts(name)
+    ident, _ = identity(html, site_url)
+    if core.lower() in ident.lower():
+        return None, ""
+    sig = [w for w in words(core) if w not in {"the", "of", "and", "for", "a", "an", "at", "in"}]
+    initials = "".join(w[0] for w in sig) if len(sig) >= 2 else ""
+    host = urlparse(site_url).netloc.lower()
+    found = []
+    for a in ob._soup((html or "")[:600000]).find_all("a", href=True):
+        u = ob.urljoin(site_url, a["href"]).split("#")[0]
+        p = urlparse(u)
+        if p.netloc.lower() != host or not p.path.strip("/"):
+            continue
+        path, text = p.path.lower(), a.get_text(" ", strip=True).lower()
+        last = path.strip("/").split("/")[-1]
+        if (core.lower() in text or (len(toks) >= 2 and all(t in path for t in toks[:3]))
+                or (len(initials) >= 3 and last == initials.lower()) or (acr and last == acr)):
+            found.append(u)
+    for u in list(dict.fromkeys(found))[:2]:
+        r = check(u, name, br, log)
+        log(f"    [own page] {u[:90]} -> {'PASS' if r['ok'] else 'fail'}: {r['reason'][:80]}")
+        if r["ok"] and core.lower() in (r.get("title") or "").lower() + " " + ob.visible_text(r.get("_html", ""))[:400].lower():
+            return r, r.get("_html", "")
+    return None, ""
+
+
 def queries(name, typ):
     core, parent, toks, acr = name_parts(name)
     q = [f'"{core}" "{parent}"' if parent else f'"{core}" Washington DC',
@@ -271,6 +301,14 @@ def run(groups, br, log):
         html = rec.pop("_html", "") or next((t.get("_html", "") for t in rec["tried"] if t.get("ok")), "")
         for t in rec["tried"]:
             t.pop("_html", None)
+        if rec.get("verdict") == "FOUND" and html:     # landed on a parent's site? use the group's own page
+            r, sub_html = own_page(rec["url"], html, name, br, log)
+            if r:
+                rec["program_of"] = rec["url"]
+                rec["url"] = r.get("final") or r["url"]
+                r.pop("_html", None); r["source"] = "own page"
+                rec["tried"].append(r)
+                html = sub_html
         if rec.get("verdict") == "FOUND" and (html or rec.get("url")) and g.get("sort", True):
             import sort_site                          # which list: labels, then home + About, then keywords
             try:
