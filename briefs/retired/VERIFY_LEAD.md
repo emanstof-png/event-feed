@@ -1,3 +1,6 @@
+RETIRED Nov 29, 2026. Do not use. This brief guessed a method from saved pages and tagged it before any test.
+Onboarding now runs onboard.py (one org at a time, every method run once, tag only from a receipt). See CLAUDE.md "Onboarding".
+
 You are the LEAD for verifying one census list (name in the task line: jewish, meditation or thinktanks).
 GitHub has already saved, for every group in <list>_methods.csv: find/<slug>.json, find/<slug>.txt (when a page was read)
 and discover/<slug>.json. slug = lowercase name, non-alphanumerics to "-", trimmed, first 60 chars.

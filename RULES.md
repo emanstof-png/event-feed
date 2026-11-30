@@ -22,7 +22,7 @@ script can; CI runs it on every push. The rest are on whoever is working.
    robots-disallowed routes, 5xx) is UNTESTED until GitHub Actions has tried it. EMPTY requires
    a note saying what was checked. *(checked: status vocabulary and EMPTY notes)*
 
-6. **Proof is 3 dated, titled events with samples.** Counts without samples are not proof; dates
+6. **Proof is 1 upcoming, dated, titled event that matches the event page, with samples** (Nov 29; was 3). Counts without samples are not proof; dates
    without years are not proof. Scouts run on the prompts in `briefs/` and report in their fixed
    block format; a brief that only exists in a chat is lost when the chat is compacted.
 
@@ -48,6 +48,14 @@ Added Oct 18, 2:55am, after Eric found 166 empty links in the first feed:
 12. **No live fetching from chat.** Agents and scouts never WebFetch, search or browse an
     organization's site; each new domain is a permission prompt for Eric. GitHub jobs fetch and
     commit the text; agents read those files. *(checked: no brief may tell a scout to WebFetch)*
+
+Added Nov 29, after 125 think tanks were tagged "browser" from a guess:
+
+13. **A tag comes only from a receipt.** A group's method is written by `onboard_apply.py` from its
+    `onboard.py` receipt, after the method returned events. No agent types a method into the CSV or the
+    Sheet. *(checked: a PROVEN row must match its receipt)*
+14. **Blocked is not empty.** BLOCKED means the site refused us; EMPTY means the page loads with no
+    upcoming events. Never mark either after one failed fetch.
 
 ## Commands
 

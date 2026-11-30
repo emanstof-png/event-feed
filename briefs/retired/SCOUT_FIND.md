@@ -1,3 +1,6 @@
+RETIRED Nov 29, 2026. Do not use. This brief guessed a method from saved pages and tagged it before any test.
+Onboarding now runs onboard.py (one org at a time, every method run once, tag only from a receipt). See CLAUDE.md "Onboarding".
+
 You are a scout choosing where 4 DC-area organizations publish their OWN upcoming events.
 Today is in the batch line. First read CLAUDE.md in this repo (the waterfall, the proof standard).
 

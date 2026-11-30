@@ -16,6 +16,19 @@ these wrong.
   is loaded. Removed rows are on the Filtered Out tab. Do not relax any of this without Eric saying so.
   Models keep reverting to "social = bars and drinks"; he has corrected it dozens of times. See PREFERENCES.md.
 
+## Onboarding (approved by Eric, Nov 29): how a new group gets its method
+
+Every new group goes through `onboard.py`, one org at a time, on GitHub (push a change to `onboard/queue.json`
+or run "Onboard (no secrets)" from the Actions tab). The order is in the code: Step 1 find the event page from
+the homepage (2 clicks, scored by UPCOMING events, never by date strings), Step 2 the four checks (own site,
+linked from the org, 1+ upcoming event, a list), Step 3 run every method once, cheapest first (ical, api, rss,
+jsonld, html, xhr, recurring, browser); the first whose events match the page wins. Each org gets a receipt in
+`onboard/<list>/<slug>.json`. Only UNSURE receipts go to Haiku (`briefs/ONBOARD_REVIEW.md`, files only).
+`onboard_apply.py` writes the tag from receipts; nobody types a method. `check.py` fails a PROVEN row that does
+not match its receipt. Then `--test` runs each PROVEN row's method once and marks it OK / BLANK / BLOCKED /
+NO UPCOMING / ERROR; `--diagnose` re-runs Steps 1-3 for the failures. The retired guess-first briefs are in
+`briefs/retired/`; do not use them.
+
 ## Where things are
 
 - `SPEC_SPEED.md`: the approved speed/accuracy plan (Oct 24), executed Oct 24; results at its end.
@@ -28,13 +41,12 @@ these wrong.
 - Elite list (Oct 24): `elite_methods.csv` = the Elite Sources tab (same columns + O Programs, P Access),
   `ELITE_PLAYBOOK.md`, `elite_feed.csv` = what goes in the Elite Feed tab. Same code: set FEED_LIST=elite
   (`lists.py`), or pick list=elite on any workflow. New groups: add rows with method none + status
-  UNTESTED, run "Find calendars" (`find_calendars.py`) and "Discover data calls", scouts use
-  `briefs/SCOUT_FIND.md`, prove feeds via `prove_sources.csv`. Loading a feed tab (no secrets, nothing through chat): in the Composio workbench,
+  UNTESTED, then onboard them (see "Onboarding" above). `find_calendars.py` and `briefs/SCOUT_FIND.md` are retired for this. Loading a feed tab (no secrets, nothing through chat): in the Composio workbench,
   GOOGLEDRIVE_UPLOAD_FROM_URL (account googledrive_suddle-drib) pulls the committed csv from
   raw.githubusercontent.com, proxy_execute downloads it, GOOGLESHEETS_BATCH_UPDATE writes the tab, a
   setDataValidation BOOLEAN makes column A tick boxes, then trash the temp Drive file. (IMPORTDATA needs a
   browser click Eric never saw; do not use it.) First done Oct 25: 673 events.
-- Census lists (Nov 28): `briefs/CENSUS.md` is the census brief (find every DC-area org of one type and its own calendar). Three censuses (Jewish, meditation, think tanks) became lists `jewish`, `meditation`, `thinktanks` in `lists.py`: `<name>_methods.csv`, Sheet tabs "Jewish Sources" / "Meditation Sources" / "Think Tank Sources", `<NAME>_PLAYBOOK.md`. Every NEW census org is a method none / UNTESTED row (duplicates of other lists dropped by name or domain); orgs with no URL wait in `census_needs_address.csv`. Next: run "Find calendars" and "Discover data calls" with that list (up to ~250 min of GitHub time each for 200 rows, no tokens), scouts read with `briefs/SCOUT_FIND.md`, prove feeds via `prove_sources.csv`.
+- Census lists (Nov 28): `briefs/CENSUS.md` is the census brief (find every DC-area org of one type and its own calendar). Three censuses (Jewish, meditation, think tanks) became lists `jewish`, `meditation`, `thinktanks` in `lists.py`: `<name>_methods.csv`, Sheet tabs "Jewish Sources" / "Meditation Sources" / "Think Tank Sources", `<NAME>_PLAYBOOK.md`. Every NEW census org is a method none / UNTESTED row (duplicates of other lists dropped by name or domain); orgs with no URL wait in `census_needs_address.csv`. Next (Nov 29): onboard every row with `onboard.py` (see "Onboarding" above).
 - `RULES.md`: twelve operating rules. Read it second. `python check.py` enforces the mechanical ones
   and CI runs it on every push; run it before every commit.
 - `sources_methods.csv`: snapshot of the Sources tab (B, I, J, K, L, M, N). `PLAYBOOK.md` is
@@ -92,7 +104,8 @@ Not "find similar events." Not "find other groups." That one organization's own 
 wherever it keeps it: its site, its booking widget, its Meetup, its Eventbrite organizer
 page, its Luma, its ticketing page. Eventbrite counts only when it is that org's page.
 
-## The waterfall: do these in order, stop at the first that yields 3+ dated events
+## The waterfall: do these in order, stop at the first that returns an upcoming event matching the event page
+(Nov 29: this order is now code, in onboard.py Step 3. Read it to understand the code, not to do it by hand.)
 
 ### 0. Read what is already known
 Check `PLAYBOOK.md` or the Sources tab (columns I, J, N) for this source first.
@@ -152,7 +165,9 @@ NEEDS HUMAN. Eric's Chrome reads these on Sunday.
 
 ## What counts as proof
 
-- 3 or more upcoming events, each with a date and a title, read from the page or feed.
+- Proven (Eric, Nov 29): the tagged method returned at least 1 upcoming event, with a date and a title, that
+  matches the org's event page. Fewer than 3 is noted as "thin", not a failure (monthly groups show one at a time).
+  Before Nov 29 the bar was 3; rows marked LIVE under the old bar keep their status until re-onboarded.
 - Today's date is in the sheet header; "upcoming" means on or after today.
 - Years matter. A page showing "10.21" with no year is not proof.
 - Write 3 sample events into your report. A count without samples is not proof.
