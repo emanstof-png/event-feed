@@ -152,7 +152,7 @@ def check_preferences():
 
 
 def check_code():
-    for f in ["fetch.py", "sync_playbook.py", "check.py", "onboard.py", "onboard_apply.py", "move_groups.py", "find_site.py"] + [f"readers/{m}.py" for m in set(MODULE.values())] + ["readers/common.py", "readers/haiku.py"]:
+    for f in ["fetch.py", "sync_playbook.py", "check.py", "onboard.py", "onboard_apply.py", "move_groups.py", "find_site.py", "needs_eric.py"] + [f"readers/{m}.py" for m in set(MODULE.values())] + ["readers/common.py", "readers/haiku.py"]:
         try: py_compile.compile(f, doraise=True)
         except Exception as e: problems.append(f"{f} does not compile: {e}")
     sys.path.insert(0, ".")

@@ -46,6 +46,10 @@ jobs:
           scrapling install
           python -m patchright install --with-deps chromium
           python -m playwright install --with-deps chromium
+      - name: Start SearXNG (local search for find_site.py)
+        run: |
+          docker run -d --name searxng -p 8888:8080 -v "$PWD/searxng:/etc/searxng" searxng/searxng:latest
+          for i in $(seq 1 30); do curl -sf "http://localhost:8888/search?q=test&format=json" >/dev/null && echo "SearXNG up" && break; sleep 3; done
       - name: Queue from the Actions tab
         if: github.event_name == 'workflow_dispatch'
         env:

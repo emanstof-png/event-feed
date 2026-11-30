@@ -1,0 +1,2 @@
+list,name,problem,tried,perplexity_prompt,correct_url
+thinktanks,AcademyHealth,no usable events page: review rejected: Sample is a 'Date & Time' label with no title or link; not a real event.,address https://academyhealth.org/events; page https://academyhealth.org/events,"What is the official website of ""AcademyHealth"", a community group in the Washington, DC area? I need its own website and its events or calendar page, not Eventbrite, Facebook, Yelp, a listing site or a news article. Reply with the URLs only.",

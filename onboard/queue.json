@@ -1,29 +1,35 @@
 {
- "id": "2026-11-29-site-pilot-1",
+ "id": "2026-11-29-site-pilot-2",
  "mode": "find_site",
  "groups": [
   {
    "name": "GatherDC",
+   "list": "jewish",
    "url": "https://gatherdc.org"
   },
   {
    "name": "Hill Havurah",
+   "list": "jewish",
    "url": "https://example.com",
    "type": "havurah"
   },
   {
    "name": "Kesher Israel",
+   "list": "jewish",
    "type": "synagogue"
   },
   {
-   "name": "Reva (Adas Israel)"
+   "name": "Reva (Adas Israel)",
+   "list": "jewish"
   },
   {
    "name": "Silver Spring Zen Center",
+   "list": "meditation",
    "type": "zen"
   },
   {
    "name": "Hudson Institute",
+   "list": "thinktanks",
    "type": "think tank"
   }
  ]

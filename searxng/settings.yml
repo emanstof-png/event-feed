@@ -1,0 +1,12 @@
+# SearXNG for the onboarding job (find_site.py step 4). Runs inside GitHub Actions only, on localhost.
+use_default_settings: true
+server:
+  secret_key: "local-ci-only-not-a-secret"
+  limiter: false
+  image_proxy: false
+  public_instance: false
+search:
+  safe_search: 0
+  formats:
+    - html
+    - json

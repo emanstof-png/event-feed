@@ -4,9 +4,9 @@
 The waterfall stops at the first candidate that passes the check:
   1 eric        the URL Eric gave with the name
   2 github      GitHub search: 4 queries through DuckDuckGo / Bing (find_calendars.search), no key
-  3 chat        candidates from searches run in chat (the skill puts them in the queue)
-  4 perplexity  candidates from Perplexity search via Composio (the skill puts them in the queue)
-After 4, the group goes to Eric.
+  3 searxng     the same 4 queries through SearXNG (Google, Bing, Brave and others at once), run inside the job
+  4 chat        candidates from searches run in chat (the skill puts them in the queue)
+After 4, the group goes into onboard/needs_eric.csv (needs_eric.py) for Eric to fix himself.
 
 Every candidate gets the same check, in code: the page loads (plain fetch, then browser, then
 stealth), it is not a listing, news or social site, and the site's own identity (title, site
@@ -16,7 +16,7 @@ Writes onboard/sites/<slug>.json: every candidate tried, from which step, and wh
 
 Queue (onboard/queue.json), run by the "Onboard (no secrets)" job:
   {"id": "...", "mode": "find_site", "groups": [
-     {"name": "Hill Havurah", "url": "optional, from Eric", "type": "optional, e.g. synagogue",
+     {"name": "Hill Havurah", "list": "optional", "url": "optional, from Eric", "type": "optional, e.g. synagogue",
       "candidates": [{"url": "https://...", "source": "chat"}]}]}
 A group already FOUND is skipped unless the group has "force": true. Steps 1 and 2 run once per group;
 later runs only check the new candidates they are given."""
@@ -118,6 +118,21 @@ def check(url, name, br, log):
     return res
 
 
+SEARX = os.environ.get("SEARXNG_URL", "http://localhost:8888")
+
+
+def searx(q):
+    """SearXNG's JSON results for one query. Never raises."""
+    import requests
+    try:
+        r = requests.get(SEARX + "/search", params={"q": q, "format": "json", "language": "en-US"}, timeout=25)
+        data = r.json()
+        urls = [x.get("url", "") for x in data.get("results", []) if x.get("url", "").startswith("http")]
+        return urls[:10], "" if urls else f"0 results (engines that failed: {', '.join(e[0] for e in data.get('unresponsive_engines', [])[:5])})"
+    except Exception as e:
+        return [], f"{type(e).__name__}: {str(e)[:100]}"
+
+
 def queries(name, typ):
     core, parent, toks, acr = name_parts(name)
     q = [f'"{core}" "{parent}"' if parent else f'"{core}" Washington DC',
@@ -191,6 +206,17 @@ def run(groups, br, log):
             for u in order[:3]:
                 if attempt(u, "github"):
                     found = True; break
+        if not found and "searxng" not in rec["steps_run"]:
+            rec["steps_run"].append("searxng")
+            hits = {}
+            for q in queries(name, g.get("type", "")):
+                h, err = searx(q)
+                hits[q] = h
+                rec.setdefault("queries", []).append({"q": q, "engine": "searxng", "hits": h[:6], "error": err})
+            order, _ = rank(hits, name)
+            for u in order[:3]:
+                if attempt(u, "searxng"):
+                    found = True; break
         for c in g.get("candidates", []):
             if found:
                 break
@@ -203,8 +229,11 @@ def run(groups, br, log):
                        note="organizer page on a platform; no own site passed")
             found = True
         if not found:
-            nxt = next((s for s in ("eric", "github", "chat", "perplexity") if s not in rec["steps_run"] and s != "eric"), "eric")
+            nxt = "chat" if "chat" not in rec["steps_run"] else "eric"
             rec.update(verdict="NOT_FOUND", url="", next_step=nxt)
+        for k in ("list", "type"):
+            if g.get(k):
+                rec[k] = g[k]
         rec["checked"] = datetime.now(ob.TZ).strftime("%Y-%m-%d %H:%M")
         json.dump(rec, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
         log(f"   -> {rec['verdict']} {rec.get('url', '')} via {rec.get('source', rec.get('next_step', ''))}")

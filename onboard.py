@@ -1122,7 +1122,7 @@ def main(argv=None):
     if a.queue:
         q = json.load(open(os.path.join(OUT, "queue.json"), encoding="utf-8"))
         mode = q.get("mode", "onboard")
-        batches = q.get("batches") or [{"list": q["list"], "names": q.get("names", [])}]
+        batches = [] if mode == "find_site" else (q.get("batches") or [{"list": q["list"], "names": q.get("names", [])}])
     log_lines = []
     os.makedirs(OUT, exist_ok=True)
     lf = open(os.path.join(OUT, "_last_run.log"), "w", encoding="utf-8")
@@ -1144,6 +1144,12 @@ def main(argv=None):
     os.makedirs(OUT, exist_ok=True)
     if a.queue:
         json.dump(done, open(os.path.join(OUT, "queue_done.json"), "w", encoding="utf-8"), indent=1)
+    try:
+        import needs_eric
+        n = needs_eric.write()
+        log(f"needs_eric.csv: {n} group(s) for Eric")
+    except Exception as e:
+        log(f"needs_eric.csv not written: {type(e).__name__}: {e}")
     log("DONE " + json.dumps(done)); lf.close()
 
 
