@@ -1,18 +1,16 @@
-== Kesher Israel
-    [eric] https://www.kesher.org/ -> PASS: site identity matches: kesher, israel; DC area: DC
+== Minyan Roeh
+    [searxng] https://shalomdc.org/ -> fail: site identity 'The Jewish Federation of Greater Washington - Building a Stronger Jewish Fu
+    [searxng] https://jcouncil.org/ -> fail: site identity 'Welcome to the Jewish Community Relations Council of Greater Washington | J
+    [searxng] https://washingtonjewishweek.com/ -> fail: site identity 'Home - Washington Jewish Week Washington Jewish Week Home Washington Jewish
+   -> NOT_FOUND  via chat
+== Ruach Minyan
+    [searxng] https://kmsynagogue.org/ -> fail: site identity 'Kemp Mill Synagogue Home' / kmsynagogue.org does not match Ruach Minyan
+    [searxng] https://jewish1191.rssing.com/ -> fail: no DC-area address, ZIP or town on the page
+    [searxng] https://isurvived.org/ -> fail: no DC-area address, ZIP or town on the page
+   -> NOT_FOUND  via chat
+== Capitol Jewish Forum
+    [searxng] https://jewishwashington.com/ -> PASS: the page names 'Capitol Jewish Forum' (renamed or umbrella site); DC area: Washington, DC
     sort: jewish (keywords)
-   -> FOUND https://www.kesher.org/ via eric
-== GatherDC
-    [eric] https://gatherdc.org/ -> PASS: site identity matches: gatherdc; DC area: DC
-    sort: jewish (keywords)
-   -> FOUND https://gatherdc.org/ via eric
-== Meridian International Center
-    [eric] https://meridian.org/ -> PASS: site identity matches: meridian, international; DC area: Washington, D.C.
-    sort: needs a read (mixed or weak words: elite 6; thinktanks 4)
-   -> FOUND https://meridian.org/ via eric
-== Game Kastle (College Park)
-    [eric] https://gamekastle.com/ -> PASS: site identity matches: game, kastle; DC area: College Park
-    sort: main (keywords)
-   -> FOUND https://gamekastle.com/ via eric
+   -> FOUND https://www.jewishwashington.com/ via searxng
 needs_eric.csv: 2 group(s) for Eric
-DONE {"id": "2026-11-30-sort-test-2", "mode": "find_site", "batches": [], "finished": "2026-11-30T05:21Z", "seconds": 3, "summary": {"sites": {"FOUND": 4}}}
+DONE {"id": "2026-11-30-intake-test-1", "mode": "find_site", "batches": [], "finished": "2026-11-30T07:22Z", "seconds": 406, "summary": {"sites": {"NOT_FOUND": 2, "FOUND": 1}}}

@@ -1,0 +1,139 @@
+{
+ "name": "Minyan Roeh",
+ "tried": [
+  {
+   "url": "https://shalomdc.org/",
+   "ok": false,
+   "reason": "site identity 'The Jewish Federation of Greater Washington - Building a Stronger Jewish Future ' / shalomdc.org does not match Minyan Roeh",
+   "title": "The Jewish Federation of Greater Washington - Building a Stronger Jewish Future Jewish Federation of Greater Washington The Jewish Federation of Greater Washing",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.shalomdc.org/",
+   "dc_area": "Virginia",
+   "source": "searxng"
+  },
+  {
+   "url": "https://jcouncil.org/",
+   "ok": false,
+   "reason": "site identity 'Welcome to the Jewish Community Relations Council of Greater Washington | Jewish' / jcouncil.org does not match Minyan Roeh",
+   "title": "Welcome to the Jewish Community Relations Council of Greater Washington | Jewish Community Relations Council of Greater Washington JCRC of Greater Washington We",
+   "status": 200,
+   "how": "plain",
+   "final": "https://jcouncil.org/",
+   "dc_area": "Bethesda",
+   "source": "searxng"
+  },
+  {
+   "url": "https://washingtonjewishweek.com/",
+   "ok": false,
+   "reason": "site identity 'Home - Washington Jewish Week Washington Jewish Week Home Washington Jewish Week' / washingtonjewishweek.com does not match Minyan Roeh",
+   "title": "Home - Washington Jewish Week Washington Jewish Week Home Washington Jewish Week",
+   "status": 200,
+   "how": "plain",
+   "final": "https://washingtonjewishweek.com/",
+   "dc_area": "DC",
+   "source": "searxng"
+  }
+ ],
+ "steps_run": [
+  "github",
+  "searxng"
+ ],
+ "queries": [
+  {
+   "q": "\"Minyan Roeh\" Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15146b); www.bing.com 0 hits (200, 134095b); lite.duckduckgo.com 0 hits (202, 15122b)"
+  },
+  {
+   "q": "\"Minyan Roeh\" minyan",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15118b); www.bing.com 0 hits (200, 122279b); lite.duckduckgo.com 0 hits (202, 15118b)"
+  },
+  {
+   "q": "\"Minyan Roeh\" events calendar",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15148b); www.bing.com 0 hits (200, 130735b); lite.duckduckgo.com 0 hits (202, 15142b)"
+  },
+  {
+   "q": "Minyan Roeh DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15069b); www.bing.com 0 hits (200, 122232b); lite.duckduckgo.com 0 hits (202, 15082b)"
+  },
+  {
+   "q": "Minyan Roeh minyan Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15130b); www.bing.com 0 hits (200, 122044b); lite.duckduckgo.com 0 hits (202, 15112b)"
+  },
+  {
+   "q": "\"Minyan Roeh\" Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "http://www.shalomdc.org/organizer/minyan-roeh/",
+    "https://washingtonjewishweek.com/volunteer-run-minyan-segulah-highlights-love-of-liturgy-and-song/",
+    "https://www.facebook.com/groups/adasisraeltem/",
+    "https://www.facebook.com/adathisrael.congregation/posts/we-have-lunched-our-2026-koach-campaignat-adath-israel-community-is-about-more-t/1034259252691222/",
+    "https://jcouncil.org/statements/jewish-community-greater-washington-expresses-solidarity-african-american-community",
+    "https://shalomdc.org/all-events/community/add/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"Minyan Roeh\" minyan",
+   "engine": "searxng",
+   "hits": [
+    "http://www.shalomdc.org/organizer/minyan-roeh/",
+    "https://washingtonjewishweek.com/volunteer-run-minyan-segulah-highlights-love-of-liturgy-and-song/",
+    "https://www.facebook.com/groups/adasisraeltem/",
+    "https://www.facebook.com/adathisrael.congregation/posts/we-have-lunched-our-2026-koach-campaignat-adath-israel-community-is-about-more-t/1034259252691222/",
+    "https://jcouncil.org/statements/jewish-community-greater-washington-expresses-solidarity-african-american-community",
+    "https://shalomdc.org/all-events/community/add/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"Minyan Roeh\" events calendar",
+   "engine": "searxng",
+   "hits": [
+    "http://www.shalomdc.org/organizer/minyan-roeh/",
+    "https://shalomdc.org/all-events/community/add/",
+    "https://washingtonjewishweek.com/volunteer-run-minyan-segulah-highlights-love-of-liturgy-and-song/",
+    "https://jcouncil.org/statements/jewish-community-greater-washington-expresses-solidarity-african-american-community",
+    "https://www.risingsong.org/events"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Minyan Roeh DC",
+   "engine": "searxng",
+   "hits": [
+    "http://www.shalomdc.org/organizer/minyan-roeh/",
+    "https://washingtonjewishweek.com/volunteer-run-minyan-segulah-highlights-love-of-liturgy-and-song/",
+    "https://www.facebook.com/groups/adasisraeltem/",
+    "https://jcouncil.org/statements/jewish-community-greater-washington-expresses-solidarity-african-american-community",
+    "https://forward.com/life/320192/when-high-profile-sexual-predators-find-high-profile-support/",
+    "https://nasck.org/initiatives/comfort/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Minyan Roeh minyan Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "http://www.shalomdc.org/organizer/minyan-roeh/",
+    "https://washingtonjewishweek.com/volunteer-run-minyan-segulah-highlights-love-of-liturgy-and-song/",
+    "https://jcouncil.org/statements/jewish-community-greater-washington-expresses-solidarity-african-american-community",
+    "https://www.facebook.com/groups/adasisraeltem/",
+    "https://www.facebook.com/adathisrael.congregation/posts/we-have-lunched-our-2026-koach-campaignat-adath-israel-community-is-about-more-t/1034259252691222/",
+    "https://shalomdc.org/all-events/community/add/"
+   ],
+   "error": ""
+  }
+ ],
+ "verdict": "NOT_FOUND",
+ "url": "",
+ "next_step": "chat",
+ "list": "jewish",
+ "type": "minyan",
+ "checked": "2026-11-30 02:16"
+}

@@ -1,0 +1,138 @@
+{
+ "name": "Ruach Minyan",
+ "tried": [
+  {
+   "url": "https://kmsynagogue.org/",
+   "ok": false,
+   "reason": "site identity 'Kemp Mill Synagogue Home' / kmsynagogue.org does not match Ruach Minyan",
+   "title": "Kemp Mill Synagogue Home",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.kmsynagogue.org/",
+   "dc_area": "Silver Spring",
+   "source": "searxng"
+  },
+  {
+   "url": "https://jewish1191.rssing.com/",
+   "ok": false,
+   "reason": "no DC-area address, ZIP or town on the page",
+   "title": "",
+   "status": 200,
+   "how": "browser",
+   "final": "https://jewish1191.rssing.com/",
+   "source": "searxng"
+  },
+  {
+   "url": "https://isurvived.org/",
+   "ok": false,
+   "reason": "no DC-area address, ZIP or town on the page",
+   "title": "Holocaust Remembrance, Sanctuary, and Tribute to Survivors",
+   "status": 200,
+   "how": "plain",
+   "final": "https://isurvived.org/",
+   "source": "searxng"
+  }
+ ],
+ "steps_run": [
+  "github",
+  "searxng"
+ ],
+ "queries": [
+  {
+   "q": "\"Ruach Minyan\" Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 131287b); lite.duckduckgo.com Timeout"
+  },
+  {
+   "q": "\"Ruach Minyan\" minyan",
+   "hits": [],
+   "error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 112009b); lite.duckduckgo.com Timeout"
+  },
+  {
+   "q": "\"Ruach Minyan\" events calendar",
+   "hits": [],
+   "error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 123254b); lite.duckduckgo.com Timeout"
+  },
+  {
+   "q": "Ruach Minyan DC",
+   "hits": [],
+   "error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 111044b); lite.duckduckgo.com Timeout"
+  },
+  {
+   "q": "Ruach Minyan minyan Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com Timeout; www.bing.com 0 hits (200, 113929b); lite.duckduckgo.com Timeout"
+  },
+  {
+   "q": "\"Ruach Minyan\" Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://en.wikipedia.org/wiki/Ruach_Minyan",
+    "https://www.kmsynagogue.org/youth-Shabbat-programming.html",
+    "https://www.instagram.com/explore/locations/464793460/young-israel-shomrai-emunah/",
+    "https://en.wikipedia.org/wiki/Adas_Israel_Congregation_(Washington,_D.C.)",
+    "https://www.kmsynagogue.org/history-of-kemp-mill-synagogue.html",
+    "https://en.wikipedia.org/wiki/Category:Religious_buildings_and_structures_in_Washington,_D.C."
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"Ruach Minyan\" minyan",
+   "engine": "searxng",
+   "hits": [
+    "https://en.wikipedia.org/wiki/Ruach_Minyan",
+    "https://www.kmsynagogue.org/youth-Shabbat-programming.html",
+    "https://www.instagram.com/explore/locations/464793460/young-israel-shomrai-emunah/",
+    "https://www.kmsynagogue.org/history-of-kemp-mill-synagogue.html",
+    "https://en.wikipedia.org/wiki/Adas_Israel_Congregation_(Washington,_D.C.)",
+    "https://jewish1191.rssing.com/chan-15120684/all_p75.html"
+   ],
+   "error": ""
+  },
+  {
+   "q": "\"Ruach Minyan\" events calendar",
+   "engine": "searxng",
+   "hits": [
+    "https://www.kmsynagogue.org/youth-Shabbat-programming.html",
+    "https://isurvived.org/4Debates/AdasIsrael-Garden_EXHIBIT/articlenav.php.html",
+    "https://jewish1191.rssing.com/chan-15120684/all_p75.html",
+    "https://www.kmsynagogue.org/history-of-kemp-mill-synagogue.html",
+    "https://jewish1191.rssing.com/chan-15120684/all_p53.html",
+    "https://www.facebook.com/COLlive/posts/yeshivas-lubavitch-tiferes-yisroel-in-beit-shemesh-opened-the-new-zman-this-week/1759419552665559/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Ruach Minyan DC",
+   "engine": "searxng",
+   "hits": [
+    "https://en.wikipedia.org/wiki/Ruach_Minyan",
+    "https://www.adasisrael.org/shabbat-and-daily-minyan.html",
+    "https://www.tifereth-israel.org/shabbat-at-ti.html",
+    "https://en.wikipedia.org/wiki/DC_Minyan",
+    "https://www.adatreyim.org/a-community-of-friends.html",
+    "https://temple-isaiah.org/worship/mussar-and-meditation/"
+   ],
+   "error": ""
+  },
+  {
+   "q": "Ruach Minyan minyan Washington DC",
+   "engine": "searxng",
+   "hits": [
+    "https://en.wikipedia.org/wiki/Ruach_Minyan",
+    "https://www.adasisrael.org/shabbat-and-daily-minyan.html",
+    "https://nssbe.shulcloud.com/service-at-beth-el.html",
+    "https://www.csibriarcliff.org/religious/religious-life",
+    "https://ahavathsholom.org/programming/",
+    "https://www.brithshalom.org/"
+   ],
+   "error": ""
+  }
+ ],
+ "verdict": "NOT_FOUND",
+ "url": "",
+ "next_step": "chat",
+ "list": "jewish",
+ "type": "minyan",
+ "checked": "2026-11-30 02:19"
+}
