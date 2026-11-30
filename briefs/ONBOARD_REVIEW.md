@@ -16,6 +16,9 @@ APPROVE when all of these hold:
 - At least one sample is dated today or later.
 - For a recurring candidate: the clue quotes a standing schedule of the org's own gathering
   ("Sits every Thursday at 6:45pm"), not a one-off, a class series that ended, or office hours.
+  A recurring candidate has NO dated samples, and its page fails "future_dates" and "a_list" by nature
+  (the org posts a rule, not dates). Do not reject it for that. Judge only the quote and the rule
+  (the rule's day and time must match the quote).
 - If `why` says "linked_from_org" failed: the event_page is clearly the org's own events page (its
   domain or its own organizer page), not a page about something else.
 

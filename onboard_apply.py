@@ -99,8 +99,10 @@ def main(argv=None):
         changed += 1
         k = new["status"].split(":")[0]
         counts[k] = counts.get(k, 0) + 1
+    raw = open(path, "rb").read(4096)
+    eol = "\r\n" if b"\r\n" in raw else "\n"           # keep the file's own line endings: a one-row change stays one row in git
     with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=cols); w.writeheader(); w.writerows(rows)
+        w = csv.DictWriter(f, fieldnames=cols, lineterminator=eol); w.writeheader(); w.writerows(rows)
     print(f"{L}: {changed} row(s) tagged from receipts: {counts}")
 
 
