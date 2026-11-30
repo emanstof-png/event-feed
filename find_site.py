@@ -243,6 +243,16 @@ def run(groups, br, log):
             log(f"    [{source}] {url[:90]} -> {'PASS' if r['ok'] else 'fail'}: {r['reason'][:90]}")
             html_kept = r.pop("_html", "")
             r["_html"] = html_kept if r["ok"] else ""
+            if not r["ok"] and html_kept and r["reason"].startswith("site identity"):
+                # a parent organization's site (loads, DC area) that names the group one click deeper
+                sub, sub_html = own_page(r.get("final") or url, html_kept, name, br, log)
+                if sub:
+                    sub["source"] = source + " > own page"; sub["_html"] = sub_html
+                    rec["tried"].append(sub)
+                    rec.update(verdict="FOUND", url=sub.get("final") or sub["url"], source=source,
+                               program_of=r.get("final") or url)
+                    rec["_html"] = sub_html
+                    return True
             if r["ok"] and PLATFORM.search(urlparse(url).netloc):
                 platform_ok = platform_ok or r          # keep, but prefer an own site
                 return False
