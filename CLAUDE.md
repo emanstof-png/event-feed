@@ -29,6 +29,15 @@ not match its receipt. Then `--test` runs each PROVEN row's method once and mark
 NO UPCOMING / ERROR; `--diagnose` re-runs Steps 1-3 for the failures. The retired guess-first briefs are in
 `briefs/retired/`; do not use them.
 
+## Sorting groups into lists (Eric, Nov 29)
+
+One group, one list; one category, one list. `check.py` fails a group that is in two lists or a category used by two
+lists. Order, first match wins: nightlife (events mostly after 9pm) > elite (embassies and cultural institutes,
+private clubs, museums and galleries, executive networks, chambers and international business, Jewish leadership
+and philanthropy) > jewish (any other Jewish organization) > meditation (sitting or contemplative groups) >
+thinktanks (policy institutes with public talks; aggregators are not think tanks) > main (everything else).
+Move or de-duplicate with `python move_groups.py plan.json`; it renumbers rows and prints the matching Sheet plan.
+
 ## Where things are
 
 - `SPEC_SPEED.md`: the approved speed/accuracy plan (Oct 24), executed Oct 24; results at its end.

@@ -152,7 +152,7 @@ def check_preferences():
 
 
 def check_code():
-    for f in ["fetch.py", "sync_playbook.py", "check.py", "onboard.py", "onboard_apply.py"] + [f"readers/{m}.py" for m in set(MODULE.values())] + ["readers/common.py", "readers/haiku.py"]:
+    for f in ["fetch.py", "sync_playbook.py", "check.py", "onboard.py", "onboard_apply.py", "move_groups.py"] + [f"readers/{m}.py" for m in set(MODULE.values())] + ["readers/common.py", "readers/haiku.py"]:
         try: py_compile.compile(f, doraise=True)
         except Exception as e: problems.append(f"{f} does not compile: {e}")
     sys.path.insert(0, ".")
@@ -162,7 +162,7 @@ def check_code():
     for f in ["CLAUDE.md", "RULES.md", "readers/README.md", "requirements.txt", "briefs/SCOUT_VERIFY.md",
               "briefs/SCOUT_RENDER.md", "briefs/BLURB.md", "render_test.py", ".github/workflows/render.yml",
               ".github/workflows/weekly.yml", ".github/workflows/feedtest.yml", ".github/workflows/check.yml",
-              "onboard.py", "onboard_apply.py", ".github/workflows/onboard.yml", "briefs/ONBOARD_REVIEW.md"]:
+              "onboard.py", "onboard_apply.py", ".github/workflows/onboard.yml", "briefs/ONBOARD_REVIEW.md", "move_groups.py"]:
         if not os.path.exists(f): problems.append(f"{f} missing")
     import glob, re as _re
     for f in glob.glob("briefs/*.md"):   # RULES 12: scouts read committed files, never fetch live
@@ -191,9 +191,32 @@ def check_sheet(rows):
     for n in live:
         if n not in {r["name"] for r in rows}: problems.append(f"{n} in sheet but not in csv")
 
+def check_sorting():
+    """Nov 29 (Eric): each group lives in exactly one list, and each category belongs to one list.
+    A Jewish group in main or an embassy outside elite shows up here as a category used by two lists.
+    Sorting rules: the events-onboarding skill, "Intake"."""
+    names, cats = {}, {}
+    for key, L in LISTS.items():
+        if not os.path.exists(L["csv"]):
+            continue
+        for r in csv.DictReader(open(L["csv"], newline="", encoding="utf-8")):
+            n = r["name"].strip().lower()
+            if n in names and names[n] != key:
+                problems.append(f"SORTING: {r['name']!r} is in both {names[n]} and {key}; keep one copy (python move_groups.py)")
+            names.setdefault(n, key)
+            c = (r.get("category") or "").strip()
+            if c:
+                cats.setdefault(c, {}).setdefault(key, []).append(r["name"])
+    for c, where in cats.items():
+        if len(where) > 1:
+            small = min(where, key=lambda k: len(where[k]))
+            problems.append(f"SORTING: category {c!r} is used by {sorted(where)}; it belongs to one list "
+                            f"(e.g. {small}: {', '.join(where[small][:3])})")
+
+
 if __name__ == "__main__":
     rows = load()
-    check_rows(rows); check_receipts(rows, "main"); check_playbook(rows); check_code(); check_feed(); check_do_not_scrape(); check_preferences()
+    check_rows(rows); check_receipts(rows, "main"); check_playbook(rows); check_code(); check_feed(); check_do_not_scrape(); check_preferences(); check_sorting()
     for key, L in LISTS.items():   # every other list: same rules (Elite Sources, Oct 24)
         if key != "main" and os.path.exists(L["csv"]):
             n0 = len(problems); other = load(L["csv"]); check_rows(other); check_receipts(other, key); check_playbook(other, L["playbook"])
