@@ -24,6 +24,7 @@ HOW = {
     "jsonld": "readers/html.py fetches B; JSON-LD if present, else Haiku on page text. Browser fallback on error/0.",
     "html": "readers/html.py fetches B; JSON-LD if present, else Haiku on page text. Browser fallback on error/0.",
     "browser": "readers/browser.py renders B with the stealth browser, then Haiku extracts events.",
+    "stealth": "readers/browser.py renders B with the stealth browser, then Haiku extracts events.",
     "recurring": "recurring: fetch.py generates dates from the rule in J (readers/recurring.py).",
     "none": "skipped by fetch.py; see K for why.",
 }

@@ -66,7 +66,8 @@ DATE_RES = [
 REC_RE = re.compile(
     r"(?:\b(?:every|each)\s+(?:other\s+)?(?P<d1>mon|tue|wed|thu|fri|sat|sun)[a-z]*"
     r"|\b(?P<ord>first|second|third|fourth|last|1st|2nd|3rd|4th)(?:\s+and\s+(?P<ord2>first|second|third|fourth|1st|2nd|3rd|4th))?\s+(?P<d2>mon|tue|wed|thu|fri|sat|sun)[a-z]*(?:\s+of\s+(?:each|every|the)\s+month)?"
-    r"|\b(?P<d3>mon|tue|wed|thu|fri|sat|sun)[a-z]*days\b)"
+    r"|\b(?P<d3>mon|tue|wed|thu|fri|sat|sun)[a-z]*days\b"
+    r"|\b(?P<d4>mon|tue|wed|thu|fri|sat|sun)[a-z]*day\s+(?:mornings?|evenings?|nights?|afternoons?|at\s+\d))"
     r"[^.\n]{0,70}", re.I)
 ORD = {"first": 1, "1st": 1, "second": 2, "2nd": 2, "third": 3, "3rd": 3, "fourth": 4, "4th": 4, "last": 4}
 
@@ -268,8 +269,8 @@ def schedule_sentences(text):
     for m in REC_RE.finditer(text or ""):
         q = re.sub(r"\s+", " ", m.group(0)).strip()
         tm = _hhmm(q)
-        if m.group("d1") or m.group("d3"):
-            day = (m.group("d1") or m.group("d3"))[:3].lower()
+        if m.group("d1") or m.group("d3") or m.group("d4"):
+            day = (m.group("d1") or m.group("d3") or m.group("d4"))[:3].lower()
             rule = f"weekly; {day}; {tm}"
         else:
             ords = [ORD[m.group("ord").lower()]] + ([ORD[m.group("ord2").lower()]] if m.group("ord2") else [])
@@ -299,6 +300,37 @@ def fetch(url):
     vis = visible_text(rec["html"])[:3000] if rec["html"] else ""
     rec["blocked"] = rec["status"] in (401, 403, 406, 429, 503) or (len(vis) < 2500 and bool(CHALLENGE.search(vis)))
     return rec
+
+
+def stealth_fetch(url):
+    """Scrapling's stealth browser in a child process (it runs its own Playwright, which cannot share
+    this process's). Defeats most bot blocks (CLAUDE.md: 13 of 16). Never raises."""
+    import subprocess
+    try:
+        p = subprocess.run([sys.executable, os.path.abspath(__file__), "--stealth-fetch", url], capture_output=True, text=True, timeout=110)
+        out = json.loads(p.stdout.strip().splitlines()[-1]) if p.stdout.strip() else {}
+        if not out:
+            out = {"status": None, "html": "", "error": (p.stderr or "no output")[-200:]}
+    except Exception as e:
+        out = {"status": None, "html": "", "error": f"{type(e).__name__}: {e}"[:200]}
+    vis = visible_text(out.get("html") or "")[:3000]
+    out["blocked"] = out.get("status") in (401, 403, 429, 503) or not out.get("html") or (len(vis) < 2500 and bool(CHALLENGE.search(vis)))
+    out.setdefault("error", "")
+    return out
+
+
+def _stealth_child(url):
+    try:
+        from scrapling.fetchers import StealthySession
+        with StealthySession(headless=True, timeout=45000, network_idle=False, retries=1) as s:
+            page = s.fetch(url, network_idle=False, wait=4000, timeout=45000, solve_cloudflare=True)
+            html = getattr(page, "html_content", None) or ""
+            if not html:
+                b = getattr(page, "body", b"")
+                html = b.decode("utf-8", "replace") if isinstance(b, (bytes, bytearray)) else str(b or "")
+            print(json.dumps({"status": getattr(page, "status", None), "html": html[:1_500_000], "error": ""}))
+    except Exception as e:
+        print(json.dumps({"status": None, "html": "", "error": f"{type(e).__name__}: {e}"[:200]}))
 
 
 class Browser:
@@ -336,6 +368,7 @@ class Browser:
                 pass
             rec["final"] = page.url
             rec["html"] = page.content()
+            rec["frame_urls"] = [fr.url for fr in page.frames[1:10]]
             for fr in page.frames[1:6]:
                 try:
                     rec["frames"].append(fr.content())
@@ -439,7 +472,13 @@ def find_page(row, br, deadline, log):
     cands, fetched = [], {}
 
     def visit(url, via, from_home, own, plat):
-        if url in fetched or len(fetched) >= MAX_FETCH or time.time() > deadline:
+        key = url.rstrip("/").lower()
+        prev = next((c for c in cands if c["asked"].rstrip("/").lower() == key or c["url"].rstrip("/").lower() == key), None)
+        if prev is not None:                       # already fetched: a link from the homepage still counts
+            if from_home and not prev["from_home"]:
+                prev["from_home"], prev["via"] = True, via
+            return None
+        if "%2e" in url.lower() or len(fetched) >= MAX_FETCH or time.time() > deadline:
             return None
         f = fetch(url)
         fetched[url] = f
@@ -458,10 +497,17 @@ def find_page(row, br, deadline, log):
         if given.rstrip("/") != root.rstrip("/"):
             visit(given, ["given address"], False, True, False)
         lvl1 = []
-        if home and home["html"] and not home["blocked"]:
-            for u, t, own, plat in links_of(home["html"], home["url"], org_dom)[:6]:
-                c = visit(u, ["homepage", t or urlparse(u).path], True, own, plat)
-                if c: lvl1.append(c)
+        home_links = links_of(home["html"], home["url"], org_dom) if home and home["html"] and not home["blocked"] else []
+        if home and not home_links and time.time() < deadline:
+            rend = br.render(root)                 # menu built by JavaScript, or a blocked plain fetch
+            if rend["html"] and not rend["blocked"]:
+                home["rendered"] = rend
+                home["events"] = rendered_events(rend, rend["final"])
+                home_links = links_of(rend["html"], rend["final"], org_dom)
+                log(f"    render homepage for its menu -> {len(home_links)} events/calendar links")
+        for u, t, own, plat in home_links[:6]:
+            c = visit(u, ["homepage", t or urlparse(u).path], True, own, plat)
+            if c: lvl1.append(c)
         g = next((c for c in cands if c["via"] == ["given address"]), None)
         if g and g["html"] and not g["blocked"]:
             for u, t, own, plat in links_of(g["html"], g["url"], org_dom)[:3]:
@@ -499,6 +545,16 @@ def find_page(row, br, deadline, log):
                 break
         ok = [c for c in cands if c["events"] or (c["status"] and c["status"] < 400 and not c["blocked"])]
         with_up = [c for c in ok if any(e["upcoming"] for e in c["events"])]
+    if not with_up and cands and all(c["blocked"] for c in cands) and time.time() < deadline:
+        for c in [c for c in cands if c["via"][0] in ("given address", "given (organizer page)")] + [c for c in cands if c["via"] == ["homepage"]]:
+            st = stealth_fetch(c["asked"])
+            log(f"    stealth {c['asked'][:90]} -> {st['status']} blocked={st['blocked']} {st['error'][:80]}")
+            if st["html"] and not st["blocked"]:
+                c.update(html=st["html"], blocked=False, status=st["status"], stealth=True)
+                c["events"] = events_from_html(st["html"], c["url"]) + jsonld_upcoming(st["html"], c["url"])
+                ok.append(c)
+                if any(e["upcoming"] for e in c["events"]):
+                    with_up = [c]; break
     if with_up:
         return max(with_up, key=score), cands, "found"
     # schedule only?
@@ -643,6 +699,8 @@ def ladder(row, page, br, deadline, log):
         return up
 
     def win(method, feed, evs, clue):
+        if page.get("stealth") and method in ("html", "jsonld", "browser"):
+            method, clue = "stealth", clue + " (plain fetch blocked; read with the stealth browser)"
         conf = [e for e in evs if e["upcoming"] and e["confident"]]
         return {"method": method, "feed_url": feed, "events": conf or [e for e in evs if e["upcoming"]], "clue": clue,
                 "confident": bool(conf)}
@@ -664,6 +722,13 @@ def ladder(row, page, br, deadline, log):
         unsure.append({**win(method, feed, up, clue), "why": "feed events not found on the event page"})
         return None
 
+    # clues live in the raw page; if the page only showed events after a browser load, its
+    # rendered code and iframes are read for the same clues (a Google Calendar added by script is still a feed)
+    r0 = page.get("rendered") or {}
+    if r0.get("html"):
+        soup = _soup(html + r0["html"] + "".join(f'<iframe src="{u}"></iframe>' for u in r0.get("frame_urls", [])))
+        low = (html + r0["html"] + " ".join(r0.get("frame_urls", []))).lower()
+
     # 1 calendar feed
     icals = []
     for el in soup.find_all(["a", "link"], href=True):
@@ -672,7 +737,7 @@ def ladder(row, page, br, deadline, log):
             u = urljoin(base, h)
             icals.append("https:" + u.split(":", 1)[1] if u.startswith("webcal:") else u)
     for fr in soup.find_all("iframe", src=True):
-        if "calendar.google.com/calendar" in fr["src"]:
+        if "calendar.google.com/calendar" in fr["src"] and "src=" in fr["src"]:
             for s_ in parse_qs(urlparse(urljoin(base, fr["src"])).query).get("src", []):
                 icals.append(f"https://calendar.google.com/calendar/ical/{quote(s_)}/public/basic.ics")
     if "the-events-calendar" in low or "tribe-events" in low:
@@ -885,7 +950,12 @@ def run_tagged(row, br):
             if not f["html"]:
                 return "ERROR", [], f["error"] or f"HTTP {f['status']}"
             evs = jsonld_upcoming(f["html"], f["final"]) if m == "jsonld" else events_from_html(f["html"], f["final"])
-        elif m in ("browser", "stealth"):
+        elif m == "stealth":
+            st = stealth_fetch(feed if feed.startswith("http") else url)
+            if st["blocked"]:
+                return "BLOCKED", [], f"stealth: HTTP {st['status']} {st['error'][:80]}"
+            evs = events_from_html(st["html"], url) + jsonld_upcoming(st["html"], url)
+        elif m == "browser":
             r = br.render(feed if feed.startswith("http") else url)
             if r["blocked"]:
                 return "BLOCKED", [], f"HTTP {r['status']}"
@@ -1048,4 +1118,7 @@ def _allowed(L, rows):
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) == 3 and sys.argv[1] == "--stealth-fetch":
+        _stealth_child(sys.argv[2])
+    else:
+        main()
