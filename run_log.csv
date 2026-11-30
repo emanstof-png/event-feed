@@ -1,43 +1,41 @@
 Source,Method,Status,Events,Seconds,Error,Sample,Run at
-Bhakti Yoga DC,recurring,RECURRING,3,0.0,,2026-12-03 Satsang; 2026-12-10 Satsang; 2026-12-17 Satsang,2026-11-29 22:46
-Ecstatic Dance DC,recurring,RECURRING,3,0.0,,2026-12-03 Ecstatic Dance DC; 2026-12-10 Ecstatic Dance DC; 2026-12-17 Ecstatic Dance DC,2026-11-29 22:46
-Eaton Wellness,xhr,LIVE,27,0.9,,"2026-11-30 A Tibetan Bowl Sound Bath for Mental Hea; 2026-12-01 Yoga: Move, breathe, and reconnect, en e; 2026-12-01 Yogalates with Kaya: The mindfulness of ",2026-11-29 22:46
-Soul Fire Experiences / Ecstatic Dance Arlington,recurring,RECURRING,1,0.0,,2026-12-19 Ecstatic Dance Arlington,2026-11-29 22:46
-Authentic Relating DC,ical,LIVE,4,0.6,,2026-12-05 Healing with EMDR: An Introductory Works; 2026-12-05 Radiant Rhythms Ecstatic Dance; 2026-12-07 Conscious Speed Dating,2026-11-29 22:46
-DC Contact Improv,recurring,RECURRING,4,0.0,,2026-11-29 Sunday Jam (1st Sunday = Underscore); 2026-12-06 Sunday Jam (1st Sunday = Underscore); 2026-12-13 Sunday Jam (1st Sunday = Underscore),2026-11-29 22:46
-Blueberry Gardens Healing Center,ical,LIVE but thin,2,0.6,,2026-11-30 All-Levels Yoga; 2026-12-14 All-Levels Yoga,2026-11-29 22:46
-Satchidananda Ashram-Yogaville,ical,LIVE but thin,2,0.3,,2026-12-04 Hanukkah Program; 2026-12-19 Sri Gurudev Jayanthi,2026-11-29 22:46
-Georgetown University (university-wide),api,LIVE,97,1.1,,2026-11-30 Fall 2026- Classes Resume; 2026-11-30 Study Abroad Info Session - Quito Progra; 2026-12-01 Sixth Annual AI in Action Conference: Wh,2026-11-29 22:46
-Georgetown School of Foreign Service,api,LIVE,11,0.8,,2026-12-01 Sixth Annual AI in Action Conference: Wh; 2026-12-02 Policies to Put Workers First in the AI ; 2026-12-02 The Quest for Democracy in Saudi Arabia:,2026-11-29 22:46
-Georgetown Institute of Politics and Public Service,ical,EMPTY,0,0.9,,,2026-11-29 22:46
-Georgetown Department of Government,api,LIVE,6,0.3,,2026-12-02 Policies to Put Workers First in the AI ; 2026-12-02 Government MA Programs Information Sessi; 2026-12-11 M.A. in Democracy & Governance Virtual I,2026-11-29 22:46
-George Washington University (university-wide),api,LIVE,92,4.7,,2026-11-29 Common Ground Micro-Grant Application; 2026-11-29 South Hillsides (Clark/Cole): DIY Orname; 2026-11-29 Rides to Church,2026-11-29 22:46
-GW Elliott School of International Affairs,ical,LIVE,11,3.4,,"2026-11-30 Overcoming the Unexpected: How NATO and ; 2026-12-01 Roundtable: Diasporas as Strategic Actor; 2026-12-01 Fireside Chat with Hon. John Jovanovic, ",2026-11-29 22:46
-Mexican Cultural Institute,xhr,LIVE but thin,2,1.1,,2026-12-02 GALA FILM FEST 2026: Latin American Inno; 2026-12-08 Winternational Embassy Showcase 2026,2026-11-29 22:46
-La Maison Francaise (Embassy of France),ical,LIVE,5,1.1,,"2026-12-02 ""The American Dream"" by Anthony Marciano; 2026-12-04 Great Masters: Georgy Sviridov & Dmitri ; 2026-12-11 Champagne & Sparkling Wine Tasting",2026-11-29 22:46
-Socrates Cafe Rockville,ical,LIVE but thin,2,0.3,,2026-12-05 Socrates Café Rockville Meetup; 2026-12-19 Socrates Café Rockville Meetup,2026-11-29 22:46
-Practical Philosophy Club (Washington DC),ical,LIVE,3,1.4,,2026-12-02 WASHINGTON 🇺🇸 Practical Philosophy Meetu; 2026-12-09 WASHINGTON 🇺🇸 Practical Philosophy Meetu; 2026-12-16 WASHINGTON 🇺🇸 Practical Philosophy Meetu,2026-11-29 22:46
-Effective Altruism DC,ical,LIVE but thin,1,0.2,,"2026-12-01 Your Next Act, Your Highest Impact: EA D",2026-11-29 22:46
-Interintellect,xhr,ERROR,0,14.7,HTTPError: HTTP Error 500: ,,2026-11-29 22:46
-Braver Angels DC Alliance,ical,LIVE but thin,2,1.1,,2026-12-15 DMV Social; 2026-12-10 DC Alliance Happy Hour,2026-11-29 22:46
-Profs and Pints (Washington DC),ical,LIVE,9,0.5,,2026-12-02 Profs & Pints DC: How Ancient Athens Res; 2026-12-06 Profs & Pints Northern Virginia: You Bet; 2026-12-06 Profs & Pints Northern Virginia: Managin,2026-11-29 22:46
-DC Policy Events (aggregator),api,LIVE,116,1.3,,"2026-11-29 Views Navigation; 2026-11-30 Energy, trade, and the US-Canada partner; 2026-11-30 Unmanned Systems, U.S. Drone Investment,",2026-11-29 22:46
-DC Public Library: DC Reads,xhr,LIVE,37,1.5,,2026-11-29 Not-So-Lazy-Sunday Book Club; 2026-12-01 Musicology Book Club; 2026-12-01 'Lonesome Dove' Fall Reading Group,2026-11-29 22:46
-Rock Creek Conservancy,xhr,ERROR,0,0.4,HTTPError: HTTP Error 403: ,,2026-11-29 22:46
-Casey Trees,ical,LIVE,3,0.3,,2026-12-08 The Historic Elms of Mount Pleasant (Res; 2026-12-12 Community Tree Planting: Hillcrest Heigh; 2026-12-12 Invasive Species Removal at Fort Lincoln,2026-11-29 22:46
-Anacostia Watershed Society,api,ERROR,0,0.4,HTTPError: HTTP Error 403: ,,2026-11-29 22:46
-Capital Area Food Bank,xhr,LIVE,66,0.3,,2026-11-30 Mobile Meals - Northern Virginia; 2026-12-01 East Capitol Walk-In Center; 2026-12-01 NOVA: Tuesday Morning,2026-11-29 22:46
-HacDC,ical,LIVE,6,0.4,,2026-11-30 Open Hac; 2026-12-03 Hardware Hacking Night; 2026-12-07 Open Hac,2026-11-29 22:46
-Data Community DC,ical,LIVE,3,0.2,,2026-12-01 AI Agents at Work | Editing Media and Le; 2026-12-02 AI Health Tech Happy Hour - Sponsored by; 2026-12-08 Data Viz DC: Mapping Knowledge Across Ti,2026-11-29 22:46
-PSW Science,ical,LIVE but thin,2,0.2,,2026-12-04 PSW SCIENCE; 2026-12-18 PSW SCIENCE,2026-11-29 22:46
-Game Kastle (College Park),ical,LIVE,75,3.7,,2026-12-03 Drop-In RPG Night (RPG); 2026-12-10 Drop-In RPG Night (RPG); 2026-12-17 Drop-In RPG Night (RPG),2026-11-29 22:46
-Victory Comics,ical,LIVE,48,3.9,,2026-12-12 Warhammer 40k; 2026-12-05 Magic Presents: Marvel Double Issue at V; 2026-12-12 MTG Commander,2026-11-29 22:46
-Games & Comics Pair O' Dice (Fairfax),ical,LIVE,51,0.8,,2026-11-29 Pokemon; 2026-12-06 Pokemon; 2026-12-13 Pokemon,2026-11-29 22:46
-Break My Game,recurring,RECURRING,1,0.0,,2026-12-13 Break My Game playtest,2026-11-29 22:46
-Beer & Board Games,ical,LIVE,8,0.4,,2026-11-30 Bring Your Own Game Night in DC at Nanny; 2026-12-02 Board Game Night @ Ballston Quarter Food; 2026-12-06 High Interaction Board Games at Western ,2026-11-29 22:46
-Hollywood Ballroom,xhr,LIVE,14,2.8,,2026-11-29 SUNDAY SOCIAL BALLROOM DANCE; 2026-12-05 PIANO TUNING; 2026-12-05 LIVE BALLROOM DANCE,2026-11-29 22:46
-Baila DC (socials),recurring,RECURRING,2,0.0,,2026-12-03 Baila Thursdays Salsa Social; 2026-12-17 Baila Thursdays Salsa Social,2026-11-29 22:46
-Carpe Diem Arts,ical,LIVE,28,0.7,,2026-12-18 Memory Café; 2026-12-08 Shore: Arts Alive 2nd Tuesday Lunchtime ; 2026-12-11 Memory Café,2026-11-29 22:46
-District Clay Center (One Shot classes),recurring,RECURRING,10,0.0,,2026-12-04 One Shot wheel class; 2026-12-11 One Shot wheel class; 2026-12-18 One Shot wheel class,2026-11-29 22:46
-DC Social Guide,xhr,EMPTY,0,0.8,,,2026-11-29 22:46
-The Dinner Table Club,xhr,EMPTY,0,0.3,,,2026-11-29 22:46
+Bhakti Yoga DC,recurring,RECURRING,3,0.0,,2026-12-03 Satsang; 2026-12-10 Satsang; 2026-12-17 Satsang,2026-11-29 22:58
+Ecstatic Dance DC,recurring,RECURRING,3,0.0,,2026-12-03 Ecstatic Dance DC; 2026-12-10 Ecstatic Dance DC; 2026-12-17 Ecstatic Dance DC,2026-11-29 22:58
+Eaton Wellness,xhr,LIVE,27,0.9,,"2026-11-30 A Tibetan Bowl Sound Bath for Mental Hea; 2026-12-01 Yoga: Move, breathe, and reconnect, en e; 2026-12-01 Yogalates with Kaya: The mindfulness of ",2026-11-29 22:58
+Soul Fire Experiences / Ecstatic Dance Arlington,recurring,RECURRING,1,0.0,,2026-12-19 Ecstatic Dance Arlington,2026-11-29 22:58
+Authentic Relating DC,ical,LIVE,4,0.6,,2026-12-05 Healing with EMDR: An Introductory Works; 2026-12-05 Radiant Rhythms Ecstatic Dance; 2026-12-07 Conscious Speed Dating,2026-11-29 22:58
+DC Contact Improv,recurring,RECURRING,4,0.0,,2026-11-29 Sunday Jam (1st Sunday = Underscore); 2026-12-06 Sunday Jam (1st Sunday = Underscore); 2026-12-13 Sunday Jam (1st Sunday = Underscore),2026-11-29 22:58
+Blueberry Gardens Healing Center,ical,LIVE but thin,2,0.9,,2026-11-30 All-Levels Yoga; 2026-12-14 All-Levels Yoga,2026-11-29 22:58
+Satchidananda Ashram-Yogaville,ical,LIVE but thin,2,0.3,,2026-12-04 Hanukkah Program; 2026-12-19 Sri Gurudev Jayanthi,2026-11-29 22:58
+Georgetown University (university-wide),api,LIVE,97,0.9,,2026-11-30 Fall 2026- Classes Resume; 2026-11-30 Study Abroad Info Session - Quito Progra; 2026-12-01 Sixth Annual AI in Action Conference: Wh,2026-11-29 22:58
+Georgetown School of Foreign Service,api,LIVE,11,0.7,,2026-12-01 Sixth Annual AI in Action Conference: Wh; 2026-12-02 Policies to Put Workers First in the AI ; 2026-12-02 The Quest for Democracy in Saudi Arabia:,2026-11-29 22:58
+Georgetown Institute of Politics and Public Service,ical,EMPTY,0,0.6,,,2026-11-29 22:58
+Georgetown Department of Government,api,LIVE,6,0.2,,2026-12-02 Policies to Put Workers First in the AI ; 2026-12-02 Government MA Programs Information Sessi; 2026-12-11 M.A. in Democracy & Governance Virtual I,2026-11-29 22:58
+George Washington University (university-wide),api,LIVE,92,3.2,,2026-11-29 Common Ground Micro-Grant Application; 2026-11-29 South Hillsides (Clark/Cole): DIY Orname; 2026-11-29 Rides to Church,2026-11-29 22:58
+GW Elliott School of International Affairs,ical,LIVE,11,1.9,,"2026-11-30 Overcoming the Unexpected: How NATO and ; 2026-12-01 Roundtable: Diasporas as Strategic Actor; 2026-12-01 Fireside Chat with Hon. John Jovanovic, ",2026-11-29 22:58
+Socrates Cafe Rockville,ical,LIVE but thin,2,0.3,,2026-12-05 Socrates Café Rockville Meetup; 2026-12-19 Socrates Café Rockville Meetup,2026-11-29 22:58
+Practical Philosophy Club (Washington DC),ical,LIVE,3,1.0,,2026-12-02 WASHINGTON 🇺🇸 Practical Philosophy Meetu; 2026-12-09 WASHINGTON 🇺🇸 Practical Philosophy Meetu; 2026-12-16 WASHINGTON 🇺🇸 Practical Philosophy Meetu,2026-11-29 22:58
+Effective Altruism DC,ical,LIVE but thin,1,0.1,,"2026-12-01 Your Next Act, Your Highest Impact: EA D",2026-11-29 22:58
+Interintellect,xhr,ERROR,0,14.7,HTTPError: HTTP Error 500: ,,2026-11-29 22:58
+Braver Angels DC Alliance,ical,LIVE but thin,2,0.7,,2026-12-10 DC Alliance Happy Hour; 2026-12-15 DMV Social,2026-11-29 22:58
+Profs and Pints (Washington DC),ical,LIVE,9,0.5,,2026-12-02 Profs & Pints DC: How Ancient Athens Res; 2026-12-06 Profs & Pints Northern Virginia: You Bet; 2026-12-06 Profs & Pints Northern Virginia: Managin,2026-11-29 22:58
+DC Policy Events (aggregator),api,LIVE,116,1.3,,"2026-11-29 Views Navigation; 2026-11-30 Energy, trade, and the US-Canada partner; 2026-11-30 Unmanned Systems, U.S. Drone Investment,",2026-11-29 22:58
+DC Public Library: DC Reads,xhr,LIVE,37,1.3,,2026-11-29 Not-So-Lazy-Sunday Book Club; 2026-12-01 Musicology Book Club; 2026-12-01 'Lonesome Dove' Fall Reading Group,2026-11-29 22:58
+Rock Creek Conservancy,xhr,ERROR,0,0.4,HTTPError: HTTP Error 403: ,,2026-11-29 22:58
+Casey Trees,ical,LIVE,3,0.4,,2026-12-08 The Historic Elms of Mount Pleasant (Res; 2026-12-12 Community Tree Planting: Hillcrest Heigh; 2026-12-12 Invasive Species Removal at Fort Lincoln,2026-11-29 22:58
+Anacostia Watershed Society,api,ERROR,0,0.5,HTTPError: HTTP Error 403: ,,2026-11-29 22:58
+Capital Area Food Bank,xhr,LIVE,66,0.3,,2026-11-30 Mobile Meals - Northern Virginia; 2026-12-01 East Capitol Walk-In Center; 2026-12-01 NOVA: Tuesday Morning,2026-11-29 22:58
+HacDC,ical,LIVE,6,0.4,,2026-11-30 Open Hac; 2026-12-03 Hardware Hacking Night; 2026-12-07 Open Hac,2026-11-29 22:58
+Data Community DC,ical,LIVE,3,0.2,,2026-12-01 AI Agents at Work | Editing Media and Le; 2026-12-02 AI Health Tech Happy Hour - Sponsored by; 2026-12-08 Data Viz DC: Mapping Knowledge Across Ti,2026-11-29 22:58
+PSW Science,ical,LIVE but thin,2,0.2,,2026-12-04 PSW SCIENCE; 2026-12-18 PSW SCIENCE,2026-11-29 22:58
+Game Kastle (College Park),ical,LIVE,75,3.7,,2026-12-03 Drop-In RPG Night (RPG); 2026-12-10 Drop-In RPG Night (RPG); 2026-12-17 Drop-In RPG Night (RPG),2026-11-29 22:58
+Victory Comics,ical,LIVE,48,3.2,,2026-12-01 Ladies Night with Victory Comics; 2026-12-05 Magic Presents: Marvel Double Issue at V; 2026-12-12 MTG Commander,2026-11-29 22:58
+Games & Comics Pair O' Dice (Fairfax),ical,LIVE,51,1.0,,2026-12-02 Riftbound Nexus Night; 2026-12-09 Riftbound Nexus Night; 2026-12-16 Riftbound Nexus Night,2026-11-29 22:58
+Break My Game,recurring,RECURRING,1,0.0,,2026-12-13 Break My Game playtest,2026-11-29 22:58
+Beer & Board Games,ical,LIVE,8,0.4,,2026-11-30 Bring Your Own Game Night in DC at Nanny; 2026-12-02 Board Game Night @ Ballston Quarter Food; 2026-12-06 High Interaction Board Games at Western ,2026-11-29 22:58
+Hollywood Ballroom,xhr,LIVE,14,1.2,,2026-11-29 SUNDAY SOCIAL BALLROOM DANCE; 2026-12-05 PIANO TUNING; 2026-12-05 LIVE BALLROOM DANCE,2026-11-29 22:58
+Baila DC (socials),recurring,RECURRING,2,0.0,,2026-12-03 Baila Thursdays Salsa Social; 2026-12-17 Baila Thursdays Salsa Social,2026-11-29 22:58
+Carpe Diem Arts,ical,LIVE,28,0.4,,2026-12-10 Dance Lessons for Contra Dance Beginners; 2026-12-04 Solidarity Sing @ Church of the Ascensio; 2026-12-08 AA Ches Center w/ Amor y Luz,2026-11-29 22:58
+District Clay Center (One Shot classes),recurring,RECURRING,10,0.0,,2026-12-04 One Shot wheel class; 2026-12-11 One Shot wheel class; 2026-12-18 One Shot wheel class,2026-11-29 22:58
+DC Social Guide,xhr,EMPTY,0,0.3,,,2026-11-29 22:58
+The Dinner Table Club,xhr,EMPTY,0,0.3,,,2026-11-29 22:58
