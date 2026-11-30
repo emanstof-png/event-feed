@@ -151,7 +151,13 @@
    "about_url": "",
    "about": ""
   },
-  "needs_read": false
+  "needs_read": false,
+  "final": {
+   "list": "jewish",
+   "category": "Chabad house",
+   "quote": "serving as the representative entity in our nation's capital of the international Chabad-Lubavitch movement",
+   "by": "keywords"
+  }
  },
  "checked": "2026-11-30 02:30"
 }
