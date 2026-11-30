@@ -6,9 +6,9 @@
 
 For each group: the quote must appear in the site snapshot; the list must be one of the six; the category
 must already exist in that list. The final list is
-  - the code's decision (labels or keywords), if it made one, with the Haiku category, or
-  - the Haiku list when it agrees with the code's own best guess (code_pick), or
+  - the list when the code (labels, keywords, or its best guess) and Haiku agree, with the Haiku category, or
   - "ask Eric" (disagreement, unclear, bad quote, unknown category), with both picks and the quote.
+Haiku reads every group (it picks the category anyway), so agreement costs nothing extra.
 Writes sort.final into onboard/sites/<slug>.json and prints a summary."""
 import csv, glob, json, os, re, sys
 
@@ -52,12 +52,12 @@ def main():
         hl = h.get("list", "")
         if hl and hl not in ORDER:
             problems.append(f"unknown list {hl}")
-        final_list = s.get("decided") or ""
-        if not final_list:
-            if hl and hl == s.get("code_pick"):
-                final_list = hl
-            elif hl:
-                problems.append(f"code's best guess {s.get('code_pick')}, Haiku says {hl}")
+        code_list = s.get("decided") or s.get("code_pick") or ""
+        final_list = ""                       # code and Haiku must agree on the list (Meridian: keywords alone said thinktanks)
+        if hl and hl == code_list:
+            final_list = hl
+        elif hl:
+            problems.append(f"code says {code_list} ({s.get('by') or 'best guess'}), Haiku says {hl}")
         cat = h.get("category", "")
         if final_list and cat not in cats.get(final_list, []):
             problems.append(f"category {cat!r} is not one of {final_list}'s categories")

@@ -5,8 +5,8 @@ batch line: onboard/sites/<slug>.json. Each has a "sort" section with a "snapsho
 (top = site name, title and description; headings; body = start of the homepage; about = its About page).
 
 For each file:
-1. If sort.decided is set, the list is already decided. Only pick the category (step 3).
-2. Otherwise pick ONE list. First match wins, in this order:
+1. Ignore sort.decided and sort.code_pick: make your own pick. Code compares the two; a disagreement goes to Eric.
+2. Pick ONE list. First match wins, in this order:
    - nightlife: a venue whose events are mostly after 9pm (bar, club, live music, comedy, cabaret).
    - elite: embassy or cultural institute, private or members' club, museum or gallery, executive network,
      chamber or international business group, Jewish leadership or philanthropy body.

@@ -49,7 +49,8 @@ def name_parts(name):
     m = re.match(r"^(.*?)\s*\(([^)]*)\)\s*$", name.strip())
     core, paren = (m.group(1), m.group(2)) if m else (name.strip(), "")
     acr = paren if re.fullmatch(r"[A-Z&]{3,8}", paren or "") else ""
-    parent = "" if acr else paren
+    place = bool(paren) and not acr and bool(DC_AREA.fullmatch(paren.strip()) or re.fullmatch(r"(?:[A-Z][a-z]+ ?){1,3}", paren.strip()) and DC_AREA.search(paren))
+    parent = "" if (acr or place) else paren      # "(College Park)" is a location, "(Adas Israel)" a parent
     if not acr and re.fullmatch(r"[A-Z&]{3,8}", core):
         acr = core
     toks = [w for w in words(core) if w not in STOP and len(w) >= 3]
@@ -183,7 +184,8 @@ def run(groups, br, log):
     for g in groups:
         name = g["name"].strip()
         path = os.path.join(OUT, ob.slug(name) + ".json")
-        rec = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {"name": name, "tried": [], "steps_run": []}
+        fresh = {"name": name, "tried": [], "steps_run": []}
+        rec = json.load(open(path, encoding="utf-8")) if os.path.exists(path) and not g.get("force") else fresh
         if rec.get("verdict") == "FOUND" and not g.get("force"):
             log(f"== {name}: already found ({rec.get('url')}), skipped"); summary["FOUND"] = summary.get("FOUND", 0) + 1; continue
         log(f"== {name}")

@@ -36,7 +36,7 @@ KEYWORDS = {
     "nightlife": r"night ?club|nightlife|cocktails?|dance floor|live music venue|21\+|happy hour|karaoke|comedy club|"
                  r"cabaret|burlesque|\bDJs?\b|\bbar\b|\blounge\b",
     "elite": r"embassy|consulate|ambassador|cultural institute|cultural forum|goethe-institut|instituto cervantes|"
-             r"alliance fran|museum|art gallery|private club|members'? club|members only|chamber of commerce|"
+             r"alliance fran|diplomac|museum|art gallery|private club|members'? club|members only|chamber of commerce|"
              r"business council|executive (?:forum|network)",
     "jewish": r"synagogue|\bshul\b|shabbat|shabbos|torah|minyan|havurah|chabad|rabbi|judaism|jewish|kosher|"
               r"kabbalat|talmud|hebrew|mitzvah|tikkun|jcc\b",
