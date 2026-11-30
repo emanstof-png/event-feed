@@ -41,7 +41,9 @@ MAX_FETCH = 14         # plain fetches per org in Step 1
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36"
 
 EVENTISH = re.compile(r"event|calendar|whats-?on|what-s-on|upcoming|schedule|programs?\b|programming|classes|workshops|"
-                      r"meetups?|happenings|gatherings|sits|services|study|learning|tickets", re.I)
+                      r"meetups?|happenings|gatherings|sits|services|study|learning|tickets|sessions|sangha|practice|"
+                      r"offerings|weekly|join|groups|retreats|courses|lectures|talks|seminars|worship|shabbat|minyan|"
+                      r"meditat|classes|forums?|salons?|discussions?", re.I)
 PASTISH = re.compile(r"past|archive|previous|recap|recording|video|podcast|/news|/blog|/press|/media|/publications?", re.I)
 SKIP_HOST = re.compile(r"facebook|instagram|linkedin|twitter|x\.com|youtube|tiktok|pinterest|yelp|wikipedia|google\.com/maps|mailto:", re.I)
 SKIP_FILE = re.compile(r"\.(pdf|jpe?g|png|gif|svg|zip|docx?|xlsx?|mp3|mp4|webp)(\?|$)", re.I)
@@ -87,6 +89,14 @@ def regdom(url_or_host):
     if len(p) >= 3 and len(p[-1]) == 2 and p[-2] in ("co", "org", "ac", "gov", "com", "net"):
         return ".".join(p[-3:])
     return ".".join(p[-2:])
+
+
+def canon(u):
+    """Same page, same string: decode %2E, drop /index.php, lower host, no trailing slash, no fragment."""
+    from urllib.parse import unquote
+    p = urlparse(u.split("#")[0])
+    path = re.sub(r"%2e", ".", p.path, flags=re.I).replace("/index.php/", "/").replace("/index.php", "/")
+    return urlunparse((p.scheme, p.netloc.lower(), path.rstrip("/") or "/", "", p.query, ""))
 
 
 def norm(s):
@@ -437,6 +447,9 @@ def links_of(html, base, org_dom):
         u = urljoin(base, a["href"].strip()).split("#")[0]
         if not u.startswith("http") or SKIP_HOST.search(u) or SKIP_FILE.search(u):
             continue
+        u = canon(u)
+        if not u:
+            continue
         host = urlparse(u).netloc.lower()
         own = regdom(host) == org_dom
         plat = bool(PLATFORM.search(host)) and len(urlparse(u).path.strip("/")) > 1
@@ -471,14 +484,28 @@ def find_page(row, br, deadline, log):
     root = f"{gp.scheme}://{gp.netloc}/"
     cands, fetched = [], {}
 
+    def known(url):
+        k = canon(url)
+        return next((c for c in cands if canon(c["asked"]) == k or canon(c["url"]) == k), None)
+
+    def follow(links, via0, from_home, n):
+        """Credit every link that points at a page already fetched; fetch up to n new ones."""
+        new = []
+        for u, t, own, plat in links:
+            if known(u) is not None:
+                visit(u, via0 + [t or urlparse(u).path], from_home, own, plat)
+            elif len(new) < n:
+                c = visit(u, via0 + [t or urlparse(u).path], from_home, own, plat)
+                if c: new.append(c)
+        return new
+
     def visit(url, via, from_home, own, plat):
-        key = url.rstrip("/").lower()
-        prev = next((c for c in cands if c["asked"].rstrip("/").lower() == key or c["url"].rstrip("/").lower() == key), None)
+        prev = known(url)
         if prev is not None:                       # already fetched: a link from the homepage still counts
             if from_home and not prev["from_home"]:
                 prev["from_home"], prev["via"] = True, via
             return None
-        if "%2e" in url.lower() or len(fetched) >= MAX_FETCH or time.time() > deadline:
+        if len(fetched) >= MAX_FETCH or time.time() > deadline:
             return None
         f = fetch(url)
         fetched[url] = f
@@ -505,23 +532,19 @@ def find_page(row, br, deadline, log):
                 home["events"] = rendered_events(rend, rend["final"])
                 home_links = links_of(rend["html"], rend["final"], org_dom)
                 log(f"    render homepage for its menu -> {len(home_links)} events/calendar links")
-        for u, t, own, plat in home_links[:6]:
-            c = visit(u, ["homepage", t or urlparse(u).path], True, own, plat)
-            if c: lvl1.append(c)
+        lvl1 += follow(home_links, ["homepage"], True, 6)
         g = next((c for c in cands if c["via"] == ["given address"]), None)
         if g and g["html"] and not g["blocked"]:
-            for u, t, own, plat in links_of(g["html"], g["url"], org_dom)[:3]:
-                c = visit(u, ["given address", t or urlparse(u).path], False, own, plat)
-                if c: lvl1.append(c)
+            lvl1 += follow(links_of(g["html"], g["url"], org_dom), ["given address"], False, 3)
         for c1 in lvl1:
-            if c1["html"] and not c1["blocked"] and not any(e["upcoming"] for e in c1["events"]):
-                for u, t, own, plat in links_of(c1["html"], c1["url"], org_dom)[:2]:
-                    visit(u, c1["via"] + [t or urlparse(u).path], c1["from_home"], own, plat)
+            if c1["html"] and not c1["blocked"]:
+                follow(links_of(c1["html"], c1["url"], org_dom), c1["via"], c1["from_home"],
+                       0 if any(e["upcoming"] for e in c1["events"]) else 3)
 
     # pages reached both ways count as linked from the org
-    home_urls = {c["url"].rstrip("/") for c in cands if c["from_home"]}
+    home_urls = {canon(c["url"]) for c in cands if c["from_home"]} | {canon(c["asked"]) for c in cands if c["from_home"]}
     for c in cands:
-        if c["url"].rstrip("/") in home_urls:
+        if canon(c["url"]) in home_urls or canon(c["asked"]) in home_urls:
             c["from_home"] = True
 
     ok = [c for c in cands if c["status"] and c["status"] < 400 and not c["blocked"] and c["html"]]
@@ -740,11 +763,15 @@ def ladder(row, page, br, deadline, log):
         if "calendar.google.com/calendar" in fr["src"] and "src=" in fr["src"]:
             for s_ in parse_qs(urlparse(urljoin(base, fr["src"])).query).get("src", []):
                 icals.append(f"https://calendar.google.com/calendar/ical/{quote(s_)}/public/basic.ics")
+    from urllib.parse import unquote
+    blob = unquote(low + " " + " ".join(c["url"] for c in r0.get("calls", [])).lower())
+    for gid in re.findall(r"calendar/v3/calendars/([^/?&\s\"']+)/events", blob) + re.findall(r"([a-z0-9._-]+@group\.calendar\.google\.com)", blob):
+        icals.append(f"https://calendar.google.com/calendar/ical/{quote(gid)}/public/basic.ics")
     if "the-events-calendar" in low or "tribe-events" in low:
         icals.append(base.split("?")[0].rstrip("/") + "/?ical=1")
     if PLATFORM.search(urlparse(base).netloc) and "meetup.com" in base:
         icals.append(base.split("?")[0].rstrip("/") + "/events/ical/")
-    icals = list(dict.fromkeys(icals))[:3]
+    icals = list(dict.fromkeys(icals))[:4]
     if not icals:
         record(1, "ical", "no .ics, webcal, Google Calendar embed or events-calendar plugin", "")
     for u in icals:
