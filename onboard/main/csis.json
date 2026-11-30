@@ -3,17 +3,18 @@
  "row": "62",
  "name": "CSIS",
  "org_url": "https://www.csis.org/events",
- "checked": "2026-11-29 19:47",
- "verdict": "UNSURE",
- "method": "none",
+ "checked": "2026-11-29 19:52",
+ "verdict": "PROVEN",
+ "method": "html",
  "feed_url": "",
  "event_page": "https://www.csis.org/events",
  "linked_via": [
-  "given address"
+  "homepage",
+  "Events"
  ],
  "checks": {
   "own_site": true,
-  "linked_from_org": false,
+  "linked_from_org": true,
   "future_dates": true,
   "a_list": true
  },
@@ -81,35 +82,8 @@
  ],
  "upcoming": 7,
  "thin": false,
- "why": "method works, but the page failed: linked_from_org",
- "candidates": [
-  {
-   "method": "html",
-   "feed_url": "",
-   "why": "method works, but the page failed: linked_from_org",
-   "clue": "dated events in the raw page text",
-   "samples": [
-    {
-     "date": "2026-11-30",
-     "time": "10:00",
-     "title": "Unmanned Systems, U.S. Drone Investment, and Lessons from Ukraine",
-     "link": "https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine"
-    },
-    {
-     "date": "2026-12-01",
-     "time": "14:00",
-     "title": "The Future of Technology and Human Rights",
-     "link": "https://www.csis.org/index%2ephp/events/future-technology-and-human-rights"
-    },
-    {
-     "date": "2026-12-02",
-     "time": "17:15",
-     "title": "Director Erica Schwartz’s Vision for the CDC",
-     "link": "https://www.csis.org/events/director-erica-schwartzs-vision-cdc"
-    }
-   ]
-  }
- ],
+ "why": "",
+ "candidates": [],
  "pages_checked": [
   {
    "url": "https://www.csis.org/",
@@ -121,10 +95,34 @@
   },
   {
    "url": "https://www.csis.org/events",
-   "via": "given address",
+   "via": "homepage > Events",
    "status": 200,
    "blocked": false,
    "upcoming": 7,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs",
+   "via": "homepage > Programs",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/about/membership-groups-and-special-events",
+   "via": "homepage > Membership Groups",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs/hess-center-new-frontiers",
+   "via": "homepage > Hess Center for New Frontiers",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
    "rendered": false
   },
   {
@@ -142,10 +140,66 @@
    "blocked": false,
    "upcoming": 4,
    "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs/human-rights-initiative",
+   "via": "homepage > Human Rights Initiative",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 1,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/events/director-erica-schwartzs-vision-cdc",
+   "via": "homepage > Programs > /events/director-erica-schwartzs-vision-cdc",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 3,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs/global-health-policy-center/csis-bipartisan-alliance-global-health-security",
+   "via": "homepage > Programs > The CSIS Bipartisan Alliance for Global Health Security",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 2,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future",
+   "via": "homepage > Programs > /events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 2,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs/center-industrial-base",
+   "via": "homepage > Membership Groups > Center for the Industrial Base",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 1,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs/aerospace-security-project",
+   "via": "homepage > Membership Groups > Aerospace Security Project",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs/arleigh-burke-chair-strategy",
+   "via": "homepage > Membership Groups > Arleigh A. Burke Chair in Strategy",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 1,
+   "rendered": false
   }
  ],
  "clue": "dated events in the raw page text",
- "seconds": 1.4,
+ "seconds": 4.1,
  "previous_tag": {
   "method": "html",
   "feed_url": "",

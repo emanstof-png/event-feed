@@ -3,7 +3,7 @@
  "row": "2",
  "name": "GatherDC",
  "org_url": "https://gatherdc.org/calendar/",
- "checked": "2026-11-29 19:47",
+ "checked": "2026-11-29 19:51",
  "verdict": "PROVEN",
  "method": "ical",
  "feed_url": "https://gatherdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
@@ -79,6 +79,14 @@
    "rendered": false
   },
   {
+   "url": "https://gatherdc.org/get-involved/shabbat/",
+   "via": "homepage > Shabbat Guide",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
    "url": "https://gatherdc.org/get-involved/submit-event/",
    "via": "homepage > Submit Event",
    "status": 200,
@@ -93,10 +101,18 @@
    "blocked": false,
    "upcoming": 0,
    "rendered": false
+  },
+  {
+   "url": "https://gatherdc.org/get-involved/listing-policy/",
+   "via": "homepage > Submit Event > Event Listing Policy",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
   }
  ],
  "clue": "calendar link on the page",
- "seconds": 2.4,
+ "seconds": 4.7,
  "previous_tag": {
   "method": "api",
   "feed_url": "https://gatherdc.org/wp-json/tribe/events/v1/events?per_page=50&start_date={start}&end_date={end}",

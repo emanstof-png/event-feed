@@ -3,7 +3,7 @@
  "row": "103",
  "name": "Game Kastle (College Park)",
  "org_url": "https://gamekastle.com/pages/college-park-md-event-calendar",
- "checked": "2026-11-29 19:47",
+ "checked": "2026-11-29 19:52",
  "verdict": "UNSURE",
  "method": "none",
  "feed_url": "",
@@ -21,155 +21,60 @@
   {
    "step": 1,
    "method": "ical",
-   "clue": "no .ics, webcal, Google Calendar embed or events-calendar plugin",
-   "tried": "",
-   "result": "no clue on the page",
-   "note": ""
-  },
-  {
-   "step": 2,
-   "method": "api",
-   "clue": "no WordPress Events Calendar, Localist, LiveWhale or Squarespace signs",
-   "tried": "",
-   "result": "no clue on the page",
-   "note": ""
-  },
-  {
-   "step": 3,
-   "method": "rss",
-   "clue": "no events RSS feed in the page head",
-   "tried": "",
-   "result": "no clue on the page",
-   "note": ""
-  },
-  {
-   "step": 4,
-   "method": "jsonld",
-   "clue": "no Event JSON-LD",
-   "tried": "",
-   "result": "no clue on the page",
-   "note": ""
-  },
-  {
-   "step": 5,
-   "method": "html",
-   "clue": "no dated events in the raw page",
-   "tried": "https://gamekastle.com/pages/college-park-md-event-calendar",
-   "result": "0 upcoming of 0",
-   "note": ""
-  },
-  {
-   "step": 6,
-   "method": "xhr",
-   "clue": "data request the page makes",
-   "tried": "https://www.googleadservices.com/pagead/conversion/935948069/?random=1795999643718&cv=11&fst=1795999643718&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6bh1v9134755004za20gzb9237562136zd9237562136xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938468~117776796~120213116~120385422~120469145~120469153~121246026~121246034&u_w=1366&u_h=900&url=https%3A%2F%2Fgamekastle.com%2Fpages%2Fcollege-park-md-event-calendar&rcb=7&label=sElCCI2Ks_MYEKXepb4D&gtm_ee=1&evnid=sh-29ebb6a5-CAD6-421F-DAE1-1CBB735D1EEA&excid=shp.3769fca6-f7ff-4bdd-9ad1-8ff7687045e8&tiba=College%20Park%2C%20MD%20-%20Event%20Calendar%20%E2%80%93%20Game%20Kastle&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2104281648.1795999643&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=c&oid=GG_17663768.1795999644&oidsrc=3&ecsid2=452199281.1795999644&_tu=ABI&gcl_ctr=1~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fpages%2Fcollege-park-md-event-calendar&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
-   "result": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "note": ""
-  },
-  {
-   "step": 6,
-   "method": "xhr",
-   "clue": "data request the page makes",
-   "tried": "https://api.eventcalendarapp.com/events?id=13220&widgetUuid=9f40b7d7-3984-4e04-9703-bccd0422177a&inAdminPanel=true",
-   "result": "0 upcoming of 0",
-   "note": ""
-  },
-  {
-   "step": 6,
-   "method": "xhr",
-   "clue": "data request the page makes",
-   "tried": "https://psp.wizesaas.com/api/gamekastle.com/usage?api-token=e0c4d10cd111bb1fe7848fc5319ccf31778b1848454be0558e00a481b6ba4766&shop=gamekastle.com",
-   "result": "0 upcoming of 0",
-   "note": ""
-  },
-  {
-   "step": 6,
-   "method": "xhr",
-   "clue": "data request the page makes",
-   "tried": "https://ecomsend-go.ecomsend.com/api/popup/v2/clientPopupList#{\"post\": \"{\\\"shopId\\\":10985414,\\\"limit\\\":50,\\\"langCode\\\":\\\"en\\\"}\", \"headers\": {\"referer\": \"https://gamekastle.com/\", \"content-type\": \"application/json\"}}",
-   "result": "0 upcoming of 0",
-   "note": ""
-  },
-  {
-   "step": 6,
-   "method": "xhr",
-   "clue": "data request the page makes",
-   "tried": "https://psp.wizesaas.com/api/gamekastle.com/campaigns?isPreview=false&customerId=undefined&variantIds=[]&previewType=null&api-token=e0c4d10cd111bb1fe7848fc5319ccf31778b1848454be0558e00a481b6ba4766&shop=gamekastle.com",
-   "result": "0 upcoming of 0",
-   "note": ""
-  },
-  {
-   "step": 6,
-   "method": "xhr",
-   "clue": "data request the page makes",
-   "tried": "https://api.eventcalendarapp.com/events?id=13220&widgetUuid=9f40b7d7-3984-4e04-9703-bccd0422177a&filters=10452&inAdminPanel=true",
-   "result": "0 upcoming of 0",
-   "note": ""
-  },
-  {
-   "step": 7,
-   "method": "recurring",
-   "clue": "no schedule sentence",
-   "tried": "",
-   "result": "no clue on the page",
-   "note": ""
-  },
-  {
-   "step": 8,
-   "method": "browser",
-   "clue": "events after a browser load",
-   "tried": "https://gamekastle.com/pages/college-park-md-event-calendar",
-   "result": "4 upcoming of 4",
-   "note": ""
+   "clue": "calendar link on the page",
+   "tried": "https://calendar.google.com/calendar/ical/800f6bde859b0593ad025d88a9aee4e33487a4840eeb918ee6b0ee1034bc8279%40group.calendar.google.com/public/basic.ics",
+   "result": "312 upcoming of 312",
+   "note": "",
+   "matched_page": 68
   }
  ],
  "samples": [
   {
    "date": "2026-11-29",
+   "time": "19:00",
+   "title": "Gundam Tournament (TCG)",
+   "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
+  },
+  {
+   "date": "2026-11-29",
    "time": "18:00",
-   "title": "Game Kastle College Park, 4748 Cherry Hill Rd, College Park, MD 20740, USA",
-   "link": ""
+   "title": "Magic the Gathering: Pauper Meetup (TCG)",
+   "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
   },
   {
-   "date": "2026-11-30",
-   "time": "16:00",
-   "title": "Game Kastle College Park, 4748 Cherry Hill Rd, College Park, MD 20740, USA",
-   "link": ""
-  },
-  {
-   "date": "2026-12-01",
-   "time": "17:00",
-   "title": "Game Kastle College Park, 4748 Cherry Hill Rd, College Park, MD 20740, USA",
-   "link": ""
+   "date": "2026-11-29",
+   "time": "19:00",
+   "title": "Digimon casual play (TCG)",
+   "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
   }
  ],
- "upcoming": 3,
+ "upcoming": 68,
  "thin": false,
  "why": "method works, but the page failed: linked_from_org",
  "candidates": [
   {
-   "method": "browser",
-   "feed_url": "",
+   "method": "ical",
+   "feed_url": "https://calendar.google.com/calendar/ical/800f6bde859b0593ad025d88a9aee4e33487a4840eeb918ee6b0ee1034bc8279%40group.calendar.google.com/public/basic.ics",
    "why": "method works, but the page failed: linked_from_org",
-   "clue": "dated events after the page runs its JavaScript",
+   "clue": "calendar link on the page",
    "samples": [
     {
      "date": "2026-11-29",
+     "time": "19:00",
+     "title": "Gundam Tournament (TCG)",
+     "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
+    },
+    {
+     "date": "2026-11-29",
      "time": "18:00",
-     "title": "Game Kastle College Park, 4748 Cherry Hill Rd, College Park, MD 20740, USA",
-     "link": ""
+     "title": "Magic the Gathering: Pauper Meetup (TCG)",
+     "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
     },
     {
-     "date": "2026-11-30",
-     "time": "16:00",
-     "title": "Game Kastle College Park, 4748 Cherry Hill Rd, College Park, MD 20740, USA",
-     "link": ""
-    },
-    {
-     "date": "2026-12-01",
-     "time": "17:00",
-     "title": "Game Kastle College Park, 4748 Cherry Hill Rd, College Park, MD 20740, USA",
-     "link": ""
+     "date": "2026-11-29",
+     "time": "19:00",
+     "title": "Digimon casual play (TCG)",
+     "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
     }
    ]
   }
@@ -216,8 +121,8 @@
    "rendered": false
   }
  ],
- "clue": "dated events after the page runs its JavaScript",
- "seconds": 19.4,
+ "clue": "calendar link on the page",
+ "seconds": 21.3,
  "previous_tag": {
   "method": "ical",
   "feed_url": "https://calendar.google.com/calendar/ical/800f6bde859b0593ad025d88a9aee4e33487a4840eeb918ee6b0ee1034bc8279%40group.calendar.google.com/public/basic.ics",

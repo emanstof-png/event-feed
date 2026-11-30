@@ -2,22 +2,34 @@ main: 3 org(s), onboard, one at a time
 == GatherDC  (https://gatherdc.org/calendar/)
     fetch https://gatherdc.org/ -> 200 blocked=False upcoming=0
     fetch https://gatherdc.org/calendar/ -> 200 blocked=False upcoming=36
-    fetch https://gatherdc.org/jewish-learning/ -> 200 blocked=False upcoming=0
-    fetch https://gatherdc.org/get-involved/submit-event/ -> 200 blocked=False upcoming=0
-    fetch https://gatherdc.org/get-involved/listing-policy/ -> 200 blocked=False upcoming=0
+    fetch https://gatherdc.org/jewish-learning -> 200 blocked=False upcoming=0
+    fetch https://gatherdc.org/get-involved/shabbat -> 200 blocked=False upcoming=0
+    fetch https://gatherdc.org/get-involved/submit-event -> 200 blocked=False upcoming=0
+    fetch https://gatherdc.org/get-involved/listing-policy -> 200 blocked=False upcoming=0
+    fetch https://gatherdc.org/calendar/listing-policy -> 200 blocked=False upcoming=0
     1 ical: calendar link on the page -> 30 upcoming of 30 matched=17
    -> PROVEN ical |  
 == CSIS  (https://www.csis.org/events)
     fetch https://www.csis.org/ -> 200 blocked=False upcoming=5
     fetch https://www.csis.org/events -> 200 blocked=False upcoming=7
+    fetch https://www.csis.org/programs -> 200 blocked=False upcoming=0
+    fetch https://www.csis.org/about/membership-groups-and-special-events -> 200 blocked=False upcoming=0
+    fetch https://www.csis.org/programs/hess-center-new-frontiers -> 200 blocked=False upcoming=0
     fetch https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine -> 200 blocked=False upcoming=3
     fetch https://www.csis.org/events/future-technology-and-human-rights -> 200 blocked=False upcoming=4
+    fetch https://www.csis.org/programs/human-rights-initiative -> 200 blocked=False upcoming=1
+    fetch https://www.csis.org/events/director-erica-schwartzs-vision-cdc -> 200 blocked=False upcoming=3
+    fetch https://www.csis.org/programs/global-health-policy-center/csis-bipartisan-alliance-global- -> 200 blocked=False upcoming=2
+    fetch https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partners -> 200 blocked=False upcoming=2
+    fetch https://www.csis.org/programs/center-industrial-base -> 200 blocked=False upcoming=1
+    fetch https://www.csis.org/programs/aerospace-security-project -> 200 blocked=False upcoming=0
+    fetch https://www.csis.org/programs/arleigh-burke-chair-strategy -> 200 blocked=False upcoming=1
     1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
     2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
     3 rss: no events RSS feed in the page head -> no clue on the page
     4 jsonld: no Event JSON-LD -> no clue on the page
     5 html: events in the page's own code -> 7 upcoming of 15
-   -> UNSURE none | method works, but the page failed: linked_from_org 
+   -> PROVEN html |  
 == Game Kastle (College Park)  (https://gamekastle.com/pages/college-park-md-event-calendar)
     fetch https://gamekastle.com/ -> 200 blocked=False upcoming=0
     fetch https://gamekastle.com/pages/college-park-md-event-calendar -> 200 blocked=False upcoming=0
@@ -25,19 +37,7 @@ main: 3 org(s), onboard, one at a time
     fetch https://gamekastle.com/pages/locations -> 200 blocked=False upcoming=0
     fetch https://gamekastle.com/pages/college-park-md-event-submission -> 200 blocked=False upcoming=0
     render https://gamekastle.com/pages/college-park-md-event-calendar -> 200 blocked=False upcoming=4 calls=6
-    1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
-    2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
-    3 rss: no events RSS feed in the page head -> no clue on the page
-    4 jsonld: no Event JSON-LD -> no clue on the page
-    5 html: no dated events in the raw page -> 0 upcoming of 0
-    6 xhr: data request the page makes -> error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-    6 xhr: data request the page makes -> 0 upcoming of 0
-    6 xhr: data request the page makes -> 0 upcoming of 0
-    6 xhr: data request the page makes -> 0 upcoming of 0
-    6 xhr: data request the page makes -> 0 upcoming of 0
-    6 xhr: data request the page makes -> 0 upcoming of 0
-    7 recurring: no schedule sentence -> no clue on the page
-    8 browser: events after a browser load -> 4 upcoming of 4
+    1 ical: calendar link on the page -> 312 upcoming of 312 matched=68
    -> UNSURE none | method works, but the page failed: linked_from_org 
 thinktanks: 1 org(s), onboard, one at a time
 == AcademyHealth  (https://academyhealth.org/events)
@@ -61,4 +61,4 @@ meditation: 1 org(s), onboard, one at a time
     render homepage for its menu -> 0 events/calendar links
     render https://thistlemeditation.com/ -> 200 blocked=False upcoming=0 calls=0
    -> NEEDS_ERIC none | no events page of its own found within 2 clicks of the homepage 
-DONE {"id": "2026-11-29-pilot-4", "mode": "onboard", "batches": [{"list": "main", "names": ["Game Kastle (College Park)", "GatherDC", "CSIS"]}, {"list": "thinktanks", "names": ["AcademyHealth"]}, {"list": "meditation", "names": ["Thistle Meditation"]}], "finished": "2026-11-30T00:50Z", "seconds": 166, "summary": {"main": {"PROVEN": 1, "UNSURE": 2}, "thinktanks": {"UNSURE": 1}, "meditation": {"NEEDS_ERIC": 1}}}
+DONE {"id": "2026-11-29-pilot-5", "mode": "onboard", "batches": [{"list": "main", "names": ["Game Kastle (College Park)", "GatherDC", "CSIS"]}, {"list": "thinktanks", "names": ["AcademyHealth"]}, {"list": "meditation", "names": ["Thistle Meditation"]}], "finished": "2026-11-30T00:54Z", "seconds": 174, "summary": {"main": {"PROVEN": 2, "UNSURE": 1}, "thinktanks": {"UNSURE": 1}, "meditation": {"NEEDS_ERIC": 1}}}
