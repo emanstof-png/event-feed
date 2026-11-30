@@ -12,7 +12,7 @@ ALLOWED = {"ical", "api", "xhr", "rss", "html", "jsonld", "reader", "browser", "
 NEEDS_FEED = {"ical", "api", "xhr", "rss", "recurring"}
 MODULE = {"ical": "ical", "api": "api", "xhr": "api", "rss": "rss", "html": "html", "jsonld": "html", "reader": "html",
           "browser": "browser", "stealth": "browser", "recurring": "recurring"}
-STATUS_PREFIX = ("LIVE", "RECURRING", "NEEDS BROWSER", "NEEDS HUMAN", "EMPTY", "UNTESTED", "PAUSED")
+STATUS_PREFIX = ("PROVEN", "LIVE", "RECURRING", "NEEDS BROWSER", "NEEDS HUMAN", "EMPTY", "UNTESTED", "PAUSED")
 problems = []
 
 def bad(row, msg):
@@ -39,13 +39,44 @@ def check_rows(rows):
                 bad(r, f"recurring rule does not parse: {e}")
         if m in ("browser", "stealth") and feed and not feed.startswith("http"): bad(r, "browser J must be a URL or blank")
         if m != "none" and not status.startswith(STATUS_PREFIX): bad(r, f"status must start with one of {STATUS_PREFIX}")
-        if m == "none" and not status.startswith(("EMPTY", "NEEDS", "UNTESTED")): bad(r, "method none needs an EMPTY/NEEDS/UNTESTED status saying why")
+        if m == "none" and not status.startswith(("EMPTY", "NEEDS", "UNTESTED", "BLOCKED")): bad(r, "method none needs an EMPTY/NEEDS/UNTESTED/BLOCKED status saying why")
+        if status.startswith("NEEDS REVIEW") and m != "none": bad(r, "NEEDS REVIEW rows carry no method until the review is applied")
         if status.startswith("EMPTY") and len(status) < 12: bad(r, "EMPTY must say what was checked")
         if m in MODULE and f"readers/{MODULE[m]}.py" not in r["how"] and m != "recurring": bad(r, f"How to read (N) does not name readers/{MODULE[m]}.py")
         if m == "recurring" and "recurring" not in r["how"]: bad(r, "How to read (N) should say recurring")
         if m in ("browser", "stealth"):
             want = "J" if feed else "B"
             if f"renders {want}" not in r["how"]: bad(r, f"How to read (N) must say 'renders {want}' (browser reads J when J is a URL)")
+
+def check_receipts(rows, list_name):
+    """Nov 29 (Onboarding): a PROVEN row's method, feed and page must equal its receipt from onboard.py
+    (or the Haiku-approved candidate in the review file). Nobody types a tag by hand."""
+    import json, re as _re
+    for r in rows:
+        st = r["status"].strip()
+        if not st.startswith("PROVEN"):
+            continue
+        m = _re.search(r"receipt (onboard/\S+\.json)", st)
+        if not m or not os.path.exists(m.group(1)):
+            bad(r, "PROVEN needs 'receipt onboard/<list>/<slug>.json' in the status, and that file committed"); continue
+        rec = json.load(open(m.group(1), encoding="utf-8"))
+        want = (rec.get("method"), rec.get("feed_url", ""))
+        if rec.get("verdict") == "UNSURE":
+            vp = m.group(1)[:-5] + ".review.json"
+            rv = json.load(open(vp, encoding="utf-8")) if os.path.exists(vp) else {}
+            if rv.get("decision") != "approve" or not rec.get("candidates"):
+                bad(r, "PROVEN from an UNSURE receipt needs an approving review file"); continue
+            c = rec["candidates"][int(rv.get("candidate", 0))]
+            want = (c["method"], c.get("feed_url", ""))
+        elif rec.get("verdict") != "PROVEN":
+            bad(r, f"status PROVEN but the receipt says {rec.get('verdict')}"); continue
+        if (r["method"], r["feed_url"].strip()) != want:
+            bad(r, f"method/feed {(r['method'], r['feed_url'][:40])} differ from the receipt {(want[0], (want[1] or '')[:40])}")
+        if rec.get("event_page") and r["url"].strip() != rec["event_page"]:
+            bad(r, "URL (B) differs from the receipt's event page")
+        if rec.get("list") and rec["list"] != list_name:
+            bad(r, f"receipt belongs to list {rec['list']}")
+
 
 def check_playbook(rows, pb="PLAYBOOK.md"):
     if not os.path.exists(pb):
@@ -121,7 +152,7 @@ def check_preferences():
 
 
 def check_code():
-    for f in ["fetch.py", "sync_playbook.py", "check.py"] + [f"readers/{m}.py" for m in set(MODULE.values())] + ["readers/common.py", "readers/haiku.py"]:
+    for f in ["fetch.py", "sync_playbook.py", "check.py", "onboard.py", "onboard_apply.py"] + [f"readers/{m}.py" for m in set(MODULE.values())] + ["readers/common.py", "readers/haiku.py"]:
         try: py_compile.compile(f, doraise=True)
         except Exception as e: problems.append(f"{f} does not compile: {e}")
     sys.path.insert(0, ".")
@@ -130,7 +161,8 @@ def check_code():
         except Exception as e: problems.append(f"readers/{m}.py does not import: {type(e).__name__}: {e}")
     for f in ["CLAUDE.md", "RULES.md", "readers/README.md", "requirements.txt", "briefs/SCOUT_VERIFY.md",
               "briefs/SCOUT_RENDER.md", "briefs/BLURB.md", "render_test.py", ".github/workflows/render.yml",
-              ".github/workflows/weekly.yml", ".github/workflows/feedtest.yml", ".github/workflows/check.yml"]:
+              ".github/workflows/weekly.yml", ".github/workflows/feedtest.yml", ".github/workflows/check.yml",
+              "onboard.py", "onboard_apply.py", ".github/workflows/onboard.yml", "briefs/ONBOARD_REVIEW.md"]:
         if not os.path.exists(f): problems.append(f"{f} missing")
     import glob, re as _re
     for f in glob.glob("briefs/*.md"):   # RULES 12: scouts read committed files, never fetch live
@@ -161,10 +193,10 @@ def check_sheet(rows):
 
 if __name__ == "__main__":
     rows = load()
-    check_rows(rows); check_playbook(rows); check_code(); check_feed(); check_do_not_scrape(); check_preferences()
+    check_rows(rows); check_receipts(rows, "main"); check_playbook(rows); check_code(); check_feed(); check_do_not_scrape(); check_preferences()
     for key, L in LISTS.items():   # every other list: same rules (Elite Sources, Oct 24)
         if key != "main" and os.path.exists(L["csv"]):
-            n0 = len(problems); other = load(L["csv"]); check_rows(other); check_playbook(other, L["playbook"])
+            n0 = len(problems); other = load(L["csv"]); check_rows(other); check_receipts(other, key); check_playbook(other, L["playbook"])
             problems[n0:] = [f"[{key}] {p}" for p in problems[n0:]]
     if "--sheet" in sys.argv:
         if os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON"): check_sheet(rows)

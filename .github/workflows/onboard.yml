@@ -1,0 +1,66 @@
+name: Onboard (no secrets)
+
+# Onboarding, one org at a time (onboard.py). No API key, no Google key.
+# Triggered by a push that changes onboard/queue.json, e.g.
+#   {"id": "2026-11-29-pilot", "mode": "onboard", "list": "thinktanks", "names": ["Org A", "Org B"]}
+# mode: onboard (Steps 1-3) | test (Steps 6-7) | diagnose (Step 8). Or run it from the Actions tab.
+# Commits receipts to onboard/<list>/ and writes onboard/queue_done.json with the same id.
+on:
+  push:
+    branches: [main]
+    paths: [onboard/queue.json]
+  workflow_dispatch:
+    inputs:
+      list:
+        description: "Source list (lists.py)"
+        type: choice
+        options: [main, elite, nightlife, jewish, meditation, thinktanks]
+        default: main
+      mode:
+        type: choice
+        options: [onboard, test, diagnose]
+        default: onboard
+      names:
+        description: "Org names separated by | (blank = every row with method none, or every PROVEN row for test)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: onboard
+  cancel-in-progress: false
+
+jobs:
+  onboard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          pip install requests curl_cffi beautifulsoup4 lxml icalendar==6.1.0 recurring-ical-events==3.3.3 feedparser tzdata playwright==1.48.0
+          python -m playwright install --with-deps chromium
+      - name: Queue from the Actions tab
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          L: ${{ inputs.list }}
+          M: ${{ inputs.mode }}
+          N: ${{ inputs.names }}
+        run: |
+          python -c "import json,os; n=[x.strip() for x in os.environ['N'].split('|') if x.strip()]; json.dump({'id':'manual-'+os.environ['GITHUB_RUN_ID'],'mode':os.environ['M'],'list':os.environ['L'],'names':n}, open('onboard/queue.json','w'))"
+      - name: Onboard
+        run: |
+          set -o pipefail
+          python onboard.py --queue 2>&1 | tee onboard_out.txt
+      - name: Commit receipts
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add onboard
+          git commit -m "Onboard receipts $(date -u +%Y-%m-%dT%H:%MZ)" || { echo "No changes"; exit 0; }
+          for i in 1 2 3 4; do git pull --rebase --autostash -X theirs origin main && git push origin HEAD:main && break; echo "push retry $i"; sleep $((i*5)); done
