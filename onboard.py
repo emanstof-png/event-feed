@@ -24,7 +24,7 @@ Modes:
   python onboard.py --list thinktanks --diagnose                Step 8: re-run Steps 1-3 for every row the last test did not mark OK
   python onboard.py --queue                                     read onboard/queue.json (how the GitHub job is triggered)
 """
-import argparse, csv, json, os, re, sys, time, traceback
+import argparse, csv, json, os, re, signal, sys, time, traceback
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import urljoin, urlparse, quote, parse_qs, urlunparse
 
@@ -35,7 +35,8 @@ from readers.common import get, request, TZ
 OUT = "onboard"
 HORIZON = 120          # days ahead that count as "upcoming"
 FEED_WINDOW = 90       # window passed to the feed readers
-ORG_CAP = 180          # seconds per org, all steps
+ORG_CAP = 180          # seconds per org: soft deadline checked between steps
+HARD_CAP = 300         # seconds per org: hard stop (SIGALRM); the receipt says it timed out
 MAX_FETCH = 14         # plain fetches per org in Step 1
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36"
 
@@ -162,7 +163,7 @@ def events_from_html(html, base):
     hold a title. Returns dicts with date, how_sure, time, title, link, confident, upcoming.
     confident = a printed year or a matching weekday (or a time on the card), a real title, and a
     link or a time. Unconfident cards go to a Haiku review; they never become a tag on their own."""
-    s = _soup(html)
+    s = _soup((html or "")[:1_500_000])
     for t in s(["script", "style", "noscript", "svg", "template", "header", "footer", "nav"]):
         t.decompose()
     tags = ["article", "li", "tr", "div", "section", "p", "a", "span", "time", "td", "dd", "h2", "h3", "h4"]
@@ -171,8 +172,11 @@ def events_from_html(html, base):
         txt = el.get_text(" ", strip=True)
         if 6 <= len(txt) <= 700 and any(rx.search(txt) for rx in DATE_RES):
             holders.append(el)
-    hs = set(id(h) for h in holders)
-    minimal = [h for h in holders if not any(id(d) in hs for d in h.find_all(tags))]
+    has_child = set()
+    for h in holders:
+        for p in h.parents:
+            has_child.add(id(p))
+    minimal = [h for h in holders if id(h) not in has_child]
     cards, seen = [], set()
     for el in minimal:
         card = el
@@ -317,8 +321,9 @@ class Browser:
             rec["error"] = f"no browser: {type(e).__name__}: {e}"[:200]; return rec
         ctx = self.b.new_context(user_agent=UA, locale="en-US", viewport={"width": 1366, "height": 900})
         page = ctx.new_page()
-        resps = []
-        page.on("response", lambda r: resps.append(r))
+        page.set_default_timeout(15000)
+        done = []                                   # only finished requests: a streaming response never ends
+        page.on("requestfinished", lambda q: done.append(q))
         try:
             r = page.goto(url, wait_until="domcontentloaded", timeout=30000)
             rec["status"] = r.status if r else None
@@ -336,9 +341,15 @@ class Browser:
                     rec["frames"].append(fr.content())
                 except Exception:
                     pass
-            for resp in resps[:300]:
+            t_cap = time.time() + 12
+            for req in done[:250]:
+                if time.time() > t_cap:
+                    break
                 try:
-                    u, req = resp.url, resp.request
+                    resp = req.response()
+                    if resp is None:
+                        continue
+                    u = resp.url
                     if req.resource_type in ("image", "font", "stylesheet", "media", "script") or SKIP_HOST.search(u):
                         continue
                     ct = (resp.headers.get("content-type") or "").lower()
@@ -970,12 +981,22 @@ def run(L, names, mode, br, log):
         log(f"== {r['name']}  ({r['url']})")
         path = os.path.join(receipts_dir(L), slug(r["name"]) + ".json")
         old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else None
+        def _alarm(*_):
+            raise TimeoutError(f"org took over {HARD_CAP}s")
+        signal.signal(signal.SIGALRM, _alarm)
+        signal.alarm(HARD_CAP)
         try:
             rec = onboard_one(L, r, br, log)
+        except TimeoutError as e:
+            rec = {"list": L, "row": r["row"], "name": r["name"], "org_url": r["url"], "verdict": "NEEDS_ERIC",
+                   "method": "none", "feed_url": "", "why": f"timed out: {e}", "checked": datetime.now(TZ).strftime("%Y-%m-%d %H:%M")}
+            br.close(); br.__init__()             # a stuck browser is replaced, not reused
         except Exception as e:
             rec = {"list": L, "row": r["row"], "name": r["name"], "org_url": r["url"], "verdict": "NEEDS_ERIC",
                    "method": "none", "feed_url": "", "why": f"script error: {type(e).__name__}: {e}"[:300],
                    "trace": traceback.format_exc()[-1500:], "checked": datetime.now(TZ).strftime("%Y-%m-%d %H:%M")}
+        finally:
+            signal.alarm(0)
         rec["previous_tag"] = {"method": r["method"], "feed_url": r["feed_url"], "status": r["status"][:160]}
         if mode == "diagnose":
             rec["diagnosis"] = diagnose(old, rec)
@@ -1002,8 +1023,10 @@ def main(argv=None):
         mode = q.get("mode", "onboard")
         batches = q.get("batches") or [{"list": q["list"], "names": q.get("names", [])}]
     log_lines = []
-    def log(s):
-        print(s, flush=True); log_lines.append(s)
+    os.makedirs(OUT, exist_ok=True)
+    lf = open(os.path.join(OUT, "_last_run.log"), "w", encoding="utf-8")
+    def log(s):                                   # written as it goes, so a cancelled run still leaves a trail
+        print(s, flush=True); log_lines.append(s); lf.write(s + "\n"); lf.flush()
     br = Browser()
     t0, summary = time.time(), {}
     try:
@@ -1016,8 +1039,7 @@ def main(argv=None):
     os.makedirs(OUT, exist_ok=True)
     if a.queue:
         json.dump(done, open(os.path.join(OUT, "queue_done.json"), "w", encoding="utf-8"), indent=1)
-    open(os.path.join(OUT, "_last_run.log"), "w", encoding="utf-8").write("\n".join(log_lines) + "\n")
-    print("DONE", json.dumps(done))
+    log("DONE " + json.dumps(done)); lf.close()
 
 
 def _allowed(L, rows):
