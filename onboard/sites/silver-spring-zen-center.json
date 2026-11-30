@@ -33,11 +33,23 @@
    "final": "https://www.marylandbuddhistvihara.org/",
    "dc_area": "Maryland",
    "source": "searxng"
+  },
+  {
+   "url": "https://silverspringzendo.org/",
+   "ok": false,
+   "reason": "site identity 'One Heart Sangha – Zen Meditation Meditate With Us' / oneheartsangha.org does not match Silver Spring Zen Center",
+   "title": "One Heart Sangha – Zen Meditation Meditate With Us",
+   "status": 200,
+   "how": "plain",
+   "final": "https://oneheartsangha.org/",
+   "dc_area": "Silver Spring",
+   "source": "chat"
   }
  ],
  "steps_run": [
   "github",
-  "searxng"
+  "searxng",
+  "chat"
  ],
  "queries": [
   {
@@ -112,8 +124,8 @@
  ],
  "verdict": "NOT_FOUND",
  "url": "",
- "next_step": "chat",
+ "next_step": "eric",
  "list": "meditation",
  "type": "zen",
- "checked": "2026-11-29 23:25"
+ "checked": "2026-11-29 23:28"
 }

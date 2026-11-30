@@ -1,18 +1,8 @@
 == Kesher Israel
-    [searxng] https://kesher.org/ -> fail: does not load (HTTP 0)
-    [searxng] https://kesher-israel.org/ -> fail: no DC-area address, ZIP or town on the page
-    [searxng] https://kesher-israel.shulcloud.com/ -> fail: does not load (HTTP 404)
-   -> NOT_FOUND  via chat
+    [chat] https://www.kesher.org/ -> PASS: site identity matches: kesher, israel; DC area: DC
+   -> FOUND https://www.kesher.org/ via chat
 == Silver Spring Zen Center
-    [searxng] https://oneheartsangha.org/ -> fail: site identity 'One Heart Sangha – Zen Meditation Meditate With Us' / oneheartsangha.org do
-    [searxng] https://washingtonzen.org/ -> fail: site identity 'Ka Shin Zendo Genzo-Ji - Home Ka Shin Zendo Genzo-Ji Ka Shin Zendo Genzo-Ji
-    [searxng] https://marylandbuddhistvihara.org/ -> fail: site identity 'Maryland Buddhist Vihara | Join Our Practice Today Maryland Buddhist Vihara
-   -> NOT_FOUND  via chat
-== Hudson Institute
-    [searxng] https://hudson.org/ -> PASS: site identity matches: hudson; DC area: Washington, DC.
-   -> FOUND https://www.hudson.org/ via searxng
-== Hill Havurah
-    [searxng] https://hillhavurah.org/ -> PASS: site identity matches: hill, havurah; DC area: Capitol Hill
-   -> FOUND https://www.hillhavurah.org/ via searxng
-needs_eric.csv: 1 group(s) for Eric
-DONE {"id": "2026-11-29-site-pilot-3", "mode": "find_site", "batches": [], "finished": "2026-11-30T04:26Z", "seconds": 114, "summary": {"sites": {"NOT_FOUND": 2, "FOUND": 2}}}
+    [chat] https://silverspringzendo.org/ -> fail: site identity 'One Heart Sangha – Zen Meditation Meditate With Us' / oneheartsangha.org do
+   -> NOT_FOUND  via eric
+needs_eric.csv: 2 group(s) for Eric
+DONE {"id": "2026-11-29-site-pilot-4-chat", "mode": "find_site", "batches": [], "finished": "2026-11-30T04:28Z", "seconds": 3, "summary": {"sites": {"FOUND": 1, "NOT_FOUND": 1}}}

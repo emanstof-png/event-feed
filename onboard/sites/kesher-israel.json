@@ -28,11 +28,23 @@
    "status": 404,
    "how": "plain",
    "source": "searxng"
+  },
+  {
+   "url": "https://www.kesher.org/",
+   "ok": true,
+   "reason": "site identity matches: kesher, israel; DC area: DC",
+   "title": "Kesher Israel Home",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.kesher.org/",
+   "dc_area": "DC",
+   "source": "chat"
   }
  ],
  "steps_run": [
   "github",
-  "searxng"
+  "searxng",
+  "chat"
  ],
  "queries": [
   {
@@ -126,10 +138,11 @@
    "error": ""
   }
  ],
- "verdict": "NOT_FOUND",
- "url": "",
+ "verdict": "FOUND",
+ "url": "https://www.kesher.org/",
  "next_step": "chat",
  "list": "jewish",
  "type": "synagogue",
- "checked": "2026-11-29 23:25"
+ "checked": "2026-11-29 23:28",
+ "source": "chat"
 }
