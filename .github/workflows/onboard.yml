@@ -29,7 +29,7 @@ permissions:
 
 concurrency:
   group: onboard
-  cancel-in-progress: true   # TEMP Nov 29: replaces a stuck pilot run; set back to false next commit
+  cancel-in-progress: false   # queue, never kill a running batch
 
 jobs:
   onboard:
