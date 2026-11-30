@@ -13,69 +13,46 @@
    "source": "searxng"
   },
   {
-   "url": "https://jewishinsider.com/",
-   "ok": false,
-   "reason": "site identity 'Jewish Insider - politics, philanthropy and business news Jewish Insider Jewish ' / jewishinsider.com does not match Capitol Jewish Forum",
-   "title": "Jewish Insider - politics, philanthropy and business news Jewish Insider Jewish Insider Jewish Insider First ISF troops from Morocco and Uganda to deploy to Gaz",
+   "url": "https://www.jewishwashington.com/cjf",
+   "ok": true,
+   "reason": "site identity matches: capitol, jewish, forum; DC area: Georgetown",
+   "title": "Capitol Jewish Forum | American Friends of Lubavitch | Chabad AFLDC Capitol Jewish Forum | American Friends of Lubavitch | Chabad Capitol Jewish Forum | America",
    "status": 200,
-   "how": "plain",
-   "final": "https://jewishinsider.com/",
-   "dc_area": "Virginia",
-   "source": "searxng"
-  },
-  {
-   "url": "https://capitaljewishmuseum.org/",
-   "ok": false,
-   "reason": "site identity 'Capital Jewish Museum in Washington DC | History Museum Capital Jewish Museum' / capitaljewishmuseum.org does not match Capitol Jewish Forum",
-   "title": "Capital Jewish Museum in Washington DC | History Museum Capital Jewish Museum",
-   "status": 200,
-   "how": "plain",
-   "final": "https://capitaljewishmuseum.org/",
-   "dc_area": "Washington DC",
-   "source": "searxng"
-  },
-  {
-   "url": "https://www.jewishwashington.com/",
-   "ok": false,
-   "reason": "site identity 'American Friends of Lubavitch | Chabad | Washington, DC AFLDC American Friends o' / jewishwashington.com does not match Capitol Jewish Forum",
-   "title": "American Friends of Lubavitch | Chabad | Washington, DC AFLDC American Friends of Lubavitch | Chabad | Washington, DC American Friends of Lubavitch | Chabad | W",
-   "status": 200,
-   "how": "plain",
-   "final": "https://www.jewishwashington.com/",
-   "dc_area": "Washington, DC",
-   "source": "chat"
+   "how": "browser",
+   "final": "https://www.jewishwashington.com/cjf",
+   "dc_area": "Georgetown",
+   "source": "searxng > own page"
   }
  ],
  "steps_run": [
   "github",
-  "searxng",
-  "chat"
+  "searxng"
  ],
  "queries": [
   {
    "q": "\"Capitol Jewish Forum\" Washington DC",
    "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15146b); www.bing.com 0 hits (200, 111609b); lite.duckduckgo.com 0 hits (202, 15134b)"
+   "error": "html.duckduckgo.com 0 hits (202, 15152b); www.bing.com 0 hits (200, 134202b); lite.duckduckgo.com 0 hits (202, 15146b)"
   },
   {
    "q": "\"Capitol Jewish Forum\" official site",
    "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15156b); www.bing.com 0 hits (200, 119993b); lite.duckduckgo.com 0 hits (202, 15156b)"
+   "error": "html.duckduckgo.com 0 hits (202, 15144b); www.bing.com 0 hits (200, 121957b); lite.duckduckgo.com 0 hits (202, 15144b)"
   },
   {
    "q": "\"Capitol Jewish Forum\" events calendar",
    "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15154b); www.bing.com 0 hits (200, 121765b); lite.duckduckgo.com 0 hits (202, 15159b)"
+   "error": "html.duckduckgo.com 0 hits (202, 15166b); www.bing.com 0 hits (200, 129478b); lite.duckduckgo.com 0 hits (202, 15141b)"
   },
   {
    "q": "Capitol Jewish Forum DC",
    "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15088b); www.bing.com 0 hits (200, 109299b); lite.duckduckgo.com 0 hits (202, 15094b)"
+   "error": "html.duckduckgo.com 0 hits (202, 15104b); www.bing.com 0 hits (200, 119333b); lite.duckduckgo.com 0 hits (202, 15094b)"
   },
   {
    "q": "Capitol Jewish Forum Washington DC",
    "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15116b); www.bing.com 0 hits (200, 109304b); lite.duckduckgo.com 0 hits (202, 15133b)"
+   "error": "html.duckduckgo.com 0 hits (202, 15116b); www.bing.com 0 hits (200, 121988b); lite.duckduckgo.com 0 hits (202, 15122b)"
   },
   {
    "q": "\"Capitol Jewish Forum\" Washington DC",
@@ -85,8 +62,8 @@
     "https://www.jewishwashington.com/",
     "https://www.vaadgw.org/rabbi-levi-shemtov.html",
     "https://rollcall.com/2013/12/02/capitol-jewish-forum-hosts-20th-annual-hanukkah-celebration/",
-    "https://www.jta.org/author/rabbi-levi-shemtov",
-    "https://collive.com/i-am-a-friend-of-lubavitch/"
+    "https://collive.com/i-am-a-friend-of-lubavitch/",
+    "https://www.jta.org/author/rabbi-levi-shemtov"
    ],
    "error": ""
   },
@@ -96,10 +73,10 @@
    "hits": [
     "https://www.jewishwashington.com/cjf",
     "https://www.jewishwashington.com/",
+    "https://www.jewishwashington.com/international",
     "https://vinnews.com/2011/03/06/washington-rabbi-levi-shemtov-discusses-influence-and-yiddishkeit-on-capitol-hill/",
     "https://dokumen.pub/encyclopedia-of-the-israeli-palestinian-conflict-9781588266866-2010026515.html",
-    "https://goyimgazette.com/dual-citizenship-loyal-whom/",
-    "https://attestantofthetruth.wordpress.com/wp-content/uploads/2008/08/jews-control-usa-therefore-the-world-is-that-a-good-thing.pdf"
+    "https://goyimgazette.com/dual-citizenship-loyal-whom/"
    ],
    "error": ""
   },
@@ -107,12 +84,12 @@
    "q": "\"Capitol Jewish Forum\" events calendar",
    "engine": "searxng",
    "hits": [
-    "https://www.jewishwashington.com/copy-of-education-sharing-day",
-    "https://jewishinsider.com/tag/secretary-of-state/",
-    "https://washingtonjewishweek.com/thomas-kahn-appointed-to-us-commission-for-preservation-of-american-heritage-abroad/",
-    "https://dokumen.pub/when-rabbis-bless-congress-the-great-american-story-of-jewish-prayers-on-capitol-hill-9781644693452.html",
-    "https://www.fisheaters.com/jc26b.pdf",
-    "https://collive.com/i-am-a-friend-of-lubavitch/"
+    "https://www.jewishwashington.com/lamplighterawards",
+    "https://collive.com/i-am-a-friend-of-lubavitch/",
+    "https://crownheights.info/shlichus/391126/american-friends-of-lubavitch-hosts-annual-benefit/",
+    "https://dokumen.pub/encyclopedia-of-the-israeli-palestinian-conflict-9781588266866-2010026515.html",
+    "https://collive.com/rabbi-reveals-oval-office-secrets/",
+    "https://911justicehalifax.wordpress.com/israeli-art-of-deception-students-at-wtc/"
    ],
    "error": ""
   },
@@ -125,7 +102,7 @@
     "https://www.vaadgw.org/rabbi-levi-shemtov.html",
     "https://www.jewishwashington.com/",
     "https://www.facebook.com/AJCGlobal/videos/ajcglofo-2026-kicks-off-shortly-in-washington-dc-2000-dedicated-advocates-and-pr/1715716749469006/",
-    "https://www.worldjewishcongress.org/en/news/wjc-co-hosts-forum-of-global-antisemitism-envoys-and-coordinators-in-washington-dc"
+    "https://www.ajc.org/globalforum2024"
    ],
    "error": ""
   },
@@ -136,16 +113,53 @@
     "https://www.jewishwashington.com/cjf",
     "https://www.edcjcc.org/programs/capital-j/",
     "https://www.jewishwashington.com/",
-    "https://rollcall.com/2013/12/02/capitol-jewish-forum-hosts-20th-annual-hanukkah-celebration/",
     "https://www.vaadgw.org/rabbi-levi-shemtov.html",
-    "https://www.facebook.com/AJCGlobal/videos/ajcglofo-2026-kicks-off-shortly-in-washington-dc-2000-dedicated-advocates-and-pr/1715716749469006/"
+    "https://www.facebook.com/AJCGlobal/videos/ajcglofo-2026-kicks-off-shortly-in-washington-dc-2000-dedicated-advocates-and-pr/1715716749469006/",
+    "https://www.edcjcc.org/blog/introducing-capital-j/"
    ],
    "error": ""
   }
  ],
- "verdict": "NOT_FOUND",
- "url": "",
- "next_step": "eric",
+ "verdict": "FOUND",
+ "url": "https://www.jewishwashington.com/cjf",
+ "source": "searxng",
+ "program_of": "https://www.jewishwashington.com/",
  "list": "jewish",
- "checked": "2026-11-30 18:07"
+ "sort": {
+  "labels": [],
+  "label_lists": [],
+  "scores": {
+   "nightlife": 0,
+   "elite": 0,
+   "jewish": 9,
+   "meditation": 0,
+   "thinktanks": 0
+  },
+  "words": {
+   "nightlife": [],
+   "elite": [],
+   "jewish": [
+    "chabad",
+    "jewish",
+    "rabbi",
+    "shabbat",
+    "torah"
+   ],
+   "meditation": [],
+   "thinktanks": []
+  },
+  "code_pick": "jewish",
+  "decided": "jewish",
+  "by": "keywords",
+  "why": "only jewish words: chabad, jewish, rabbi, shabbat, torah",
+  "snapshot": {
+   "top": "AFLDC Capitol Jewish Forum | American Friends of Lubavitch | Chabad Capitol Jewish Forum. Among the most widely recognized programs of the Washington Office is its very effective Jewish outreach on Capitol Hill. Beginning with a Capitol Jewish Forum. Among the most widely recognized programs of the Washington Office is its very effective Jewish outreach on Capitol Hill. Beginning with a",
+   "headings": [],
+   "body": "Capitol Jewish Forum | American Friends of Lubavitch | Chabad\ntop of page\nSkip to Main Content\nב׳׳ה\nHome\nAbout\nNational\nEducation & Sharing Day\nNational Menorah\nThe Washington Torah\nCapitol Jewish Forum\nJewish Student Support Center\nLamplighter Awards\nLocal\nTheSHUL\nNationals\nLulav and Etrog Order Form\nHigh Holidays\nShavuot\nShabbat\nTourist Information\nFriendship Circle\nCamp Gan Israel\nYoung Professionals\nChildren & Youth\nPreschool\nJewish Student Centers\nGlobal\nLiving Legacy Institute\nAura Jewish Women\nInternational Affairs\nSpecial Projects\nHumanitarian Assistance\nGlobal Directory\nCampus\nChabad GW\nChabad Georgetown\nChabad AU\nChabad Gallaudet\nJewish Interns\nIntercollegiate Shabbaton\nContact\nMore\nUse tab to navigate through the menu items.\nDonate\nCapitol Jewish\nForum\n\"TO CREATE AND ENHANCE A SENSE OF IDENTITY AND COMMUNITY AMONG JEWISH CONGRESSIONAL STAFFERS AND MEMBERS OF CONGRESS\"\nAmerican Friends of Lubavitch (Chabad) reaches out to the large number of Jewish men and women working on Capitol Hill and in the government arena - offering opportunities for communal connection to staffers and Members of Congress as well as the Administration, many far from their families to connect to their Jewish heritage and to each other - through the Capitol Jewish Forum, a bipartisan effort which has long enjoyed the support of Congressional Leadership across the board.\nFrom small Torah study sessions to larger events marking the Jewish Festivals and special occasions, as well as presenting ot",
+   "about_url": "https://www.jewishwashington.com",
+   "about": "REPRESENTING THE INTERNATIONAL CHABAD-LUBAVITCH MOVEMENT IN THE NATION'S CAPITAL In addition to serving as the representative entity in our nation's capital of the international Chabad-Lubavitch movement - and thus being directly responsible for events and activities of national and international reach and significance - American Friends of Lubavitch (Chabad) in Washington DC offers an array of interesting and inspiring programs which reach out to members of our community of all backgrounds and affiliations. There are over 1,500 affiliated centers, with thousands of men, women, and youth serving hundreds of communities in all 50 states. These centers run the gamut from early childhood education to rabbinical ordination and teacher's colleges, chaplaincy programs and crisis intervention, along with traditional yet open religious and support services offered regardless of prior affiliation. The goal of all these is the same - to help raise Jewish awareness, make the community stronger and our  world more welcoming. Washington, DC, is one of the largest, most prominent and diverse Jewish communities in the US. With a variety of innovative programs, we succeed in reaching thousands of Jewish men, women and children from various backgrounds, helping promote a stronger Jewish sense of identity throughout the year, in fun and engaging ways, open to all. From little children to young professionals to the elderly and people with special needs, to staffers and senior officials in our government, we are here to serve in whatever way we can. With approximately 4,000 affiliates in over 90 countries, the international Chabad-Lubavitch movement is the largest Jewish network of educational and social services in the world today. American Friends of Lubavitch (Chabad) in Washington, DC "
+  },
+  "needs_read": false
+ },
+ "checked": "2026-11-30 18:10"
 }

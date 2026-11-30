@@ -1,8 +1,7 @@
 == Capitol Jewish Forum
     [searxng] https://jewishwashington.com/ -> fail: site identity 'American Friends of Lubavitch | Chabad | Washington, DC AFLDC American Frie
-    [searxng] https://jewishinsider.com/ -> fail: site identity 'Jewish Insider - politics, philanthropy and business news Jewish Insider Je
-    [searxng] https://capitaljewishmuseum.org/ -> fail: site identity 'Capital Jewish Museum in Washington DC | History Museum Capital Jewish Muse
-    [chat] https://www.jewishwashington.com/ -> fail: site identity 'American Friends of Lubavitch | Chabad | Washington, DC AFLDC American Frie
-   -> NOT_FOUND  via eric
-needs_eric.csv: 5 group(s) for Eric
-DONE {"id": "2026-11-30-own-page-1", "mode": "find_site", "batches": [], "finished": "2026-11-30T23:07Z", "seconds": 28, "summary": {"sites": {"NOT_FOUND": 1}}}
+    [own page] https://www.jewishwashington.com/cjf -> PASS: site identity matches: capitol, jewish, forum; DC area: Georgetown
+    sort: jewish (keywords)
+   -> FOUND https://www.jewishwashington.com/cjf via searxng
+needs_eric.csv: 4 group(s) for Eric
+DONE {"id": "2026-11-30-own-page-2", "mode": "find_site", "batches": [], "finished": "2026-11-30T23:10Z", "seconds": 43, "summary": {"sites": {"FOUND": 1}}}
