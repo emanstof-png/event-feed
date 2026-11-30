@@ -33,11 +33,12 @@ LISTING = re.compile(
     r"guidestar|candid|causeiq|propublica|charitynavigator|bbb|yellowpages|manta|bizapedia|chamberofcommerce|"
     r"mapquest|google|bing|duckduckgo|nextdoor|timeout|dcist|washingtoncitypaper|washingtonpost|nytimes|axios|"
     r"opentable|foursquare|idealist|volunteermatch|apple|amazon|indeed|glassdoor|zoominfo|crunchbase|"
-    r"dc\.gov|wtop|nbcwashington|fox5dc|wusa9|thingstodo|eventbrite\.[a-z.]+/(?!o/)|meetup\.com/find)", re.I)
+    r"dc\.gov|wtop|nbcwashington|fox5dc|wusa9|thingstodo|washingtonjewishweek|rssing|"
+    r"eventbrite\.[a-z.]+/(?!o/)|meetup\.com/find)", re.I)
 PLATFORM = re.compile(r"(^|\.)(meetup\.com|lu\.ma|luma\.com|partiful\.com|eventbrite\.[a-z.]+)$", re.I)
 STOP = {"the", "of", "and", "a", "an", "at", "in", "for", "on", "dc", "d.c", "washington", "greater", "metro", "area",
         "center", "centre", "community", "group", "society", "club", "association", "institute", "foundation",
-        "organization", "inc", "llc", "events", "event", "program", "programs", "series", "meetup"}
+        "organization", "inc", "llc", "events", "event", "program", "programs", "series", "meetup", "institution"}
 
 
 def words(s):
@@ -125,7 +126,9 @@ def check(url, name, br, log):
         res["ok"], res["reason"] = ok, (f"parent site matches ({', '.join(p_hit)}) and page names {core}" if ok
                                         else f"parent '{parent}' or program '{core}' not found on the site")
         return res
-    named = len(words(core)) >= 2 and re.search(r"\b" + re.escape(core.lower()) + r"\b", text.lower())
+    # the name must be in the site's OWN identity (title, site name, description, first heading), not just its body:
+    # a directory that mentions the group is not the group's site (jewishwashington.com for Capitol Jewish Forum)
+    named = len(words(core)) >= 2 and re.search(r"\b" + re.escape(core.lower()) + r"\b", ident.lower())
     ok = share >= 0.6 or acr_ok or dom_ok or bool(named)
     res["ok"] = ok
     res["reason"] = ((f"site identity matches: {', '.join(hit) or acr or label}" if (share >= 0.6 or acr_ok or dom_ok)
