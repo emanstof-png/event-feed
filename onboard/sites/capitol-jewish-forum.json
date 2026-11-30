@@ -4,12 +4,22 @@
   {
    "url": "https://jewishwashington.com/",
    "ok": false,
-   "reason": "site identity '' / jewishwashington.com does not match Capitol Jewish Forum",
-   "title": "",
+   "reason": "site identity 'American Friends of Lubavitch | Chabad | Washington, DC AFLDC American Friends o' / jewishwashington.com does not match Capitol Jewish Forum",
+   "title": "American Friends of Lubavitch | Chabad | Washington, DC AFLDC American Friends of Lubavitch | Chabad | Washington, DC American Friends of Lubavitch | Chabad | W",
    "status": 200,
    "how": "plain",
    "final": "https://www.jewishwashington.com/",
    "dc_area": "Washington, DC",
+   "source": "searxng"
+  },
+  {
+   "url": "https://collive.com/",
+   "ok": false,
+   "reason": "no DC-area address, ZIP or town on the page",
+   "title": "Chabad Jewish Community News | COLlive COLlive COLlive Over 300 Attend Joyous Yud Tes Kislev in London",
+   "status": 200,
+   "how": "plain",
+   "final": "https://collive.com/",
    "source": "searxng"
   },
   {
@@ -23,23 +33,12 @@
    "source": "searxng"
   },
   {
-   "url": "https://vaadgw.org/",
-   "ok": false,
-   "reason": "site identity 'Vaad HaRabanim of Greater Washin gton - Home Vaad HaRabanim of Greater Washin gt' / vaadgw.org does not match Capitol Jewish Forum",
-   "title": "Vaad HaRabanim of Greater Washin gton - Home Vaad HaRabanim of Greater Washin gton Vaad HaRabanim of Greater Washin gton",
-   "status": 200,
-   "how": "plain",
-   "final": "https://www.vaadgw.org/",
-   "dc_area": "Silver Spring",
-   "source": "searxng"
-  },
-  {
    "url": "https://www.jewishwashington.com/cjf",
    "ok": false,
    "reason": "site identity '' / jewishwashington.com does not match Capitol Jewish Forum",
    "title": "",
    "status": 200,
-   "how": "plain",
+   "how": "browser",
    "final": "https://www.jewishwashington.com/cjf",
    "dc_area": "Georgetown",
    "source": "chat"
@@ -54,27 +53,27 @@
   {
    "q": "\"Capitol Jewish Forum\" Washington DC",
    "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15140b); www.bing.com 0 hits (200, 123074b); lite.duckduckgo.com 0 hits (202, 15146b)"
+   "error": "html.duckduckgo.com 0 hits (202, 15146b); www.bing.com 0 hits (200, 129254b); lite.duckduckgo.com 0 hits (202, 15134b)"
   },
   {
    "q": "\"Capitol Jewish Forum\" official site",
    "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15138b); www.bing.com 0 hits (200, 122640b); lite.duckduckgo.com 0 hits (202, 15144b)"
+   "error": "html.duckduckgo.com 0 hits (202, 15150b); www.bing.com 0 hits (200, 122077b); lite.duckduckgo.com 0 hits (202, 15156b)"
   },
   {
    "q": "\"Capitol Jewish Forum\" events calendar",
    "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15160b); www.bing.com 0 hits (200, 123344b); lite.duckduckgo.com 0 hits (202, 15148b)"
+   "error": "html.duckduckgo.com 0 hits (202, 15154b); www.bing.com 0 hits (200, 129313b); lite.duckduckgo.com 0 hits (202, 15160b)"
   },
   {
    "q": "Capitol Jewish Forum DC",
    "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15094b); www.bing.com 0 hits (200, 130388b); lite.duckduckgo.com 0 hits (202, 15118b)"
+   "error": "html.duckduckgo.com 0 hits (202, 15118b); www.bing.com 0 hits (200, 133694b); lite.duckduckgo.com 0 hits (202, 15118b)"
   },
   {
    "q": "Capitol Jewish Forum Washington DC",
    "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15122b); www.bing.com 0 hits (200, 118811b); lite.duckduckgo.com 0 hits (202, 15134b)"
+   "error": "html.duckduckgo.com 0 hits (202, 15116b); www.bing.com 0 hits (200, 118723b); lite.duckduckgo.com 0 hits (202, 15116b)"
   },
   {
    "q": "\"Capitol Jewish Forum\" Washington DC",
@@ -83,9 +82,9 @@
     "https://www.jewishwashington.com/cjf",
     "https://www.jewishwashington.com/",
     "https://www.vaadgw.org/rabbi-levi-shemtov.html",
-    "https://www.jta.org/author/rabbi-levi-shemtov",
-    "https://collive.com/i-am-a-friend-of-lubavitch/",
-    "https://crownheights.info/shlichus/391126/american-friends-of-lubavitch-hosts-annual-benefit/"
+    "https://collive.com/rabbi-reveals-oval-office-secrets/",
+    "https://crownheights.info/shlichus/391126/american-friends-of-lubavitch-hosts-annual-benefit/",
+    "https://www.jewishwashington.com/donate"
    ],
    "error": ""
   },
@@ -96,9 +95,9 @@
     "https://www.jewishwashington.com/cjf",
     "https://www.jewishwashington.com/",
     "https://vinnews.com/2011/03/06/washington-rabbi-levi-shemtov-discusses-influence-and-yiddishkeit-on-capitol-hill/",
+    "https://www.jewishwashington.com/international",
     "https://dokumen.pub/encyclopedia-of-the-israeli-palestinian-conflict-9781588266866-2010026515.html",
-    "https://goyimgazette.com/dual-citizenship-loyal-whom/",
-    "https://www.jewishwashington.com/international"
+    "https://goyimgazette.com/dual-citizenship-loyal-whom/"
    ],
    "error": ""
   },
@@ -106,12 +105,12 @@
    "q": "\"Capitol Jewish Forum\" events calendar",
    "engine": "searxng",
    "hits": [
-    "https://www.jewishwashington.com/copy-of-education-sharing-day",
-    "https://jewishinsider.com/tag/secretary-of-state/",
-    "https://washingtonjewishweek.com/thomas-kahn-appointed-to-us-commission-for-preservation-of-american-heritage-abroad/",
-    "https://dokumen.pub/when-rabbis-bless-congress-the-great-american-story-of-jewish-prayers-on-capitol-hill-9781644693452.html",
-    "https://www.fisheaters.com/jc26b.pdf",
-    "https://collive.com/i-am-a-friend-of-lubavitch/"
+    "https://www.jewishwashington.com/lamplighterawards",
+    "https://collive.com/i-am-a-friend-of-lubavitch/",
+    "https://collive.com/rabbi-reveals-oval-office-secrets/",
+    "https://dokumen.pub/encyclopedia-of-the-israeli-palestinian-conflict-9781588266866-2010026515.html",
+    "https://911justicehalifax.wordpress.com/israeli-art-of-deception-students-at-wtc/",
+    "https://www.jewishwashington.com/copy-of-education-sharing-day"
    ],
    "error": ""
   },
@@ -124,7 +123,7 @@
     "https://www.vaadgw.org/rabbi-levi-shemtov.html",
     "https://www.jewishwashington.com/",
     "https://www.facebook.com/AJCGlobal/videos/ajcglofo-2026-kicks-off-shortly-in-washington-dc-2000-dedicated-advocates-and-pr/1715716749469006/",
-    "https://www.worldjewishcongress.org/en/news/wjc-co-hosts-forum-of-global-antisemitism-envoys-and-coordinators-in-washington-dc"
+    "https://www.ajc.org/globalforum2024"
    ],
    "error": ""
   },
@@ -146,5 +145,5 @@
  "url": "",
  "next_step": "eric",
  "list": "jewish",
- "checked": "2026-11-30 02:25"
+ "checked": "2026-11-30 02:28"
 }

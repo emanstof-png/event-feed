@@ -1,14 +1,8 @@
-== Minyan Roeh
-    [chat] http://www.minyanroeh.com/ -> fail: does not load (HTTP 0)
-   -> NOT_FOUND  via eric
-== Ruach Minyan
-    [chat] https://www.kmsynagogue.org/ -> fail: site identity 'Kemp Mill Synagogue Home' / kmsynagogue.org does not match Ruach Minyan
-   -> NOT_FOUND  via eric
 == Capitol Jewish Forum
-    [searxng] https://jewishwashington.com/ -> fail: site identity '' / jewishwashington.com does not match Capitol Jewish Forum
+    [searxng] https://jewishwashington.com/ -> fail: site identity 'American Friends of Lubavitch | Chabad | Washington, DC AFLDC American Frie
+    [searxng] https://collive.com/ -> fail: no DC-area address, ZIP or town on the page
     [searxng] https://jewishinsider.com/ -> fail: no DC-area address, ZIP or town on the page
-    [searxng] https://vaadgw.org/ -> fail: site identity 'Vaad HaRabanim of Greater Washin gton - Home Vaad HaRabanim of Greater Wash
     [chat] https://www.jewishwashington.com/cjf -> fail: site identity '' / jewishwashington.com does not match Capitol Jewish Forum
    -> NOT_FOUND  via eric
 needs_eric.csv: 5 group(s) for Eric
-DONE {"id": "2026-11-30-intake-test-2-chat", "mode": "find_site", "batches": [], "finished": "2026-11-30T07:25Z", "seconds": 32, "summary": {"sites": {"NOT_FOUND": 3}}}
+DONE {"id": "2026-11-30-intake-test-3", "mode": "find_site", "batches": [], "finished": "2026-11-30T07:28Z", "seconds": 43, "summary": {"sites": {"NOT_FOUND": 1}}}
