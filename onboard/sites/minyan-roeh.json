@@ -33,11 +33,21 @@
    "final": "https://washingtonjewishweek.com/",
    "dc_area": "DC",
    "source": "searxng"
+  },
+  {
+   "url": "http://www.minyanroeh.com/",
+   "ok": false,
+   "reason": "does not load (HTTP 0)",
+   "title": "",
+   "status": 0,
+   "how": "stealth",
+   "source": "chat"
   }
  ],
  "steps_run": [
   "github",
-  "searxng"
+  "searxng",
+  "chat"
  ],
  "queries": [
   {
@@ -132,8 +142,8 @@
  ],
  "verdict": "NOT_FOUND",
  "url": "",
- "next_step": "chat",
+ "next_step": "eric",
  "list": "jewish",
  "type": "minyan",
- "checked": "2026-11-30 02:16"
+ "checked": "2026-11-30 02:25"
 }

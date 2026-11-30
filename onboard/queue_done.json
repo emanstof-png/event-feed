@@ -1,13 +1,12 @@
 {
- "id": "2026-11-30-intake-test-1",
+ "id": "2026-11-30-intake-test-2-chat",
  "mode": "find_site",
  "batches": [],
- "finished": "2026-11-30T07:22Z",
- "seconds": 406,
+ "finished": "2026-11-30T07:25Z",
+ "seconds": 32,
  "summary": {
   "sites": {
-   "NOT_FOUND": 2,
-   "FOUND": 1
+   "NOT_FOUND": 3
   }
  }
 }
