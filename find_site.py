@@ -102,6 +102,7 @@ def check(url, name, br, log):
         res["reason"] = f"does not load (HTTP {status})"; return res
     ident, fhost = identity(html, final or url)
     res["title"], res["final"] = ident[:160], final or url
+    res["_html"] = html                      # kept in memory for sort_site.py, never written to the receipt
     text = ob.visible_text(html)[:60000]
     loc = DC_AREA.search(text)
     if not loc:                       # same name, other city (Kesher Israel: kesherisrael.org vs kesher.org)
@@ -197,11 +198,14 @@ def run(groups, br, log):
             r = check(url, name, br, log); r["source"] = source
             rec["tried"].append(r)
             log(f"    [{source}] {url[:90]} -> {'PASS' if r['ok'] else 'fail'}: {r['reason'][:90]}")
+            html_kept = r.pop("_html", "")
+            r["_html"] = html_kept if r["ok"] else ""
             if r["ok"] and PLATFORM.search(urlparse(url).netloc):
                 platform_ok = platform_ok or r          # keep, but prefer an own site
                 return False
             if r["ok"]:
                 rec.update(verdict="FOUND", url=r.get("final") or url, source=source)
+                rec["_html"] = r.get("_html", "")
                 return True
             return False
 
@@ -239,6 +243,8 @@ def run(groups, br, log):
             if src not in rec["steps_run"]:
                 rec["steps_run"].append(src)
             found = attempt(c["url"].strip(), src)
+        for t in rec["tried"]:
+            t.pop("_html", None) if t is not None and t.get("_html") == "" else None
         if not found and platform_ok:
             rec.update(verdict="FOUND", url=platform_ok.get("final") or platform_ok["url"], source=platform_ok["source"],
                        note="organizer page on a platform; no own site passed")
@@ -249,6 +255,18 @@ def run(groups, br, log):
         for k in ("list", "type"):
             if g.get(k):
                 rec[k] = g[k]
+        html = rec.pop("_html", "") or next((t.get("_html", "") for t in rec["tried"] if t.get("ok")), "")
+        for t in rec["tried"]:
+            t.pop("_html", None)
+        if rec.get("verdict") == "FOUND" and (html or rec.get("url")) and g.get("sort", True):
+            import sort_site                          # which list: labels, then home + About, then keywords
+            try:
+                if not html:
+                    html = ob.fetch(rec["url"])["html"]
+                rec["sort"] = sort_site.classify(html, rec["url"], name, g.get("list", "") if g.get("list_is_hint", True) else "")
+                log(f"    sort: {rec['sort']['decided'] or 'needs a read'} ({rec['sort']['by'] or rec['sort']['why'][:80]})")
+            except Exception as e:
+                rec["sort"] = {"decided": "", "needs_read": True, "why": f"sort error: {type(e).__name__}: {e}"[:200]}
         rec["checked"] = datetime.now(ob.TZ).strftime("%Y-%m-%d %H:%M")
         json.dump(rec, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
         log(f"   -> {rec['verdict']} {rec.get('url', '')} via {rec.get('source', rec.get('next_step', ''))}")
