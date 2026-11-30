@@ -25,24 +25,26 @@
   "label_lists": [],
   "scores": {
    "nightlife": 0,
-   "elite": 0,
+   "elite": 6,
    "jewish": 0,
    "meditation": 0,
    "thinktanks": 4
   },
   "words": {
    "nightlife": [],
-   "elite": [],
+   "elite": [
+    "diplomac"
+   ],
    "jewish": [],
    "meditation": [],
    "thinktanks": [
     "nonpartisan"
    ]
   },
-  "code_pick": "thinktanks",
-  "decided": "thinktanks",
-  "by": "keywords",
-  "why": "only thinktanks words: nonpartisan",
+  "code_pick": "elite",
+  "decided": "",
+  "by": "",
+  "why": "mixed or weak words: elite 6; thinktanks 4",
   "snapshot": {
    "top": "Meridian International Center Meridian International Center is a nonpartisan, nonprofit diplomacy center founded in 1960 with the vision that greater understanding and collaboration between the United States and the world leads to a more secure and prosperous future for all. Headquartered in Washington, DC, on a four-acre campus with two historic properties, Meridian has long served as a place where global leaders gather, future leaders are found, and international collaboration thrives.\n\nWe believe we are stronger at home when globally engaged, so our mission is to strengthen engagement betwe",
    "headings": [
@@ -57,7 +59,7 @@
    "about_url": "https://meridian.org/about/",
    "about": "Meridian is a nonpartisan center for diplomacy founded in 1960 and headquartered on a historic campus in Washington, D.C. Our mission is to empower leaders to advance the next era of diplomacy. Our programs strengthen American leadership by accelerating collaboration on shared challenges, increasing economic competitiveness, and building geopolitical resilience. We equip leaders from business, science and technology, cities and states, culture and sports with the insights, networks, and resources to navigate a complex world. Meridian International Center empowers leaders for the next era of diplomacy. In a rapidly changing world marked by geopolitical instability and shifting alliances, international collaboration—and American leadership in the world - has never been more critical—or more complex. Meridian is redefining diplomacy for this moment by opening it to leaders beyond traditional channels. From business executives and scientists to governors and mayors, artists and athletes, we connect leaders with the insights, networks, and resources they need to tackle challenges that no single government can solve alone. Since 1960, Meridian has been a trusted, nonpartisan partner to the U.S. Department of State and hundreds of thousands of global leaders, including over 180 heads of state. Our historic campus in Washington, D.C., has long been a place that fosters trust and brings together diverse perspectives in pursuit of shared aspirations. Today, through our global leadership development programs, our impact centers around three priorities: Guided by a vision of a secure, free, and prosperous world, Meridian supports the United States in shaping a better future for all. For centuries, diplomacy was limited to a small group of officials working across governments. But t"
   },
-  "needs_read": false
+  "needs_read": true
  },
- "checked": "2026-11-30 00:18"
+ "checked": "2026-11-30 00:21"
 }

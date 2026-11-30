@@ -2,34 +2,6 @@
  "name": "Kesher Israel",
  "tried": [
   {
-   "url": "https://kesher.org/",
-   "ok": false,
-   "reason": "does not load (HTTP 0)",
-   "title": "",
-   "status": 0,
-   "how": "browser",
-   "source": "searxng"
-  },
-  {
-   "url": "https://kesher-israel.org/",
-   "ok": false,
-   "reason": "no DC-area address, ZIP or town on the page",
-   "title": "Kesher Israel Congregation - Synagogue in West Chester, PA Kesher Israel Congregation Bruchim Habaim - Welcome!",
-   "status": 200,
-   "how": "plain",
-   "final": "https://www.kesher-israel.org/",
-   "source": "searxng"
-  },
-  {
-   "url": "https://kesher-israel.shulcloud.com/",
-   "ok": false,
-   "reason": "does not load (HTTP 404)",
-   "title": "",
-   "status": 404,
-   "how": "plain",
-   "source": "searxng"
-  },
-  {
    "url": "https://www.kesher.org/",
    "ok": true,
    "reason": "site identity matches: kesher, israel; DC area: DC",
@@ -38,112 +10,61 @@
    "how": "plain",
    "final": "https://www.kesher.org/",
    "dc_area": "DC",
-   "source": "chat"
+   "source": "eric"
   }
  ],
  "steps_run": [
-  "github",
-  "searxng",
-  "chat",
   "eric"
  ],
- "queries": [
-  {
-   "q": "\"Kesher Israel\" Washington DC",
-   "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15144b); www.bing.com 0 hits (200, 131101b); lite.duckduckgo.com 0 hits (202, 15144b)"
-  },
-  {
-   "q": "\"Kesher Israel\" synagogue",
-   "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15140b); www.bing.com 0 hits (200, 123033b); lite.duckduckgo.com 0 hits (202, 15115b)"
-  },
-  {
-   "q": "\"Kesher Israel\" events calendar",
-   "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15134b); www.bing.com 0 hits (200, 106833b); lite.duckduckgo.com 0 hits (202, 15128b)"
-  },
-  {
-   "q": "Kesher Israel DC",
-   "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15092b); www.bing.com 0 hits (200, 129467b); lite.duckduckgo.com 0 hits (202, 15074b)"
-  },
-  {
-   "q": "Kesher Israel synagogue Washington DC",
-   "hits": [],
-   "error": "html.duckduckgo.com 0 hits (202, 15122b); www.bing.com 0 hits (200, 138712b); lite.duckduckgo.com 0 hits (202, 15134b)"
-  },
-  {
-   "q": "\"Kesher Israel\" Washington DC",
-   "engine": "searxng",
-   "hits": [
-    "https://www.kesher.org/",
-    "https://www.kesher.org/eventlist",
-    "https://en.wikipedia.org/wiki/Kesher_Israel_(Washington,_D.C.)",
-    "https://www.kesher.org/visitorwelcome",
-    "https://www.kesher.org/staff",
-    "https://www.kesher.org/jewishdc"
-   ],
-   "error": ""
-  },
-  {
-   "q": "\"Kesher Israel\" synagogue",
-   "engine": "searxng",
-   "hits": [
-    "https://www.kesher.org/",
-    "https://www.kesher.org/staff",
-    "https://en.wikipedia.org/wiki/Kesher_Israel_(Washington,_D.C.)",
-    "https://www.kesher.org/eventlist",
-    "https://www.kesher.org/high-holiday.html",
-    "https://www.kesher.org/about-us"
-   ],
-   "error": ""
-  },
-  {
-   "q": "\"Kesher Israel\" events calendar",
-   "engine": "searxng",
-   "hits": [
-    "https://www.kesher.org/eventlist",
-    "https://www.kesher.org/high-holiday-calendar-2026.html",
-    "https://www.kesher.org/high-holiday.html",
-    "https://www.kesher.org/high-holiday-calendar-202512.html",
-    "https://www.kesher.org/high-holiday-portal-2026.html",
-    "https://www.kesher.org/social"
-   ],
-   "error": ""
-  },
-  {
-   "q": "Kesher Israel DC",
-   "engine": "searxng",
-   "hits": [
-    "https://www.kesher.org/",
-    "https://en.wikipedia.org/wiki/Kesher_Israel_(Washington,_D.C.)",
-    "https://www.kesher.org/visitorwelcome",
-    "https://www.kesher.org/eventlist",
-    "https://www.godaven.com/shul-details/472/kesher-israel",
-    "https://www.findglocal.com/US/Washington-D.C./914021275331864/Kesher-Israel-Congregation"
-   ],
-   "error": ""
-  },
-  {
-   "q": "Kesher Israel synagogue Washington DC",
-   "engine": "searxng",
-   "hits": [
-    "https://www.kesher.org/",
-    "https://en.wikipedia.org/wiki/Kesher_Israel_(Washington,_D.C.)",
-    "https://www.kesher.org/visitorwelcome",
-    "https://www.kesher.org/eventlist",
-    "https://www.findglocal.com/US/Washington-D.C./914021275331864/Kesher-Israel-Congregation",
-    "https://gatherdc.org/organization/kesher-israel/"
-   ],
-   "error": ""
-  }
- ],
- "verdict": "NOT_FOUND",
- "url": "",
- "next_step": "eric",
+ "verdict": "FOUND",
+ "url": "https://www.kesher.org/",
+ "source": "eric",
  "list": "jewish",
- "type": "synagogue",
- "checked": "2026-11-30 00:18",
- "source": "chat"
+ "sort": {
+  "labels": [],
+  "label_lists": [],
+  "scores": {
+   "nightlife": 0,
+   "elite": 0,
+   "jewish": 5,
+   "meditation": 0,
+   "thinktanks": 0
+  },
+  "words": {
+   "nightlife": [],
+   "elite": [],
+   "jewish": [
+    "hebrew",
+    "jewish",
+    "judaism",
+    "kosher",
+    "rabbi",
+    "shabbat",
+    "shul",
+    "synagogue"
+   ],
+   "meditation": [],
+   "thinktanks": []
+  },
+  "code_pick": "jewish",
+  "decided": "jewish",
+  "by": "keywords",
+  "why": "only jewish words: hebrew, jewish, judaism, kosher, rabbi",
+  "snapshot": {
+   "top": "Kesher Israel",
+   "headings": [
+    "Home",
+    "Welcome to Kesher Israel: The Georgetown Synagogue!",
+    "Read our most recent community emails and updates!",
+    "",
+    "Today's Calendar",
+    "Tomorrow's Calendar"
+   ],
+   "body": "Kesher Israel\n                             I need human help to enter verification code (office hours only)\n                    Sign In\nForgot Password\nor Sign In With\n                        Powered By \nShulCloud\nLog in\nLog in\nSponsored by:                                                                            In memory of Jacob and Beatrice Weiner                                                                        \n                                In memory of Jacob and Beatrice Weiner \nFacebook\nInstagram\nHome\nAbout Us\n                    Our Mission and Vision                                \n                    Our History                                \n                    Our Leadership                \n                    Our Rabbi and Professional Leadership                                \n                    Congregational Leadership                                \n                    Photo Albums                                \n                    Contact Us                                \nCalendar\n                    Davening Times                                \n                    Shabbat                \n                    Shabbat Announcements                                \n                    Programming                \n                    Education                                \n                    Social                                \n                    Children and Families                                \n                    Chesed                  ",
+   "about_url": "https://www.kesher.org/about-us",
+   "about": "I need human help to enter verification code (office hours only) Sponsored by:                                                                            In memory of Jacob and Beatrice Weiner Kesher Israel Congregation is a vibrant and historic Modern Orthodox community that integrates halakhic Judaism and contemporary life in the nation’s capital. It is a full-service synagogue that provides a rich spiritual and intellectual environment where members can attend daily services, participate in educational and social programs, engage in charitable works, and observe life-cycle events. At Kesher Israel, warmth and hospitality are cherished, and people of all ages, genders, and religious backgrounds are welcomed and respected. The Hebrew word Kesher (קשר) means connection, and the core values of Kesher Israel may be described as a series of ties and bonds.  These are our kesharim: Kesher Torah קשר תורה . We believe that the study of Torah, including the riches of the Jewish intellectual tradition, will bring us closer to our spirituality, faith, and observance.  We view halakhic Judaism as an eternal guide that equips us to confront and embrace potential tensions between full engagement in the modern world and continued adherence to our religious heritage and beliefs. Kesher Achdut קשר אחדות .  We value inclusiveness, and we encourage the participation of men, women, and children in our religious and communal life, in the conviction that we are all equal before our Creator.  We insist on kindness and respect towards others, regardless of viewpoint or background. Kesher Reut קשר רעות .  We cultivate friendship and solidarity by building relationships within our membership, the larger Jewish community in Washington, and beyond.  We open our shul to guests and new members, an"
+  },
+  "needs_read": false
+ },
+ "checked": "2026-11-30 00:21"
 }

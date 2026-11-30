@@ -1,53 +1,18 @@
 == Kesher Israel
-   -> NOT_FOUND  via chat
-== Hill Havurah
-    [eric] https://www.hillhavurah.org/ -> PASS: site identity matches: hill, havurah; DC area: Capitol Hill
+    [eric] https://www.kesher.org/ -> PASS: site identity matches: kesher, israel; DC area: DC
     sort: jewish (keywords)
-   -> FOUND https://www.hillhavurah.org/ via eric
+   -> FOUND https://www.kesher.org/ via eric
 == GatherDC
-    [searxng] https://gatherdc.org/ -> PASS: site identity matches: gatherdc; DC area: DC
+    [eric] https://gatherdc.org/ -> PASS: site identity matches: gatherdc; DC area: DC
     sort: jewish (keywords)
-   -> FOUND https://gatherdc.org/ via searxng
-== Hudson Institute
-    [eric] https://www.hudson.org/ -> PASS: site identity matches: hudson; DC area: Washington, DC.
-    sort: needs a read (mixed or weak words: thinktanks 3)
-   -> FOUND https://www.hudson.org/ via eric
-== Brookings Institution
-    [eric] https://www.brookings.edu/ -> PASS: the page names 'Brookings Institution' (renamed or umbrella site); DC area: Washington DC
-    sort: thinktanks (keywords)
-   -> FOUND https://www.brookings.edu/ via eric
-== Capital Jewish Museum
-    [eric] https://capitaljewishmuseum.org/ -> PASS: site identity matches: capital, jewish, museum; DC area: Washington DC
-    sort: needs a read (mixed or weak words: elite 6; jewish 6)
-   -> FOUND https://capitaljewishmuseum.org/ via eric
+   -> FOUND https://gatherdc.org/ via eric
 == Meridian International Center
     [eric] https://meridian.org/ -> PASS: site identity matches: meridian, international; DC area: Washington, D.C.
-    sort: thinktanks (keywords)
+    sort: needs a read (mixed or weak words: elite 6; thinktanks 4)
    -> FOUND https://meridian.org/ via eric
-== Arts Club of Washington
-    [eric] https://artsclubofwashington.org/ -> PASS: site identity matches: arts; DC area: DC
-    sort: needs a read (mixed or weak words: nightlife 3; thinktanks 1)
-   -> FOUND https://artsclubofwashington.org/ via eric
-== Alexandria Zen Center
-    [eric] https://alxzen.com/ -> PASS: site identity matches: alexandria, zen; DC area: Alexandria
-    sort: meditation (keywords)
-   -> FOUND https://alxzen.com/ via eric
-== Adelphi Friends Meeting
-    [eric] https://adelphifriends.org/ -> PASS: site identity matches: adelphi, friends, meeting; DC area: MD
-    sort: meditation (keywords)
-   -> FOUND https://www.adelphifriends.org/ via eric
-== Flash
-    [eric] https://www.flashdc.com/ -> PASS: site identity matches: flash; DC area: Washington DC
-    sort: nightlife (label)
-   -> FOUND https://www.flashdc.com/ via eric
-== Songbyrd
-    [eric] https://songbyrddc.com/ -> PASS: site identity matches: songbyrd; DC area: Washington, DC
-    sort: nightlife (keywords)
-   -> FOUND https://songbyrddc.com/ via eric
 == Game Kastle (College Park)
-    [eric] https://gamekastle.com/ -> fail: parent 'College Park' or program 'Game Kastle' not found on the site
-    [github] https://gamekastle.com/pages/college-park-md -> PASS: parent site matches (college, park) and page names Game Kastle
+    [eric] https://gamekastle.com/ -> PASS: site identity matches: game, kastle; DC area: College Park
     sort: main (keywords)
-   -> FOUND https://gamekastle.com/pages/college-park-md via github
-needs_eric.csv: 3 group(s) for Eric
-DONE {"id": "2026-11-30-sort-test-1", "mode": "find_site", "batches": [], "finished": "2026-11-30T05:19Z", "seconds": 65, "summary": {"sites": {"NOT_FOUND": 1, "FOUND": 12}}}
+   -> FOUND https://gamekastle.com/ via eric
+needs_eric.csv: 2 group(s) for Eric
+DONE {"id": "2026-11-30-sort-test-2", "mode": "find_site", "batches": [], "finished": "2026-11-30T05:21Z", "seconds": 3, "summary": {"sites": {"FOUND": 4}}}
