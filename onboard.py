@@ -1131,6 +1131,10 @@ def main(argv=None):
     br = Browser()
     t0, summary = time.time(), {}
     try:
+        if mode == "find_site":                    # intake: find each group's own website (find_site.py)
+            import find_site
+            summary["sites"] = find_site.run(q.get("groups", []), br, log)
+            batches = []
         for b in batches:
             summary[b["list"]] = run(b["list"], b.get("names", []), mode, br, log)
     finally:

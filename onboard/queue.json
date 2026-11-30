@@ -1,5 +1,30 @@
-{"id": "2026-11-29-pilot-test-1", "mode": "test",
- "batches": [
-  {"list": "main", "names": ["Game Kastle (College Park)", "GatherDC", "CSIS"]},
-  {"list": "meditation", "names": ["Thistle Meditation"]}
- ]}
+{
+ "id": "2026-11-29-site-pilot-1",
+ "mode": "find_site",
+ "groups": [
+  {
+   "name": "GatherDC",
+   "url": "https://gatherdc.org"
+  },
+  {
+   "name": "Hill Havurah",
+   "url": "https://example.com",
+   "type": "havurah"
+  },
+  {
+   "name": "Kesher Israel",
+   "type": "synagogue"
+  },
+  {
+   "name": "Reva (Adas Israel)"
+  },
+  {
+   "name": "Silver Spring Zen Center",
+   "type": "zen"
+  },
+  {
+   "name": "Hudson Institute",
+   "type": "think tank"
+  }
+ ]
+}

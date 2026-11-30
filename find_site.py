@@ -1,0 +1,212 @@
+#!/usr/bin/env python3
+"""find_site.py: find each group's own website, in a fixed order (Eric, Nov 29). Runs on GitHub.
+
+The waterfall stops at the first candidate that passes the check:
+  1 eric        the URL Eric gave with the name
+  2 github      GitHub search: 4 queries through DuckDuckGo / Bing (find_calendars.search), no key
+  3 chat        candidates from searches run in chat (the skill puts them in the queue)
+  4 perplexity  candidates from Perplexity search via Composio (the skill puts them in the queue)
+After 4, the group goes to Eric.
+
+Every candidate gets the same check, in code: the page loads (plain fetch, then browser, then
+stealth), it is not a listing, news or social site, and the site's own identity (title, site
+name, first heading, domain) matches the group's name. A Meetup / Luma / Eventbrite organizer
+page counts only when no own site passes.
+Writes onboard/sites/<slug>.json: every candidate tried, from which step, and why it passed or failed.
+
+Queue (onboard/queue.json), run by the "Onboard (no secrets)" job:
+  {"id": "...", "mode": "find_site", "groups": [
+     {"name": "Hill Havurah", "url": "optional, from Eric", "type": "optional, e.g. synagogue",
+      "candidates": [{"url": "https://...", "source": "chat"}]}]}
+A group already FOUND is skipped unless the group has "force": true. Steps 1 and 2 run once per group;
+later runs only check the new candidates they are given."""
+import json, os, re, time
+from datetime import datetime
+from urllib.parse import urlparse
+
+import onboard as ob
+
+OUT = os.path.join(ob.OUT, "sites")
+LISTING = re.compile(
+    r"(^|\.)(facebook|instagram|linkedin|twitter|x|youtube|tiktok|pinterest|reddit|quora|yelp|tripadvisor|"
+    r"wikipedia|wikimedia|allevents|patch|washingtonian|washington\.org|dc\.events|eventful|evensi|"
+    r"guidestar|candid|causeiq|propublica|charitynavigator|bbb|yellowpages|manta|bizapedia|chamberofcommerce|"
+    r"mapquest|google|bing|duckduckgo|nextdoor|timeout|dcist|washingtoncitypaper|washingtonpost|nytimes|axios|"
+    r"opentable|foursquare|idealist|volunteermatch|apple|amazon|indeed|glassdoor|zoominfo|crunchbase|"
+    r"dc\.gov|wtop|nbcwashington|fox5dc|wusa9|thingstodo|eventbrite\.[a-z.]+/(?!o/)|meetup\.com/find)", re.I)
+PLATFORM = re.compile(r"(^|\.)(meetup\.com|lu\.ma|luma\.com|partiful\.com|eventbrite\.[a-z.]+)$", re.I)
+STOP = {"the", "of", "and", "a", "an", "at", "in", "for", "on", "dc", "d.c", "washington", "greater", "metro", "area",
+        "center", "centre", "community", "group", "society", "club", "association", "institute", "foundation",
+        "organization", "inc", "llc", "events", "event", "program", "programs", "series", "meetup"}
+
+
+def words(s):
+    return [w for w in re.findall(r"[a-z0-9]+", (s or "").lower().replace("'", ""))]
+
+
+def name_parts(name):
+    """'Reva (Adas Israel)' -> core 'Reva', parent 'Adas Israel'; '(IMCW)' -> acronym."""
+    m = re.match(r"^(.*?)\s*\(([^)]*)\)\s*$", name.strip())
+    core, paren = (m.group(1), m.group(2)) if m else (name.strip(), "")
+    acr = paren if re.fullmatch(r"[A-Z&]{3,8}", paren or "") else ""
+    parent = "" if acr else paren
+    if not acr and re.fullmatch(r"[A-Z&]{3,8}", core):
+        acr = core
+    toks = [w for w in words(core) if w not in STOP and len(w) >= 3]
+    return core, parent, toks, acr.lower()     # only stated acronyms: guessed initials match the wrong sites
+
+
+def identity(html, url):
+    s = ob._soup((html or "")[:400000])
+    bits = []
+    if s.title and s.title.string:
+        bits.append(s.title.string)
+    for prop in ("og:site_name", "og:title", "application-name", "twitter:title"):
+        m = s.find("meta", attrs={"property": prop}) or s.find("meta", attrs={"name": prop})
+        if m and m.get("content"):
+            bits.append(m["content"])
+    h1 = s.find("h1")
+    if h1:
+        bits.append(h1.get_text(" ", strip=True)[:120])
+    host = urlparse(url).netloc.lower().replace("www.", "")
+    return " ".join(bits)[:600], host
+
+
+def check(url, name, br, log):
+    """Does this URL load, and is it this group's own site? Never raises."""
+    res = {"url": url, "ok": False, "reason": "", "title": "", "status": None, "how": ""}
+    host = urlparse(url).netloc.lower()
+    if not url.startswith("http") or not host:
+        res["reason"] = "not a web address"; return res
+    if LISTING.search(host + urlparse(url).path):
+        res["reason"] = "listing, news or social site, not the group's own"; return res
+    f = ob.fetch(url); how = "plain"
+    html, final, status = f["html"], f["final"], f["status"]
+    if f["blocked"] or not html or len(ob.visible_text(html)) < 200:
+        r = br.render(url); how = "browser"
+        if r["html"] and not r["blocked"]:
+            html, final, status = r["html"], r["final"], r["status"]
+        elif f["blocked"] or r["blocked"]:
+            st = ob.stealth_fetch(url); how = "stealth"
+            if st["html"] and not st["blocked"]:
+                html, status = st["html"], st["status"]
+    res.update(status=status, how=how)
+    if not html or (status or 0) >= 400:
+        res["reason"] = f"does not load (HTTP {status})"; return res
+    ident, fhost = identity(html, final or url)
+    res["title"], res["final"] = ident[:160], final or url
+    core, parent, toks, acr = name_parts(name)
+    idw = set(words(ident)) | set(words(fhost.replace(".", " ").replace("-", " ")))
+    label = re.sub(r"[^a-z0-9]", "", fhost.split(".")[-2] if fhost.count(".") >= 1 else fhost)
+    hit = [t for t in toks if t in idw or t in label]
+    share = len(hit) / len(toks) if toks else 0
+    acr_ok = bool(acr) and (acr in idw or label == acr or label.startswith(acr))
+    joined = "".join(toks)
+    dom_ok = len(joined) >= 6 and joined[:12] in label
+    if parent:      # a program of a bigger group: the parent's site, with the program named on the page
+        p_toks = [w for w in words(parent) if w not in STOP and len(w) >= 3]
+        p_hit = [t for t in p_toks if t in idw or t in label]
+        page_txt = set(words(ob.visible_text(html)[:5000])) | set(words(urlparse(final or url).path))
+        ok = bool(p_toks) and len(p_hit) / len(p_toks) >= 0.6 and all(t in page_txt for t in toks)
+        res["ok"], res["reason"] = ok, (f"parent site matches ({', '.join(p_hit)}) and page names {core}" if ok
+                                        else f"parent '{parent}' or program '{core}' not found on the site")
+        return res
+    ok = share >= 0.6 or acr_ok or dom_ok
+    res["ok"] = ok
+    res["reason"] = (f"site identity matches: {', '.join(hit) or acr or label}" if ok
+                     else f"site identity '{ident[:80]}' / {fhost} does not match {core}")
+    return res
+
+
+def queries(name, typ):
+    core, parent, toks, acr = name_parts(name)
+    q = [f'"{core}" "{parent}"' if parent else f'"{core}" Washington DC',
+         f'"{core}" {typ}' if typ else f'"{core}" official site',
+         f'"{core}" events calendar',
+         f'{parent} {core}' if parent else f'{core} DC']
+    return list(dict.fromkeys(q))
+
+
+def rank(hits_by_q, name):
+    core, parent, toks, acr = name_parts(name)
+    score, first = {}, {}
+    for q, hits in hits_by_q.items():
+        for u in hits:
+            p = urlparse(u)
+            host = p.netloc.lower()
+            if LISTING.search(host + p.path):
+                continue
+            key = u if (parent or PLATFORM.search(host)) else f"https://{host.replace('www.', '', 1)}/"
+            label = re.sub(r"[^a-z0-9]", "", host.replace("www.", "").split(".")[0])
+            s = score.get(key, 0) + 1
+            if key not in score:
+                s += 2 * any(t in label for t in toks) + 2 * (bool(acr) and acr in label) - 1 * bool(PLATFORM.search(host))
+            score[key] = s
+            first.setdefault(key, q)
+    return sorted(score, key=lambda k: -score[k])[:4], score
+
+
+def run(groups, br, log):
+    os.makedirs(OUT, exist_ok=True)
+    summary = {}
+    for g in groups:
+        name = g["name"].strip()
+        path = os.path.join(OUT, ob.slug(name) + ".json")
+        rec = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {"name": name, "tried": [], "steps_run": []}
+        if rec.get("verdict") == "FOUND" and not g.get("force"):
+            log(f"== {name}: already found ({rec.get('url')}), skipped"); summary["FOUND"] = summary.get("FOUND", 0) + 1; continue
+        log(f"== {name}")
+        tried_urls = {t["url"] for t in rec["tried"]}
+        platform_ok = None
+
+        def attempt(url, source):
+            nonlocal platform_ok
+            if url in tried_urls:
+                return False
+            tried_urls.add(url)
+            r = check(url, name, br, log); r["source"] = source
+            rec["tried"].append(r)
+            log(f"    [{source}] {url[:90]} -> {'PASS' if r['ok'] else 'fail'}: {r['reason'][:90]}")
+            if r["ok"] and PLATFORM.search(urlparse(url).netloc):
+                platform_ok = platform_ok or r          # keep, but prefer an own site
+                return False
+            if r["ok"]:
+                rec.update(verdict="FOUND", url=r.get("final") or url, source=source)
+                return True
+            return False
+
+        found = False
+        if g.get("url") and "eric" not in rec["steps_run"]:
+            rec["steps_run"].append("eric")
+            found = attempt(g["url"].strip(), "eric")
+        if not found and "github" not in rec["steps_run"]:
+            rec["steps_run"].append("github")
+            from find_calendars import search
+            hits = {}
+            for q in queries(name, g.get("type", "")):
+                h, err = search(q)
+                hits[q] = h
+                rec.setdefault("queries", []).append({"q": q, "hits": h[:6], "error": err})
+            order, _ = rank(hits, name)
+            for u in order[:3]:
+                if attempt(u, "github"):
+                    found = True; break
+        for c in g.get("candidates", []):
+            if found:
+                break
+            src = c.get("source", "chat")
+            if src not in rec["steps_run"]:
+                rec["steps_run"].append(src)
+            found = attempt(c["url"].strip(), src)
+        if not found and platform_ok:
+            rec.update(verdict="FOUND", url=platform_ok.get("final") or platform_ok["url"], source=platform_ok["source"],
+                       note="organizer page on a platform; no own site passed")
+            found = True
+        if not found:
+            nxt = next((s for s in ("eric", "github", "chat", "perplexity") if s not in rec["steps_run"] and s != "eric"), "eric")
+            rec.update(verdict="NOT_FOUND", url="", next_step=nxt)
+        rec["checked"] = datetime.now(ob.TZ).strftime("%Y-%m-%d %H:%M")
+        json.dump(rec, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+        log(f"   -> {rec['verdict']} {rec.get('url', '')} via {rec.get('source', rec.get('next_step', ''))}")
+        summary[rec["verdict"]] = summary.get(rec["verdict"], 0) + 1
+    return summary

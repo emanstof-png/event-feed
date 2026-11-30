@@ -291,6 +291,8 @@ The manual run, step by step (first done Oct 18, 2:50am; 673 events with categor
   random as he would (click the link, read the blurb). A count is not a look.
 - Never invent an event. Say what you saw.
 - Plain fetch from this workspace cannot reach outside sites; GitHub Actions can.
+- Nov 29 (Eric): web SEARCH from chat is allowed for one job only, finding a group's own website (find_site.py step 3,
+  events-onboarding skill). Opening the sites stays on GitHub.
 - NO LIVE FETCHING FROM CHAT. Never WebFetch, WebSearch or browse an organization's site, from
   the lead agent or any scout: each new domain stops Eric with a permission prompt (Oct 24, again
   after he had said no). All fetching runs on GitHub (feedtest.yml, rawfetch.yml, render.yml),
