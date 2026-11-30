@@ -1,5 +1,5 @@
 {
- "list": "main",
+ "list": "jewish",
  "row": "2",
  "name": "GatherDC",
  "org_url": "https://gatherdc.org/calendar/",
@@ -117,5 +117,6 @@
   "method": "api",
   "feed_url": "https://gatherdc.org/wp-json/tribe/events/v1/events?per_page=50&start_date={start}&end_date={end}",
   "status": "LIVE: 16 verified Oct 17"
- }
+ },
+ "moved": "main -> jewish (Nov 29 cleanup)"
 }

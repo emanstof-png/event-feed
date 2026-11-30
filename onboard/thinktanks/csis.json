@@ -1,5 +1,5 @@
 {
- "list": "main",
+ "list": "thinktanks",
  "row": "62",
  "name": "CSIS",
  "org_url": "https://www.csis.org/events",
@@ -204,5 +204,6 @@
   "method": "html",
   "feed_url": "",
   "status": "LIVE: 5 verified Oct 17"
- }
+ },
+ "moved": "main -> thinktanks (Nov 29 cleanup)"
 }
