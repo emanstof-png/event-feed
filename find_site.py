@@ -93,7 +93,7 @@ def check(url, name, br, log):
         r = br.render(url); how = "browser"
         if r["html"] and not r["blocked"]:
             html, final, status = r["html"], r["final"], r["status"]
-        elif f["blocked"] or r["blocked"]:
+        else:                                   # blocked, or failed to load both ways: try the stealth browser
             st = ob.stealth_fetch(url); how = "stealth"
             if st["html"] and not st["blocked"]:
                 html, status = st["html"], st["status"]
