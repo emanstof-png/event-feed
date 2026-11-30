@@ -1,0 +1,131 @@
+{
+ "list": "main",
+ "row": "2",
+ "name": "GatherDC",
+ "org_url": "https://gatherdc.org/calendar/",
+ "checked": "2026-11-29 19:11",
+ "verdict": "UNSURE",
+ "method": "none",
+ "feed_url": "",
+ "event_page": "https://gatherdc.org/calendar/",
+ "linked_via": [
+  "given address"
+ ],
+ "checks": {
+  "own_site": true,
+  "linked_from_org": false,
+  "future_dates": true,
+  "a_list": true
+ },
+ "tried": [
+  {
+   "step": 1,
+   "method": "ical",
+   "clue": "calendar link on the page",
+   "tried": "https://gatherdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "result": "30 upcoming of 30",
+   "note": "",
+   "matched_page": 17
+  }
+ ],
+ "samples": [
+  {
+   "date": "2026-11-30",
+   "time": "19:00",
+   "title": "Monday Game Night with Moishe House Arlington",
+   "link": "https://gatherdc.org/event/monday-game-night-with-moishe-house-arlington/"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "07:30",
+   "title": "Bagels and Business with Bender JCC",
+   "link": "https://gatherdc.org/event/bagels-and-business-with-bender-jcc/"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "15:00",
+   "title": "Connecting the Dots with the Jews of Color Initiative",
+   "link": "https://gatherdc.org/event/connecting-the-dots-with-the-jews-of-color-initiative/"
+  }
+ ],
+ "upcoming": 17,
+ "thin": false,
+ "why": "method works, but the page failed: linked_from_org",
+ "candidates": [
+  {
+   "method": "ical",
+   "feed_url": "https://gatherdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "why": "method works, but the page failed: linked_from_org",
+   "clue": "calendar link on the page",
+   "samples": [
+    {
+     "date": "2026-11-30",
+     "time": "19:00",
+     "title": "Monday Game Night with Moishe House Arlington",
+     "link": "https://gatherdc.org/event/monday-game-night-with-moishe-house-arlington/"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "07:30",
+     "title": "Bagels and Business with Bender JCC",
+     "link": "https://gatherdc.org/event/bagels-and-business-with-bender-jcc/"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "15:00",
+     "title": "Connecting the Dots with the Jews of Color Initiative",
+     "link": "https://gatherdc.org/event/connecting-the-dots-with-the-jews-of-color-initiative/"
+    }
+   ]
+  }
+ ],
+ "pages_checked": [
+  {
+   "url": "https://gatherdc.org/",
+   "via": "homepage",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://gatherdc.org/calendar/",
+   "via": "given address",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 36,
+   "rendered": false
+  },
+  {
+   "url": "https://gatherdc.org/jewish-learning/",
+   "via": "homepage > Jewish Learning",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://gatherdc.org/get-involved/submit-event/",
+   "via": "homepage > Submit Event",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://gatherdc.org/get-involved/listing-policy/",
+   "via": "homepage > Event Listing Policy",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  }
+ ],
+ "clue": "calendar link on the page",
+ "seconds": 3.0,
+ "previous_tag": {
+  "method": "api",
+  "feed_url": "https://gatherdc.org/wp-json/tribe/events/v1/events?per_page=50&start_date={start}&end_date={end}",
+  "status": "LIVE: 16 verified Oct 17"
+ }
+}

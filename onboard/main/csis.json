@@ -1,0 +1,183 @@
+{
+ "list": "main",
+ "row": "62",
+ "name": "CSIS",
+ "org_url": "https://www.csis.org/events",
+ "checked": "2026-11-29 19:11",
+ "verdict": "PROVEN",
+ "method": "html",
+ "feed_url": "",
+ "event_page": "https://www.csis.org/events",
+ "linked_via": [
+  "given address"
+ ],
+ "checks": {
+  "own_site": true,
+  "linked_from_org": true,
+  "future_dates": true,
+  "a_list": true
+ },
+ "tried": [
+  {
+   "step": 1,
+   "method": "ical",
+   "clue": "no .ics, webcal, Google Calendar embed or events-calendar plugin",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 2,
+   "method": "api",
+   "clue": "no WordPress Events Calendar, Localist, LiveWhale or Squarespace signs",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 3,
+   "method": "rss",
+   "clue": "no events RSS feed in the page head",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 4,
+   "method": "jsonld",
+   "clue": "no Event JSON-LD",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 5,
+   "method": "html",
+   "clue": "events in the page's own code",
+   "tried": "https://www.csis.org/events",
+   "result": "7 upcoming of 15",
+   "note": ""
+  }
+ ],
+ "samples": [
+  {
+   "date": "2026-11-30",
+   "time": "10:00",
+   "title": "Unmanned Systems, U.S. Drone Investment, and Lessons from Ukraine",
+   "link": "https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine"
+  },
+  {
+   "date": "2026-12-01",
+   "time": "14:00",
+   "title": "The Future of Technology and Human Rights",
+   "link": "https://www.csis.org/index%2ephp/events/future-technology-and-human-rights"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "17:15",
+   "title": "Director Erica Schwartz’s Vision for the CDC",
+   "link": "https://www.csis.org/events/director-erica-schwartzs-vision-cdc"
+  }
+ ],
+ "upcoming": 7,
+ "thin": false,
+ "why": "",
+ "candidates": [],
+ "pages_checked": [
+  {
+   "url": "https://www.csis.org/",
+   "via": "homepage",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 5,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/events",
+   "via": "given address",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 7,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs",
+   "via": "homepage > Programs",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/events",
+   "via": "homepage > Events",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 7,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/about/membership-groups-and-special-events",
+   "via": "homepage > Membership Groups",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs/hess-center-new-frontiers",
+   "via": "homepage > Hess Center for New Frontiers",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine",
+   "via": "homepage > /events/unmanned-systems-us-drone-investment-and-lessons-ukraine",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 3,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/events/future-technology-and-human-rights",
+   "via": "homepage > /events/future-technology-and-human-rights",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 4,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs",
+   "via": "homepage > Programs > Skip to main content",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/about/membership-groups-and-special-events",
+   "via": "homepage > Membership Groups > Skip to main content",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  },
+  {
+   "url": "https://www.csis.org/programs/hess-center-new-frontiers",
+   "via": "homepage > Hess Center for New Frontiers > Skip to main content",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 0,
+   "rendered": false
+  }
+ ],
+ "clue": "dated events in the raw page text",
+ "seconds": 3.7,
+ "previous_tag": {
+  "method": "html",
+  "feed_url": "",
+  "status": "LIVE: 5 verified Oct 17"
+ }
+}
