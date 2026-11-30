@@ -3,19 +3,106 @@
  "row": "2",
  "name": "AcademyHealth",
  "org_url": "https://academyhealth.org/events",
- "checked": "2026-11-29 19:34",
- "verdict": "BLOCKED",
+ "checked": "2026-11-29 19:47",
+ "verdict": "UNSURE",
  "method": "none",
  "feed_url": "",
- "event_page": "",
- "linked_via": [],
- "checks": {},
- "tried": [],
+ "event_page": "https://academyhealth.org/events",
+ "linked_via": [
+  "given address"
+ ],
+ "checks": {
+  "own_site": true,
+  "linked_from_org": false,
+  "future_dates": true,
+  "a_list": true
+ },
+ "tried": [
+  {
+   "step": 1,
+   "method": "ical",
+   "clue": "no .ics, webcal, Google Calendar embed or events-calendar plugin",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 2,
+   "method": "api",
+   "clue": "no WordPress Events Calendar, Localist, LiveWhale or Squarespace signs",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 3,
+   "method": "rss",
+   "clue": "no events RSS feed in the page head",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 4,
+   "method": "jsonld",
+   "clue": "no Event JSON-LD",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 5,
+   "method": "html",
+   "clue": "events in the page's own code",
+   "tried": "https://academyhealth.org/events",
+   "result": "1 upcoming of 2",
+   "note": ""
+  },
+  {
+   "step": 6,
+   "method": "xhr",
+   "clue": "the page made no data request with dates",
+   "tried": "https://academyhealth.org/events",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 7,
+   "method": "recurring",
+   "clue": "no schedule sentence",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 8,
+   "method": "browser",
+   "clue": "rendered page",
+   "tried": "https://academyhealth.org/events",
+   "result": "blocked in the browser too",
+   "note": ""
+  }
+ ],
  "samples": [],
  "upcoming": 0,
  "thin": false,
- "why": "the site refused every request, plain and browser",
- "candidates": [],
+ "why": "page events found by code but not sure (no year/weekday, title or link)",
+ "candidates": [
+  {
+   "method": "stealth",
+   "feed_url": "",
+   "why": "page events found by code but not sure (no year/weekday, title or link)",
+   "clue": "dated events in the raw page text (plain fetch blocked; read with the stealth browser)",
+   "samples": [
+    {
+     "date": "2026-12-13",
+     "time": "",
+     "title": "Date & Time",
+     "link": ""
+    }
+   ]
+  }
+ ],
  "pages_checked": [
   {
    "url": "https://academyhealth.org/",
@@ -28,13 +115,13 @@
   {
    "url": "https://academyhealth.org/events",
    "via": "given address",
-   "status": 403,
-   "blocked": true,
-   "upcoming": 0,
+   "status": 200,
+   "blocked": false,
+   "upcoming": 1,
    "rendered": true
   }
  ],
- "seconds": 16.1,
+ "seconds": 126.4,
  "previous_tag": {
   "method": "browser",
   "feed_url": "",

@@ -3,7 +3,7 @@
  "row": "103",
  "name": "Game Kastle (College Park)",
  "org_url": "https://gamekastle.com/pages/college-park-md-event-calendar",
- "checked": "2026-11-29 19:34",
+ "checked": "2026-11-29 19:47",
  "verdict": "UNSURE",
  "method": "none",
  "feed_url": "",
@@ -62,7 +62,7 @@
    "step": 6,
    "method": "xhr",
    "clue": "data request the page makes",
-   "tried": "https://www.googleadservices.com/pagead/conversion/935948069/?random=1795998862800&cv=11&fst=1795998862800&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6bh1v9134755004za20gzb9237562136zd9237562136xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&u_w=1366&u_h=900&url=https%3A%2F%2Fgamekastle.com%2Fpages%2Fcollege-park-md-event-calendar&rcb=10&label=sElCCI2Ks_MYEKXepb4D&capi=1&gtm_ee=1&evnid=sh-29dfcd61-EF34-4875-289E-3CC652BF587A&excid=shp.c5c84ff7-eec0-49f2-bb0b-2d7c2acfd49b&tiba=College%20Park%2C%20MD%20-%20Event%20Calendar%20%E2%80%93%20Game%20Kastle&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=1625433600.1795998862&uaa=x64&uab=64&uafvl=Chromium%3B130.0.6723.31%7CHeadlessChrome%3B130.0.6723.31%7CNot%253FA_Brand%3B99.0.0.0&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=c&oid=GG_732257963.1795998863&oidsrc=3&ecsid2=1356637842.1795998863&_tu=ABI&gcl_ctr=1~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fpages%2Fcollege-park-md-event-calendar&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
+   "tried": "https://www.googleadservices.com/pagead/conversion/935948069/?random=1795999643718&cv=11&fst=1795999643718&fmt=7&bg=ffffff&guid=ON&async=1&en=page_view&gtm=45be6bh1v9134755004za20gzb9237562136zd9237562136xecxf1&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115938466~115938468~117776796~120213116~120385422~120469145~120469153~121246026~121246034&u_w=1366&u_h=900&url=https%3A%2F%2Fgamekastle.com%2Fpages%2Fcollege-park-md-event-calendar&rcb=7&label=sElCCI2Ks_MYEKXepb4D&gtm_ee=1&evnid=sh-29ebb6a5-CAD6-421F-DAE1-1CBB735D1EEA&excid=shp.3769fca6-f7ff-4bdd-9ad1-8ff7687045e8&tiba=College%20Park%2C%20MD%20-%20Event%20Calendar%20%E2%80%93%20Game%20Kastle&frm=0&did=dN2ZkMj%2CdNTU0Yz%2CdYmNjMT%2CdNzYwYj&gdid=dN2ZkMj.dNTU0Yz.dYmNjMT&edid=dNzYwYj&hn=www.googleadservices.com&rdp=0&npa=0&pscdl=noapi&auid=2104281648.1795999643&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=macOS&uapv=10_15_7&uaw=0&ec_mode=c&oid=GG_17663768.1795999644&oidsrc=3&ecsid2=452199281.1795999644&_tu=ABI&gcl_ctr=1~0~0~0&data=event%3Dpage_view%3Bshopify_event_name%3Dpage_viewed%3Bpage_path%3D%2Fpages%2Fcollege-park-md-event-calendar&category=acrcp_v1_512&em=tv.1&emd=tvd.1&ept=5",
    "result": "error: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
    "note": ""
   },
@@ -217,7 +217,7 @@
   }
  ],
  "clue": "dated events after the page runs its JavaScript",
- "seconds": 20.1,
+ "seconds": 19.4,
  "previous_tag": {
   "method": "ical",
   "feed_url": "https://calendar.google.com/calendar/ical/800f6bde859b0593ad025d88a9aee4e33487a4840eeb918ee6b0ee1034bc8279%40group.calendar.google.com/public/basic.ics",
