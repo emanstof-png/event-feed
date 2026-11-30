@@ -1,29 +1,7 @@
 {
- "id": "2026-11-30-intake-test-2-chat",
+ "id": "2026-11-30-intake-test-3",
  "mode": "find_site",
  "groups": [
-  {
-   "name": "Minyan Roeh",
-   "list": "jewish",
-   "type": "minyan",
-   "candidates": [
-    {
-     "url": "http://www.minyanroeh.com/",
-     "source": "chat"
-    }
-   ]
-  },
-  {
-   "name": "Ruach Minyan",
-   "list": "jewish",
-   "type": "minyan",
-   "candidates": [
-    {
-     "url": "https://www.kmsynagogue.org/",
-     "source": "chat"
-    }
-   ]
-  },
   {
    "name": "Capitol Jewish Forum",
    "list": "jewish",

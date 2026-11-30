@@ -103,6 +103,12 @@ def check(url, name, br, log):
     if not html or (status or 0) >= 400:
         res["reason"] = f"does not load (HTTP {status})"; return res
     ident, fhost = identity(html, final or url)
+    if not ident.strip() and how == "plain":     # title built by script (Wix and similar): load once in the browser
+        r = br.render(url)
+        if r["html"] and not r["blocked"]:
+            html, final, status, how = r["html"], r["final"], r["status"], "browser"
+            ident, fhost = identity(html, final or url)
+            res.update(status=status, how=how)
     res["title"], res["final"] = ident[:160], final or url
     res["_html"] = html                      # kept in memory for sort_site.py, never written to the receipt
     text = ob.visible_text(html)[:60000]
