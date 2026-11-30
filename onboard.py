@@ -715,9 +715,9 @@ def ladder(row, page, br, deadline, log):
     low = html.lower()
     tried, unsure, cache = [], [], {}
 
-    def record(n, method, clue, url, evs=None, err="", matched=None, note=""):
+    def record(n, method, clue, url, evs=None, err="", matched=None, note="", res=None):
         up = [e for e in (evs or []) if e["upcoming"]]
-        res = err or (f"{len(up)} upcoming of {len(evs or [])}" if evs is not None else "no clue on the page")
+        res = res or err or (f"{len(up)} upcoming of {len(evs or [])}" if evs is not None else "no clue on the page")
         t = {"step": n, "method": method, "clue": clue, "tried": url, "result": res, "note": note}
         if matched is not None:
             t["matched_page"] = len(matched)
@@ -871,7 +871,7 @@ def ladder(row, page, br, deadline, log):
     sched = page.get("schedule") or schedule_sentences(visible_text(page["html"] or rend.get("html", "")))
     if sched and not [e for e in raw_evs if e["upcoming"]]:
         q, rule = sched[0]
-        record(7, "recurring", f'schedule sentence: "{q}"', rule, None)
+        record(7, "recurring", f'schedule sentence: "{q}"', rule, None, res=f"rule found: {rule}")
         unsure.append({"method": "recurring", "feed_url": rule, "events": [], "clue": f'"{q}"', "confident": False,
                        "why": "recurring rules always get a Haiku check that the quote is a real standing schedule"})
     else:
