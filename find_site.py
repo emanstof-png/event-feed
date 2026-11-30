@@ -56,6 +56,13 @@ def name_parts(name):
     return core, parent, toks, acr.lower()     # only stated acronyms: guessed initials match the wrong sites
 
 
+DC_AREA = re.compile(
+    r"Washington,?\s*D\.?\s?C\.?|District of Columbia|\bD\.C\.|\bDC\b|\b(?:20[0-9]|21[0-2]|22[0-3])\d\d\b|Maryland|Virginia|"
+    r"\b(?:MD|VA)\b|Arlington|Alexandria|Bethesda|Silver Spring|Rockville|Takoma|Fairfax|Falls Church|Reston|"
+    r"Capitol Hill|Georgetown|Dupont|Adams Morgan|Chevy Chase|Potomac|McLean|College Park|Hyattsville|Greenbelt|"
+    r"Gaithersburg|Kensington|Wheaton|Annandale|Herndon|Leesburg|Columbia Heights|Navy Yard|Shaw|Brookland", re.I)
+
+
 def identity(html, url):
     s = ob._soup((html or "")[:400000])
     bits = []
@@ -95,6 +102,11 @@ def check(url, name, br, log):
         res["reason"] = f"does not load (HTTP {status})"; return res
     ident, fhost = identity(html, final or url)
     res["title"], res["final"] = ident[:160], final or url
+    text = ob.visible_text(html)[:60000]
+    loc = DC_AREA.search(text)
+    if not loc:                       # same name, other city (Kesher Israel: kesherisrael.org vs kesher.org)
+        res["reason"] = "no DC-area address, ZIP or town on the page"; return res
+    res["dc_area"] = loc.group(0)
     core, parent, toks, acr = name_parts(name)
     idw = set(words(ident)) | set(words(fhost.replace(".", " ").replace("-", " ")))
     label = re.sub(r"[^a-z0-9]", "", fhost.split(".")[-2] if fhost.count(".") >= 1 else fhost)
@@ -111,9 +123,11 @@ def check(url, name, br, log):
         res["ok"], res["reason"] = ok, (f"parent site matches ({', '.join(p_hit)}) and page names {core}" if ok
                                         else f"parent '{parent}' or program '{core}' not found on the site")
         return res
-    ok = share >= 0.6 or acr_ok or dom_ok
+    named = len(words(core)) >= 2 and re.search(r"\b" + re.escape(core.lower()) + r"\b", text.lower())
+    ok = share >= 0.6 or acr_ok or dom_ok or bool(named)
     res["ok"] = ok
-    res["reason"] = (f"site identity matches: {', '.join(hit) or acr or label}" if ok
+    res["reason"] = ((f"site identity matches: {', '.join(hit) or acr or label}" if (share >= 0.6 or acr_ok or dom_ok)
+                      else f"the page names '{core}' (renamed or umbrella site)") + f"; DC area: {loc.group(0)}" if ok
                      else f"site identity '{ident[:80]}' / {fhost} does not match {core}")
     return res
 
@@ -138,7 +152,8 @@ def queries(name, typ):
     q = [f'"{core}" "{parent}"' if parent else f'"{core}" Washington DC',
          f'"{core}" {typ}' if typ else f'"{core}" official site',
          f'"{core}" events calendar',
-         f'{parent} {core}' if parent else f'{core} DC']
+         f'{parent} {core}' if parent else f'{core} DC',
+         f'{core} {typ} Washington DC'.replace("  ", " ")]          # unquoted: some engines return nothing for quotes
     return list(dict.fromkeys(q))
 
 
