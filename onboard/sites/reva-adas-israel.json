@@ -1,0 +1,52 @@
+{
+ "name": "Reva (Adas Israel)",
+ "tried": [
+  {
+   "url": "https://www.adasisrael.org/reva",
+   "ok": true,
+   "reason": "parent site matches (adas, israel) and page names Reva",
+   "title": "Reva - 20s, 30s, early 40s - Adas Israel Congregation Reva - 20s, 30s, early 40s",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.adasisrael.org/reva",
+   "source": "github"
+  }
+ ],
+ "steps_run": [
+  "github"
+ ],
+ "queries": [
+  {
+   "q": "\"Reva\" \"Adas Israel\"",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15138b); www.bing.com 0 hits (200, 129676b); lite.duckduckgo.com 0 hits (202, 15156b)"
+  },
+  {
+   "q": "\"Reva\" official site",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15118b); www.bing.com 0 hits (200, 131965b); lite.duckduckgo.com 0 hits (202, 15124b)"
+  },
+  {
+   "q": "\"Reva\" events calendar",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15122b); www.bing.com 0 hits (200, 132355b); lite.duckduckgo.com 0 hits (202, 15126b)"
+  },
+  {
+   "q": "Adas Israel Reva",
+   "hits": [
+    "https://www.adasisrael.org/reva",
+    "https://www.adasisrael.org/event/reva-shabbat-october-2026",
+    "https://gatherdc.org/organization/adas-israel-reva/",
+    "https://calendar.adasisrael.org/event/reva-shabbat-dinner-2/",
+    "https://connectjew.org/organizations/ypai",
+    "https://calendar.adasisrael.org/event/reva-yp-shabbat-dinner/"
+   ],
+   "error": ""
+  }
+ ],
+ "verdict": "FOUND",
+ "url": "https://www.adasisrael.org/reva",
+ "source": "github",
+ "list": "jewish",
+ "checked": "2026-11-29 23:21"
+}

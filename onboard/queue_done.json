@@ -1,38 +1,13 @@
 {
- "id": "2026-11-29-pilot-test-1",
- "mode": "test",
- "batches": [
-  {
-   "list": "main",
-   "names": [
-    "Game Kastle (College Park)",
-    "GatherDC",
-    "CSIS"
-   ]
-  },
-  {
-   "list": "meditation",
-   "names": [
-    "Thistle Meditation"
-   ]
-  }
- ],
- "finished": "2026-11-30T01:02Z",
- "seconds": 4,
+ "id": "2026-11-29-site-pilot-2",
+ "mode": "find_site",
+ "batches": [],
+ "finished": "2026-11-30T04:22Z",
+ "seconds": 113,
  "summary": {
-  "main": {
-   "OK": 3,
-   "BLANK": 0,
-   "BLOCKED": 0,
-   "NO UPCOMING": 0,
-   "ERROR": 0
-  },
-  "meditation": {
-   "OK": 1,
-   "BLANK": 0,
-   "BLOCKED": 0,
-   "NO UPCOMING": 0,
-   "ERROR": 0
+  "sites": {
+   "FOUND": 5,
+   "NOT_FOUND": 1
   }
  }
 }

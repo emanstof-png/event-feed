@@ -1,0 +1,98 @@
+{
+ "name": "Silver Spring Zen Center",
+ "tried": [
+  {
+   "url": "https://allbeingszen.org/",
+   "ok": false,
+   "reason": "site identity 'All Beings Zen Sangha – The All Beings Zen Sangha welcomes and affirms all who c' / allbeingszen.org does not match Silver Spring Zen Center",
+   "title": "All Beings Zen Sangha – The All Beings Zen Sangha welcomes and affirms all who come here to seek the Way, and who will work toward respectful acceptance of othe",
+   "status": 200,
+   "how": "plain",
+   "final": "https://www.allbeingszen.org/",
+   "source": "searxng"
+  },
+  {
+   "url": "https://oneheartsangha.org/",
+   "ok": false,
+   "reason": "site identity 'One Heart Sangha – Zen Meditation Meditate With Us' / oneheartsangha.org does not match Silver Spring Zen Center",
+   "title": "One Heart Sangha – Zen Meditation Meditate With Us",
+   "status": 200,
+   "how": "plain",
+   "final": "https://oneheartsangha.org/",
+   "source": "searxng"
+  },
+  {
+   "url": "https://brahmakumaris.us/",
+   "ok": false,
+   "reason": "site identity 'Home - Brahma Kumaris USA Brahma Kumaris USA Home - Brahma Kumaris USA Meditatio' / brahmakumaris.us does not match Silver Spring Zen Center",
+   "title": "Home - Brahma Kumaris USA Brahma Kumaris USA Home - Brahma Kumaris USA Meditation",
+   "status": 200,
+   "how": "plain",
+   "final": "https://brahmakumaris.us/",
+   "source": "searxng"
+  }
+ ],
+ "steps_run": [
+  "github",
+  "searxng"
+ ],
+ "queries": [
+  {
+   "q": "\"Silver Spring Zen Center\" Washington DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15159b); www.bing.com 0 hits (200, 124735b); lite.duckduckgo.com 0 hits (202, 15148b)"
+  },
+  {
+   "q": "\"Silver Spring Zen Center\" zen",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15144b); www.bing.com 0 hits (200, 131960b); lite.duckduckgo.com 0 hits (202, 15132b)"
+  },
+  {
+   "q": "\"Silver Spring Zen Center\" events calendar",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15162b); www.bing.com 0 hits (200, 132564b); lite.duckduckgo.com 0 hits (202, 15162b)"
+  },
+  {
+   "q": "Silver Spring Zen Center DC",
+   "hits": [],
+   "error": "html.duckduckgo.com 0 hits (202, 15120b); www.bing.com 0 hits (200, 123766b); lite.duckduckgo.com 0 hits (202, 15102b)"
+  },
+  {
+   "q": "\"Silver Spring Zen Center\" Washington DC",
+   "engine": "searxng",
+   "hits": [],
+   "error": "0 results (engines that failed: duckduckgo)"
+  },
+  {
+   "q": "\"Silver Spring Zen Center\" zen",
+   "engine": "searxng",
+   "hits": [],
+   "error": "0 results (engines that failed: duckduckgo)"
+  },
+  {
+   "q": "\"Silver Spring Zen Center\" events calendar",
+   "engine": "searxng",
+   "hits": [],
+   "error": "0 results (engines that failed: duckduckgo)"
+  },
+  {
+   "q": "Silver Spring Zen Center DC",
+   "engine": "searxng",
+   "hits": [
+    "https://oneheartsangha.org/",
+    "https://brahmakumaris.us/brahma-kumaris-meditation-museum/",
+    "https://www.openingheartmindfulness.org/dmv-sangha-map",
+    "https://www.meditationmuseum.org/",
+    "https://www.yelp.com/search?cflt=meditationcenters&find_loc=Silver+Spring%2C+MD",
+    "https://nstmyosenji.org/"
+   ],
+   "error": ""
+  }
+ ],
+ "verdict": "NOT_FOUND",
+ "url": "",
+ "next_step": "chat",
+ "list": "meditation",
+ "type": "zen",
+ "checked": "2026-11-29 23:21"
+}

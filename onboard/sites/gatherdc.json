@@ -1,0 +1,23 @@
+{
+ "name": "GatherDC",
+ "tried": [
+  {
+   "url": "https://gatherdc.org",
+   "ok": true,
+   "reason": "site identity matches: gatherdc",
+   "title": "GatherDC | Find Your People & Place in Jewish DC GatherDC GatherDC | Find Your People & Place in Jewish DC GatherDC | Find Your People & Place in Jewish DC Find",
+   "status": 200,
+   "how": "plain",
+   "final": "https://gatherdc.org/",
+   "source": "eric"
+  }
+ ],
+ "steps_run": [
+  "eric"
+ ],
+ "verdict": "FOUND",
+ "url": "https://gatherdc.org/",
+ "source": "eric",
+ "list": "jewish",
+ "checked": "2026-11-29 23:20"
+}
