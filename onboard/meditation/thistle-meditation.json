@@ -3,19 +3,99 @@
  "row": "124",
  "name": "Thistle Meditation",
  "org_url": "https://thistlemeditation.com",
- "checked": "2026-11-29 19:54",
- "verdict": "NEEDS_ERIC",
+ "checked": "2026-11-29 19:59",
+ "verdict": "UNSURE",
  "method": "none",
  "feed_url": "",
- "event_page": "",
- "linked_via": [],
- "checks": {},
- "tried": [],
+ "event_page": "https://www.thistlemeditation.com/",
+ "linked_via": [
+  "homepage"
+ ],
+ "checks": {
+  "own_site": true,
+  "linked_from_org": true,
+  "future_dates": false,
+  "a_list": false
+ },
+ "tried": [
+  {
+   "step": 1,
+   "method": "ical",
+   "clue": "no .ics, webcal, Google Calendar embed or events-calendar plugin",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 2,
+   "method": "api",
+   "clue": "no WordPress Events Calendar, Localist, LiveWhale or Squarespace signs",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 3,
+   "method": "rss",
+   "clue": "no events RSS feed in the page head",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 4,
+   "method": "jsonld",
+   "clue": "no Event JSON-LD",
+   "tried": "",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 5,
+   "method": "html",
+   "clue": "no dated events in the raw page",
+   "tried": "https://www.thistlemeditation.com/",
+   "result": "0 upcoming of 0",
+   "note": ""
+  },
+  {
+   "step": 6,
+   "method": "xhr",
+   "clue": "the page made no data request with dates",
+   "tried": "https://www.thistlemeditation.com/",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 7,
+   "method": "recurring",
+   "clue": "schedule sentence: \"Wednesday morning, in Falls Church 10:30am - 11:30 am Mary Riley Styles Library Online\"",
+   "tried": "weekly; wed; 10:30",
+   "result": "no clue on the page",
+   "note": ""
+  },
+  {
+   "step": 8,
+   "method": "browser",
+   "clue": "events after a browser load",
+   "tried": "https://www.thistlemeditation.com/",
+   "result": "0 upcoming of 0",
+   "note": ""
+  }
+ ],
  "samples": [],
  "upcoming": 0,
  "thin": false,
- "why": "no events page of its own found within 2 clicks of the homepage",
- "candidates": [],
+ "why": "recurring rules always get a Haiku check that the quote is a real standing schedule",
+ "candidates": [
+  {
+   "method": "recurring",
+   "feed_url": "weekly; wed; 10:30",
+   "why": "recurring rules always get a Haiku check that the quote is a real standing schedule",
+   "clue": "\"Wednesday morning, in Falls Church 10:30am - 11:30 am Mary Riley Styles Library Online\"",
+   "samples": []
+  }
+ ],
  "pages_checked": [
   {
    "url": "https://www.thistlemeditation.com/",
@@ -26,7 +106,7 @@
    "rendered": true
   }
  ],
- "seconds": 16.8,
+ "seconds": 17.1,
  "previous_tag": {
   "method": "recurring",
   "feed_url": "weekly; wed; 10:30; Mary Riley Styles Library Falls Church; Thistle Meditation Class",

@@ -60,5 +60,13 @@ meditation: 1 org(s), onboard, one at a time
     fetch https://thistlemeditation.com/ -> 200 blocked=False upcoming=0
     render homepage for its menu -> 0 events/calendar links
     render https://thistlemeditation.com/ -> 200 blocked=False upcoming=0 calls=0
-   -> NEEDS_ERIC none | no events page of its own found within 2 clicks of the homepage 
-DONE {"id": "2026-11-29-pilot-5", "mode": "onboard", "batches": [{"list": "main", "names": ["Game Kastle (College Park)", "GatherDC", "CSIS"]}, {"list": "thinktanks", "names": ["AcademyHealth"]}, {"list": "meditation", "names": ["Thistle Meditation"]}], "finished": "2026-11-30T00:54Z", "seconds": 174, "summary": {"main": {"PROVEN": 2, "UNSURE": 1}, "thinktanks": {"UNSURE": 1}, "meditation": {"NEEDS_ERIC": 1}}}
+    1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
+    2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
+    3 rss: no events RSS feed in the page head -> no clue on the page
+    4 jsonld: no Event JSON-LD -> no clue on the page
+    5 html: no dated events in the raw page -> 0 upcoming of 0
+    6 xhr: the page made no data request with dates -> no clue on the page
+    7 recurring: schedule sentence: "Wednesday morning, in Falls Church 10:30 -> no clue on the page
+    8 browser: events after a browser load -> 0 upcoming of 0
+   -> UNSURE none | recurring rules always get a Haiku check that the quote is a real standing schedule 
+DONE {"id": "2026-11-29-pilot-6", "mode": "onboard", "batches": [{"list": "main", "names": ["Game Kastle (College Park)", "GatherDC", "CSIS"]}, {"list": "thinktanks", "names": ["AcademyHealth"]}, {"list": "meditation", "names": ["Thistle Meditation"]}], "finished": "2026-11-30T00:59Z", "seconds": 171, "summary": {"main": {"PROVEN": 2, "UNSURE": 1}, "thinktanks": {"UNSURE": 1}, "meditation": {"UNSURE": 1}}}

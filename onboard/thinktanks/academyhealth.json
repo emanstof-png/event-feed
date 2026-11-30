@@ -3,7 +3,7 @@
  "row": "2",
  "name": "AcademyHealth",
  "org_url": "https://academyhealth.org/events",
- "checked": "2026-11-29 19:52",
+ "checked": "2026-11-29 19:57",
  "verdict": "UNSURE",
  "method": "none",
  "feed_url": "",
@@ -121,7 +121,7 @@
    "rendered": true
   }
  ],
- "seconds": 127.0,
+ "seconds": 126.0,
  "previous_tag": {
   "method": "browser",
   "feed_url": "",

@@ -1,5 +1,5 @@
 {
- "id": "2026-11-29-pilot-5",
+ "id": "2026-11-29-pilot-6",
  "mode": "onboard",
  "batches": [
   {
@@ -23,8 +23,8 @@
    ]
   }
  ],
- "finished": "2026-11-30T00:54Z",
- "seconds": 174,
+ "finished": "2026-11-30T00:59Z",
+ "seconds": 171,
  "summary": {
   "main": {
    "PROVEN": 2,
@@ -34,7 +34,7 @@
    "UNSURE": 1
   },
   "meditation": {
-   "NEEDS_ERIC": 1
+   "UNSURE": 1
   }
  }
 }

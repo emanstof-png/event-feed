@@ -3,7 +3,7 @@
  "row": "103",
  "name": "Game Kastle (College Park)",
  "org_url": "https://gamekastle.com/pages/college-park-md-event-calendar",
- "checked": "2026-11-29 19:52",
+ "checked": "2026-11-29 19:56",
  "verdict": "UNSURE",
  "method": "none",
  "feed_url": "",
@@ -32,6 +32,12 @@
   {
    "date": "2026-11-29",
    "time": "19:00",
+   "title": "Digimon casual play (TCG)",
+   "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "19:00",
    "title": "Gundam Tournament (TCG)",
    "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
   },
@@ -39,12 +45,6 @@
    "date": "2026-11-29",
    "time": "18:00",
    "title": "Magic the Gathering: Pauper Meetup (TCG)",
-   "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
-  },
-  {
-   "date": "2026-11-29",
-   "time": "19:00",
-   "title": "Digimon casual play (TCG)",
    "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
   }
  ],
@@ -61,6 +61,12 @@
     {
      "date": "2026-11-29",
      "time": "19:00",
+     "title": "Digimon casual play (TCG)",
+     "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
+    },
+    {
+     "date": "2026-11-29",
+     "time": "19:00",
      "title": "Gundam Tournament (TCG)",
      "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
     },
@@ -68,12 +74,6 @@
      "date": "2026-11-29",
      "time": "18:00",
      "title": "Magic the Gathering: Pauper Meetup (TCG)",
-     "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
-    },
-    {
-     "date": "2026-11-29",
-     "time": "19:00",
-     "title": "Digimon casual play (TCG)",
      "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
     }
    ]
@@ -122,7 +122,7 @@
   }
  ],
  "clue": "calendar link on the page",
- "seconds": 21.3,
+ "seconds": 20.6,
  "previous_tag": {
   "method": "ical",
   "feed_url": "https://calendar.google.com/calendar/ical/800f6bde859b0593ad025d88a9aee4e33487a4840eeb918ee6b0ee1034bc8279%40group.calendar.google.com/public/basic.ics",
