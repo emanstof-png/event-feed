@@ -109,6 +109,8 @@ def check(url, name, br, log):
             html, final, status, how = r["html"], r["final"], r["status"], "browser"
             ident, fhost = identity(html, final or url)
             res.update(status=status, how=how)
+    if not ident.strip():                        # no title or heading tags at all: the top lines of the page are its name
+        ident = re.sub(r"\s+", " ", ob.visible_text(html)[:300])
     res["title"], res["final"] = ident[:160], final or url
     res["_html"] = html                      # kept in memory for sort_site.py, never written to the receipt
     text = ob.visible_text(html)[:60000]
