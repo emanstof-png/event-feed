@@ -1,0 +1,106 @@
+{
+ "list": "elite",
+ "row": "39",
+ "name": "Jewish Federation of Greater Washington",
+ "org_url": "https://www.shalomdc.org/",
+ "checked": "2026-11-30 23:17",
+ "verdict": "PROVEN",
+ "method": "ical",
+ "feed_url": "https://www.shalomdc.org/all-events/category/fed-events/?ical=1",
+ "event_page": "https://www.shalomdc.org/all-events/category/fed-events/",
+ "linked_via": [
+  "sitemap",
+  "event categories",
+  "fed-events"
+ ],
+ "checks": {
+  "own_site": true,
+  "linked_from_org": true,
+  "future_dates": true,
+  "a_list": true
+ },
+ "tried": [
+  {
+   "step": 1,
+   "method": "ical",
+   "clue": "calendar link on the page",
+   "tried": "https://www.shalomdc.org/all-events/?ical=1",
+   "result": "30 upcoming of 30",
+   "note": "feed holds events not on the page: 3 of 30 feed events up to 2027-01-21 appear on it (a shared or all-groups feed?)",
+   "matched_page": 3
+  },
+  {
+   "step": 1,
+   "method": "ical",
+   "clue": "calendar link on the page",
+   "tried": "https://www.shalomdc.org/all-events/category/fed-events/?ical=1",
+   "result": "17 upcoming of 17",
+   "note": "",
+   "matched_page": 16
+  }
+ ],
+ "samples": [
+  {
+   "date": "2026-12-01",
+   "time": "11:00",
+   "title": "WP Mitzvah Meetup",
+   "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+  },
+  {
+   "date": "2026-12-02",
+   "time": "13:00",
+   "title": "Jewish Community Foundation Trustees Meeting",
+   "link": "https://www.shalomdc.org/event/jewish-community-foundation-trustees-meeting-12-2026/"
+  },
+  {
+   "date": "2026-12-03",
+   "time": "19:00",
+   "title": "Women's Philanthropy Chanukah Celebration",
+   "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+  }
+ ],
+ "upcoming": 16,
+ "thin": false,
+ "why": "",
+ "candidates": [
+  {
+   "method": "ical",
+   "feed_url": "https://www.shalomdc.org/all-events/?ical=1",
+   "why": "feed holds events not on the page: 3 of 30 feed events up to 2027-01-21 appear on it (a shared or all-groups feed?)",
+   "clue": "calendar link on the page",
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "time": "11:00",
+     "title": "WP Mitzvah Meetup",
+     "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "13:00",
+     "title": "Jewish Community Foundation Trustees Meeting",
+     "link": "https://www.shalomdc.org/event/jewish-community-foundation-trustees-meeting-12-2026/"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "19:00",
+     "title": "Women's Philanthropy Chanukah Celebration",
+     "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+    }
+   ]
+  }
+ ],
+ "pages_checked": [
+  {
+   "url": "https://www.shalomdc.org/all-events/category/fed-events/",
+   "via": "sitemap > event categories > fed-events",
+   "status": 200,
+   "blocked": false,
+   "upcoming": 25,
+   "rendered": false
+  }
+ ],
+ "clue": "calendar link on the page",
+ "seconds": 1.4,
+ "source": "onboard/trial/2026-11-30-trial3-rerun.json (Jewish Federation of Greater Washington [section feed]); event page chosen by the site walk (Trial 3)"
+}
