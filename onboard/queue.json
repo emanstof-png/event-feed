@@ -1,7 +1,17 @@
 {
- "id": "2026-11-30-trial3-rerun",
+ "id": "2026-11-30-trial3-rerun2",
  "mode": "trial",
  "prove": [
+  {
+   "name": "Friends Meeting of Washington",
+   "list": "meditation",
+   "url": "https://www.quakersdc.org/",
+   "event_page": "https://www.quakersdc.org/",
+   "walk_path": [
+    "homepage",
+    "Calendar (#calendar)"
+   ]
+  },
   {
    "name": "Jewish Federation of Greater Washington [menu page]",
    "list": "elite",
@@ -14,28 +24,6 @@
    ]
   },
   {
-   "name": "Jewish Federation of Greater Washington [section feed]",
-   "list": "elite",
-   "url": "https://www.shalomdc.org/",
-   "event_page": "https://www.shalomdc.org/all-events/category/fed-events/",
-   "walk_path": [
-    "sitemap",
-    "event categories",
-    "fed-events"
-   ]
-  },
-  {
-   "name": "Next Gen (Jewish Federation of Greater Washington)",
-   "list": "jewish",
-   "url": "https://www.shalomdc.org/",
-   "event_page": "https://www.shalomdc.org/all-events/category/fed-events/nextgen/",
-   "walk_path": [
-    "sitemap",
-    "event categories",
-    "fed-events/nextgen"
-   ]
-  },
-  {
    "name": "Adas Israel Congregation",
    "list": "jewish",
    "url": "https://www.adasisrael.org/",
@@ -45,72 +33,6 @@
     "Pray",
     "Daily Minyan Schedule (redirect)"
    ]
-  },
-  {
-   "name": "Friends Meeting of Washington",
-   "list": "meditation",
-   "url": "https://www.quakersdc.org/",
-   "event_page": "https://www.quakersdc.org/",
-   "walk_path": [
-    "homepage",
-    "Calendar (#calendar)"
-   ]
-  },
-  {
-   "name": "Drikung Dharma Surya Center",
-   "list": "meditation",
-   "url": "https://drikungdharmasurya.org/",
-   "event_page": "https://drikungdharmasurya.org/upcoming-events/",
-   "walk_path": [
-    "homepage",
-    "Events",
-    "Upcoming Events"
-   ]
-  },
-  {
-   "name": "Quincy Institute for Responsible Statecraft",
-   "list": "thinktanks",
-   "url": "https://quincyinst.org/",
-   "event_page": "https://quincyinst.org/events/",
-   "walk_path": [
-    "homepage",
-    "Events & Webinars"
-   ]
-  },
-  {
-   "name": "Global Taiwan Institute",
-   "list": "thinktanks",
-   "url": "https://globaltaiwan.org/",
-   "event_page": "https://globaltaiwan.org/events",
-   "walk_path": [
-    "homepage",
-    "Events"
-   ]
-  },
-  {
-   "name": "GatherDC",
-   "list": "jewish",
-   "url": "https://gatherdc.org/",
-   "event_page": "https://gatherdc.org/calendar/",
-   "walk_path": [
-    "homepage",
-    "Calendar"
-   ]
-  },
-  {
-   "name": "REGRESSION GatherDC",
-   "list": "jewish",
-   "url": "https://gatherdc.org/calendar/"
-  },
-  {
-   "name": "REGRESSION Thistle Meditation",
-   "list": "meditation",
-   "url": "https://www.thistlemeditation.com/"
-  },
-  {
-   "name": "REGRESSION CSIS",
-   "list": "thinktanks",
-   "url": "https://www.csis.org/events"
   },
   {
    "name": "REGRESSION Game Kastle (College Park)",

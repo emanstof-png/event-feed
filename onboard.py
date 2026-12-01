@@ -726,13 +726,19 @@ def feed_fits_page(up, page, br, cache):
     if len(page_up) < 2:
         return True, ""
     end = page_up[-1]
-    in_range = [e for e in up if e["date"] <= end]
+    in_range = [e for e in up if e["date"] <= end and len(norm(e["title"])) >= 6]   # titles too short to look up are not judged
     if len(in_range) < 3:
         return True, ""
-    hit = matches(in_range, page, br, cache)
-    share = len(hit) / len(in_range)
+    def share_in(txt):
+        return len([e for e in in_range if len(norm(e["title"])) >= 6 and norm(e["title"])[:24] in txt])
+    hit = share_in(page_text_norm(page, br, cache))
+    if hit / len(in_range) < 0.5:                  # the page may show its events only after a browser load (an iframe)
+        rendered(page, br, cache)
+        hit = share_in(page_text_norm(page, br, cache) + " " + cache.get("rend", ""))
+    share = hit / len(in_range)
     if share >= 0.5:
         return True, ""
+    hit = [None] * hit
     return False, (f"feed holds events not on the page: {len(hit)} of {len(in_range)} feed events up to {end} appear on it "
                    f"(a shared or all-groups feed?)")
 
