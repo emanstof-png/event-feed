@@ -1,17 +1,254 @@
 {
- "id": "2026-11-30-own-page-2",
- "mode": "find_site",
- "groups": [
+ "id": "2026-11-30-trial3-run1",
+ "mode": "trial",
+ "read": [
   {
-   "name": "Capitol Jewish Forum",
-   "list": "jewish",
-   "force": true,
-   "candidates": [
-    {
-     "url": "https://www.jewishwashington.com/",
-     "source": "chat"
-    }
-   ]
+   "url": "https://www.kmsynagogue.org/"
+  },
+  {
+   "url": "https://www.kmsynagogue.org/sitemap.xml"
+  },
+  {
+   "url": "https://www.kmsynagogue.org/robots.txt"
+  },
+  {
+   "url": "https://quakersdc.org/"
+  },
+  {
+   "url": "https://quakersdc.org/sitemap.xml"
+  },
+  {
+   "url": "https://quakersdc.org/robots.txt"
+  },
+  {
+   "url": "https://drikungdharmasurya.org/"
+  },
+  {
+   "url": "https://drikungdharmasurya.org/sitemap.xml"
+  },
+  {
+   "url": "https://drikungdharmasurya.org/robots.txt"
+  },
+  {
+   "url": "https://quincyinst.org/"
+  },
+  {
+   "url": "https://quincyinst.org/sitemap.xml"
+  },
+  {
+   "url": "https://quincyinst.org/robots.txt"
+  },
+  {
+   "url": "https://globaltaiwan.org/"
+  },
+  {
+   "url": "https://globaltaiwan.org/sitemap.xml"
+  },
+  {
+   "url": "https://globaltaiwan.org/robots.txt"
+  },
+  {
+   "url": "https://gatherdc.org/"
+  },
+  {
+   "url": "https://gatherdc.org/sitemap.xml"
+  },
+  {
+   "url": "https://gatherdc.org/robots.txt"
+  }
+ ],
+ "quotes": [
+  {
+   "n": 1,
+   "url": "https://www.shalomdc.org/get-involved/the-network/",
+   "quote": "A leadership group at the heart of The Network, guiding its growth and impact.",
+   "scored": true
+  },
+  {
+   "n": 2,
+   "url": "https://www.shalomdc.org/get-involved/the-network/",
+   "quote": "a multigenerational hub for professionals across commercial real estate",
+   "scored": false
+  },
+  {
+   "n": 3,
+   "url": "https://www.shalomdc.org/get-involved/the-network/",
+   "quote": "Federation's premier giving society for real estate professionals.",
+   "scored": false
+  },
+  {
+   "n": 4,
+   "url": "https://www.shalomdc.org/get-involved/womens-philanthropy/",
+   "quote": "Conversations, service, and learning that connect women across Greater Washington.",
+   "scored": true
+  },
+  {
+   "n": 5,
+   "url": "https://www.shalomdc.org/news-and-events/community-calendar/",
+   "quote": "35 events found",
+   "scored": false
+  },
+  {
+   "n": 6,
+   "url": "https://www.adasisrael.org/gaavah",
+   "quote": "Check back soon for 26-27 programming!",
+   "scored": false
+  },
+  {
+   "n": 7,
+   "url": "https://www.adasisrael.org/reva",
+   "quote": "A community for 20s, 30s, and early 40s at Adas Israel.",
+   "scored": true
+  },
+  {
+   "n": 8,
+   "url": "https://www.adasisrael.org/makomdc",
+   "quote": "Year-round learning opportunities for every level and interest.",
+   "scored": false
+  },
+  {
+   "n": 9,
+   "url": "https://www.adasisrael.org/wellness-center",
+   "quote": "a sacred place for communal gathering, mindfulness, and reflection.",
+   "scored": false
+  },
+  {
+   "n": 10,
+   "url": "https://www.adasisrael.org/daily-minyan",
+   "quote": "Monday-Friday at 7:30am,",
+   "scored": true
+  },
+  {
+   "n": 11,
+   "url": "https://www.adasisrael.org/traditional-egalitarian-minyan.html",
+   "quote": "Gewirz Beit Am, Shabbat Mornings at 9:30am.",
+   "scored": false
+  },
+  {
+   "n": 12,
+   "url": "https://www.adasisrael.org/makomdc",
+   "quote": "Wednesdays at 7:30pm-9pm",
+   "scored": false
+  },
+  {
+   "n": 13,
+   "url": "https://www.adasisrael.org/makomdc",
+   "quote": "Fridays at 10am",
+   "scored": true
+  },
+  {
+   "n": 14,
+   "url": "https://www.adasisrael.org/makomdc",
+   "quote": "Shabbat Mornings at 8:30am, In Person Only",
+   "scored": false
+  },
+  {
+   "n": 15,
+   "url": "https://www.adasisrael.org/makomdc",
+   "quote": "Tuesdays at 11:45am-12:30pm, Beginning Ocotober 6th",
+   "scored": false
+  },
+  {
+   "n": 16,
+   "url": "https://www.adasisrael.org/makomdc",
+   "quote": "Monthly, 3rd Tuesday at 10:30am",
+   "scored": true
+  },
+  {
+   "n": 17,
+   "url": "https://www.adasisrael.org/sisterhood",
+   "quote": "Monthly, usually the third Tuesday, at 11 am via Zoom",
+   "scored": false
+  },
+  {
+   "n": 18,
+   "url": "https://www.adasisrael.org/sisterhood",
+   "quote": "Meets the second Monday of each month, 1:00pm - 2:30pm at the synagogue (NOTE: no meeting in September)",
+   "scored": false
+  },
+  {
+   "n": 19,
+   "url": "https://www.adasisrael.org/sisterhood",
+   "quote": "scheduled 2:30-4:30 pm in Funger Hall",
+   "scored": true
+  },
+  {
+   "n": 20,
+   "url": "https://www.adasisrael.org/sisterhood",
+   "quote": "Monthly, the third Friday of the month, 12 noon – 1:00pm, in person",
+   "scored": false
+  },
+  {
+   "n": 21,
+   "url": "https://www.adasisrael.org/hesed",
+   "quote": "makes weekly erev Shabbat calls to homebound members.",
+   "scored": false
+  },
+  {
+   "n": 22,
+   "url": "https://www.adasisrael.org/hesed",
+   "quote": "every one to two weeks is typical",
+   "scored": true
+  },
+  {
+   "n": 23,
+   "url": "https://www.adasisrael.org/socialaction",
+   "quote": "Tzedek, Tzedek, Tirdof -- Justice, Justice, You Shall Pursue.",
+   "scored": false
+  },
+  {
+   "n": 24,
+   "url": "https://www.adasisrael.org/socialaction",
+   "quote": "open every Sunday across from the Van Ness Metro.",
+   "scored": false
+  },
+  {
+   "n": 25,
+   "url": "https://www.adasisrael.org/senior-fellowship",
+   "quote": "Adas-Behrend Senior Fellowship is a program that provides seniors from the DC metro area a kosher lunch",
+   "scored": true
+  },
+  {
+   "n": 26,
+   "url": "https://www.shalomdc.org/get-involved/next-gen/",
+   "quote": "Join Next Gen for annual projects like MLK Day of Service, Good Deeds Week, and Everything But The Turkey.",
+   "scored": false
+  },
+  {
+   "n": 27,
+   "url": "https://www.shalomdc.org/get-involved/next-gen/",
+   "quote": "An eight-session program for rising Jewish leaders in their 20s and 30s to build leadership skills",
+   "scored": false
+  },
+  {
+   "n": 28,
+   "url": "https://www.adasisrael.org/traditional-egalitarian-minyan.html",
+   "quote": "Come lend your voices and welcome Shabbat with us, at a spirited, traditional Friday night davening.",
+   "scored": true
+  },
+  {
+   "n": 29,
+   "url": "https://www.shalomdc.org/news-and-events/federation-events/",
+   "quote": "Subscribe to calendar",
+   "scored": false
+  },
+  {
+   "n": 30,
+   "url": "https://www.shalomdc.org/news-and-events/federation-events/",
+   "quote": "Export .ics file",
+   "scored": false
+  }
+ ],
+ "prove": [
+  {
+   "name": "Jewish Federation of Greater Washington",
+   "url": "https://www.shalomdc.org/news-and-events/federation-events/",
+   "list": "elite"
+  },
+  {
+   "name": "Adas Israel Congregation",
+   "url": "https://calendar.adasisrael.org/events/",
+   "list": "jewish"
   }
  ]
 }
