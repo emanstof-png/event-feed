@@ -7,7 +7,8 @@ queue.json:
   {"id": "...", "mode": "trial",
    "read":   [{"url": "...", "browser": false}],          # page text + every link (menu/footer marked), or sitemap <loc> list
    "quotes": [{"n": 1, "url": "...", "quote": "..."}],   # is this exact string on the live page?
-   "prove":  [{"name": "...", "url": "...", "list": "jewish"}]}  # onboarding Steps 1-3 from this address; receipt only
+   "prove":  [{"name": "...", "url": "...", "list": "jewish",          # onboarding Steps 1-3; receipt only
+               "event_page": "...", "walk_path": ["homepage", "Events"]}]}  # optional: the site walk's page, used as is
 """
 import difflib, json, os, re, signal, time, traceback
 from urllib.parse import urljoin
@@ -131,7 +132,7 @@ def prove(items, br, log):
     out = []
     for it in items:
         row = {"row": "trial", "name": it["name"], "url": it["url"], "method": "none", "feed_url": "", "status": "",
-               "category": it.get("category", "")}
+               "category": it.get("category", ""), "event_page": it.get("event_page", ""), "walk_path": it.get("walk_path", [])}
         def _alarm(*_):
             raise TimeoutError(f"org took over {onboard.HARD_CAP}s")
         signal.signal(signal.SIGALRM, _alarm)
@@ -167,4 +168,7 @@ def run(q, br, log):
     os.makedirs(OUT, exist_ok=True)
     json.dump(res, open(os.path.join(OUT, re.sub(r"[^A-Za-z0-9_-]+", "-", q.get("id", "trial")) + ".json"), "w",
                         encoding="utf-8"), indent=1, ensure_ascii=False)
-    return {"read": len(res["read"]), "quotes": len(res["quotes"]), "prove": {r.get("verdict"): 1 for r in res["prove"]}}
+    counts = {}
+    for r in res["prove"]:
+        counts[r.get("verdict")] = counts.get(r.get("verdict"), 0) + 1
+    return {"read": len(res["read"]), "quotes": len(res["quotes"]), "prove": counts}

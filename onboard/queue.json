@@ -1,133 +1,121 @@
 {
- "id": "2026-11-30-trial3-run2",
+ "id": "2026-11-30-trial3-rerun",
  "mode": "trial",
- "read": [
-  {
-   "url": "https://www.kmsynagogue.org/about-kms.html"
-  },
-  {
-   "url": "https://www.kmsynagogue.org/upcoming-events1.html"
-  },
-  {
-   "url": "https://www.kmsynagogue.org/community"
-  },
-  {
-   "url": "https://www.kmsynagogue.org/about-the-kemp-mill-community.html"
-  },
-  {
-   "url": "https://www.kmsynagogue.org/chesed--kmsdelivers.html"
-  },
-  {
-   "url": "https://www.kmsynagogue.org/event/women39s-tefilla-group2.html"
-  },
-  {
-   "url": "https://www.kmsynagogue.org/event/friday-night-oneg-at-private-residence1.html"
-  },
-  {
-   "url": "https://www.quakersdc.org/worship"
-  },
-  {
-   "url": "https://www.quakersdc.org/spiritual-development-programs"
-  },
-  {
-   "url": "https://www.quakersdc.org/young-adult-friends"
-  },
-  {
-   "url": "https://www.quakersdc.org/community-life"
-  },
-  {
-   "url": "https://www.quakersdc.org/become-a-volunteer"
-  },
-  {
-   "url": "https://www.quakersdc.org/social-justice"
-  },
-  {
-   "url": "https://www.quakersdc.org/care"
-  },
-  {
-   "url": "https://www.quakersdc.org/committees"
-  },
-  {
-   "url": "https://drikungdharmasurya.org/weekly-schedule/"
-  },
-  {
-   "url": "https://drikungdharmasurya.org/upcoming-events/"
-  },
-  {
-   "url": "https://drikungdharmasurya.org/community-outreach/"
-  },
-  {
-   "url": "https://drikungdharmasurya.org/teachings/"
-  },
-  {
-   "url": "https://quincyinst.org/events/"
-  },
-  {
-   "url": "https://quincyinst.org/event-categories-sitemap.xml"
-  },
-  {
-   "url": "https://globaltaiwan.org/events"
-  },
-  {
-   "url": "https://globaltaiwan.org/public-seminar-series/"
-  },
-  {
-   "url": "https://globaltaiwan.org/cultural-events/"
-  },
-  {
-   "url": "https://globaltaiwan.org/symposium"
-  },
-  {
-   "url": "https://globaltaiwan.org/event_tags-sitemap.xml"
-  },
-  {
-   "url": "https://gatherdc.org/calendar/"
-  },
-  {
-   "url": "https://gatherdc.org/get-involved/"
-  },
-  {
-   "url": "https://gatherdc.org/jewish-learning/"
-  },
-  {
-   "url": "https://gatherdc.org/get-involved/grab-coffee/"
-  },
-  {
-   "url": "https://gatherdc.org/the-hineni-circle/"
-  },
-  {
-   "url": "https://gatherdc.org/get-involved/volunteer-in-dc/"
-  },
-  {
-   "url": "https://gatherdc.org/tribe_events_cat-sitemap.xml"
-  },
-  {
-   "url": "https://gatherdc.org/tribe_organizer-sitemap.xml"
-  },
-  {
-   "url": "https://www.shalomdc.org/news-and-events/federation-events/"
-  }
- ],
  "prove": [
   {
+   "name": "Jewish Federation of Greater Washington [menu page]",
+   "list": "elite",
+   "url": "https://www.shalomdc.org/",
+   "event_page": "https://www.shalomdc.org/news-and-events/federation-events/",
+   "walk_path": [
+    "homepage",
+    "News & Events",
+    "Federation Events"
+   ]
+  },
+  {
+   "name": "Jewish Federation of Greater Washington [section feed]",
+   "list": "elite",
+   "url": "https://www.shalomdc.org/",
+   "event_page": "https://www.shalomdc.org/all-events/category/fed-events/",
+   "walk_path": [
+    "sitemap",
+    "event categories",
+    "fed-events"
+   ]
+  },
+  {
+   "name": "Next Gen (Jewish Federation of Greater Washington)",
+   "list": "jewish",
+   "url": "https://www.shalomdc.org/",
+   "event_page": "https://www.shalomdc.org/all-events/category/fed-events/nextgen/",
+   "walk_path": [
+    "sitemap",
+    "event categories",
+    "fed-events/nextgen"
+   ]
+  },
+  {
+   "name": "Adas Israel Congregation",
+   "list": "jewish",
+   "url": "https://www.adasisrael.org/",
+   "event_page": "https://calendar.adasisrael.org/events/",
+   "walk_path": [
+    "homepage",
+    "Pray",
+    "Daily Minyan Schedule (redirect)"
+   ]
+  },
+  {
    "name": "Friends Meeting of Washington",
-   "url": "https://quakersdc.org/",
-   "list": "meditation"
+   "list": "meditation",
+   "url": "https://www.quakersdc.org/",
+   "event_page": "https://www.quakersdc.org/",
+   "walk_path": [
+    "homepage",
+    "Calendar (#calendar)"
+   ]
   },
   {
    "name": "Drikung Dharma Surya Center",
-   "url": "https://drikungdharmasurya.org/upcoming-events/",
-   "list": "meditation"
+   "list": "meditation",
+   "url": "https://drikungdharmasurya.org/",
+   "event_page": "https://drikungdharmasurya.org/upcoming-events/",
+   "walk_path": [
+    "homepage",
+    "Events",
+    "Upcoming Events"
+   ]
   },
   {
    "name": "Quincy Institute for Responsible Statecraft",
-   "url": "https://quincyinst.org/events/",
-   "list": "thinktanks"
+   "list": "thinktanks",
+   "url": "https://quincyinst.org/",
+   "event_page": "https://quincyinst.org/events/",
+   "walk_path": [
+    "homepage",
+    "Events & Webinars"
+   ]
   },
   {
    "name": "Global Taiwan Institute",
-   "url": "https://globaltaiwan.org/events",
-   "list": "thinktanks"
+   "list": "thinktanks",
+   "url": "https://globaltaiwan.org/",
+   "event_page": "https://globaltaiwan.org/events",
+   "walk_path": [
+    "homepage",
+    "Events"
+   ]
+  },
+  {
+   "name": "GatherDC",
+   "list": "jewish",
+   "url": "https://gatherdc.org/",
+   "event_page": "https://gatherdc.org/calendar/",
+   "walk_path": [
+    "homepage",
+    "Calendar"
+   ]
+  },
+  {
+   "name": "REGRESSION GatherDC",
+   "list": "jewish",
+   "url": "https://gatherdc.org/calendar/"
+  },
+  {
+   "name": "REGRESSION Thistle Meditation",
+   "list": "meditation",
+   "url": "https://www.thistlemeditation.com/"
+  },
+  {
+   "name": "REGRESSION CSIS",
+   "list": "thinktanks",
+   "url": "https://www.csis.org/events"
+  },
+  {
+   "name": "REGRESSION Game Kastle (College Park)",
+   "list": "main",
+   "url": "https://gamekastle.com/pages/college-park-md-event-calendar"
   }
  ]
 }

@@ -476,8 +476,49 @@ def score(c):
             not PASTISH.search(c["url"]))
 
 
+def pinned_page(row, url, br, deadline, log):
+    """Step 1 when the site walk already chose the event page (Eric, Nov 30): use that page, search nothing else.
+    The walk's click path is the proof that the org links to it. Returns the same shape as find_page."""
+    via = list(row.get("walk_path") or ["walk"])
+    f = fetch(url)
+    evs = events_from_html(f["html"], f["final"]) + jsonld_upcoming(f["html"], f["final"]) if f["html"] and not f["blocked"] else []
+    c = {"url": f["final"] or url, "asked": url, "via": via, "from_home": bool(row.get("walk_path")), "own": True,
+         "platform": bool(PLATFORM.search(urlparse(url).netloc)), "status": f["status"], "blocked": f["blocked"],
+         "error": f["error"], "html": f["html"], "events": evs, "rendered": None}
+    log(f"    pinned {url[:90]} -> {f['status']} blocked={f['blocked']} upcoming={sum(e['upcoming'] for e in evs)} (walk: {' > '.join(via)})")
+    if not any(e["upcoming"] for e in c["events"]) and time.time() < deadline:
+        rend = br.render(url)
+        c["rendered"] = rend
+        if rend["html"] and not rend["blocked"]:
+            c["events"] = rendered_events(rend, rend["final"])
+            c["blocked"] = False
+            if not c["html"]:
+                c["status"] = rend["status"]
+        log(f"    render pinned page -> {rend['status']} blocked={rend['blocked']} upcoming={sum(e['upcoming'] for e in c['events'])}")
+    if c["blocked"] and time.time() < deadline:
+        st = stealth_fetch(url)
+        log(f"    stealth pinned page -> {st['status']} blocked={st['blocked']} {st['error'][:80]}")
+        if st["html"] and not st["blocked"]:
+            c.update(html=st["html"], blocked=False, status=st["status"], stealth=True)
+            c["events"] = events_from_html(st["html"], c["url"]) + jsonld_upcoming(st["html"], c["url"])
+    if any(e["upcoming"] for e in c["events"]):
+        return c, [c], "found"
+    txt = visible_text((c["rendered"] or {}).get("html") or c["html"])
+    if txt and schedule_sentences(txt):
+        c["schedule"] = schedule_sentences(txt)
+        return c, [c], "schedule only"
+    if c["blocked"]:
+        return None, [c], "blocked"
+    if not c["html"] and not (c["rendered"] or {}).get("html"):
+        return None, [c], "unreachable"
+    return c, [c], "no upcoming"
+
+
 def find_page(row, br, deadline, log):
-    """Step 1. Returns (best_candidate_or_None, all_candidates, reason)."""
+    """Step 1. Returns (best_candidate_or_None, all_candidates, reason).
+    If the site walk chose the page (row["event_page"]), that page is used and nothing else is searched."""
+    if (row.get("event_page") or "").strip():
+        return pinned_page(row, row["event_page"].strip(), br, deadline, log)
     given = row["url"].strip()
     gp = urlparse(given)
     org_dom = regdom(given)
@@ -640,6 +681,62 @@ def matches(evs, page, br, cache):
     return hit(cache.get("rend", ""))
 
 
+# Title check (Eric, Nov 30): a sample proves nothing if its "title" is a label, a category or a date line.
+# Trial 3: Quincy passed with "Book Talk" / "In-Person Conversation" (category links), Global Taiwan with
+# "Location:", Drikung with "SATURDAY & SUNDAY, 19 - 20 DECEMBER, 9AM - 12PM". Repeated titles are allowed:
+# recurring events (Worship, Morning Minyan) repeat on purpose.
+FIELD_LABEL = re.compile(r"^(location|venue|where|when|date|dates|time|times|address|cost|price|tickets?|register|"
+                         r"registration|rsvp|details|more info|more information|read more|learn more|view|see more|"
+                         r"event|events|upcoming|upcoming events|calendar|category|categories|type|format|speakers?|"
+                         r"hosted by|organizer|online|in person|in-person|virtual|free)\s*:?$", re.I)
+CATEGORY_PATH = re.compile(r"/(categor(y|ies)|event_categories|event-categories|event_tags|event-tags|tags?|type|types|format|topics?)/", re.I)
+DATELINE_WORDS = re.compile(r"\b(mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun)(day|nesday|sday|urday|rsday)?\b|"
+                            r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?\b|"
+                            r"\b(am|pm|a\.m\.|p\.m\.|noon|midnight|et|est|edt|eastern|from|to|at|and|through|thru|until|"
+                            r"daily|weekly|each|every|starting|begins?|ends?)\b|\d+(st|nd|rd|th)?", re.I)
+
+
+def title_problem(e):
+    """'' if the title can stand as an event title, else the reason it cannot."""
+    t = (e.get("title") or "").strip()
+    if len(norm(t)) < 4:
+        return "title too short"
+    if t.endswith(":") or FIELD_LABEL.match(t):
+        return f'title is a field label ("{t[:40]}")'
+    words = re.sub(r"[^A-Za-z ]+", " ", DATELINE_WORDS.sub(" ", t)).split()
+    had_date = bool(re.search(r"\d", t)) and len(DATELINE_WORDS.findall(t)) >= 2
+    if had_date and len(words) < 2:              # one-word titles are fine ("Worship"); a date line is not
+        return f'title is a date or time line ("{t[:40]}")'
+    link = e.get("link") or ""
+    if link and CATEGORY_PATH.search(urlparse(link).path) and len(t.split()) <= 4:
+        return f'title is a category label linking to a category page ("{t[:40]}")'
+    return ""
+
+
+def good_titles(evs):
+    return [e for e in evs if not title_problem(e)]
+
+
+def feed_fits_page(up, page, br, cache):
+    """A feed proves a page only if it is that page's feed, not a shared or all-groups feed (Trial 3: Shalom DC's
+    Federation Events page matched the whole community feed). Inside the date range the page itself shows, at least
+    half of the feed's events must appear on the page. Skipped when the page shows fewer than 2 dated events or the
+    range holds fewer than 3 feed events (not enough to judge)."""
+    page_up = sorted({e["date"] for e in page.get("events", []) if e.get("upcoming")})
+    if len(page_up) < 2:
+        return True, ""
+    end = page_up[-1]
+    in_range = [e for e in up if e["date"] <= end]
+    if len(in_range) < 3:
+        return True, ""
+    hit = matches(in_range, page, br, cache)
+    share = len(hit) / len(in_range)
+    if share >= 0.5:
+        return True, ""
+    return False, (f"feed holds events not on the page: {len(hit)} of {len(in_range)} feed events up to {end} appear on it "
+                   f"(a shared or all-groups feed?)")
+
+
 def reader_events(method, feed, row):
     """Run the repo's own reader once (the same code Scan uses), wider window."""
     src = {"name": row["name"], "url": row["url"], "feed_url": feed, "method": method}
@@ -728,9 +825,10 @@ def ladder(row, page, br, deadline, log):
     def win(method, feed, evs, clue):
         if page.get("stealth") and method in ("html", "jsonld", "browser"):
             method, clue = "stealth", clue + " (plain fetch blocked; read with the stealth browser)"
-        conf = [e for e in evs if e["upcoming"] and e["confident"]]
+        conf = good_titles([e for e in evs if e["upcoming"] and e["confident"]])
+        bad = [title_problem(e) for e in evs if e["upcoming"] and e["confident"] and title_problem(e)]
         return {"method": method, "feed_url": feed, "events": conf or [e for e in evs if e["upcoming"]], "clue": clue,
-                "confident": bool(conf)}
+                "confident": bool(conf), "title_problems": bad[:3]}
 
     def try_feed(n, method, clue, feed, fn):
         try:
@@ -745,7 +843,17 @@ def ladder(row, page, br, deadline, log):
         m = matches(up, page, br, cache)
         record(n, method, clue, feed, evs, matched=m)
         if m:
-            return win(method, feed, m, clue)
+            fits, why = feed_fits_page(up, page, br, cache)
+            if not fits:
+                tried[-1]["note"] = why
+                log(f"      rejected: {why}")
+                unsure.append({**win(method, feed, m, clue), "why": why})
+                return None
+            w = win(method, feed, m, clue)
+            if w["confident"]:
+                return w
+            unsure.append({**w, "why": "matching events, but no real titles: " + "; ".join(w["title_problems"])})
+            return None
         unsure.append({**win(method, feed, up, clue), "why": "feed events not found on the event page"})
         return None
 
@@ -828,7 +936,10 @@ def ladder(row, page, br, deadline, log):
     jl = jsonld_upcoming(page["html"], base) if page["html"] else []
     up = record(4, "jsonld", "schema.org Event blocks" if jl else "no Event JSON-LD", base if jl else "", jl if jl else None)
     if up:
-        return win("jsonld", "", jl, "schema.org Event blocks in the page code"), tried, unsure
+        w = win("jsonld", "", jl, "schema.org Event blocks in the page code")
+        if w["confident"]:
+            return w, tried, unsure
+        unsure.append({**w, "why": "schema.org events, but titles are not real titles: " + "; ".join(w["title_problems"])})
 
     # 5 page text (no JavaScript)
     raw_evs = events_from_html(page["html"], base) if page["html"] else []
@@ -837,7 +948,8 @@ def ladder(row, page, br, deadline, log):
         w = win("html", "", raw_evs, "dated events in the raw page text")
         if w["confident"]:
             return w, tried, unsure
-        unsure.append({**w, "why": "page events found by code but not sure (no year/weekday, title or link)"})
+        unsure.append({**w, "why": ("page events found, but titles are not real titles: " + "; ".join(w["title_problems"]))
+                       if w["title_problems"] else "page events found by code but not sure (no year/weekday, title or link)"})
 
     if time.time() > deadline:
         tried.append({"step": 6, "method": "-", "result": "stopped: per-org time cap"})
@@ -887,7 +999,8 @@ def ladder(row, page, br, deadline, log):
             w = win("browser", "", bev, "dated events after the page runs its JavaScript")
             if w["confident"]:
                 return w, tried, unsure
-            unsure.append({**w, "why": "rendered events found by code but not sure"})
+            unsure.append({**w, "why": ("rendered events found, but titles are not real titles: " + "; ".join(w["title_problems"]))
+                           if w["title_problems"] else "rendered events found by code but not sure"})
     return None, tried, unsure
 
 
