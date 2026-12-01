@@ -1,75 +1,103 @@
-read https://www.kmsynagogue.org/: plain 200 page links=67
-read https://www.kmsynagogue.org/sitemap.xml: none 404  links=
-read https://www.kmsynagogue.org/robots.txt: plain 200 robots links=
-read https://quakersdc.org/: plain 200 page links=65
-read https://quakersdc.org/sitemap.xml: plain 200 sitemap links=63
-read https://quakersdc.org/robots.txt: plain 200 robots links=
-read https://drikungdharmasurya.org/: plain 200 page links=55
-read https://drikungdharmasurya.org/sitemap.xml: plain 200 sitemap links=6
-read https://drikungdharmasurya.org/robots.txt: plain 200 robots links=
-read https://quincyinst.org/: plain 200 page links=98
-read https://quincyinst.org/sitemap.xml: plain 200 sitemap links=24
-read https://quincyinst.org/robots.txt: plain 200 robots links=
-read https://globaltaiwan.org/: plain 200 page links=73
-read https://globaltaiwan.org/sitemap.xml: plain 200 sitemap links=12
-read https://globaltaiwan.org/robots.txt: plain 200 robots links=
-read https://gatherdc.org/: plain 200 page links=65
-read https://gatherdc.org/sitemap.xml: plain 200 sitemap links=22
-read https://gatherdc.org/robots.txt: plain 200 robots links=
-quote 1: EXACT
-quote 2: EXACT
-quote 3: EXACT
-quote 4: EXACT
-quote 5: EXACT
-quote 6: EXACT
-quote 7: NOT FOUND (longest shared run 31 of 52 chars)
-quote 8: EXACT
-quote 9: EXACT
-quote 10: EXACT
-quote 11: SAME WORDS (punctuation or case differs)
-quote 12: EXACT
-quote 13: EXACT
-quote 14: EXACT
-quote 15: EXACT
-quote 16: EXACT
-quote 17: EXACT
-quote 18: EXACT
-quote 19: EXACT
-quote 20: EXACT
-quote 21: SAME WORDS (punctuation or case differs)
-quote 22: EXACT
-quote 23: SAME WORDS (punctuation or case differs)
-quote 24: EXACT
-quote 25: EXACT
-quote 26: SAME WORDS (punctuation or case differs)
-quote 27: EXACT
-quote 28: EXACT
-quote 29: EXACT
-quote 30: EXACT
-    fetch https://www.shalomdc.org/ -> 200 blocked=False upcoming=11
-    fetch https://www.shalomdc.org/news-and-events/federation-events/ -> 200 blocked=False upcoming=29
-    fetch https://www.shalomdc.org/get-involved/families-with-children/day-schools/federal-tax-credi -> 200 blocked=False upcoming=1
-    fetch https://www.shalomdc.org/event/wp-mitzvah-meetup -> 200 blocked=False upcoming=3
-    fetch https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration -> 200 blocked=False upcoming=3
-    fetch https://www.shalomdc.org/event/a-hanukkah-party-featuring-michael-winograd-and-the-honorab -> 200 blocked=False upcoming=3
-    fetch https://www.shalomdc.org/event/wp-meetup-cookie-exchange -> 200 blocked=False upcoming=3
-    fetch https://www.shalomdc.org/event/understanding-israel-secure-jewish-and-democratic-applicati -> 200 blocked=False upcoming=4
-    fetch https://www.shalomdc.org/all-events/list?shortcode=9e89917b -> 200 blocked=False upcoming=25
-    fetch https://www.shalomdc.org/all-events/month?shortcode=9e89917b -> 200 blocked=False upcoming=66
-    fetch https://www.shalomdc.org/all-events/today?shortcode=9e89917b -> 200 blocked=False upcoming=6
-    1 ical: calendar link on the page -> 30 upcoming of 30 matched=22
-prove Jewish Federation of Greater Washington: UNSURE none 22 | method works, but the page failed: linked_from_org
-    fetch https://calendar.adasisrael.org/ -> 200 blocked=False upcoming=0
-    fetch https://calendar.adasisrael.org/events/ -> 200 blocked=False upcoming=21
-    fetch https://calendar.adasisrael.org/events/summary -> 200 blocked=False upcoming=21
-    fetch https://calendar.adasisrael.org/events/category/shabbat -> 200 blocked=False upcoming=21
-    fetch https://calendar.adasisrael.org/events/category/learn-engage -> 200 blocked=False upcoming=21
-    fetch https://calendar.adasisrael.org/events/category/daily-minyan -> 200 blocked=False upcoming=21
-    fetch https://calendar.adasisrael.org/events/month -> 200 blocked=False upcoming=69
-    fetch https://calendar.adasisrael.org/events/week -> 200 blocked=False upcoming=81
-    fetch https://calendar.adasisrael.org/events/summary?eventDisplay=past -> 200 blocked=False upcoming=3
-    fetch https://calendar.adasisrael.org/events/summary/page/2 -> 200 blocked=False upcoming=21
-    1 ical: calendar link on the page -> 30 upcoming of 30 matched=27
-prove Adas Israel Congregation: PROVEN ical 27 | 
+read https://www.kmsynagogue.org/about-kms.html: plain 200 page links=35
+read https://www.kmsynagogue.org/upcoming-events1.html: plain 200 page links=50
+read https://www.kmsynagogue.org/community: plain 200 page links=38
+read https://www.kmsynagogue.org/about-the-kemp-mill-community.html: plain 200 page links=36
+read https://www.kmsynagogue.org/chesed--kmsdelivers.html: plain 200 page links=45
+read https://www.kmsynagogue.org/event/women39s-tefilla-group2.html: plain 200 page links=46
+read https://www.kmsynagogue.org/event/friday-night-oneg-at-private-residence1.html: plain 200 page links=46
+read https://www.quakersdc.org/worship: plain 200 page links=58
+read https://www.quakersdc.org/spiritual-development-programs: plain 200 page links=55
+read https://www.quakersdc.org/young-adult-friends: plain 200 page links=52
+read https://www.quakersdc.org/community-life: plain 200 page links=53
+read https://www.quakersdc.org/become-a-volunteer: plain 200 page links=54
+read https://www.quakersdc.org/social-justice: plain 200 page links=63
+read https://www.quakersdc.org/care: plain 200 page links=59
+read https://www.quakersdc.org/committees: plain 200 page links=84
+read https://drikungdharmasurya.org/weekly-schedule/: plain 200 page links=65
+read https://drikungdharmasurya.org/upcoming-events/: plain 200 page links=63
+read https://drikungdharmasurya.org/community-outreach/: plain 200 page links=53
+read https://drikungdharmasurya.org/teachings/: plain 200 page links=156
+read https://quincyinst.org/events/: plain 200 page links=97
+read https://quincyinst.org/event-categories-sitemap.xml: plain 200 sitemap links=9
+read https://globaltaiwan.org/events: plain 200 page links=641
+read https://globaltaiwan.org/public-seminar-series/: plain 200 page links=639
+read https://globaltaiwan.org/cultural-events/: plain 200 page links=105
+read https://globaltaiwan.org/symposium: plain 200 page links=66
+read https://globaltaiwan.org/event_tags-sitemap.xml: plain 200 sitemap links=651
+read https://gatherdc.org/calendar/: plain 200 page links=206
+read https://gatherdc.org/get-involved/: plain 200 page links=50
+read https://gatherdc.org/jewish-learning/: plain 200 page links=47
+read https://gatherdc.org/get-involved/grab-coffee/: plain 200 page links=43
+read https://gatherdc.org/the-hineni-circle/: plain 200 page links=70
+read https://gatherdc.org/get-involved/volunteer-in-dc/: plain 200 page links=75
+read https://gatherdc.org/tribe_events_cat-sitemap.xml: plain 200 sitemap links=5
+read https://gatherdc.org/tribe_organizer-sitemap.xml: plain 200 sitemap links=327
+read https://www.shalomdc.org/news-and-events/federation-events/: plain 200 page links=95
+    fetch https://quakersdc.org/ -> 200 blocked=False upcoming=0
+    fetch https://www.quakersdc.org/worship -> 200 blocked=False upcoming=0
+    fetch https://www.quakersdc.org/spiritual-development-programs -> 200 blocked=False upcoming=0
+    fetch https://www.quakersdc.org/home -> 200 blocked=False upcoming=0
+    fetch https://www.quakersdc.org/children-religious-education -> 200 blocked=False upcoming=0
+    fetch https://www.quakersdc.org/committees -> 200 blocked=False upcoming=0
+    fetch https://www.quakersdc.org/new-dropdown -> 200 blocked=False upcoming=0
+    fetch https://www.quakersdc.org/ministry-and-worship-committee -> 200 blocked=False upcoming=0
+    render https://www.quakersdc.org/worship -> 200 blocked=False upcoming=0 calls=0
+    render https://www.quakersdc.org/spiritual-development-programs -> 200 blocked=False upcoming=0 calls=0
+    render https://www.quakersdc.org/ministry-and-worship-committee -> 200 blocked=False upcoming=0 calls=0
+    1 ical: calendar link on the page -> 179 upcoming of 179 matched=18
+prove Friends Meeting of Washington: PROVEN ical 18 | 
+    fetch https://drikungdharmasurya.org/ -> 200 blocked=False upcoming=0
+    fetch https://drikungdharmasurya.org/upcoming-events/ -> 200 blocked=False upcoming=4
+    fetch https://drikungdharmasurya.org/weekly-schedule -> 200 blocked=False upcoming=0
+    fetch https://drikungdharmasurya.org/childrens-program-the-guiding-philosophy -> 200 blocked=False upcoming=0
+    fetch https://drikungdharmasurya.org/lamp-offerings -> 200 blocked=False upcoming=0
+    fetch https://drikungdharmasurya.org/join-the-tara-stupa-mandala -> 200 blocked=False upcoming=0
+    fetch https://drikungdharmasurya.org/childrens-program-the-guiding-philosophy?preview_id=6328&pr -> 403 blocked=True upcoming=0
+    1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
+    2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
+    3 rss: no events RSS feed in the page head -> no clue on the page
+    4 jsonld: no Event JSON-LD -> no clue on the page
+    5 html: events in the page's own code -> 4 upcoming of 4
+prove Drikung Dharma Surya Center: PROVEN html 2 | 
+    fetch https://quincyinst.org/ -> 200 blocked=False upcoming=3
+    fetch https://quincyinst.org/events/ -> 200 blocked=False upcoming=4
+    fetch https://quincyinst.org/program-areas -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/program-areas/democratizing-foreign-policy -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/program-areas/east-asia -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/program-areas/eurasia -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/program-areas/global-south -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/program-areas/grand-strategy -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/program-areas/middle-east -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/program-areas/democratizing-foreign-policy/research -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/program-areas/democratizing-foreign-policy/experts -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/program-areas/east-asia/research -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/program-areas/east-asia/experts -> 200 blocked=False upcoming=0
+    fetch https://quincyinst.org/research/preventing-and-managing-a-us-china-crisis-a-manual -> 200 blocked=False upcoming=0
+    1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
+    2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
+    3 rss: no events RSS feed in the page head -> no clue on the page
+    4 jsonld: no Event JSON-LD -> no clue on the page
+    5 html: events in the page's own code -> 4 upcoming of 15
+prove Quincy Institute for Responsible Statecraft: PROVEN html 4 | 
+    fetch https://globaltaiwan.org/ -> 200 blocked=False upcoming=1
+    fetch https://globaltaiwan.org/events -> 200 blocked=False upcoming=50
+    fetch https://globaltaiwan.org/cultural-events -> 200 blocked=False upcoming=4
+    fetch https://globaltaiwan.org/events/if-china-seizes-taiwan -> 200 blocked=False upcoming=0
+    fetch https://globaltaiwan.org/2026/11/taiwan-leader-disaster-prevention-management -> 200 blocked=False upcoming=0
+    fetch https://globaltaiwan.org/events/voices-of-the-island -> 200 blocked=False upcoming=4
+    fetch https://globaltaiwan.org/events/from-resilient-island-to-resilience-partner -> 200 blocked=False upcoming=0
+    fetch https://globaltaiwan.org/public-seminar-series -> 200 blocked=False upcoming=46
+    fetch https://globaltaiwan.org/event_categories/2026 -> 200 blocked=False upcoming=1
+    fetch https://globaltaiwan.org/event_categories/public-seminar-series -> 200 blocked=False upcoming=2
+    fetch https://globaltaiwan.org/event_tags/asia-pacific -> 200 blocked=False upcoming=3
+    fetch https://globaltaiwan.org/event_tags/civil-defense -> 200 blocked=False upcoming=0
+    fetch https://globaltaiwan.org/event_tags/disaster-relief -> 200 blocked=False upcoming=0
+    fetch https://globaltaiwan.org/event_tags/resiliency -> 200 blocked=False upcoming=0
+    1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
+    2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
+    3 rss: no events RSS feed in the page head -> no clue on the page
+    4 jsonld: no Event JSON-LD -> no clue on the page
+    5 html: events in the page's own code -> 4 upcoming of 4
+prove Global Taiwan Institute: PROVEN html 2 | 
 needs_eric.csv: 4 group(s) for Eric
-DONE {"id": "2026-11-30-trial3-run1", "mode": "trial", "batches": [], "finished": "2026-12-01T04:03Z", "seconds": 41, "summary": {"trial": {"read": 18, "quotes": 30, "prove": {"UNSURE": 1, "PROVEN": 1}}}}
+DONE {"id": "2026-11-30-trial3-run2", "mode": "trial", "batches": [], "finished": "2026-12-01T04:08Z", "seconds": 91, "summary": {"trial": {"read": 35, "quotes": 0, "prove": {"PROVEN": 1}}}}
