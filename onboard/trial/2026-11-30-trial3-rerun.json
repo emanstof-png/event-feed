@@ -1,0 +1,1556 @@
+{
+ "id": "2026-11-30-trial3-rerun",
+ "started": "2026-12-01T04:17Z",
+ "read": [],
+ "quotes": [],
+ "prove": [
+  {
+   "list": "elite",
+   "row": "trial",
+   "name": "Jewish Federation of Greater Washington [menu page]",
+   "org_url": "https://www.shalomdc.org/",
+   "checked": "2026-11-30 23:17",
+   "verdict": "PROVEN",
+   "method": "jsonld",
+   "feed_url": "",
+   "event_page": "https://www.shalomdc.org/news-and-events/federation-events/",
+   "linked_via": [
+    "homepage",
+    "News & Events",
+    "Federation Events"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/all-events/?ical=1",
+     "result": "30 upcoming of 30",
+     "note": "feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "matched_page": 2
+    },
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "result": "30 upcoming of 30",
+     "note": "feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "matched_page": 2
+    },
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/all-events/photo/?shortcode=9e89917b&ical=1",
+     "result": "30 upcoming of 30",
+     "note": "feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "matched_page": 2
+    },
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/all-events/photo/?shortcode=9e89917b&outlook-ical=1#038;ical=1",
+     "result": "30 upcoming of 30",
+     "note": "feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "matched_page": 2
+    },
+    {
+     "step": 2,
+     "method": "api",
+     "clue": "WordPress Events Calendar",
+     "tried": "https://www.shalomdc.org/wp-json/tribe/events/v1/events?per_page=50&start_date={start}",
+     "result": "49 upcoming of 49",
+     "note": "feed holds events not on the page: 2 of 49 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "matched_page": 2
+    },
+    {
+     "step": 3,
+     "method": "rss",
+     "clue": "no events RSS feed in the page head",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 4,
+     "method": "jsonld",
+     "clue": "schema.org Event blocks",
+     "tried": "https://www.shalomdc.org/news-and-events/federation-events/",
+     "result": "14 upcoming of 17",
+     "note": ""
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "time": "11:00",
+     "title": "WP Mitzvah Meetup",
+     "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "19:00",
+     "title": "Women&#8217;s Philanthropy Chanukah Celebration",
+     "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "18:30",
+     "title": "A Hanukkah Party featuring Michael Winograd and The Honorable Mentshn",
+     "link": "https://www.shalomdc.org/event/a-hanukkah-party-featuring-michael-winograd-and-the-honorable-mentshn/"
+    }
+   ],
+   "upcoming": 14,
+   "thin": false,
+   "why": "",
+   "candidates": [
+    {
+     "method": "ical",
+     "feed_url": "https://www.shalomdc.org/all-events/?ical=1",
+     "why": "feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-01",
+       "time": "11:00",
+       "title": "WP Mitzvah Meetup",
+       "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "19:00",
+       "title": "Women's Philanthropy Chanukah Celebration",
+       "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+      }
+     ]
+    },
+    {
+     "method": "ical",
+     "feed_url": "https://www.shalomdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "why": "feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-01",
+       "time": "11:00",
+       "title": "WP Mitzvah Meetup",
+       "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "19:00",
+       "title": "Women's Philanthropy Chanukah Celebration",
+       "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+      }
+     ]
+    },
+    {
+     "method": "ical",
+     "feed_url": "https://www.shalomdc.org/all-events/photo/?shortcode=9e89917b&ical=1",
+     "why": "feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-01",
+       "time": "11:00",
+       "title": "WP Mitzvah Meetup",
+       "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "19:00",
+       "title": "Women's Philanthropy Chanukah Celebration",
+       "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+      }
+     ]
+    }
+   ],
+   "pages_checked": [
+    {
+     "url": "https://www.shalomdc.org/news-and-events/federation-events/",
+     "via": "homepage > News & Events > Federation Events",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 29,
+     "rendered": false
+    }
+   ],
+   "clue": "schema.org Event blocks in the page code",
+   "seconds": 6.5
+  },
+  {
+   "list": "elite",
+   "row": "trial",
+   "name": "Jewish Federation of Greater Washington [section feed]",
+   "org_url": "https://www.shalomdc.org/",
+   "checked": "2026-11-30 23:17",
+   "verdict": "PROVEN",
+   "method": "ical",
+   "feed_url": "https://www.shalomdc.org/all-events/category/fed-events/?ical=1",
+   "event_page": "https://www.shalomdc.org/all-events/category/fed-events/",
+   "linked_via": [
+    "sitemap",
+    "event categories",
+    "fed-events"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/all-events/?ical=1",
+     "result": "30 upcoming of 30",
+     "note": "feed holds events not on the page: 3 of 30 feed events up to 2027-01-21 appear on it (a shared or all-groups feed?)",
+     "matched_page": 3
+    },
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/all-events/category/fed-events/?ical=1",
+     "result": "17 upcoming of 17",
+     "note": "",
+     "matched_page": 16
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "time": "11:00",
+     "title": "WP Mitzvah Meetup",
+     "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "13:00",
+     "title": "Jewish Community Foundation Trustees Meeting",
+     "link": "https://www.shalomdc.org/event/jewish-community-foundation-trustees-meeting-12-2026/"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "19:00",
+     "title": "Women's Philanthropy Chanukah Celebration",
+     "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+    }
+   ],
+   "upcoming": 16,
+   "thin": false,
+   "why": "",
+   "candidates": [
+    {
+     "method": "ical",
+     "feed_url": "https://www.shalomdc.org/all-events/?ical=1",
+     "why": "feed holds events not on the page: 3 of 30 feed events up to 2027-01-21 appear on it (a shared or all-groups feed?)",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-01",
+       "time": "11:00",
+       "title": "WP Mitzvah Meetup",
+       "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+      },
+      {
+       "date": "2026-12-02",
+       "time": "13:00",
+       "title": "Jewish Community Foundation Trustees Meeting",
+       "link": "https://www.shalomdc.org/event/jewish-community-foundation-trustees-meeting-12-2026/"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "19:00",
+       "title": "Women's Philanthropy Chanukah Celebration",
+       "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+      }
+     ]
+    }
+   ],
+   "pages_checked": [
+    {
+     "url": "https://www.shalomdc.org/all-events/category/fed-events/",
+     "via": "sitemap > event categories > fed-events",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 25,
+     "rendered": false
+    }
+   ],
+   "clue": "calendar link on the page",
+   "seconds": 1.4
+  },
+  {
+   "list": "jewish",
+   "row": "trial",
+   "name": "Next Gen (Jewish Federation of Greater Washington)",
+   "org_url": "https://www.shalomdc.org/",
+   "checked": "2026-11-30 23:17",
+   "verdict": "PROVEN",
+   "method": "ical",
+   "feed_url": "https://www.shalomdc.org/all-events/category/fed-events/nextgen/?ical=1",
+   "event_page": "https://www.shalomdc.org/all-events/category/fed-events/nextgen/",
+   "linked_via": [
+    "sitemap",
+    "event categories",
+    "fed-events/nextgen"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/all-events/?ical=1",
+     "result": "30 upcoming of 30",
+     "note": "feed holds events not on the page: 1 of 30 feed events up to 2026-12-24 appear on it (a shared or all-groups feed?)",
+     "matched_page": 1
+    },
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/all-events/category/fed-events/nextgen/?ical=1",
+     "result": "1 upcoming of 1",
+     "note": "",
+     "matched_page": 1
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-24",
+     "time": "21:00",
+     "title": "Bagel Ball 2026",
+     "link": "https://www.shalomdc.org/event/bagel-ball-2026/"
+    }
+   ],
+   "upcoming": 1,
+   "thin": true,
+   "why": "",
+   "candidates": [
+    {
+     "method": "ical",
+     "feed_url": "https://www.shalomdc.org/all-events/?ical=1",
+     "why": "feed holds events not on the page: 1 of 30 feed events up to 2026-12-24 appear on it (a shared or all-groups feed?)",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-02",
+       "time": "13:00",
+       "title": "Jewish Community Foundation Trustees Meeting",
+       "link": "https://www.shalomdc.org/event/jewish-community-foundation-trustees-meeting-12-2026/"
+      }
+     ]
+    }
+   ],
+   "pages_checked": [
+    {
+     "url": "https://www.shalomdc.org/all-events/category/fed-events/nextgen/",
+     "via": "sitemap > event categories > fed-events/nextgen",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 3,
+     "rendered": false
+    }
+   ],
+   "clue": "calendar link on the page",
+   "seconds": 11.2
+  },
+  {
+   "list": "jewish",
+   "row": "trial",
+   "name": "Adas Israel Congregation",
+   "org_url": "https://www.adasisrael.org/",
+   "checked": "2026-11-30 23:17",
+   "verdict": "PROVEN",
+   "method": "ical",
+   "feed_url": "https://calendar.adasisrael.org/events/?ical=1",
+   "event_page": "https://calendar.adasisrael.org/events/",
+   "linked_via": [
+    "homepage",
+    "Pray",
+    "Daily Minyan Schedule (redirect)"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://calendar.adasisrael.org/events/?ical=1",
+     "result": "30 upcoming of 30",
+     "note": "",
+     "matched_page": 21
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "time": "07:30",
+     "title": "Morning Minyan",
+     "link": "https://calendar.adasisrael.org/event/morning-minyan-1020/"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "10:00",
+     "title": "Senior Lunch",
+     "link": "https://calendar.adasisrael.org/event/senior-lunch-704/"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "18:00",
+     "title": "Evening Minyan",
+     "link": "https://calendar.adasisrael.org/event/evening-minyan-855/"
+    }
+   ],
+   "upcoming": 21,
+   "thin": false,
+   "why": "",
+   "candidates": [],
+   "pages_checked": [
+    {
+     "url": "https://calendar.adasisrael.org/events/",
+     "via": "homepage > Pray > Daily Minyan Schedule (redirect)",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 21,
+     "rendered": false
+    }
+   ],
+   "clue": "calendar link on the page",
+   "seconds": 1.2
+  },
+  {
+   "list": "meditation",
+   "row": "trial",
+   "name": "Friends Meeting of Washington",
+   "org_url": "https://www.quakersdc.org/",
+   "checked": "2026-11-30 23:18",
+   "verdict": "PROVEN",
+   "method": "xhr",
+   "feed_url": "https://clients6.google.com/calendar/v3/calendars/c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com/events?calendarId=c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com&singleEvents=true&eventTypes=default&eventTypes=focusTime&eventTypes=outOfOffice&timeZone=America%2FNew_York&maxAttendees=1&maxResults=250&sanitizeHtml=true&timeMin=2026-12-30T00%3A00%3A00%2B18%3A00&timeMax=2027-01-20T00%3A00%3A00-18%3A00&key=AIzaSyDOtGM5jr8bNp1utVpG2_gSRH03RNGBkI8&%24unique=gc456",
+   "event_page": "https://www.quakersdc.org/",
+   "linked_via": [
+    "homepage",
+    "Calendar (#calendar)"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://calendar.google.com/calendar/ical/c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com/public/basic.ics",
+     "result": "179 upcoming of 179",
+     "note": "feed holds events not on the page: 3 of 38 feed events up to 2026-12-16 appear on it (a shared or all-groups feed?)",
+     "matched_page": 18
+    },
+    {
+     "step": 2,
+     "method": "api",
+     "clue": "Squarespace",
+     "tried": "https://www.quakersdc.org/?format=json",
+     "result": "0 upcoming of 0",
+     "note": ""
+    },
+    {
+     "step": 3,
+     "method": "rss",
+     "clue": "no events RSS feed in the page head",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 4,
+     "method": "jsonld",
+     "clue": "no Event JSON-LD",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 5,
+     "method": "html",
+     "clue": "events in the page's own code",
+     "tried": "https://www.quakersdc.org/",
+     "result": "0 upcoming of 4",
+     "note": ""
+    },
+    {
+     "step": 6,
+     "method": "xhr",
+     "clue": "data request the page makes",
+     "tried": "https://clients6.google.com/calendar/v3/calendars/c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com/events?calendarId=c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com&singleEvents=true&eventTypes=default&eventTypes=focusTime&eventTypes=outOfOffice&timeZone=America%2FNew_York&maxAttendees=1&maxResults=250&sanitizeHtml=true&timeMin={start}T00%3A00%3A00%2B18%3A00&timeMax=2026-12-30T00%3A00%3A00-18%3A00&key=AIzaSyDOtGM5jr8bNp1utVpG2_gSRH03RNGBkI8&%24unique=gc456",
+     "result": "65 upcoming of 69",
+     "note": "feed holds events not on the page: 3 of 38 feed events up to 2026-12-16 appear on it (a shared or all-groups feed?)",
+     "matched_page": 6
+    },
+    {
+     "step": 6,
+     "method": "xhr",
+     "clue": "data request the page makes",
+     "tried": "https://clients6.google.com/calendar/v3/calendars/c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com/events?calendarId=c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com&singleEvents=true&eventTypes=default&eventTypes=focusTime&eventTypes=outOfOffice&timeZone=America%2FNew_York&maxAttendees=1&maxResults=250&sanitizeHtml=true&timeMin=2026-12-30T00%3A00%3A00%2B18%3A00&timeMax=2027-01-20T00%3A00%3A00-18%3A00&key=AIzaSyDOtGM5jr8bNp1utVpG2_gSRH03RNGBkI8&%24unique=gc456",
+     "result": "42 upcoming of 42",
+     "note": "",
+     "matched_page": 5
+    }
+   ],
+   "samples": [
+    {
+     "date": "2027-01-03",
+     "time": "",
+     "title": "Worship",
+     "link": ""
+    },
+    {
+     "date": "2027-01-10",
+     "time": "",
+     "title": "Worship",
+     "link": ""
+    },
+    {
+     "date": "2027-01-10",
+     "time": "",
+     "title": "Meeting for Business",
+     "link": ""
+    }
+   ],
+   "upcoming": 5,
+   "thin": false,
+   "why": "",
+   "candidates": [
+    {
+     "method": "ical",
+     "feed_url": "https://calendar.google.com/calendar/ical/c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com/public/basic.ics",
+     "why": "feed holds events not on the page: 3 of 38 feed events up to 2026-12-16 appear on it (a shared or all-groups feed?)",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-06",
+       "time": "09:00",
+       "title": "Worship",
+       "link": "https://us02web.zoom.us/j/89095987875?pwd=R1B0V2N2N1ZMSVlpZHNKSlVQbTJRZz09"
+      },
+      {
+       "date": "2026-12-13",
+       "time": "12:15",
+       "title": "Meeting for Business",
+       "link": "https://us02web.zoom.us/j/979505413?pwd=bGpvZlc0SmV5WXhwczBvcUVncitQdz09"
+      },
+      {
+       "date": "2026-12-13",
+       "time": "09:00",
+       "title": "Worship",
+       "link": "https://us02web.zoom.us/j/89095987875?pwd=R1B0V2N2N1ZMSVlpZHNKSlVQbTJRZz09"
+      }
+     ]
+    },
+    {
+     "method": "xhr",
+     "feed_url": "https://clients6.google.com/calendar/v3/calendars/c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com/events?calendarId=c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com&singleEvents=true&eventTypes=default&eventTypes=focusTime&eventTypes=outOfOffice&timeZone=America%2FNew_York&maxAttendees=1&maxResults=250&sanitizeHtml=true&timeMin={start}T00%3A00%3A00%2B18%3A00&timeMax=2026-12-30T00%3A00%3A00-18%3A00&key=AIzaSyDOtGM5jr8bNp1utVpG2_gSRH03RNGBkI8&%24unique=gc456",
+     "why": "feed holds events not on the page: 3 of 38 feed events up to 2026-12-16 appear on it (a shared or all-groups feed?)",
+     "clue": "data request the page makes",
+     "samples": [
+      {
+       "date": "2026-12-06",
+       "time": "",
+       "title": "Worship",
+       "link": ""
+      },
+      {
+       "date": "2026-12-13",
+       "time": "",
+       "title": "Worship",
+       "link": ""
+      },
+      {
+       "date": "2026-12-13",
+       "time": "",
+       "title": "Meeting for Business",
+       "link": ""
+      }
+     ]
+    }
+   ],
+   "pages_checked": [
+    {
+     "url": "https://www.quakersdc.org/",
+     "via": "homepage > Calendar (#calendar)",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 28,
+     "rendered": true
+    }
+   ],
+   "clue": "data request the page makes",
+   "seconds": 20.7
+  },
+  {
+   "list": "meditation",
+   "row": "trial",
+   "name": "Drikung Dharma Surya Center",
+   "org_url": "https://drikungdharmasurya.org/",
+   "checked": "2026-11-30 23:18",
+   "verdict": "PROVEN",
+   "method": "html",
+   "feed_url": "",
+   "event_page": "https://drikungdharmasurya.org/upcoming-events/",
+   "linked_via": [
+    "homepage",
+    "Events",
+    "Upcoming Events"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "no .ics, webcal, Google Calendar embed or events-calendar plugin",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 2,
+     "method": "api",
+     "clue": "no WordPress Events Calendar, Localist, LiveWhale or Squarespace signs",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 3,
+     "method": "rss",
+     "clue": "no events RSS feed in the page head",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 4,
+     "method": "jsonld",
+     "clue": "no Event JSON-LD",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 5,
+     "method": "html",
+     "clue": "events in the page's own code",
+     "tried": "https://drikungdharmasurya.org/upcoming-events/",
+     "result": "4 upcoming of 4",
+     "note": ""
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-18",
+     "time": "19:00",
+     "title": "GURU RINPOCHE Transmission & Teachings",
+     "link": ""
+    }
+   ],
+   "upcoming": 1,
+   "thin": true,
+   "why": "",
+   "candidates": [],
+   "pages_checked": [
+    {
+     "url": "https://drikungdharmasurya.org/upcoming-events/",
+     "via": "homepage > Events > Upcoming Events",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 4,
+     "rendered": false
+    }
+   ],
+   "clue": "dated events in the raw page text",
+   "seconds": 0.3
+  },
+  {
+   "list": "thinktanks",
+   "row": "trial",
+   "name": "Quincy Institute for Responsible Statecraft",
+   "org_url": "https://quincyinst.org/",
+   "checked": "2026-11-30 23:18",
+   "verdict": "UNSURE",
+   "method": "none",
+   "feed_url": "",
+   "event_page": "https://quincyinst.org/events/",
+   "linked_via": [
+    "homepage",
+    "Events & Webinars"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "no .ics, webcal, Google Calendar embed or events-calendar plugin",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 2,
+     "method": "api",
+     "clue": "no WordPress Events Calendar, Localist, LiveWhale or Squarespace signs",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 3,
+     "method": "rss",
+     "clue": "no events RSS feed in the page head",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 4,
+     "method": "jsonld",
+     "clue": "no Event JSON-LD",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 5,
+     "method": "html",
+     "clue": "events in the page's own code",
+     "tried": "https://quincyinst.org/events/",
+     "result": "4 upcoming of 15",
+     "note": ""
+    },
+    {
+     "step": 6,
+     "method": "xhr",
+     "clue": "the page made no data request with dates",
+     "tried": "https://quincyinst.org/events/",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 7,
+     "method": "recurring",
+     "clue": "no schedule sentence",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 8,
+     "method": "browser",
+     "clue": "events after a browser load",
+     "tried": "https://quincyinst.org/events/",
+     "result": "4 upcoming of 15",
+     "note": ""
+    }
+   ],
+   "samples": [],
+   "upcoming": 0,
+   "thin": false,
+   "why": "page events found, but titles are not real titles: title is a category label linking to a category page (\"In-Person Conversation\"); title is a category label linking to a category page (\"Book Talk\"); title is a category label linking to a category page (\"Book Talk\")",
+   "candidates": [
+    {
+     "method": "html",
+     "feed_url": "",
+     "why": "page events found, but titles are not real titles: title is a category label linking to a category page (\"In-Person Conversation\"); title is a category label linking to a category page (\"Book Talk\"); title is a category label linking to a category page (\"Book Talk\")",
+     "clue": "dated events in the raw page text",
+     "samples": [
+      {
+       "date": "2026-11-30",
+       "time": "11:00",
+       "title": "Livestreamed Conference",
+       "link": "https://quincyinst.org/events/categories/livestreamed-conference/"
+      },
+      {
+       "date": "2026-12-02",
+       "time": "14:00",
+       "title": "In-Person Conversation",
+       "link": "https://quincyinst.org/events/categories/in-person-conversation/"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "15:00",
+       "title": "Book Talk",
+       "link": "https://quincyinst.org/events/categories/book-talk/"
+      }
+     ]
+    },
+    {
+     "method": "browser",
+     "feed_url": "",
+     "why": "rendered events found, but titles are not real titles: title is a category label linking to a category page (\"In-Person Conversation\"); title is a category label linking to a category page (\"Book Talk\"); title is a category label linking to a category page (\"Book Talk\")",
+     "clue": "dated events after the page runs its JavaScript",
+     "samples": [
+      {
+       "date": "2026-11-30",
+       "time": "11:00",
+       "title": "Livestreamed Conference",
+       "link": "https://quincyinst.org/events/categories/livestreamed-conference/"
+      },
+      {
+       "date": "2026-12-02",
+       "time": "14:00",
+       "title": "In-Person Conversation",
+       "link": "https://quincyinst.org/events/categories/in-person-conversation/"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "15:00",
+       "title": "Book Talk",
+       "link": "https://quincyinst.org/events/categories/book-talk/"
+      }
+     ]
+    }
+   ],
+   "pages_checked": [
+    {
+     "url": "https://quincyinst.org/events/",
+     "via": "homepage > Events & Webinars",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 4,
+     "rendered": false
+    }
+   ],
+   "seconds": 10.5
+  },
+  {
+   "list": "thinktanks",
+   "row": "trial",
+   "name": "Global Taiwan Institute",
+   "org_url": "https://globaltaiwan.org/",
+   "checked": "2026-11-30 23:18",
+   "verdict": "PROVEN",
+   "method": "rss",
+   "feed_url": "https://globaltaiwan.org/events/feed/",
+   "event_page": "https://globaltaiwan.org/events/",
+   "linked_via": [
+    "homepage",
+    "Events"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "no .ics, webcal, Google Calendar embed or events-calendar plugin",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 2,
+     "method": "api",
+     "clue": "no WordPress Events Calendar, Localist, LiveWhale or Squarespace signs",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 3,
+     "method": "rss",
+     "clue": "events feed in the page head",
+     "tried": "https://globaltaiwan.org/events/feed/",
+     "result": "1 upcoming of 10",
+     "note": "",
+     "matched_page": 1
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-03",
+     "time": "10:00",
+     "title": "December 3: Voices of the Island: How Taiwan’s Indigenous Communities Preserve Cultural Heritage",
+     "link": "https://globaltaiwan.org/events/voices-of-the-island/"
+    }
+   ],
+   "upcoming": 1,
+   "thin": true,
+   "why": "",
+   "candidates": [],
+   "pages_checked": [
+    {
+     "url": "https://globaltaiwan.org/events/",
+     "via": "homepage > Events",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 50,
+     "rendered": false
+    }
+   ],
+   "clue": "events feed in the page head",
+   "seconds": 2.5
+  },
+  {
+   "list": "jewish",
+   "row": "trial",
+   "name": "GatherDC",
+   "org_url": "https://gatherdc.org/",
+   "checked": "2026-11-30 23:18",
+   "verdict": "PROVEN",
+   "method": "ical",
+   "feed_url": "https://gatherdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "event_page": "https://gatherdc.org/calendar/",
+   "linked_via": [
+    "homepage",
+    "Calendar"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://gatherdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "result": "30 upcoming of 30",
+     "note": "",
+     "matched_page": 20
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "time": "07:30",
+     "title": "Bagels and Business with Bender JCC",
+     "link": "https://gatherdc.org/event/bagels-and-business-with-bender-jcc/"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "15:00",
+     "title": "Connecting the Dots with the Jews of Color Initiative",
+     "link": "https://gatherdc.org/event/connecting-the-dots-with-the-jews-of-color-initiative/"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "18:30",
+     "title": "Art, Resilience & Connection: A Paint-and-Sip Experience with Friends of the IDF",
+     "link": "https://gatherdc.org/event/art-resilience-connection-a-paint-and-sip-experience-with-friends-of-the-idf/"
+    }
+   ],
+   "upcoming": 20,
+   "thin": false,
+   "why": "",
+   "candidates": [],
+   "pages_checked": [
+    {
+     "url": "https://gatherdc.org/calendar/",
+     "via": "homepage > Calendar",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 51,
+     "rendered": false
+    }
+   ],
+   "clue": "calendar link on the page",
+   "seconds": 1.5
+  },
+  {
+   "list": "jewish",
+   "row": "trial",
+   "name": "REGRESSION GatherDC",
+   "org_url": "https://gatherdc.org/calendar/",
+   "checked": "2026-11-30 23:18",
+   "verdict": "PROVEN",
+   "method": "ical",
+   "feed_url": "https://gatherdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+   "event_page": "https://gatherdc.org/calendar/",
+   "linked_via": [
+    "homepage",
+    "Calendar"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://gatherdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "result": "30 upcoming of 30",
+     "note": "",
+     "matched_page": 20
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "time": "07:30",
+     "title": "Bagels and Business with Bender JCC",
+     "link": "https://gatherdc.org/event/bagels-and-business-with-bender-jcc/"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "15:00",
+     "title": "Connecting the Dots with the Jews of Color Initiative",
+     "link": "https://gatherdc.org/event/connecting-the-dots-with-the-jews-of-color-initiative/"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "18:30",
+     "title": "Art, Resilience & Connection: A Paint-and-Sip Experience with Friends of the IDF",
+     "link": "https://gatherdc.org/event/art-resilience-connection-a-paint-and-sip-experience-with-friends-of-the-idf/"
+    }
+   ],
+   "upcoming": 20,
+   "thin": false,
+   "why": "",
+   "candidates": [],
+   "pages_checked": [
+    {
+     "url": "https://gatherdc.org/",
+     "via": "homepage",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gatherdc.org/calendar/",
+     "via": "homepage > Calendar",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 51,
+     "rendered": false
+    },
+    {
+     "url": "https://gatherdc.org/jewish-learning/",
+     "via": "homepage > Jewish Learning",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gatherdc.org/get-involved/shabbat/",
+     "via": "homepage > Shabbat Guide",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gatherdc.org/get-involved/submit-event/",
+     "via": "homepage > Submit Event",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gatherdc.org/get-involved/listing-policy/",
+     "via": "homepage > Event Listing Policy",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gatherdc.org/get-involved/listing-policy/",
+     "via": "homepage > Submit Event > Event Listing Policy",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    }
+   ],
+   "clue": "calendar link on the page",
+   "seconds": 4.6
+  },
+  {
+   "list": "meditation",
+   "row": "trial",
+   "name": "REGRESSION Thistle Meditation",
+   "org_url": "https://www.thistlemeditation.com/",
+   "checked": "2026-11-30 23:18",
+   "verdict": "UNSURE",
+   "method": "none",
+   "feed_url": "",
+   "event_page": "https://www.thistlemeditation.com/",
+   "linked_via": [
+    "homepage"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": false,
+    "a_list": false
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "no .ics, webcal, Google Calendar embed or events-calendar plugin",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 2,
+     "method": "api",
+     "clue": "no WordPress Events Calendar, Localist, LiveWhale or Squarespace signs",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 3,
+     "method": "rss",
+     "clue": "no events RSS feed in the page head",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 4,
+     "method": "jsonld",
+     "clue": "no Event JSON-LD",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 5,
+     "method": "html",
+     "clue": "no dated events in the raw page",
+     "tried": "https://www.thistlemeditation.com/",
+     "result": "0 upcoming of 0",
+     "note": ""
+    },
+    {
+     "step": 6,
+     "method": "xhr",
+     "clue": "the page made no data request with dates",
+     "tried": "https://www.thistlemeditation.com/",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 7,
+     "method": "recurring",
+     "clue": "schedule sentence: \"Wednesday morning, in Falls Church 10:30am - 11:30 am Mary Riley Styles Library Online\"",
+     "tried": "weekly; wed; 10:30",
+     "result": "rule found: weekly; wed; 10:30",
+     "note": ""
+    },
+    {
+     "step": 8,
+     "method": "browser",
+     "clue": "events after a browser load",
+     "tried": "https://www.thistlemeditation.com/",
+     "result": "0 upcoming of 0",
+     "note": ""
+    }
+   ],
+   "samples": [],
+   "upcoming": 0,
+   "thin": false,
+   "why": "recurring rules always get a Haiku check that the quote is a real standing schedule",
+   "candidates": [
+    {
+     "method": "recurring",
+     "feed_url": "weekly; wed; 10:30",
+     "why": "recurring rules always get a Haiku check that the quote is a real standing schedule",
+     "clue": "\"Wednesday morning, in Falls Church 10:30am - 11:30 am Mary Riley Styles Library Online\"",
+     "samples": []
+    }
+   ],
+   "pages_checked": [
+    {
+     "url": "https://www.thistlemeditation.com/",
+     "via": "homepage",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": true
+    }
+   ],
+   "seconds": 16.2
+  },
+  {
+   "list": "thinktanks",
+   "row": "trial",
+   "name": "REGRESSION CSIS",
+   "org_url": "https://www.csis.org/events",
+   "checked": "2026-11-30 23:18",
+   "verdict": "PROVEN",
+   "method": "html",
+   "feed_url": "",
+   "event_page": "https://www.csis.org/events",
+   "linked_via": [
+    "homepage",
+    "Events"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "no .ics, webcal, Google Calendar embed or events-calendar plugin",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 2,
+     "method": "api",
+     "clue": "no WordPress Events Calendar, Localist, LiveWhale or Squarespace signs",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 3,
+     "method": "rss",
+     "clue": "no events RSS feed in the page head",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 4,
+     "method": "jsonld",
+     "clue": "no Event JSON-LD",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 5,
+     "method": "html",
+     "clue": "events in the page's own code",
+     "tried": "https://www.csis.org/events",
+     "result": "10 upcoming of 16",
+     "note": ""
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-11-30",
+     "time": "14:30",
+     "title": "All About the Base | The Right to Repair: Rethinking Data Rights in Defense",
+     "link": "https://www.csis.org/events/all-about-base-right-repair-rethinking-data-rights-defense"
+    },
+    {
+     "date": "2026-11-30",
+     "time": "10:00",
+     "title": "Unmanned Systems, U.S. Drone Investment, and Lessons from Ukraine",
+     "link": "https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "14:00",
+     "title": "The Future of Technology and Human Rights",
+     "link": "https://www.csis.org/events/future-technology-and-human-rights"
+    }
+   ],
+   "upcoming": 10,
+   "thin": false,
+   "why": "",
+   "candidates": [],
+   "pages_checked": [
+    {
+     "url": "https://www.csis.org/",
+     "via": "homepage",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 7,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/events",
+     "via": "homepage > Events",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 10,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/programs",
+     "via": "homepage > Programs",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/about/membership-groups-and-special-events",
+     "via": "homepage > Membership Groups",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/programs/hess-center-new-frontiers",
+     "via": "homepage > Hess Center for New Frontiers",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine",
+     "via": "homepage > /events/unmanned-systems-us-drone-investment-and-lessons-ukraine",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 3,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/events/all-about-base-right-repair-rethinking-data-rights-defense",
+     "via": "homepage > /events/all-about-base-right-repair-rethinking-data-rights-defense",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 2,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/programs/center-industrial-base",
+     "via": "homepage > Center for the Industrial Base",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 3,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/events/future-technology-and-human-rights",
+     "via": "homepage > Programs > /events/future-technology-and-human-rights",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 4,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/programs/human-rights-initiative",
+     "via": "homepage > Programs > Human Rights Initiative",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 1,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/events/director-erica-schwartzs-vision-cdc",
+     "via": "homepage > Programs > /events/director-erica-schwartzs-vision-cdc",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 3,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/programs/global-health-policy-center/csis-bipartisan-alliance-global-health-security",
+     "via": "homepage > Membership Groups > The CSIS Bipartisan Alliance for Global Health Security",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 2,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/programs/aerospace-security-project",
+     "via": "homepage > Membership Groups > Aerospace Security Project",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://www.csis.org/programs/arleigh-burke-chair-strategy",
+     "via": "homepage > Membership Groups > Arleigh A. Burke Chair in Strategy",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 1,
+     "rendered": false
+    }
+   ],
+   "clue": "dated events in the raw page text",
+   "seconds": 10.3
+  },
+  {
+   "list": "main",
+   "row": "trial",
+   "name": "REGRESSION Game Kastle (College Park)",
+   "org_url": "https://gamekastle.com/pages/college-park-md-event-calendar",
+   "checked": "2026-11-30 23:19",
+   "verdict": "UNSURE",
+   "method": "none",
+   "feed_url": "",
+   "event_page": "https://gamekastle.com/pages/college-park-md-event-calendar",
+   "linked_via": [
+    "given address"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": false,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://calendar.google.com/calendar/ical/800f6bde859b0593ad025d88a9aee4e33487a4840eeb918ee6b0ee1034bc8279%40group.calendar.google.com/public/basic.ics",
+     "result": "309 upcoming of 309",
+     "note": "",
+     "matched_page": 60
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "time": "18:30",
+     "title": "Tuesday Night TTRPGs Land of Eem (RPG)",
+     "link": "https://warhorn.net/events/TTRPG-OP-at-game-kastle-college-park/schedule/sessions/e0065964-a3e5-4760-adfc-271c4ea480e8"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "18:30",
+     "title": "Flesh & Blood Armory - Silver Age (TCG)",
+     "link": "https://discord.gg/game-kastle-college-park-688059073920499727"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "19:00",
+     "title": "Riftbound Nexus Nights (TCG)",
+     "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
+    }
+   ],
+   "upcoming": 60,
+   "thin": false,
+   "why": "method works, but the page failed: linked_from_org",
+   "candidates": [
+    {
+     "method": "ical",
+     "feed_url": "https://calendar.google.com/calendar/ical/800f6bde859b0593ad025d88a9aee4e33487a4840eeb918ee6b0ee1034bc8279%40group.calendar.google.com/public/basic.ics",
+     "why": "method works, but the page failed: linked_from_org",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-01",
+       "time": "18:30",
+       "title": "Tuesday Night TTRPGs Land of Eem (RPG)",
+       "link": "https://warhorn.net/events/TTRPG-OP-at-game-kastle-college-park/schedule/sessions/e0065964-a3e5-4760-adfc-271c4ea480e8"
+      },
+      {
+       "date": "2026-12-01",
+       "time": "18:30",
+       "title": "Flesh & Blood Armory - Silver Age (TCG)",
+       "link": "https://discord.gg/game-kastle-college-park-688059073920499727"
+      },
+      {
+       "date": "2026-12-01",
+       "time": "19:00",
+       "title": "Riftbound Nexus Nights (TCG)",
+       "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
+      }
+     ]
+    }
+   ],
+   "pages_checked": [
+    {
+     "url": "https://gamekastle.com/",
+     "via": "homepage",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gamekastle.com/pages/college-park-md-event-calendar",
+     "via": "given address",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 3,
+     "rendered": true
+    },
+    {
+     "url": "https://gamekastle.com/pages/event-calendar",
+     "via": "homepage > Event Calendar",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gamekastle.com/pages/locations",
+     "via": "homepage > HOST OR SIGN UP FOR CLASSES",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gamekastle.com/pages/college-park-md-event-submission",
+     "via": "given address > Event Request",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    }
+   ],
+   "clue": "calendar link on the page",
+   "seconds": 20.0
+  }
+ ],
+ "seconds": 107
+}

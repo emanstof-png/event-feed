@@ -1,103 +1,115 @@
-read https://www.kmsynagogue.org/about-kms.html: plain 200 page links=35
-read https://www.kmsynagogue.org/upcoming-events1.html: plain 200 page links=50
-read https://www.kmsynagogue.org/community: plain 200 page links=38
-read https://www.kmsynagogue.org/about-the-kemp-mill-community.html: plain 200 page links=36
-read https://www.kmsynagogue.org/chesed--kmsdelivers.html: plain 200 page links=45
-read https://www.kmsynagogue.org/event/women39s-tefilla-group2.html: plain 200 page links=46
-read https://www.kmsynagogue.org/event/friday-night-oneg-at-private-residence1.html: plain 200 page links=46
-read https://www.quakersdc.org/worship: plain 200 page links=58
-read https://www.quakersdc.org/spiritual-development-programs: plain 200 page links=55
-read https://www.quakersdc.org/young-adult-friends: plain 200 page links=52
-read https://www.quakersdc.org/community-life: plain 200 page links=53
-read https://www.quakersdc.org/become-a-volunteer: plain 200 page links=54
-read https://www.quakersdc.org/social-justice: plain 200 page links=63
-read https://www.quakersdc.org/care: plain 200 page links=59
-read https://www.quakersdc.org/committees: plain 200 page links=84
-read https://drikungdharmasurya.org/weekly-schedule/: plain 200 page links=65
-read https://drikungdharmasurya.org/upcoming-events/: plain 200 page links=63
-read https://drikungdharmasurya.org/community-outreach/: plain 200 page links=53
-read https://drikungdharmasurya.org/teachings/: plain 200 page links=156
-read https://quincyinst.org/events/: plain 200 page links=97
-read https://quincyinst.org/event-categories-sitemap.xml: plain 200 sitemap links=9
-read https://globaltaiwan.org/events: plain 200 page links=641
-read https://globaltaiwan.org/public-seminar-series/: plain 200 page links=639
-read https://globaltaiwan.org/cultural-events/: plain 200 page links=105
-read https://globaltaiwan.org/symposium: plain 200 page links=66
-read https://globaltaiwan.org/event_tags-sitemap.xml: plain 200 sitemap links=651
-read https://gatherdc.org/calendar/: plain 200 page links=206
-read https://gatherdc.org/get-involved/: plain 200 page links=50
-read https://gatherdc.org/jewish-learning/: plain 200 page links=47
-read https://gatherdc.org/get-involved/grab-coffee/: plain 200 page links=43
-read https://gatherdc.org/the-hineni-circle/: plain 200 page links=70
-read https://gatherdc.org/get-involved/volunteer-in-dc/: plain 200 page links=75
-read https://gatherdc.org/tribe_events_cat-sitemap.xml: plain 200 sitemap links=5
-read https://gatherdc.org/tribe_organizer-sitemap.xml: plain 200 sitemap links=327
-read https://www.shalomdc.org/news-and-events/federation-events/: plain 200 page links=95
-    fetch https://quakersdc.org/ -> 200 blocked=False upcoming=0
-    fetch https://www.quakersdc.org/worship -> 200 blocked=False upcoming=0
-    fetch https://www.quakersdc.org/spiritual-development-programs -> 200 blocked=False upcoming=0
-    fetch https://www.quakersdc.org/home -> 200 blocked=False upcoming=0
-    fetch https://www.quakersdc.org/children-religious-education -> 200 blocked=False upcoming=0
-    fetch https://www.quakersdc.org/committees -> 200 blocked=False upcoming=0
-    fetch https://www.quakersdc.org/new-dropdown -> 200 blocked=False upcoming=0
-    fetch https://www.quakersdc.org/ministry-and-worship-committee -> 200 blocked=False upcoming=0
-    render https://www.quakersdc.org/worship -> 200 blocked=False upcoming=0 calls=0
-    render https://www.quakersdc.org/spiritual-development-programs -> 200 blocked=False upcoming=0 calls=0
-    render https://www.quakersdc.org/ministry-and-worship-committee -> 200 blocked=False upcoming=0 calls=0
+    pinned https://www.shalomdc.org/news-and-events/federation-events/ -> 200 blocked=False upcoming=29 (walk: homepage > News & Events > Federation Events)
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=2
+      rejected: feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=2
+      rejected: feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=2
+      rejected: feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=2
+      rejected: feed holds events not on the page: 2 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)
+    2 api: WordPress Events Calendar -> 49 upcoming of 49 matched=2
+      rejected: feed holds events not on the page: 2 of 49 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)
+    3 rss: no events RSS feed in the page head -> no clue on the page
+    4 jsonld: schema.org Event blocks -> 14 upcoming of 17
+prove Jewish Federation of Greater Washington [menu page]: PROVEN jsonld 14 | 
+    pinned https://www.shalomdc.org/all-events/category/fed-events/ -> 200 blocked=False upcoming=25 (walk: sitemap > event categories > fed-events)
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=3
+      rejected: feed holds events not on the page: 3 of 30 feed events up to 2027-01-21 appear on it (a shared or all-groups feed?)
+    1 ical: calendar link on the page -> 17 upcoming of 17 matched=16
+prove Jewish Federation of Greater Washington [section feed]: PROVEN ical 16 | 
+    pinned https://www.shalomdc.org/all-events/category/fed-events/nextgen/ -> 200 blocked=False upcoming=3 (walk: sitemap > event categories > fed-events/nextgen)
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=1
+      rejected: feed holds events not on the page: 1 of 30 feed events up to 2026-12-24 appear on it (a shared or all-groups feed?)
+    1 ical: calendar link on the page -> 1 upcoming of 1 matched=1
+prove Next Gen (Jewish Federation of Greater Washington): PROVEN ical 1 | 
+    pinned https://calendar.adasisrael.org/events/ -> 200 blocked=False upcoming=21 (walk: homepage > Pray > Daily Minyan Schedule (redirect))
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=21
+prove Adas Israel Congregation: PROVEN ical 21 | 
+    pinned https://www.quakersdc.org/ -> 200 blocked=False upcoming=0 (walk: homepage > Calendar (#calendar))
+    render pinned page -> 200 blocked=False upcoming=28
     1 ical: calendar link on the page -> 179 upcoming of 179 matched=18
-prove Friends Meeting of Washington: PROVEN ical 18 | 
-    fetch https://drikungdharmasurya.org/ -> 200 blocked=False upcoming=0
-    fetch https://drikungdharmasurya.org/upcoming-events/ -> 200 blocked=False upcoming=4
-    fetch https://drikungdharmasurya.org/weekly-schedule -> 200 blocked=False upcoming=0
-    fetch https://drikungdharmasurya.org/childrens-program-the-guiding-philosophy -> 200 blocked=False upcoming=0
-    fetch https://drikungdharmasurya.org/lamp-offerings -> 200 blocked=False upcoming=0
-    fetch https://drikungdharmasurya.org/join-the-tara-stupa-mandala -> 200 blocked=False upcoming=0
-    fetch https://drikungdharmasurya.org/childrens-program-the-guiding-philosophy?preview_id=6328&pr -> 403 blocked=True upcoming=0
+      rejected: feed holds events not on the page: 3 of 38 feed events up to 2026-12-16 appear on it (a shared or all-groups feed?)
+    2 api: Squarespace -> 0 upcoming of 0
+    3 rss: no events RSS feed in the page head -> no clue on the page
+    4 jsonld: no Event JSON-LD -> no clue on the page
+    5 html: events in the page's own code -> 0 upcoming of 4
+    6 xhr: data request the page makes -> 65 upcoming of 69 matched=6
+      rejected: feed holds events not on the page: 3 of 38 feed events up to 2026-12-16 appear on it (a shared or all-groups feed?)
+    6 xhr: data request the page makes -> 42 upcoming of 42 matched=5
+prove Friends Meeting of Washington: PROVEN xhr 5 | 
+    pinned https://drikungdharmasurya.org/upcoming-events/ -> 200 blocked=False upcoming=4 (walk: homepage > Events > Upcoming Events)
     1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
     2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
     3 rss: no events RSS feed in the page head -> no clue on the page
     4 jsonld: no Event JSON-LD -> no clue on the page
     5 html: events in the page's own code -> 4 upcoming of 4
-prove Drikung Dharma Surya Center: PROVEN html 2 | 
-    fetch https://quincyinst.org/ -> 200 blocked=False upcoming=3
-    fetch https://quincyinst.org/events/ -> 200 blocked=False upcoming=4
-    fetch https://quincyinst.org/program-areas -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/program-areas/democratizing-foreign-policy -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/program-areas/east-asia -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/program-areas/eurasia -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/program-areas/global-south -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/program-areas/grand-strategy -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/program-areas/middle-east -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/program-areas/democratizing-foreign-policy/research -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/program-areas/democratizing-foreign-policy/experts -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/program-areas/east-asia/research -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/program-areas/east-asia/experts -> 200 blocked=False upcoming=0
-    fetch https://quincyinst.org/research/preventing-and-managing-a-us-china-crisis-a-manual -> 200 blocked=False upcoming=0
+prove Drikung Dharma Surya Center: PROVEN html 1 | 
+    pinned https://quincyinst.org/events/ -> 200 blocked=False upcoming=4 (walk: homepage > Events & Webinars)
     1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
     2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
     3 rss: no events RSS feed in the page head -> no clue on the page
     4 jsonld: no Event JSON-LD -> no clue on the page
     5 html: events in the page's own code -> 4 upcoming of 15
-prove Quincy Institute for Responsible Statecraft: PROVEN html 4 | 
-    fetch https://globaltaiwan.org/ -> 200 blocked=False upcoming=1
-    fetch https://globaltaiwan.org/events -> 200 blocked=False upcoming=50
-    fetch https://globaltaiwan.org/cultural-events -> 200 blocked=False upcoming=4
-    fetch https://globaltaiwan.org/events/if-china-seizes-taiwan -> 200 blocked=False upcoming=0
-    fetch https://globaltaiwan.org/2026/11/taiwan-leader-disaster-prevention-management -> 200 blocked=False upcoming=0
-    fetch https://globaltaiwan.org/events/voices-of-the-island -> 200 blocked=False upcoming=4
-    fetch https://globaltaiwan.org/events/from-resilient-island-to-resilience-partner -> 200 blocked=False upcoming=0
-    fetch https://globaltaiwan.org/public-seminar-series -> 200 blocked=False upcoming=46
-    fetch https://globaltaiwan.org/event_categories/2026 -> 200 blocked=False upcoming=1
-    fetch https://globaltaiwan.org/event_categories/public-seminar-series -> 200 blocked=False upcoming=2
-    fetch https://globaltaiwan.org/event_tags/asia-pacific -> 200 blocked=False upcoming=3
-    fetch https://globaltaiwan.org/event_tags/civil-defense -> 200 blocked=False upcoming=0
-    fetch https://globaltaiwan.org/event_tags/disaster-relief -> 200 blocked=False upcoming=0
-    fetch https://globaltaiwan.org/event_tags/resiliency -> 200 blocked=False upcoming=0
+    6 xhr: the page made no data request with dates -> no clue on the page
+    7 recurring: no schedule sentence -> no clue on the page
+    8 browser: events after a browser load -> 4 upcoming of 15
+prove Quincy Institute for Responsible Statecraft: UNSURE none 0 | page events found, but titles are not real titles: title is a category label linking to a category page ("In-Person Conversation"); title is a category label linking to a category page ("Book Talk"); title is a category label linking to a category page ("Book Talk")
+    pinned https://globaltaiwan.org/events -> 200 blocked=False upcoming=50 (walk: homepage > Events)
+    1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
+    2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
+    3 rss: events feed in the page head -> 1 upcoming of 10 matched=1
+prove Global Taiwan Institute: PROVEN rss 1 | 
+    pinned https://gatherdc.org/calendar/ -> 200 blocked=False upcoming=51 (walk: homepage > Calendar)
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=20
+prove GatherDC: PROVEN ical 20 | 
+    fetch https://gatherdc.org/ -> 200 blocked=False upcoming=0
+    fetch https://gatherdc.org/calendar/ -> 200 blocked=False upcoming=51
+    fetch https://gatherdc.org/jewish-learning -> 200 blocked=False upcoming=0
+    fetch https://gatherdc.org/get-involved/shabbat -> 200 blocked=False upcoming=0
+    fetch https://gatherdc.org/get-involved/submit-event -> 200 blocked=False upcoming=0
+    fetch https://gatherdc.org/get-involved/listing-policy -> 200 blocked=False upcoming=0
+    fetch https://gatherdc.org/calendar/listing-policy -> 200 blocked=False upcoming=0
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=20
+prove REGRESSION GatherDC: PROVEN ical 20 | 
+    fetch https://www.thistlemeditation.com/ -> 200 blocked=False upcoming=0
+    render homepage for its menu -> 0 events/calendar links
+    render https://www.thistlemeditation.com/ -> 200 blocked=False upcoming=0 calls=0
     1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
     2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
     3 rss: no events RSS feed in the page head -> no clue on the page
     4 jsonld: no Event JSON-LD -> no clue on the page
-    5 html: events in the page's own code -> 4 upcoming of 4
-prove Global Taiwan Institute: PROVEN html 2 | 
+    5 html: no dated events in the raw page -> 0 upcoming of 0
+    6 xhr: the page made no data request with dates -> no clue on the page
+    7 recurring: schedule sentence: "Wednesday morning, in Falls Church 10:30 -> rule found: weekly; wed; 10:30
+    8 browser: events after a browser load -> 0 upcoming of 0
+prove REGRESSION Thistle Meditation: UNSURE none 0 | recurring rules always get a Haiku check that the quote is a real standing schedule
+    fetch https://www.csis.org/ -> 200 blocked=False upcoming=7
+    fetch https://www.csis.org/events -> 200 blocked=False upcoming=10
+    fetch https://www.csis.org/programs -> 200 blocked=False upcoming=0
+    fetch https://www.csis.org/about/membership-groups-and-special-events -> 200 blocked=False upcoming=0
+    fetch https://www.csis.org/programs/hess-center-new-frontiers -> 200 blocked=False upcoming=0
+    fetch https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine -> 200 blocked=False upcoming=3
+    fetch https://www.csis.org/events/all-about-base-right-repair-rethinking-data-rights-defense -> 200 blocked=False upcoming=2
+    fetch https://www.csis.org/programs/center-industrial-base -> 200 blocked=False upcoming=3
+    fetch https://www.csis.org/events/future-technology-and-human-rights -> 200 blocked=False upcoming=4
+    fetch https://www.csis.org/programs/human-rights-initiative -> 200 blocked=False upcoming=1
+    fetch https://www.csis.org/events/director-erica-schwartzs-vision-cdc -> 200 blocked=False upcoming=3
+    fetch https://www.csis.org/programs/global-health-policy-center/csis-bipartisan-alliance-global- -> 200 blocked=False upcoming=2
+    fetch https://www.csis.org/programs/aerospace-security-project -> 200 blocked=False upcoming=0
+    fetch https://www.csis.org/programs/arleigh-burke-chair-strategy -> 200 blocked=False upcoming=1
+    1 ical: no .ics, webcal, Google Calendar embed or events-calendar pl -> no clue on the page
+    2 api: no WordPress Events Calendar, Localist, LiveWhale or Squares -> no clue on the page
+    3 rss: no events RSS feed in the page head -> no clue on the page
+    4 jsonld: no Event JSON-LD -> no clue on the page
+    5 html: events in the page's own code -> 10 upcoming of 16
+prove REGRESSION CSIS: PROVEN html 10 | 
+    fetch https://gamekastle.com/ -> 200 blocked=False upcoming=0
+    fetch https://gamekastle.com/pages/college-park-md-event-calendar -> 200 blocked=False upcoming=0
+    fetch https://gamekastle.com/pages/event-calendar -> 200 blocked=False upcoming=0
+    fetch https://gamekastle.com/pages/locations -> 200 blocked=False upcoming=0
+    fetch https://gamekastle.com/pages/college-park-md-event-submission -> 200 blocked=False upcoming=0
+    render https://gamekastle.com/pages/college-park-md-event-calendar -> 200 blocked=False upcoming=3 calls=6
+    1 ical: calendar link on the page -> 309 upcoming of 309 matched=60
+prove REGRESSION Game Kastle (College Park): UNSURE none 60 | method works, but the page failed: linked_from_org
 needs_eric.csv: 4 group(s) for Eric
-DONE {"id": "2026-11-30-trial3-run2", "mode": "trial", "batches": [], "finished": "2026-12-01T04:08Z", "seconds": 91, "summary": {"trial": {"read": 35, "quotes": 0, "prove": {"PROVEN": 1}}}}
+DONE {"id": "2026-11-30-trial3-rerun", "mode": "trial", "batches": [], "finished": "2026-12-01T04:19Z", "seconds": 107, "summary": {"trial": {"read": 0, "quotes": 0, "prove": {"PROVEN": 10, "UNSURE": 3}}}}
