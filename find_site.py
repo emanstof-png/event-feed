@@ -3,10 +3,9 @@
 
 The waterfall stops at the first candidate that passes the check:
   1 eric        the URL Eric gave with the name
-  2 github      GitHub search: 4 queries through DuckDuckGo / Bing (find_calendars.search), no key
-  3 searxng     the same 4 queries through SearXNG (Google, Bing, Brave and others at once), run inside the job
-  4 chat        candidates from searches run in chat (the skill puts them in the queue)
-After 4, the group goes into onboard/needs_eric.csv (needs_eric.py) for Eric to fix himself.
+  2 searxng     4 search queries through SearXNG (Google, Bing, Brave and others at once), run inside the job
+  3 chat        candidates from searches run in chat (the skill puts them in the queue)
+After 3, the group goes into onboard/needs_eric.csv (needs_eric.py) for Eric to fix himself.
 
 Every candidate gets the same check, in code: the page loads (plain fetch, then browser, then
 stealth), it is not a listing, news or social site, and the site's own identity (title, site
@@ -266,18 +265,6 @@ def run(groups, br, log):
         if g.get("url") and "eric" not in rec["steps_run"]:
             rec["steps_run"].append("eric")
             found = attempt(g["url"].strip(), "eric")
-        if not found and "github" not in rec["steps_run"]:
-            rec["steps_run"].append("github")
-            from find_calendars import search
-            hits = {}
-            for q in queries(name, g.get("type", "")):
-                h, err = search(q)
-                hits[q] = h
-                rec.setdefault("queries", []).append({"q": q, "hits": h[:6], "error": err})
-            order, _ = rank(hits, name)
-            for u in order[:3]:
-                if attempt(u, "github"):
-                    found = True; break
         if not found and "searxng" not in rec["steps_run"]:
             rec["steps_run"].append("searxng")
             hits = {}

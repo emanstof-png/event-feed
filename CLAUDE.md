@@ -33,8 +33,8 @@ NO UPCOMING / ERROR; `--diagnose` re-runs Steps 1-3 for the failures. The retire
 
 Before a new group gets a row, its own website is found in a fixed order, and every candidate passes the same code
 check (loads; not a listing, news or social site; DC-area address, ZIP or town on the page; the site's identity or
-page text matches the group's name). Order: 1 Eric's URL, 2 GitHub search (DuckDuckGo/Bing), 3 SearXNG (runs inside
-the job; Google, Bing, Brave and others), 4 web searches in chat, whose candidates go back to the job for the check.
+page text matches the group's name). Order: 1 Eric's URL, 2 SearXNG (runs inside
+the job; Google, Bing, Brave and others), 3 web searches in chat, whose candidates go back to the job for the check.
 Queue mode "find_site"; receipts in onboard/sites/. What is still not found, plus onboarded groups that need Eric,
 goes to onboard/needs_eric.csv with a ready Perplexity prompt per row (needs_eric.py, rewritten every run). Eric fills
 correct_url; those run again as step 1. No paid search (Perplexity was ruled out for cost).

@@ -1241,7 +1241,7 @@ def main(argv=None):
     if a.queue:
         q = json.load(open(os.path.join(OUT, "queue.json"), encoding="utf-8"))
         mode = q.get("mode", "onboard")
-        batches = [] if mode in ("find_site", "trial") else (q.get("batches") or [{"list": q["list"], "names": q.get("names", [])}])
+        batches = [] if mode == "find_site" else (q.get("batches") or [{"list": q["list"], "names": q.get("names", [])}])
     log_lines = []
     os.makedirs(OUT, exist_ok=True)
     lf = open(os.path.join(OUT, "_last_run.log"), "w", encoding="utf-8")
@@ -1253,10 +1253,6 @@ def main(argv=None):
         if mode == "find_site":                    # intake: find each group's own website (find_site.py)
             import find_site
             summary["sites"] = find_site.run(q.get("groups", []), br, log)
-            batches = []
-        if mode == "trial":                        # event-page finding trials: read pages, check quotes, prove (trial_tools.py)
-            import trial_tools
-            summary["trial"] = trial_tools.run(q, br, log)
             batches = []
         for b in batches:
             summary[b["list"]] = run(b["list"], b.get("names", []), mode, br, log)
