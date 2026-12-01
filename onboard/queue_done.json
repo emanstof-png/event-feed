@@ -1,16 +1,16 @@
 {
- "id": "2026-11-30-trial3-rerun",
+ "id": "2026-11-30-trial3-rerun2",
  "mode": "trial",
  "batches": [],
- "finished": "2026-12-01T04:19Z",
- "seconds": 107,
+ "finished": "2026-12-01T04:22Z",
+ "seconds": 52,
  "summary": {
   "trial": {
    "read": 0,
    "quotes": 0,
    "prove": {
-    "PROVEN": 10,
-    "UNSURE": 3
+    "PROVEN": 3,
+    "UNSURE": 1
    }
   }
  }

@@ -1,0 +1,454 @@
+{
+ "id": "2026-11-30-trial3-rerun2",
+ "started": "2026-12-01T04:21Z",
+ "read": [],
+ "quotes": [],
+ "prove": [
+  {
+   "list": "meditation",
+   "row": "trial",
+   "name": "Friends Meeting of Washington",
+   "org_url": "https://www.quakersdc.org/",
+   "checked": "2026-11-30 23:21",
+   "verdict": "PROVEN",
+   "method": "ical",
+   "feed_url": "https://calendar.google.com/calendar/ical/c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com/public/basic.ics",
+   "event_page": "https://www.quakersdc.org/",
+   "linked_via": [
+    "homepage",
+    "Calendar (#calendar)"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://calendar.google.com/calendar/ical/c_df0a544451210fd2bcbbc2589f9a34f9fd1b685d868cf24539938fa124350f3b%40group.calendar.google.com/public/basic.ics",
+     "result": "179 upcoming of 179",
+     "note": "",
+     "matched_page": 18
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-06",
+     "time": "09:00",
+     "title": "Worship",
+     "link": "https://us02web.zoom.us/j/89095987875?pwd=R1B0V2N2N1ZMSVlpZHNKSlVQbTJRZz09"
+    },
+    {
+     "date": "2026-12-13",
+     "time": "12:15",
+     "title": "Meeting for Business",
+     "link": "https://us02web.zoom.us/j/979505413?pwd=bGpvZlc0SmV5WXhwczBvcUVncitQdz09"
+    },
+    {
+     "date": "2026-12-13",
+     "time": "09:00",
+     "title": "Worship",
+     "link": "https://us02web.zoom.us/j/89095987875?pwd=R1B0V2N2N1ZMSVlpZHNKSlVQbTJRZz09"
+    }
+   ],
+   "upcoming": 18,
+   "thin": false,
+   "why": "",
+   "candidates": [],
+   "pages_checked": [
+    {
+     "url": "https://www.quakersdc.org/",
+     "via": "homepage > Calendar (#calendar)",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 28,
+     "rendered": true
+    }
+   ],
+   "clue": "calendar link on the page",
+   "seconds": 20.5
+  },
+  {
+   "list": "elite",
+   "row": "trial",
+   "name": "Jewish Federation of Greater Washington [menu page]",
+   "org_url": "https://www.shalomdc.org/",
+   "checked": "2026-11-30 23:21",
+   "verdict": "PROVEN",
+   "method": "jsonld",
+   "feed_url": "",
+   "event_page": "https://www.shalomdc.org/news-and-events/federation-events/",
+   "linked_via": [
+    "homepage",
+    "News & Events",
+    "Federation Events"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/all-events/?ical=1",
+     "result": "30 upcoming of 30",
+     "note": "feed holds events not on the page: 3 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "matched_page": 2
+    },
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "result": "30 upcoming of 30",
+     "note": "feed holds events not on the page: 3 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "matched_page": 2
+    },
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/all-events/photo/?shortcode=9e89917b&ical=1",
+     "result": "30 upcoming of 30",
+     "note": "feed holds events not on the page: 3 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "matched_page": 2
+    },
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://www.shalomdc.org/all-events/photo/?shortcode=9e89917b&outlook-ical=1#038;ical=1",
+     "result": "30 upcoming of 30",
+     "note": "feed holds events not on the page: 3 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "matched_page": 2
+    },
+    {
+     "step": 2,
+     "method": "api",
+     "clue": "WordPress Events Calendar",
+     "tried": "https://www.shalomdc.org/wp-json/tribe/events/v1/events?per_page=50&start_date={start}",
+     "result": "49 upcoming of 49",
+     "note": "feed holds events not on the page: 3 of 49 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "matched_page": 2
+    },
+    {
+     "step": 3,
+     "method": "rss",
+     "clue": "no events RSS feed in the page head",
+     "tried": "",
+     "result": "no clue on the page",
+     "note": ""
+    },
+    {
+     "step": 4,
+     "method": "jsonld",
+     "clue": "schema.org Event blocks",
+     "tried": "https://www.shalomdc.org/news-and-events/federation-events/",
+     "result": "14 upcoming of 17",
+     "note": ""
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "time": "11:00",
+     "title": "WP Mitzvah Meetup",
+     "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "19:00",
+     "title": "Women&#8217;s Philanthropy Chanukah Celebration",
+     "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "18:30",
+     "title": "A Hanukkah Party featuring Michael Winograd and The Honorable Mentshn",
+     "link": "https://www.shalomdc.org/event/a-hanukkah-party-featuring-michael-winograd-and-the-honorable-mentshn/"
+    }
+   ],
+   "upcoming": 14,
+   "thin": false,
+   "why": "",
+   "candidates": [
+    {
+     "method": "ical",
+     "feed_url": "https://www.shalomdc.org/all-events/?ical=1",
+     "why": "feed holds events not on the page: 3 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-01",
+       "time": "11:00",
+       "title": "WP Mitzvah Meetup",
+       "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "19:00",
+       "title": "Women's Philanthropy Chanukah Celebration",
+       "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+      }
+     ]
+    },
+    {
+     "method": "ical",
+     "feed_url": "https://www.shalomdc.org/?post_type=tribe_events&ical=1&eventDisplay=list",
+     "why": "feed holds events not on the page: 3 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-01",
+       "time": "11:00",
+       "title": "WP Mitzvah Meetup",
+       "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "19:00",
+       "title": "Women's Philanthropy Chanukah Celebration",
+       "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+      }
+     ]
+    },
+    {
+     "method": "ical",
+     "feed_url": "https://www.shalomdc.org/all-events/photo/?shortcode=9e89917b&ical=1",
+     "why": "feed holds events not on the page: 3 of 30 feed events up to 2027-03-30 appear on it (a shared or all-groups feed?)",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-01",
+       "time": "11:00",
+       "title": "WP Mitzvah Meetup",
+       "link": "https://www.shalomdc.org/event/wp-mitzvah-meetup/"
+      },
+      {
+       "date": "2026-12-03",
+       "time": "19:00",
+       "title": "Women's Philanthropy Chanukah Celebration",
+       "link": "https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration/"
+      }
+     ]
+    }
+   ],
+   "pages_checked": [
+    {
+     "url": "https://www.shalomdc.org/news-and-events/federation-events/",
+     "via": "homepage > News & Events > Federation Events",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 29,
+     "rendered": false
+    }
+   ],
+   "clue": "schema.org Event blocks in the page code",
+   "seconds": 9.8
+  },
+  {
+   "list": "jewish",
+   "row": "trial",
+   "name": "Adas Israel Congregation",
+   "org_url": "https://www.adasisrael.org/",
+   "checked": "2026-11-30 23:22",
+   "verdict": "PROVEN",
+   "method": "ical",
+   "feed_url": "https://calendar.adasisrael.org/events/?ical=1",
+   "event_page": "https://calendar.adasisrael.org/events/",
+   "linked_via": [
+    "homepage",
+    "Pray",
+    "Daily Minyan Schedule (redirect)"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": true,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://calendar.adasisrael.org/events/?ical=1",
+     "result": "30 upcoming of 30",
+     "note": "",
+     "matched_page": 21
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "time": "07:30",
+     "title": "Morning Minyan",
+     "link": "https://calendar.adasisrael.org/event/morning-minyan-1020/"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "10:00",
+     "title": "Senior Lunch",
+     "link": "https://calendar.adasisrael.org/event/senior-lunch-704/"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "18:00",
+     "title": "Evening Minyan",
+     "link": "https://calendar.adasisrael.org/event/evening-minyan-855/"
+    }
+   ],
+   "upcoming": 21,
+   "thin": false,
+   "why": "",
+   "candidates": [],
+   "pages_checked": [
+    {
+     "url": "https://calendar.adasisrael.org/events/",
+     "via": "homepage > Pray > Daily Minyan Schedule (redirect)",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 21,
+     "rendered": false
+    }
+   ],
+   "clue": "calendar link on the page",
+   "seconds": 1.2
+  },
+  {
+   "list": "main",
+   "row": "trial",
+   "name": "REGRESSION Game Kastle (College Park)",
+   "org_url": "https://gamekastle.com/pages/college-park-md-event-calendar",
+   "checked": "2026-11-30 23:22",
+   "verdict": "UNSURE",
+   "method": "none",
+   "feed_url": "",
+   "event_page": "https://gamekastle.com/pages/college-park-md-event-calendar",
+   "linked_via": [
+    "given address"
+   ],
+   "checks": {
+    "own_site": true,
+    "linked_from_org": false,
+    "future_dates": true,
+    "a_list": true
+   },
+   "tried": [
+    {
+     "step": 1,
+     "method": "ical",
+     "clue": "calendar link on the page",
+     "tried": "https://calendar.google.com/calendar/ical/800f6bde859b0593ad025d88a9aee4e33487a4840eeb918ee6b0ee1034bc8279%40group.calendar.google.com/public/basic.ics",
+     "result": "309 upcoming of 309",
+     "note": "",
+     "matched_page": 60
+    }
+   ],
+   "samples": [
+    {
+     "date": "2026-12-01",
+     "time": "18:30",
+     "title": "Tuesday Night TTRPGs Land of Eem (RPG)",
+     "link": "https://warhorn.net/events/TTRPG-OP-at-game-kastle-college-park/schedule/sessions/e0065964-a3e5-4760-adfc-271c4ea480e8"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "18:30",
+     "title": "Flesh & Blood Armory - Silver Age (TCG)",
+     "link": "https://discord.gg/game-kastle-college-park-688059073920499727"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "19:00",
+     "title": "Riftbound Nexus Nights (TCG)",
+     "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
+    }
+   ],
+   "upcoming": 60,
+   "thin": false,
+   "why": "method works, but the page failed: linked_from_org",
+   "candidates": [
+    {
+     "method": "ical",
+     "feed_url": "https://calendar.google.com/calendar/ical/800f6bde859b0593ad025d88a9aee4e33487a4840eeb918ee6b0ee1034bc8279%40group.calendar.google.com/public/basic.ics",
+     "why": "method works, but the page failed: linked_from_org",
+     "clue": "calendar link on the page",
+     "samples": [
+      {
+       "date": "2026-12-01",
+       "time": "18:30",
+       "title": "Tuesday Night TTRPGs Land of Eem (RPG)",
+       "link": "https://warhorn.net/events/TTRPG-OP-at-game-kastle-college-park/schedule/sessions/e0065964-a3e5-4760-adfc-271c4ea480e8"
+      },
+      {
+       "date": "2026-12-01",
+       "time": "18:30",
+       "title": "Flesh & Blood Armory - Silver Age (TCG)",
+       "link": "https://discord.gg/game-kastle-college-park-688059073920499727"
+      },
+      {
+       "date": "2026-12-01",
+       "time": "19:00",
+       "title": "Riftbound Nexus Nights (TCG)",
+       "link": "https://gamekastle.com/pages/college-park-md-event-calendar"
+      }
+     ]
+    }
+   ],
+   "pages_checked": [
+    {
+     "url": "https://gamekastle.com/",
+     "via": "homepage",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gamekastle.com/pages/college-park-md-event-calendar",
+     "via": "given address",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 3,
+     "rendered": true
+    },
+    {
+     "url": "https://gamekastle.com/pages/event-calendar",
+     "via": "homepage > Event Calendar",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gamekastle.com/pages/locations",
+     "via": "homepage > HOST OR SIGN UP FOR CLASSES",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    },
+    {
+     "url": "https://gamekastle.com/pages/college-park-md-event-submission",
+     "via": "given address > Event Request",
+     "status": 200,
+     "blocked": false,
+     "upcoming": 0,
+     "rendered": false
+    }
+   ],
+   "clue": "calendar link on the page",
+   "seconds": 20.9
+  }
+ ],
+ "seconds": 52
+}
