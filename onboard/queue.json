@@ -1,254 +1,133 @@
 {
- "id": "2026-11-30-trial3-run1",
+ "id": "2026-11-30-trial3-run2",
  "mode": "trial",
  "read": [
   {
-   "url": "https://www.kmsynagogue.org/"
+   "url": "https://www.kmsynagogue.org/about-kms.html"
   },
   {
-   "url": "https://www.kmsynagogue.org/sitemap.xml"
+   "url": "https://www.kmsynagogue.org/upcoming-events1.html"
   },
   {
-   "url": "https://www.kmsynagogue.org/robots.txt"
+   "url": "https://www.kmsynagogue.org/community"
   },
   {
-   "url": "https://quakersdc.org/"
+   "url": "https://www.kmsynagogue.org/about-the-kemp-mill-community.html"
   },
   {
-   "url": "https://quakersdc.org/sitemap.xml"
+   "url": "https://www.kmsynagogue.org/chesed--kmsdelivers.html"
   },
   {
-   "url": "https://quakersdc.org/robots.txt"
+   "url": "https://www.kmsynagogue.org/event/women39s-tefilla-group2.html"
   },
   {
-   "url": "https://drikungdharmasurya.org/"
+   "url": "https://www.kmsynagogue.org/event/friday-night-oneg-at-private-residence1.html"
   },
   {
-   "url": "https://drikungdharmasurya.org/sitemap.xml"
+   "url": "https://www.quakersdc.org/worship"
   },
   {
-   "url": "https://drikungdharmasurya.org/robots.txt"
+   "url": "https://www.quakersdc.org/spiritual-development-programs"
   },
   {
-   "url": "https://quincyinst.org/"
+   "url": "https://www.quakersdc.org/young-adult-friends"
   },
   {
-   "url": "https://quincyinst.org/sitemap.xml"
+   "url": "https://www.quakersdc.org/community-life"
   },
   {
-   "url": "https://quincyinst.org/robots.txt"
+   "url": "https://www.quakersdc.org/become-a-volunteer"
   },
   {
-   "url": "https://globaltaiwan.org/"
+   "url": "https://www.quakersdc.org/social-justice"
   },
   {
-   "url": "https://globaltaiwan.org/sitemap.xml"
+   "url": "https://www.quakersdc.org/care"
   },
   {
-   "url": "https://globaltaiwan.org/robots.txt"
+   "url": "https://www.quakersdc.org/committees"
   },
   {
-   "url": "https://gatherdc.org/"
+   "url": "https://drikungdharmasurya.org/weekly-schedule/"
   },
   {
-   "url": "https://gatherdc.org/sitemap.xml"
+   "url": "https://drikungdharmasurya.org/upcoming-events/"
   },
   {
-   "url": "https://gatherdc.org/robots.txt"
-  }
- ],
- "quotes": [
-  {
-   "n": 1,
-   "url": "https://www.shalomdc.org/get-involved/the-network/",
-   "quote": "A leadership group at the heart of The Network, guiding its growth and impact.",
-   "scored": true
+   "url": "https://drikungdharmasurya.org/community-outreach/"
   },
   {
-   "n": 2,
-   "url": "https://www.shalomdc.org/get-involved/the-network/",
-   "quote": "a multigenerational hub for professionals across commercial real estate",
-   "scored": false
+   "url": "https://drikungdharmasurya.org/teachings/"
   },
   {
-   "n": 3,
-   "url": "https://www.shalomdc.org/get-involved/the-network/",
-   "quote": "Federation's premier giving society for real estate professionals.",
-   "scored": false
+   "url": "https://quincyinst.org/events/"
   },
   {
-   "n": 4,
-   "url": "https://www.shalomdc.org/get-involved/womens-philanthropy/",
-   "quote": "Conversations, service, and learning that connect women across Greater Washington.",
-   "scored": true
+   "url": "https://quincyinst.org/event-categories-sitemap.xml"
   },
   {
-   "n": 5,
-   "url": "https://www.shalomdc.org/news-and-events/community-calendar/",
-   "quote": "35 events found",
-   "scored": false
+   "url": "https://globaltaiwan.org/events"
   },
   {
-   "n": 6,
-   "url": "https://www.adasisrael.org/gaavah",
-   "quote": "Check back soon for 26-27 programming!",
-   "scored": false
+   "url": "https://globaltaiwan.org/public-seminar-series/"
   },
   {
-   "n": 7,
-   "url": "https://www.adasisrael.org/reva",
-   "quote": "A community for 20s, 30s, and early 40s at Adas Israel.",
-   "scored": true
+   "url": "https://globaltaiwan.org/cultural-events/"
   },
   {
-   "n": 8,
-   "url": "https://www.adasisrael.org/makomdc",
-   "quote": "Year-round learning opportunities for every level and interest.",
-   "scored": false
+   "url": "https://globaltaiwan.org/symposium"
   },
   {
-   "n": 9,
-   "url": "https://www.adasisrael.org/wellness-center",
-   "quote": "a sacred place for communal gathering, mindfulness, and reflection.",
-   "scored": false
+   "url": "https://globaltaiwan.org/event_tags-sitemap.xml"
   },
   {
-   "n": 10,
-   "url": "https://www.adasisrael.org/daily-minyan",
-   "quote": "Monday-Friday at 7:30am,",
-   "scored": true
+   "url": "https://gatherdc.org/calendar/"
   },
   {
-   "n": 11,
-   "url": "https://www.adasisrael.org/traditional-egalitarian-minyan.html",
-   "quote": "Gewirz Beit Am, Shabbat Mornings at 9:30am.",
-   "scored": false
+   "url": "https://gatherdc.org/get-involved/"
   },
   {
-   "n": 12,
-   "url": "https://www.adasisrael.org/makomdc",
-   "quote": "Wednesdays at 7:30pm-9pm",
-   "scored": false
+   "url": "https://gatherdc.org/jewish-learning/"
   },
   {
-   "n": 13,
-   "url": "https://www.adasisrael.org/makomdc",
-   "quote": "Fridays at 10am",
-   "scored": true
+   "url": "https://gatherdc.org/get-involved/grab-coffee/"
   },
   {
-   "n": 14,
-   "url": "https://www.adasisrael.org/makomdc",
-   "quote": "Shabbat Mornings at 8:30am, In Person Only",
-   "scored": false
+   "url": "https://gatherdc.org/the-hineni-circle/"
   },
   {
-   "n": 15,
-   "url": "https://www.adasisrael.org/makomdc",
-   "quote": "Tuesdays at 11:45am-12:30pm, Beginning Ocotober 6th",
-   "scored": false
+   "url": "https://gatherdc.org/get-involved/volunteer-in-dc/"
   },
   {
-   "n": 16,
-   "url": "https://www.adasisrael.org/makomdc",
-   "quote": "Monthly, 3rd Tuesday at 10:30am",
-   "scored": true
+   "url": "https://gatherdc.org/tribe_events_cat-sitemap.xml"
   },
   {
-   "n": 17,
-   "url": "https://www.adasisrael.org/sisterhood",
-   "quote": "Monthly, usually the third Tuesday, at 11 am via Zoom",
-   "scored": false
+   "url": "https://gatherdc.org/tribe_organizer-sitemap.xml"
   },
   {
-   "n": 18,
-   "url": "https://www.adasisrael.org/sisterhood",
-   "quote": "Meets the second Monday of each month, 1:00pm - 2:30pm at the synagogue (NOTE: no meeting in September)",
-   "scored": false
-  },
-  {
-   "n": 19,
-   "url": "https://www.adasisrael.org/sisterhood",
-   "quote": "scheduled 2:30-4:30 pm in Funger Hall",
-   "scored": true
-  },
-  {
-   "n": 20,
-   "url": "https://www.adasisrael.org/sisterhood",
-   "quote": "Monthly, the third Friday of the month, 12 noon – 1:00pm, in person",
-   "scored": false
-  },
-  {
-   "n": 21,
-   "url": "https://www.adasisrael.org/hesed",
-   "quote": "makes weekly erev Shabbat calls to homebound members.",
-   "scored": false
-  },
-  {
-   "n": 22,
-   "url": "https://www.adasisrael.org/hesed",
-   "quote": "every one to two weeks is typical",
-   "scored": true
-  },
-  {
-   "n": 23,
-   "url": "https://www.adasisrael.org/socialaction",
-   "quote": "Tzedek, Tzedek, Tirdof -- Justice, Justice, You Shall Pursue.",
-   "scored": false
-  },
-  {
-   "n": 24,
-   "url": "https://www.adasisrael.org/socialaction",
-   "quote": "open every Sunday across from the Van Ness Metro.",
-   "scored": false
-  },
-  {
-   "n": 25,
-   "url": "https://www.adasisrael.org/senior-fellowship",
-   "quote": "Adas-Behrend Senior Fellowship is a program that provides seniors from the DC metro area a kosher lunch",
-   "scored": true
-  },
-  {
-   "n": 26,
-   "url": "https://www.shalomdc.org/get-involved/next-gen/",
-   "quote": "Join Next Gen for annual projects like MLK Day of Service, Good Deeds Week, and Everything But The Turkey.",
-   "scored": false
-  },
-  {
-   "n": 27,
-   "url": "https://www.shalomdc.org/get-involved/next-gen/",
-   "quote": "An eight-session program for rising Jewish leaders in their 20s and 30s to build leadership skills",
-   "scored": false
-  },
-  {
-   "n": 28,
-   "url": "https://www.adasisrael.org/traditional-egalitarian-minyan.html",
-   "quote": "Come lend your voices and welcome Shabbat with us, at a spirited, traditional Friday night davening.",
-   "scored": true
-  },
-  {
-   "n": 29,
-   "url": "https://www.shalomdc.org/news-and-events/federation-events/",
-   "quote": "Subscribe to calendar",
-   "scored": false
-  },
-  {
-   "n": 30,
-   "url": "https://www.shalomdc.org/news-and-events/federation-events/",
-   "quote": "Export .ics file",
-   "scored": false
+   "url": "https://www.shalomdc.org/news-and-events/federation-events/"
   }
  ],
  "prove": [
   {
-   "name": "Jewish Federation of Greater Washington",
-   "url": "https://www.shalomdc.org/news-and-events/federation-events/",
-   "list": "elite"
+   "name": "Friends Meeting of Washington",
+   "url": "https://quakersdc.org/",
+   "list": "meditation"
   },
   {
-   "name": "Adas Israel Congregation",
-   "url": "https://calendar.adasisrael.org/events/",
-   "list": "jewish"
+   "name": "Drikung Dharma Surya Center",
+   "url": "https://drikungdharmasurya.org/upcoming-events/",
+   "list": "meditation"
+  },
+  {
+   "name": "Quincy Institute for Responsible Statecraft",
+   "url": "https://quincyinst.org/events/",
+   "list": "thinktanks"
+  },
+  {
+   "name": "Global Taiwan Institute",
+   "url": "https://globaltaiwan.org/events",
+   "list": "thinktanks"
   }
  ]
 }
