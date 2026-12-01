@@ -1,12 +1,17 @@
 {
- "id": "2026-11-30-own-page-2",
- "mode": "find_site",
+ "id": "2026-11-30-trial3-run1",
+ "mode": "trial",
  "batches": [],
- "finished": "2026-11-30T23:10Z",
- "seconds": 43,
+ "finished": "2026-12-01T04:03Z",
+ "seconds": 41,
  "summary": {
-  "sites": {
-   "FOUND": 1
+  "trial": {
+   "read": 18,
+   "quotes": 30,
+   "prove": {
+    "UNSURE": 1,
+    "PROVEN": 1
+   }
   }
  }
 }

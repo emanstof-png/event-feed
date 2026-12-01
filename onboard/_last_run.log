@@ -1,7 +1,75 @@
-== Capitol Jewish Forum
-    [searxng] https://jewishwashington.com/ -> fail: site identity 'American Friends of Lubavitch | Chabad | Washington, DC AFLDC American Frie
-    [own page] https://www.jewishwashington.com/cjf -> PASS: site identity matches: capitol, jewish, forum; DC area: Georgetown
-    sort: jewish (keywords)
-   -> FOUND https://www.jewishwashington.com/cjf via searxng
+read https://www.kmsynagogue.org/: plain 200 page links=67
+read https://www.kmsynagogue.org/sitemap.xml: none 404  links=
+read https://www.kmsynagogue.org/robots.txt: plain 200 robots links=
+read https://quakersdc.org/: plain 200 page links=65
+read https://quakersdc.org/sitemap.xml: plain 200 sitemap links=63
+read https://quakersdc.org/robots.txt: plain 200 robots links=
+read https://drikungdharmasurya.org/: plain 200 page links=55
+read https://drikungdharmasurya.org/sitemap.xml: plain 200 sitemap links=6
+read https://drikungdharmasurya.org/robots.txt: plain 200 robots links=
+read https://quincyinst.org/: plain 200 page links=98
+read https://quincyinst.org/sitemap.xml: plain 200 sitemap links=24
+read https://quincyinst.org/robots.txt: plain 200 robots links=
+read https://globaltaiwan.org/: plain 200 page links=73
+read https://globaltaiwan.org/sitemap.xml: plain 200 sitemap links=12
+read https://globaltaiwan.org/robots.txt: plain 200 robots links=
+read https://gatherdc.org/: plain 200 page links=65
+read https://gatherdc.org/sitemap.xml: plain 200 sitemap links=22
+read https://gatherdc.org/robots.txt: plain 200 robots links=
+quote 1: EXACT
+quote 2: EXACT
+quote 3: EXACT
+quote 4: EXACT
+quote 5: EXACT
+quote 6: EXACT
+quote 7: NOT FOUND (longest shared run 31 of 52 chars)
+quote 8: EXACT
+quote 9: EXACT
+quote 10: EXACT
+quote 11: SAME WORDS (punctuation or case differs)
+quote 12: EXACT
+quote 13: EXACT
+quote 14: EXACT
+quote 15: EXACT
+quote 16: EXACT
+quote 17: EXACT
+quote 18: EXACT
+quote 19: EXACT
+quote 20: EXACT
+quote 21: SAME WORDS (punctuation or case differs)
+quote 22: EXACT
+quote 23: SAME WORDS (punctuation or case differs)
+quote 24: EXACT
+quote 25: EXACT
+quote 26: SAME WORDS (punctuation or case differs)
+quote 27: EXACT
+quote 28: EXACT
+quote 29: EXACT
+quote 30: EXACT
+    fetch https://www.shalomdc.org/ -> 200 blocked=False upcoming=11
+    fetch https://www.shalomdc.org/news-and-events/federation-events/ -> 200 blocked=False upcoming=29
+    fetch https://www.shalomdc.org/get-involved/families-with-children/day-schools/federal-tax-credi -> 200 blocked=False upcoming=1
+    fetch https://www.shalomdc.org/event/wp-mitzvah-meetup -> 200 blocked=False upcoming=3
+    fetch https://www.shalomdc.org/event/womens-philanthropy-chanukah-celebration -> 200 blocked=False upcoming=3
+    fetch https://www.shalomdc.org/event/a-hanukkah-party-featuring-michael-winograd-and-the-honorab -> 200 blocked=False upcoming=3
+    fetch https://www.shalomdc.org/event/wp-meetup-cookie-exchange -> 200 blocked=False upcoming=3
+    fetch https://www.shalomdc.org/event/understanding-israel-secure-jewish-and-democratic-applicati -> 200 blocked=False upcoming=4
+    fetch https://www.shalomdc.org/all-events/list?shortcode=9e89917b -> 200 blocked=False upcoming=25
+    fetch https://www.shalomdc.org/all-events/month?shortcode=9e89917b -> 200 blocked=False upcoming=66
+    fetch https://www.shalomdc.org/all-events/today?shortcode=9e89917b -> 200 blocked=False upcoming=6
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=22
+prove Jewish Federation of Greater Washington: UNSURE none 22 | method works, but the page failed: linked_from_org
+    fetch https://calendar.adasisrael.org/ -> 200 blocked=False upcoming=0
+    fetch https://calendar.adasisrael.org/events/ -> 200 blocked=False upcoming=21
+    fetch https://calendar.adasisrael.org/events/summary -> 200 blocked=False upcoming=21
+    fetch https://calendar.adasisrael.org/events/category/shabbat -> 200 blocked=False upcoming=21
+    fetch https://calendar.adasisrael.org/events/category/learn-engage -> 200 blocked=False upcoming=21
+    fetch https://calendar.adasisrael.org/events/category/daily-minyan -> 200 blocked=False upcoming=21
+    fetch https://calendar.adasisrael.org/events/month -> 200 blocked=False upcoming=69
+    fetch https://calendar.adasisrael.org/events/week -> 200 blocked=False upcoming=81
+    fetch https://calendar.adasisrael.org/events/summary?eventDisplay=past -> 200 blocked=False upcoming=3
+    fetch https://calendar.adasisrael.org/events/summary/page/2 -> 200 blocked=False upcoming=21
+    1 ical: calendar link on the page -> 30 upcoming of 30 matched=27
+prove Adas Israel Congregation: PROVEN ical 27 | 
 needs_eric.csv: 4 group(s) for Eric
-DONE {"id": "2026-11-30-own-page-2", "mode": "find_site", "batches": [], "finished": "2026-11-30T23:10Z", "seconds": 43, "summary": {"sites": {"FOUND": 1}}}
+DONE {"id": "2026-11-30-trial3-run1", "mode": "trial", "batches": [], "finished": "2026-12-01T04:03Z", "seconds": 41, "summary": {"trial": {"read": 18, "quotes": 30, "prove": {"UNSURE": 1, "PROVEN": 1}}}}
