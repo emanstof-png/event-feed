@@ -270,3 +270,10 @@ D18 | method 5 recurring | POSITIVE | https://dcquakers.org/meetings/sandy-sprin
 D19 | method 5 recurring | POSITIVE | https://www.marylandbuddhistvihara.org/practices-and-events | weekly; wed; 19:30
 D20 | method 5 recurring | FALSE | no repeating day with a time in the page text
 ```
+
+## Lead's check of run 2 (Dec 1, ~10:40pm)
+
+- Fix 3 works on the lines it was meant for: "WMC Online, Sunday January 25" is no longer counted (checked directly).
+- D20 Mindfulness Community still comes back POSITIVE because the same old posts also mention dates with no year and no day name ("they show February 11 as their intended arrival date"). Code cannot tell those from upcoming dates. The page is a news archive of 2026 posts, which is a wrong-page problem for the calendar-finding step. No special case added.
+- D06 Washington Studio School: the new rule "monthly; 1 fri; 18:00" comes from "12/4 First Friday ArtWalk" followed by "Dec 04, 2026, 6:00 PM" (fix 5 joining two lines). Method 4 stops this page first (4 dates), so the waterfall result is unchanged.
+- D07 Writer's Center: 7 dates instead of 2, still POSITIVE. Cause not traced.
