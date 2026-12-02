@@ -1,0 +1,133 @@
+# Methods 4 and 5 test, Dec 1 2026 (about 9:55pm ET)
+
+Sandbox only. Tools alone, no agent. Nothing written to the Sheet.
+20 fresh organizations from the Sheet's repo copies (none from the earlier tests, no paused or
+do-not-scrape rows), picked at random with seed 20261201:
+- D01 to D10: rows tagged `html` with status LIVE (expected: method 4 POSITIVE).
+- D11 to D20: rows tagged `recurring` (expected: method 5 POSITIVE; the Sheet's rule is shown).
+Both tools ran on all 20. Tool versions: commit 408e114.
+
+## Results
+
+| ID | Organization | Sheet tag (rule) | Method 4 | Method 5 |
+|---|---|---|---|---|
+| D01 | Shakespeare Theatre Young Prose Night | html | FALSE (miss: tool bug A) | FALSE |
+| D02 | Bender JCC of Greater Washington | html | POSITIVE 38 dates | FALSE |
+| D03 | Washington Printmakers Gallery | html | POSITIVE 18 | FALSE |
+| D04 | Austrian Cultural Forum Washington | html | POSITIVE 13 | FALSE |
+| D05 | Salsa With Silvia DC | html | POSITIVE 7 | FALSE |
+| D06 | Washington Studio School | html | POSITIVE 4 | FALSE |
+| D07 | The Writer's Center (Bethesda) | html | POSITIVE 2 | FALSE |
+| D08 | Volunteer Alexandria | html | FALSE (miss: tool bug B) | FALSE |
+| D09 | Classical Arts Society of Washington | html | POSITIVE 12 | FALSE |
+| D10 | Congregation Har Shalom | html | POSITIVE 47 | POSITIVE monthly; 2,4 sun; 16:00 |
+| D11 | Ecstatic Dance DC | weekly; thu; 20:45 | FALSE | POSITIVE weekly; thu; 20:45 (exact match) |
+| D12 | Han Ma Um Korean Zen Center | monthly; 1,3 thu; 19:30 | FALSE | FALSE (miss: tool bug C) |
+| D13 | Baila DC (socials, Ticket Tailor) | monthly; 1,3 thu; 19:00 | POSITIVE 2 | FALSE |
+| D14 | Mindfulness Practice Center of Fairfax | weekly; tue-fri; 07:00 | FALSE | FALSE (rule not on this page) |
+| D15 | Riverside Meditation (Brookmont Church) | weekly; sun; 09:00 | FALSE | POSITIVE weekly; sun; 09:00 (match) + 2 more |
+| D16 | DC Contact Improv | weekly; sun; 14:00-17:00 | POSITIVE 2 | POSITIVE monthly; 1 sun; 14:00 + weekly; sun; 15:00 |
+| D17 | Arlington Meditation | weekly; mon-fri; 07:00 | FALSE (page gone, HTTP 404) | FALSE (404) |
+| D18 | Sandy Spring Friends Meeting | weekly; sun; 11:00 | FALSE | POSITIVE 4 rules, all real (weekly sun 09:00, 2nd/4th sun 09:00, 1st sun 09:00, weekly thu 19:30) |
+| D19 | Maryland Buddhist Vihara | weekly; sat; 17:00 | POSITIVE 1 (New Year, Jan 1) | POSITIVE weekly; wed; 19:30 |
+| D20 | Mindfulness Community (Washington Buddhist Vihara) | weekly; sun; 18:30 | POSITIVE 15 | FALSE |
+
+## Scores
+
+- **Method 4 on the 10 `html` rows: 8 of 10.** Both misses are tool bugs with clear fixes (A, B).
+- **Method 5 on the 10 `recurring` rows:** 5 POSITIVE with real rules (D11 exact, D15 match, D16, D18, D19).
+  1 miss from a tool bug (D12, fix C). 1 correct FALSE (D14: the Sheet's rule is not on this page).
+  1 page gone (D17, 404: a calendar-finding problem). 2 FALSE (D13, D20) that method 4 catches first.
+- **Inside the waterfall (method 4 runs first):** of the 10 `recurring` rows, 4 stop at method 4
+  (D13, D16, D19, D20). D13 and D20 list real dated events. D16 and D19 are the cost of the
+  one-date bar: a stray date (a status note, a New Year event) stops them before method 5.
+- No crashes, no errors.
+
+## Tool bugs found (not fixed yet)
+
+- **A (method 4):** month names in capitals are missed. Shakespeare writes "Friday, DEC 18, 2026".
+  Fix: accept DEC as well as Dec and December.
+- **B (method 4):** a date written as day name plus month/day with no year is missed.
+  Volunteer Alexandria writes "Sat, 3/6" under a "March 2027" heading. Fix: accept "Sat, 3/6".
+- **C (method 5):** a rule split over two lines is missed. Han Ma Um writes "First & Third Thursdays"
+  on one line and "7:30-8:30 p.m." on the next. Fix: read each line together with the next one.
+- **D (method 5, small):** "between 2:00 and 3:00 pm" gives 3pm instead of 2pm (DC Contact Improv).
+  Fix: treat "and" as a range word between two times.
+
+## Notes from the hand check
+
+- The Sheet's old rules were not always better than the tool's. Maryland Buddhist Vihara's Sheet
+  rule (Saturday 5pm) is "by arrangement" on the page; the tool found "Every Wednesday 7:30-9:00 PM".
+- Sandy Spring and Brookmont list several real rules. The old reader takes one rule per row;
+  how several rules go to the Sheet is a production question.
+- "Every Day", "Last Sunday" and "Every Other Sunday" were skipped, as designed.
+
+## Raw result lines
+
+```
+D01 | method 4 page text | FALSE | no upcoming dates in the page text
+D02 | method 4 page text | POSITIVE | https://www.benderjccgw.org/calendar/month/ | 38 upcoming dates, first 2026-12-01
+D03 | method 4 page text | POSITIVE | https://www.washingtonprintmakers.com/classes-and-workshops | 18 upcoming dates, first 2026-12-02
+D04 | method 4 page text | POSITIVE | https://www.acfdc.org/events | 13 upcoming dates, first 2026-12-02
+D05 | method 4 page text | POSITIVE | https://salsawithsilvia.com/ | 7 upcoming dates, first 2026-12-04
+D06 | method 4 page text | POSITIVE | https://www.washingtonstudioschool.org/pubilc-programming-events | 4 upcoming dates, first 2026-12-04
+D07 | method 4 page text | POSITIVE | https://writer.org/free-events-calendar/ | 2 upcoming dates, first 2026-12-03
+D08 | method 4 page text | FALSE | no upcoming dates in the page text
+D09 | method 4 page text | POSITIVE | https://classicalartssociety.org/concert-schedule | 12 upcoming dates, first 2026-12-11
+D10 | method 4 page text | POSITIVE | https://www.harshalom.org/events | 47 upcoming dates, first 2026-12-01
+D11 | method 4 page text | FALSE | no upcoming dates in the page text
+D12 | method 4 page text | FALSE | no upcoming dates in the page text
+D13 | method 4 page text | POSITIVE | https://www.tickettailor.com/all-tickets/bailadc | 2 upcoming dates, first 2026-12-10
+D14 | method 4 page text | FALSE | no upcoming dates in the page text
+D15 | method 4 page text | FALSE | no upcoming dates in the page text
+D16 | method 4 page text | POSITIVE | https://www.dccontactimprov.net/ | 2 upcoming dates, first 2026-12-20
+D17 | method 4 page text | FALSE | page not read: HTTP 404
+D18 | method 4 page text | FALSE | no upcoming dates in the page text
+D19 | method 4 page text | POSITIVE | https://www.marylandbuddhistvihara.org/practices-and-events | 1 upcoming dates, first 2027-01-01
+D20 | method 4 page text | POSITIVE | https://www.mindfulnessdc.org/news-events | 15 upcoming dates, first 2027-01-18
+D01 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D02 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D03 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D04 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D05 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D06 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D07 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D08 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D09 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D10 | method 5 recurring | POSITIVE | https://www.harshalom.org/events | monthly; 2,4 sun; 16:00
+D11 | method 5 recurring | POSITIVE | https://ecstaticdance.org/dance/ecstatic-dance-dc/ | weekly; thu; 20:45
+D12 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D13 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D14 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D15 | method 5 recurring | POSITIVE | https://www.brookmontchurch.org/ | weekly; sun; 09:00 || weekly; sun; 17:30 || monthly; 2 sun; 09:30
+D16 | method 5 recurring | POSITIVE | https://www.dccontactimprov.net/ | monthly; 1 sun; 14:00 || weekly; sun; 15:00
+D17 | method 5 recurring | FALSE | page not read: HTTP 404
+D18 | method 5 recurring | POSITIVE | https://dcquakers.org/meetings/sandy-spring/ | monthly; 1 sun; 09:00 || weekly; sun; 09:00 || monthly; 2,4 sun; 09:00 || weekly; thu; 19:30
+D19 | method 5 recurring | POSITIVE | https://www.marylandbuddhistvihara.org/practices-and-events | weekly; wed; 19:30
+D20 | method 5 recurring | FALSE | no repeating day with a time in the page text
+```
+
+## Test list (ID | name | page | list | tag | Sheet rule or status)
+
+```
+D01|Shakespeare Theatre Young Prose Night|https://www.shakespearetheatre.org/tickets-and-events/special-offers/under-35|main|html|LIVE: 6 verified Nov 28 from saved page
+D02|Bender JCC of Greater Washington|https://www.benderjccgw.org/calendar/month/|elite|html|LIVE: 25+ dated events on the month view Oct 24
+D03|Washington Printmakers Gallery|https://www.washingtonprintmakers.com/classes-and-workshops|main|html|LIVE: 7 verified Nov 28 from saved page
+D04|Austrian Cultural Forum Washington|https://www.acfdc.org/events|elite|html|LIVE: 4 verified Oct 17
+D05|Salsa With Silvia DC|https://salsawithsilvia.com/|main|html|LIVE: 3 verified Nov 28 from saved page
+D06|Washington Studio School|https://www.washingtonstudioschool.org/pubilc-programming-events|main|html|LIVE but thin: 2 verified Nov 28 from saved page
+D07|The Writer's Center (Bethesda)|https://writer.org/free-events-calendar/|main|html|LIVE: 9 verified Oct 17
+D08|Volunteer Alexandria|https://www.volunteeralexandria.org/partner-events-calendar|main|html|LIVE: 3 verified Oct 17
+D09|Classical Arts Society of Washington|https://classicalartssociety.org/concert-schedule|main|html|LIVE: 5 verified Nov 28 from saved page
+D10|Congregation Har Shalom|https://www.harshalom.org/events|jewish|html|LIVE: 6 verified 2026-11-28 from saved page
+D11|Ecstatic Dance DC|https://ecstaticdance.org/dance/ecstatic-dance-dc/|main|recurring|weekly; thu; 20:45; Edgewood Arts Center
+D12|Han Ma Um Korean Zen Center|https://hanmaumdc.org|meditation|recurring|monthly; 1,3 thu; 19:30
+D13|Baila DC (socials)|https://www.tickettailor.com/all-tickets/bailadc|main|recurring|monthly; 1,3 thu; 19:00; La Cosecha
+D14|Mindfulness Practice Center of Fairfax|https://mpcf.org/|meditation|recurring|weekly; tue wed thu fri; 07:00
+D15|Riverside Meditation Community (Brookmont Church)|https://brookmontchurch.org|meditation|recurring|weekly; sun; 09:00; Brookmont Church
+D16|DC Contact Improv|https://www.dccontactimprov.net/|main|recurring|weekly; sun; 14:00-17:00; Dance Place
+D17|Arlington Meditation|https://virginiameditation.org/schedule|meditation|recurring|weekly; mon tue wed thu fri; 07:00
+D18|Sandy Spring Friends Meeting|https://dcquakers.org/meetings/sandy-spring|meditation|recurring|weekly; sun; 11:00
+D19|Maryland Buddhist Vihara|https://marylandbuddhistvihara.org/practices-and-events|meditation|recurring|weekly; sat; 17:00
+D20|Mindfulness Community (Washington Buddhist Vihara meetings)|https://mindfulnessdc.org/news-events|meditation|recurring|weekly; sun; 18:30-20:30
+```
