@@ -100,3 +100,19 @@ def finish(gid, method, word, detail=""):
     with open(RESULTS, "a") as f:
         f.write(" | ".join([gid, method, word, detail]) + "\n")
     print(word)
+
+
+def today():
+    """Today's date in Washington DC (the sandbox clock runs on UTC)."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("America/New_York")).date()
+
+
+def visible_text(code):
+    """The text a visitor sees: scripts, styles and hidden code removed, one line per block."""
+    code = re.sub(r'(?is)<(script|style|noscript|svg|template)\b.*?</\1\s*>', ' ', code)
+    code = re.sub(r'(?s)<!--.*?-->', ' ', code)
+    code = re.sub(r'(?i)<(br|/p|/div|/li|/h[1-6]|/tr|/td|/section|/article)\b[^>]*>', '\n', code)
+    text = html.unescape(re.sub(r'<[^>]+>', ' ', code)).replace('\xa0', ' ')
+    return "\n".join(line for line in (re.sub(r'[ \t\r\f\v]+', ' ', l).strip() for l in text.split("\n")) if line)
