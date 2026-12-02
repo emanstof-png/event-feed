@@ -41,3 +41,16 @@ Method 7 lines:
     not refused: F04 F05 F08 F09(307) F12 F16 F18 F20 F22 F30 F32 F36
     keep out: F24 | gone 404: F26
     no answer: F02 F03 F06 F07 F10 F11 F14 F15 F17 F19 F21 F23 F25 F27 F28 F29 F31 F33 F34 F35 F37 F38 F39 F40
+
+## Step 0 look at the no-date pages (Dec 2, 1:50am), before any fix is built
+17 of the 19 opened again in the honest browser, 10 second wait plus one scroll, every data file the page pulled in checked for dates.
+- No data file with an upcoming date on any of the 17. The "catch the data call" fix would have changed nothing here.
+- About 9 have no calendar on the page at all: homepages (E05 wilsoncenter.org, E29 saintjn.org, E30 wri.org,
+  E35 americanactionforum.org), a past-events page (E03), and events pages with no dated events in the text
+  (E12, E15, E24, E40; not confirmed by eye).
+- 8 have a real widget that did not draw: E14 Timely, E39 Mindbody, E01 Bookmanager, E19 Wix, E23 StyledCalendar
+  (a skin over Google Calendar), E29's ACS scheduler frame (frame failed to load), E09 Heartfulness and
+  E21 Art of Living (their own apps). Why each did not draw is not known yet.
+- E06 (Galaxy Digital volunteer calendar): 3,666 characters, no dates read. Possibly a month grid; not checked.
+- E02, E32: not classified.
+Conclusion: the three fixes as designed are not shown to turn any of these pages POSITIVE. Design on hold.
