@@ -166,3 +166,107 @@ New bug E (method 5): "9am & 11am" in one sentence keeps only 9am. Fix: keep eve
 
 1. Method 4: a date written with a day name but no year ("Sunday January 18") only counts if the day name matches. Removes old posts.
 2. Method 4: when the page also states a repeating rule, and the rule would give more events in the next 3 weeks than the page has upcoming dates, method 4 says FALSE and the page goes on to method 5. Pages that are mainly a dated calendar (Har Shalom: 47 dates, 1 rule) stay with method 4. Pages that are mainly a weekly schedule (DC Contact Improv, Maryland Buddhist Vihara) go to method 5. Cost: a one-off event on a schedule page (the Vihara's New Year) is not read.
+
+## Run 2 after fixes (Dec 1)
+
+Sandbox only, tools alone, same 20 pages, nothing written to the Sheet. Tool versions: commit 9b127a6
+(md5 of common.py, method4_pagetext.py and method5_recurring.py in the sandbox matched the repo).
+No errors and no timeouts. Every rule method 5 produced was fed to `readers/recurring.py` and gave events.
+
+| ID | Organization | Method 4: run 1 -> run 2 | Method 5: run 1 -> run 2 |
+|---|---|---|---|
+| D01 | Shakespeare Theatre Young Prose Night | FALSE -> POSITIVE 1 date | FALSE -> FALSE |
+| D02 | Bender JCC | POSITIVE 38 -> same | FALSE -> same |
+| D03 | Washington Printmakers Gallery | POSITIVE 18 -> same | FALSE -> same |
+| D04 | Austrian Cultural Forum | POSITIVE 13 -> same | FALSE -> same |
+| D05 | Salsa With Silvia DC | POSITIVE 7 -> same | FALSE -> same |
+| D06 | Washington Studio School | POSITIVE 4 -> same | FALSE -> POSITIVE monthly; 1 fri; 18:00 |
+| D07 | The Writer's Center | POSITIVE 2 -> POSITIVE 7 | FALSE -> same |
+| D08 | Volunteer Alexandria | FALSE -> POSITIVE 6 dates | FALSE -> same |
+| D09 | Classical Arts Society | POSITIVE 12 -> same | FALSE -> same |
+| D10 | Congregation Har Shalom | POSITIVE 47 -> same | monthly; 2,4 sun; 16:00 -> same |
+| D11 | Ecstatic Dance DC | FALSE -> same | weekly; thu; 20:45 -> same |
+| D12 | Han Ma Um Korean Zen Center | FALSE -> same | FALSE -> POSITIVE monthly; 1,3 thu; 19:30 |
+| D13 | Baila DC | POSITIVE 2 -> same | FALSE -> same |
+| D14 | Mindfulness Practice Center of Fairfax | FALSE -> same | FALSE -> same |
+| D15 | Brookmont Church | FALSE -> same | 3 rules -> same 3 rules |
+| D16 | DC Contact Improv | POSITIVE 2 -> FALSE schedule page | monthly 1 sun 14:00 + weekly sun 15:00 -> monthly 1 sun 14:00 + weekly sun 14:00 |
+| D17 | Arlington Meditation | FALSE 404 -> same | FALSE 404 -> same |
+| D18 | Sandy Spring Friends Meeting | FALSE -> same | 4 rules -> 5 rules (adds weekly; sun; 11:00) |
+| D19 | Maryland Buddhist Vihara | POSITIVE 1 -> FALSE schedule page | weekly; wed; 19:30 -> same |
+| D20 | Mindfulness Community | POSITIVE 15 -> POSITIVE 15 (unchanged) | FALSE -> same |
+
+### Expected results
+
+- D01 method 4 POSITIVE (fix 1): met (1 date, 2026-12-18).
+- D08 method 4 POSITIVE (fix 2): met (6 dates, first 2026-12-05).
+- D20 method 4 FALSE (fix 3): NOT met. Still 15 dates, first 2027-01-18. Fix 3 dropped none of them, so on
+  this page the day name is not written right before the month in a form the tool reads ("Sunday January 18",
+  "Sunday, January 18", "Sun 18 January" all work in the offline test). The exact wording was not checked:
+  the run rules allow only the two tools on these pages, so the page was not opened another way.
+  No special case was added for this site.
+- D20 method 5 FALSE: met.
+- D16 and D19 method 4 FALSE "schedule page" (fix 4): met (2 dates and 1 date, rule stated).
+- D16 and D19 method 5 POSITIVE: met.
+- D10 method 4 POSITIVE 47 and D13 method 4 POSITIVE 2: met, unchanged.
+- D12 method 5 monthly; 1,3 thu; 19:30 (fix 5): met, the Sheet's exact rule.
+- D16 method 5 includes weekly; sun; 14:00 (fix 6): met.
+- D18 method 5 includes weekly; sun; 11:00 (fix 7): met.
+- Every other line the same as run 1: not met; three changes, below.
+
+### Unexpected changes
+
+- D06 Washington Studio School, method 5: FALSE -> monthly; 1 fri; 18:00. Most likely fix 5 (a "First Fridays"
+  style line read together with a time on the next line); the page wording was not checked. Method 4 still
+  stops this page first (4 dates, so fix 4 does not apply).
+- D07 The Writer's Center, method 4: 2 -> 7 dates, first date 2026-12-03 -> 2026-12-01. Most likely fix 1
+  (capital month names) or fix 2 (day name plus month/day); the page wording was not checked. Still POSITIVE.
+- D16 DC Contact Improv, method 5: weekly; sun; 15:00 is gone. In run 1 the 15:00 came from the end of
+  "between 2:00 and 3:00 pm"; fix 6 reads that as a range starting at 14:00. The 3:00 to 5:00 jam does not
+  give its own rule, so its time has no am/pm in a sentence that names the day (or it sits past the
+  300-character cut). The page's main rule, every Sunday 2:00 to 5:00 pm, is matched by 14:00.
+
+### Raw result lines (run 2)
+
+```
+D01 | method 4 page text | POSITIVE | https://www.shakespearetheatre.org/tickets-and-events/special-offers/under-35 | 1 upcoming dates, first 2026-12-18
+D02 | method 4 page text | POSITIVE | https://www.benderjccgw.org/calendar/month/ | 38 upcoming dates, first 2026-12-01
+D03 | method 4 page text | POSITIVE | https://www.washingtonprintmakers.com/classes-and-workshops | 18 upcoming dates, first 2026-12-02
+D04 | method 4 page text | POSITIVE | https://www.acfdc.org/events | 13 upcoming dates, first 2026-12-02
+D05 | method 4 page text | POSITIVE | https://salsawithsilvia.com/ | 7 upcoming dates, first 2026-12-04
+D06 | method 4 page text | POSITIVE | https://www.washingtonstudioschool.org/pubilc-programming-events | 4 upcoming dates, first 2026-12-04
+D07 | method 4 page text | POSITIVE | https://writer.org/free-events-calendar/ | 7 upcoming dates, first 2026-12-01
+D08 | method 4 page text | POSITIVE | https://www.volunteeralexandria.org/partner-events-calendar | 6 upcoming dates, first 2026-12-05
+D09 | method 4 page text | POSITIVE | https://classicalartssociety.org/concert-schedule | 12 upcoming dates, first 2026-12-11
+D10 | method 4 page text | POSITIVE | https://www.harshalom.org/events | 47 upcoming dates, first 2026-12-01
+D11 | method 4 page text | FALSE | no upcoming dates in the page text
+D12 | method 4 page text | FALSE | no upcoming dates in the page text
+D13 | method 4 page text | POSITIVE | https://www.tickettailor.com/all-tickets/bailadc | 2 upcoming dates, first 2026-12-10
+D14 | method 4 page text | FALSE | no upcoming dates in the page text
+D15 | method 4 page text | FALSE | no upcoming dates in the page text
+D16 | method 4 page text | FALSE | schedule page: 2 dates, repeating rule stated
+D17 | method 4 page text | FALSE | page not read: HTTP 404
+D18 | method 4 page text | FALSE | no upcoming dates in the page text
+D19 | method 4 page text | FALSE | schedule page: 1 dates, repeating rule stated
+D20 | method 4 page text | POSITIVE | https://www.mindfulnessdc.org/news-events | 15 upcoming dates, first 2027-01-18
+D01 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D02 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D03 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D04 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D05 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D06 | method 5 recurring | POSITIVE | https://www.washingtonstudioschool.org/pubilc-programming-events | monthly; 1 fri; 18:00
+D07 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D08 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D09 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D10 | method 5 recurring | POSITIVE | https://www.harshalom.org/events | monthly; 2,4 sun; 16:00
+D11 | method 5 recurring | POSITIVE | https://ecstaticdance.org/dance/ecstatic-dance-dc/ | weekly; thu; 20:45
+D12 | method 5 recurring | POSITIVE | https://www.hanmaumdc.org/ | monthly; 1,3 thu; 19:30
+D13 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D14 | method 5 recurring | FALSE | no repeating day with a time in the page text
+D15 | method 5 recurring | POSITIVE | https://www.brookmontchurch.org/ | weekly; sun; 09:00 || weekly; sun; 17:30 || monthly; 2 sun; 09:30
+D16 | method 5 recurring | POSITIVE | https://www.dccontactimprov.net/ | monthly; 1 sun; 14:00 || weekly; sun; 14:00
+D17 | method 5 recurring | FALSE | page not read: HTTP 404
+D18 | method 5 recurring | POSITIVE | https://dcquakers.org/meetings/sandy-spring/ | monthly; 1 sun; 09:00 || weekly; sun; 09:00 || weekly; sun; 11:00 || monthly; 2,4 sun; 09:00 || weekly; thu; 19:30
+D19 | method 5 recurring | POSITIVE | https://www.marylandbuddhistvihara.org/practices-and-events | weekly; wed; 19:30
+D20 | method 5 recurring | FALSE | no repeating day with a time in the page text
+```
