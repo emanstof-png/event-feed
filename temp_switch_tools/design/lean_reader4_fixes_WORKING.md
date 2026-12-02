@@ -21,8 +21,12 @@ Then rerun the trimmed reading on the same 18 pages plus A19 and C17, and compar
 - [done, Dec 2, Opus agent, no AI reading] Step 1. `read4_trim.py` now finds dates in the whole text (new `date_spans()` in
   method 4; `upcoming_dates()` unchanged) and keeps every line a date sits on. Rerun on the 20 pages: A19 CHANGED 5 dates,
   C17 CHANGED 2 dates. 13 trimmed files the same size; B15, D03, D04, D09, D10 grew; none shrank. Old files in /home/user/read4/old/.
-- [todo] Step 3: reader rule added to the reader prompt (lead writes the prompt).
-- [todo] Rerun the trimmed reading on 20 pages (Haiku, launched by the lead), run the check tool, compare with the saved full reading.
+- [done, Dec 2 ~12:05am, lead] Step 3: reader rule added to the reader prompt ("write the event lines yourself; no scripts; no command
+  other than the cat and check commands; include every event shown for a day"). Old readings moved to /home/user/read4/old/run1_events/.
+- [running, Dec 2 ~12:05am] Rerun of the trimmed reading: two standard Haiku agents, 10 pages each
+  (group 1: A11 D03 A17 A18 A19 A20 B13 B14 B19 C12; group 2: D10 D02 B15 C17 D01 D04 D05 D06 D08 D09).
+  When both are back: compare ID_events_ok.txt with ID_events_full_ok.txt (date + title), note tokens, save results.
+  Note from step 1: the fixed trim also finds more dates on D04 (4 to 13) and D09 (5 to 12); B15's trimmed file grew from 8,604 to 19,113 characters.
 - [todo] Save results to `../test_results/lean_reader4_test_dec1.md` and update the project notes.
 
 ## Where things are
