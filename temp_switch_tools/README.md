@@ -2,7 +2,7 @@
 
 Temporary folder. No weekly job, check or workflow uses these files yet.
 
-**Status (Dec 2): methods 6 and 7 are BUILT, smoke-checked on 2 pages (A09, C16), NOT yet tested on the 13 pages.**
+**Status (Dec 2, 2:40am): method 6 has the four approved fixes (commit 7458d5f) and was rerun on the 40 browser pages: 16 POSITIVE (was 12; all 12 kept; E06, E21, E23 from the fixes, E10 because the site answered this time). Method 4 unchanged on its 20 test pages. Results: `test_results/m6_rerun_dec2.md`. Method 7 unchanged.**
 
 Status (Eric, Dec 2): methods 3, 4 and 5 are done. The lean reader for method 4 is accepted. Methods 1 and 2 work.
 Not yet done: the switch agent has not run all five tools in one go, and the lean reader agent has not run from its own file.
