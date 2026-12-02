@@ -36,37 +36,45 @@ def make(y, m, d):
 
 def upcoming_dates(text):
     """Set of upcoming dates written in the text."""
-    now, found = today(), set()
+    return {dt for _, _, dt in date_spans(text)}
 
-    def add(y, m, d, day=""):
+
+def date_spans(text):
+    """List of (start, end, date): where each upcoming date sits in the text (read4_trim uses this)."""
+    now, found = today(), []
+
+    def add(m, y, mo, d, day=""):
         """day: the day name written right before a no-year date; the date counts only if it fits."""
         if y:
             y = int(y) + (2000 if int(y) < 100 else 0)
-            dt = make(y, m, d)
+            dt = make(y, mo, d)
             if dt and dt >= now:
-                found.add(dt)
+                found.append((m.start(), m.end(), dt))
         else:                                   # no year: this year or next, if within the window
             for yy in (now.year, now.year + 1):
-                dt = make(yy, m, d)
+                dt = make(yy, mo, d)
                 if dt and now <= dt <= now + timedelta(NO_YEAR_DAYS) and (not day or fits(dt, day)):
-                    found.add(dt)
+                    found.append((m.start(), m.end(), dt))
 
     def fits(dt, day):
         return DAYS.index(day[:3].lower()) == dt.weekday()
 
-    for day, mon, d, y in re.findall(r'(?:\b%s\b\.?,?\s+)?\b(%s)\b\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b(?!:)(?:,?\s+(\d{4})\b)?' % (WEEKDAY, MON), text):
-        add(y, MONTHS[mon], d, day)                                              # December 5, 2026 / Sat Dec 5
-    for day, d, mon, y in re.findall(r'(?:\b%s\b\.?,?\s+)?\b(\d{1,2})(?:st|nd|rd|th)?\s+(%s)\b\.?(?:,?\s+(\d{4})\b)?' % (WEEKDAY, MON), text):
-        add(y, MONTHS[mon], d, day)                                              # 5 December 2026 / Sat 5 Dec
-    for m, d, y in re.findall(r'(?<![\d/])(\d{1,2})/(\d{1,2})/(\d{4}|\d{2})(?![\d/])', text):
-        add(y, m, d)                                                             # 12/5/2026
-    for y, m, d in re.findall(r'(?<!\d)(\d{4})-(\d{2})-(\d{2})(?!\d)', text):
-        add(y, m, d)                                                             # 2026-12-05
-    for day, m, d in re.findall(r'\b%s\b\.?,?\s+(\d{1,2})/(\d{1,2})(?![\d/])' % WEEKDAY, text):
+    for m in re.finditer(r'(?:\b%s\b\.?,?\s+)?\b(%s)\b\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b(?!:)(?:,?\s+(\d{4})\b)?' % (WEEKDAY, MON), text):
+        day, mon, d, y = m.groups()
+        add(m, y, MONTHS[mon], d, day)                                           # December 5, 2026 / Sat Dec 5
+    for m in re.finditer(r'(?:\b%s\b\.?,?\s+)?\b(\d{1,2})(?:st|nd|rd|th)?\s+(%s)\b\.?(?:,?\s+(\d{4})\b)?' % (WEEKDAY, MON), text):
+        day, d, mon, y = m.groups()
+        add(m, y, MONTHS[mon], d, day)                                           # 5 December 2026 / Sat 5 Dec
+    for m in re.finditer(r'(?<![\d/])(\d{1,2})/(\d{1,2})/(\d{4}|\d{2})(?![\d/])', text):
+        add(m, m.group(3), m.group(1), m.group(2))                               # 12/5/2026
+    for m in re.finditer(r'(?<!\d)(\d{4})-(\d{2})-(\d{2})(?!\d)', text):
+        add(m, *m.groups())                                                      # 2026-12-05
+    for m in re.finditer(r'\b%s\b\.?,?\s+(\d{1,2})/(\d{1,2})(?![\d/])' % WEEKDAY, text):
+        day, mo, d = m.groups()
         for yy in (now.year, now.year + 1):                                      # Sat, 3/6: the day name picks the year
-            dt = make(yy, m, d)
+            dt = make(yy, mo, d)
             if dt and now <= dt <= now + timedelta(DAY_NUM_DAYS) and fits(dt, day):
-                found.add(dt)
+                found.append((m.start(), m.end(), dt))
     return found
 
 
