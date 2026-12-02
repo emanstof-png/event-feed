@@ -1,10 +1,10 @@
 """common.py: shared by every method tool. Plain honest requests only, never a browser disguise."""
 import html, os, re
 from urllib.parse import urljoin, urlsplit
-from urllib import robotparser
 import requests
 
-UA = "event-feed-switch/1.0 (checks for a public calendar feed)"
+AGENT = "event-feed-switch"
+UA = AGENT + "/1.0 (checks for a public calendar feed)"
 RESULTS = os.environ.get("SWITCH_RESULTS", "/home/user/switch_test/results.txt")
 _robots = {}
 
@@ -17,15 +17,46 @@ def get(url):
         return None
 
 
+def _rules(text):
+    """(allow, pattern) rules for us: the group naming our crawler if there is one, else the * group."""
+    groups, agents, rules, in_rules = [], [], [], False
+    for line in text.splitlines():
+        line = line.split("#", 1)[0].strip()
+        if ":" not in line:
+            continue
+        field, value = (x.strip() for x in line.split(":", 1))
+        field = field.lower()
+        if field == "user-agent":
+            if in_rules:
+                groups.append((agents, rules))
+                agents, rules, in_rules = [], [], False
+            agents.append(value.lower())
+        elif field in ("allow", "disallow"):
+            in_rules = True
+            if value:
+                rules.append((field == "allow", value))
+    groups.append((agents, rules))
+    mine = [r for a, r in groups if AGENT in a] or [r for a, r in groups if "*" in a]
+    return [rule for r in mine for rule in r]
+
+
+def _matches(pattern, target):
+    """robots.txt pattern match: * is any text, $ at the end means the address ends there."""
+    end = pattern.endswith("$")
+    body = pattern[:-1] if end else pattern
+    return re.match("".join(".*" if c == "*" else re.escape(c) for c in body) + ("$" if end else ""), target)
+
+
 def allowed(url):
-    """False when the site's robots.txt says keep out."""
+    """False when the site's robots.txt says keep out. Longest matching rule wins; Allow wins a tie."""
     p = urlsplit(url)
     host = "%s://%s" % (p.scheme, p.netloc)
     if host not in _robots:
-        rp, r = robotparser.RobotFileParser(), get(host + "/robots.txt")
-        rp.parse(r.text.splitlines() if r is not None and r.status_code == 200 else [])
-        _robots[host] = rp
-    return _robots[host].can_fetch(UA, url)
+        r = get(host + "/robots.txt")
+        _robots[host] = _rules(r.text) if r is not None and r.status_code == 200 else []
+    target = (p.path or "/") + ("?" + p.query if p.query else "")
+    best = max(((len(pat), allow) for allow, pat in _robots[host] if _matches(pat, target)), default=None)
+    return True if best is None else best[1]
 
 
 def read_page(url):
