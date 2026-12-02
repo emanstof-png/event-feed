@@ -28,7 +28,7 @@ Keep each tool small and plain. Output stays one word (POSITIVE or FALSE) plus t
 7. Two separate times in one sentence ("Other Sundays: 9am & 11am") give two rules, one per time.
    A range ("2:00 to 5:00 pm", "7-8:30 p.m.") is still one rule with the start time.
    A time without am/pm that is not part of a range ("10:15 business meeting") is still ignored.
-   Keep the cap at 5 rules per page... raise it to 8 so Sandy Spring's rules are not cut off.
+   Raise the cap from 5 rules per page to 8 so Sandy Spring's rules are not cut off.
 
 ## Expected results on the 20 test organizations (list in ../test_results/m4_m5_test_dec1.md)
 
