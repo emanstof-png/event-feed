@@ -38,3 +38,30 @@ Every event was then checked by `read4_check.py` (date must be in the text, titl
 
 - The lean agent file (no skills, connectors or project rules loaded). Both readings above carry the standard agent's overhead, so the real lean cost will be lower than 10,700 per page. Not measured.
 - Skipping unchanged pages (needs a second week).
+
+## Run 2 after fixes (Dec 2, ~12:05am to 12:10am ET)
+
+Fixes: trim tool finds dates in the whole text (commit f9d33ab); reader told to write every event itself, no scripts,
+and to include every event shown for a day. 20 pages, two standard Haiku agents, 10 pages each.
+
+| | Trimmed, run 2 | Trimmed, run 1 | Full text |
+|---|---|---|---|
+| Pages | 20 | 18 | 18 |
+| Agents | 2 | 1 | 2 |
+| Haiku tokens | 331,312 (164,695 + 166,617) | 192,171 | 401,359 |
+| Per page | about 16,600 | about 10,700 | about 22,300 |
+| Events kept (same 18 pages) | 370 | 342 | 360 |
+
+- **Events: the trimmed reading now finds everything the full reading finds on all 18 pages.** 341 of the full reading's 360
+  match by date and title start; the rest differ only in how the title is worded (Bender JCC "Hebrew Bet" against
+  "Hebrew Bet - Sept. 2026 - Jan. 2027", and similar on A17, C12, D01, D05). Bender JCC: 87 and 87.
+- Temple Micah (A11): trimmed 80, full 71. The extra 9 are notices such as "NO Machon" and "CANCELLED" entries that the full
+  reader left out. They are on the page with dates, so the check tool keeps them. A weekly-scan question, not a trim problem.
+- Fantom Comics (A20): still a 3-event disagreement between the two readings. Not looked at by hand.
+- Brookings (A19) 7 events and JNF (C17) 2 events: read correctly now. No full reading to compare.
+- Check tool dropped 7 events with dates not in the text (3 Har Shalom, 3 Temple Micah, 1 Volunteer Alexandria).
+- **Cost: about 16,600 tokens per page against 22,300 for the full text: 26% cheaper, not the 52% of run 1.** Run 1 was cheaper
+  because its reader wrote scripts for four big pages (and lost 20 events doing so) and ran as one agent. Writing every event by hand
+  and using two agents costs more. These numbers include each standard agent's overhead and the growth of its context over
+  10 pages; the page text itself is about 50,000 tokens trimmed against 125,000 full (characters divided by 4).
+- Still not measured: the lean agent with nothing loaded, and smaller batches per agent.

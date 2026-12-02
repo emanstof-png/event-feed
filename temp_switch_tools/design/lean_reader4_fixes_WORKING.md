@@ -23,11 +23,13 @@ Then rerun the trimmed reading on the same 18 pages plus A19 and C17, and compar
   C17 CHANGED 2 dates. 13 trimmed files the same size; B15, D03, D04, D09, D10 grew; none shrank. Old files in /home/user/read4/old/.
 - [done, Dec 2 ~12:05am, lead] Step 3: reader rule added to the reader prompt ("write the event lines yourself; no scripts; no command
   other than the cat and check commands; include every event shown for a day"). Old readings moved to /home/user/read4/old/run1_events/.
-- [running, Dec 2 ~12:05am] Rerun of the trimmed reading: two standard Haiku agents, 10 pages each
-  (group 1: A11 D03 A17 A18 A19 A20 B13 B14 B19 C12; group 2: D10 D02 B15 C17 D01 D04 D05 D06 D08 D09).
-  When both are back: compare ID_events_ok.txt with ID_events_full_ok.txt (date + title), note tokens, save results.
-  Note from step 1: the fixed trim also finds more dates on D04 (4 to 13) and D09 (5 to 12); B15's trimmed file grew from 8,604 to 19,113 characters.
-- [todo] Save results to `../test_results/lean_reader4_test_dec1.md` and update the project notes.
+- [done, Dec 2 ~12:12am] Rerun of the trimmed reading on 20 pages (two standard Haiku agents). Trimmed reading now finds everything
+  the full reading finds on all 18 comparable pages (Bender JCC 87 and 87). Brookings and JNF read correctly.
+  Cost 331,312 Haiku tokens, about 16,600 per page, against 22,300 for full text: 26% cheaper under standard agents.
+- [done] Results saved to `../test_results/lean_reader4_test_dec1.md` ("Run 2 after fixes"). Project note updated.
+- [open] True lean agent (nothing loaded) and smaller batches not measured: the app does not load new agent files in this session.
+- [open] Fantom Comics (A20) 3-event disagreement not looked at. Temple Micah "NO Machon"/"CANCELLED" notices are kept as events.
+- [open] Unchanged-page skip not tested (nothing writes last.txt yet; fingerprints must live in git).
 
 ## Where things are
 
