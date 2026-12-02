@@ -115,10 +115,25 @@ def today():
     return datetime.now(ZoneInfo("America/New_York")).date()
 
 
-def visible_text(code):
-    """The text a visitor sees: scripts, styles and hidden code removed, one line per block."""
+def _link(m, base):
+    """<a href="X">words</a> -> 'words [absolute X]'. javascript: and bare # links keep only their words."""
+    href, words = html.unescape(m.group(1)).strip(), m.group(2)
+    if not href or href.startswith("#") or href.lower().startswith("javascript:"):
+        return words
+    try:
+        return "%s [%s]" % (words, urljoin(base, href))
+    except ValueError:
+        return words
+
+
+def visible_text(code, links=False, base=""):
+    """The text a visitor sees: scripts, styles and hidden code removed, one line per block.
+    links=True writes each link as 'words [absolute address]' (base = the page's address). Default off."""
     code = re.sub(r'(?is)<(script|style|noscript|svg|template)\b.*?</\1\s*>', ' ', code)
     code = re.sub(r'(?s)<!--.*?-->', ' ', code)
+    if links:
+        code = re.sub(r'(?is)<a\b[^>]*?\bhref\s*=\s*["\']([^"\']*)["\'][^>]*>(.*?)</a\s*>',
+                      lambda m: _link(m, base), code)
     code = re.sub(r'(?i)<(br|/p|/div|/li|/h[1-6]|/tr|/td|/section|/article)\b[^>]*>', '\n', code)
     text = html.unescape(re.sub(r'<[^>]+>', ' ', code)).replace('\xa0', ' ')
     return "\n".join(line for line in (re.sub(r'[ \t\r\f\v]+', ' ', l).strip() for l in text.split("\n")) if line)
