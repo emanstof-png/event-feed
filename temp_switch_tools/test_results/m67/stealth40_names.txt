@@ -1,0 +1,40 @@
+F01 | sources | Politics and Prose | https://politics-prose.com/events | NEEDS BROWSER: 403 on plain fetch Nov 27
+F02 | jewish | Temple Shalom (Chevy Chase) | https://templeshalomcc.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F03 | meditation | Mid-Atlantic Vipassana Association | http://midatlantic.us.dhamma.org | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /
+F04 | thinktanks | Africa Center for Strategic Studies (NDU) | https://africacenter.org/events/ | NEEDS BROWSER: second check 2026-11-28 found an events page 
+F05 | sources | Northern Virginia Astronomy Club (NOVAC) | https://www.novac.com/wp/events/ | LIVE: 5 via browser Oct 18
+F06 | jewish | Young Israel of Potomac (Ezras Israel) | https://yieip.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F07 | meditation | ONE DC Community Mindfulness Session | https://onedconline.org/community_mindfulness_session | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /
+F08 | thinktanks | Phoenix Center for Advanced Legal & Economic Public Policy Studies | https://phoenix-center.org | NEEDS BROWSER: second check 2026-11-28 found an events page 
+F09 | sources | Carnegie Science | https://carnegiescience.edu/events | LIVE: 4 via browser Oct 18 (2 public)
+F10 | jewish | Greater Washington Community Kollel | https://gwck.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F11 | meditation | Chùa Hoa Nghiêm (Vietnamese Temple) | https://hoanghiem.org/home | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /
+F12 | thinktanks | Lexington Institute | https://lexingtoninstitute.org | NEEDS BROWSER: second check 2026-11-28 found an events page 
+F13 | sources | Lost City Books | https://lostcitybookstore.com/events | NEEDS BROWSER: 403 on plain fetch Nov 27
+F14 | jewish | Jinternship DC/Baltimore | https://jinternship.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F15 | meditation | Lamont Dharma House | https://lamontdharma.org | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /
+F16 | thinktanks | International Republican Institute | https://www.iri.org/events/ | NEEDS BROWSER: second check 2026-11-28 found an events page 
+F17 | jewish | Jewish Grad Organization (JGO) | https://jewishgrad.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F18 | meditation | Dhamma Hadaya | https://dhammahadaya.net/sathara-pohoya-calendar-2026 | NEEDS BROWSER: second check 2026-11-28 found an events page 
+F19 | jewish | Israel American Council Washington DC | https://israelamericancouncil.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F20 | meditation | Catholic University Taizé Prayer Service | https://ministry.catholic.edu/lead/get-involved-in-cm/index.html | NEEDS BROWSER: second check 2026-11-28 found an events page 
+F21 | jewish | American University Hillel | https://au.hillel.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F22 | meditation | Meditation Center of D.C. (Middle Way) | https://meditationdc.org/calendar | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /
+F23 | jewish | Torah Life Center | https://torahlifecenter.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F24 | meditation | Congregation Shomrei Torah | https://www.cstsr.org/calendar | NEEDS BROWSER: second check 2026-11-28 found an events page 
+F25 | jewish | Shalom Education Center | https://shalomec.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F26 | meditation | John Main Center for Meditation and Inter-religious Dialogue | http://johnmaincenter.org | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /
+F27 | jewish | B'nai Shalom of Olney | https://bnaishalomolney.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F28 | meditation | Just Meditate | http://justmeditate.studio/schedule | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /
+F29 | jewish | Magen David Sephardic Congregation | https://magendavidsephardic.org/calendar | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F30 | meditation | Dassanaya Buddhist Community | https://dassanaya.org/calendar | NEEDS BROWSER: second check 2026-11-28 found an events page 
+F31 | jewish | IfNotNow DC | https://ifnotnow.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F32 | meditation | Unitarian Universalist Church in Reston – Mindfulness Meditation | https://www.uureston.org/calendar | NEEDS BROWSER: second check 2026-11-28 found an events page 
+F33 | jewish | Jewish Graduate Student Initiative (JGSI) DC | https://thejgsi.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F34 | meditation | Rock Creek Meditation Group | https://rockcreekzen.org | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /
+F35 | jewish | Beth Sholom Congregation and Talmud Torah | https://bethsholom.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F36 | meditation | Wat Thai Washington, D.C. | https://watthaidc.org/in-the-community/meditation-session | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /
+F37 | jewish | Silver Spring Learning Center | https://silverspringlearningcenter.org | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F38 | meditation | Great River Tendai Sangha | https://greatrivertendai.org/calendar | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /
+F39 | jewish | Bethesda Jewish Congregation | https://bethesdajewish.org/events | NEEDS BROWSER: 403 on plain fetch (2026-11-28); stealth rend
+F40 | meditation | Palpung DC Dharma Center | https://kagyudc.org | NEEDS BROWSER: plain fetch failed (2026-11-28, no response /

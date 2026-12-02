@@ -1,0 +1,40 @@
+E01 | sources | East City Bookshop | https://www.eastcitybookshop.com/events | NEEDS BROWSER: Bookmanager shell ('enable JavaScript'); Kram
+E02 | elite | French-American Chamber of Commerce DC | https://faccwdc.org/civicrm/event/list?reset=1 | NEEDS BROWSER: CiviCRM 'Current and Upcoming Events' list sh
+E03 | jewish | JVP DC Metro | https://jvpdc.org/past-events | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E04 | meditation | Insight Meditation of Northern Virginia | https://www.meetup.com/insight-meditation-of-northern-virginia/events/ | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E05 | thinktanks | Wilson Center | https://wilsoncenter.org | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E06 | sources | Volunteer Arlington | https://connect.volunteerarlington.org/calendar/ | LIVE: ~5 via browser Oct 18; board of other nonprofits' shif
+E07 | elite | National Gallery of Art | https://www.nga.gov/calendar | NEEDS BROWSER: 403 to plain fetch from GitHub (Oct 24)
+E08 | jewish | Chabad of Cabin-Glen-Brook | https://riversidechabad.com | NEEDS BROWSER: blocked on plain fetch (403) (2026-11-28); re
+E09 | meditation | Chantilly Meditation Center (Heartfulness Institute) | https://heartfulness.us/calendar | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E10 | thinktanks | Bipartisan Policy Center | https://bipartisanpolicy.org/events | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E11 | sources | Black Studies Book Club (MLK Library) | https://dclibrary.libnet.info/events?t=Book+Club | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E12 | elite | Foundry Gallery | https://www.foundrygallery.org/upcoming-exhibits | NEEDS BROWSER: Squarespace upcoming-exhibits page, no dates 
+E13 | jewish | Friendship Circle of Greater Washington | https://fcmd.org | NEEDS BROWSER: blocked on plain fetch (403) (2026-11-28); re
+E14 | meditation | All Souls Church Unitarian Vespers | https://www.all-souls.org/church-events | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E15 | thinktanks | The Century Foundation | https://tcf.org/events | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E16 | sources | WGIT DC | https://wgitdc.com/ | LIVE: 23 via browser Oct 18; multi-org CitySpark calendar, d
+E17 | elite | International Student House DC (I-House) | https://ihousedc.org/events/ | NEEDS BROWSER: /events/ lists 4 event links (Gala, Holiday R
+E18 | jewish | Havurah Shalom (Silver Spring) | https://www.havurahshalom.org/cal.php | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E19 | meditation | Won Buddhism Meditation Temple (Washington) | https://washingtonwonbuddhism.org/calendar | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E20 | thinktanks | R Street Institute | https://rstreet.org/events | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E21 | sources | Art of Living DC Center (courses) | https://members.us.artofliving.org/us-en/centers/courses/a054600000C7j5HAAR?timeZone=EST&viewMode=cards&embed=true | LIVE: 12 via browser Oct 18 (courses)
+E22 | elite | Georgetown University Art Galleries | https://events.georgetown.edu/art | NEEDS BROWSER: department events live on events.georgetown.e
+E23 | jewish | Ohev Sholom - The National Synagogue | https://ohevsholom.org/upcoming-events | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E24 | meditation | Brahma Kumaris (Meditation Museum Silver Spring; Virginia and DC centers) | https://meditationmuseum.org/meditationmuseumevents.html | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E25 | thinktanks | Secure World Foundation | http://swfound.org/upcoming-events | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E26 | sources | Public Diplomacy Council of America | https://allevents.in/org/the-public-diplomacy-council-of-america/20984882 | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E27 | elite | MoCA Arlington | https://mocaarlington.org/events/ | NEEDS BROWSER: plain fetch returned 202 empty Nov 27
+E28 | jewish | Nova YJP (Young Jewish Professionals) | https://novayjp.com | NEEDS BROWSER: blocked on plain fetch (403) (2026-11-28); re
+E29 | meditation | Saint John Neumann Taizé Prayer | https://saintjn.org/ | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E30 | thinktanks | World Resources Institute | https://wri.org | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E31 | sources | Data Science DC | https://www.meetup.com/data-science-dc/ | NEEDS BROWSER: Meetup .ics empty Nov 27; render the Meetup p
+E32 | elite | Israel Bonds (Washington) | https://israelbonds.com/community/events/ | NEEDS BROWSER: 'Events Near You' page loads its list by scri
+E33 | jewish | Chabad of Potomac | https://chabadpotomac.com | NEEDS BROWSER: blocked on plain fetch (403) (2026-11-28); re
+E34 | meditation | Arlington Meditation and Modern Buddhism Meetup | https://www.meetup.com/arlington-meditation-and-modern-buddhism-meetup/events/ | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E35 | thinktanks | American Action Forum | https://americanactionforum.org | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E36 | sources | Michigan Club of Washington DC (U-M Club of DC) | https://alumni.umich.edu/communities-clubs/washington-dc/upcoming-events/ | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
+E37 | elite | National Museum of Women in the Arts | https://nmwa.org/whats-on/calendar/ | LIVE but thin: 2 via browser; widget half-loaded
+E38 | jewish | Chabad of Bethesda | https://jewishbethesda.com | NEEDS BROWSER: blocked on plain fetch (403) (2026-11-28); re
+E39 | meditation | The Mindfulness Center | https://www.themindfulnesscenter.org/classes/ | NEEDS BROWSER: FitGrid/Mindbody schedule embed rendered empt
+E40 | thinktanks | Population Reference Bureau | https://prb.org/events | NEEDS BROWSER: calendar is a widget or blocked on plain fetc
