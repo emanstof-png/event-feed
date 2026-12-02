@@ -18,8 +18,9 @@ Then rerun the trimmed reading on the same 18 pages plus A19 and C17, and compar
 - [done, Dec 1 11:55pm, lead, no AI] Step 2 looked at. On D02 the trimmed reading has 2 events a day where the full
   reading has 3, on 20 days. All 35 events the trimmed reading lacks ARE in the trimmed text file. So trimming did
   not lose them: the reader's own parser script did. Fix 3 is the fix for this. No change to the trim tool for D02.
-- [todo] Step 1: change `read4_trim.py` (Opus agent). Rerun the trim on the 20 pages. A19 and C17 must come back CHANGED with dates.
-  The other 18 trimmed files should stay the same or grow slightly; report any that change.
+- [done, Dec 2, Opus agent, no AI reading] Step 1. `read4_trim.py` now finds dates in the whole text (new `date_spans()` in
+  method 4; `upcoming_dates()` unchanged) and keeps every line a date sits on. Rerun on the 20 pages: A19 CHANGED 5 dates,
+  C17 CHANGED 2 dates. 13 trimmed files the same size; B15, D03, D04, D09, D10 grew; none shrank. Old files in /home/user/read4/old/.
 - [todo] Step 3: reader rule added to the reader prompt (lead writes the prompt).
 - [todo] Rerun the trimmed reading on 20 pages (Haiku, launched by the lead), run the check tool, compare with the saved full reading.
 - [todo] Save results to `../test_results/lean_reader4_test_dec1.md` and update the project notes.
