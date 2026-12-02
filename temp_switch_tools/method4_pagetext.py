@@ -69,12 +69,19 @@ def date_spans(text):
         add(m, m.group(3), m.group(1), m.group(2))                               # 12/5/2026
     for m in re.finditer(r'(?<!\d)(\d{4})-(\d{2})-(\d{2})(?!\d)', text):
         add(m, *m.groups())                                                      # 2026-12-05
-    for m in re.finditer(r'\b%s\b\.?,?\s+(\d{1,2})/(\d{1,2})(?![\d/])' % WEEKDAY, text):
-        day, mo, d = m.groups()
-        for yy in (now.year, now.year + 1):                                      # Sat, 3/6: the day name picks the year
+    def by_day(m, mo, d, day):
+        """Month/day with a day name and no year: the day name picks the year."""
+        for yy in (now.year, now.year + 1):
             dt = make(yy, mo, d)
             if dt and now <= dt <= now + timedelta(DAY_NUM_DAYS) and fits(dt, day):
                 found.append((m.start(), m.end(), dt))
+
+    for m in re.finditer(r'\b%s\b\.?,?\s+(\d{1,2})/(\d{1,2})(?![\d/])' % WEEKDAY, text):
+        day, mo, d = m.groups()
+        by_day(m, mo, d, day)                                                    # Sat, 3/6
+    for m in re.finditer(r'(?<![\d/])(\d{1,2})/(\d{1,2})\s+%s\b' % WEEKDAY, text):
+        mo, d, day = m.groups()
+        by_day(m, mo, d, day)                                                    # 12/4 Friday
     return found
 
 

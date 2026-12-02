@@ -69,8 +69,15 @@ def render(url):
                 status = response.status if response else None
                 stop, last, same = min(time.time() + SETTLE, start + CAP), -1, 0
                 text = _text(page)
+                scrolled = False
                 while time.time() < stop and same < SAME:
-                    time.sleep(1)
+                    page.wait_for_timeout(1000)     # the page keeps loading while we wait (time.sleep froze it)
+                    if not scrolled:                # once, after the first second: frames that load when seen
+                        scrolled = True
+                        try:
+                            page.evaluate("window.scrollTo(0, document.body ? document.body.scrollHeight : 0)")
+                        except Exception:
+                            pass
                     text = _text(page)
                     same = same + 1 if len(text) == last else 0
                     last = len(text)
