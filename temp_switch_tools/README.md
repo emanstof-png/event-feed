@@ -2,10 +2,10 @@
 
 Temporary folder. No weekly job, check or workflow uses these files yet.
 
-**Status (Dec 2, 2:40am): method 6 has the four approved fixes (commit 7458d5f) and was rerun on the 40 browser pages: 16 POSITIVE (was 12; all 12 kept; E06, E21, E23 from the fixes, E10 because the site answered this time). Method 4 unchanged on its 20 test pages. Results: `test_results/m6_rerun_dec2.md`. Method 7 unchanged.**
+**Status (Eric, Dec 2, 4:10am): method 6 (browser) is done and in this folder. Test on 40 Sheet browser rows: POSITIVE on 16 of the 16 pages that had upcoming events; the other 24 were wrong pages, pages with no events, or sites closed to us (`test_results/m6_rerun_dec2.md`). Method 7 (refused pages) is built and parked: Eric chose to do browser by itself first.**
 
 Status (Eric, Dec 2): methods 3, 4 and 5 are done. The lean reader for method 4 is accepted. Methods 1 and 2 work.
-Not yet done: the switch agent has not run all five tools in one go, and the lean reader agent has not run from its own file.
+Not yet done: the switch agent has not run all the tools in one go, the lean reader agent has not run from its own file, and method 6 has not been tested on pages chosen by the new page finder.
 
 ## Method tools (which method reads a page)
 
