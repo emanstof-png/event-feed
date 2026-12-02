@@ -75,7 +75,13 @@ def addresses(code, base):
     """Every address written in the page code."""
     found = re.findall(r'(?:href|src)\s*=\s*["\']([^"\']+)', code, re.I)
     found += re.findall(r'(?:https?|webcal):\\?/\\?/[^\s"\'<>\\)]+', code)
-    return list(dict.fromkeys(urljoin(base, html.unescape(u).replace("\\/", "/")) for u in found))
+    out = []
+    for u in found:
+        try:
+            out.append(urljoin(base, html.unescape(u).replace("\\/", "/")))
+        except ValueError:          # a badly written address in the page code: skip it
+            continue
+    return list(dict.fromkeys(out))
 
 
 def header_links(code, base, kind):
