@@ -159,3 +159,13 @@ Method 4, old code (before) and new code (after); only D07 and D11 differ:
 - Built as written, with one reading: "day numbers rising" is built as 1, 2, 3 ... in order, because grids show the
   last days of the previous month first (E23 shows Nov 29 and 30 before Dec 1, and Jan 1 to 9 after Dec 31).
   Lines that are only a day name ("Sat") do not count as text under a day.
+
+## Grade with the non-pages set aside (lead's check, Dec 2, 2:45am)
+Rerun totals, corrected: 16 POSITIVE, 16 opened with no dates, 7 refused (403), 1 keep out = 40.
+The 16 no-date pages, each looked at live in the honest browser:
+- Wrong page, 6: E03 (past-events page), E05, E30, E35 (homepages), E29 (homepage; its calendar frame is keep-out), E14 (a "submit your event" form).
+- No upcoming events for any visitor, 8: E01, E02 (empty lists), E09, E19, E39 (widget dead), E12 (nothing under "Upcoming"), E15, E40 (only past events listed).
+- Repeating schedule and no dates, 1: E24 (a method 5 page, not a browser page).
+- Broken embed plus keep-out, 1: E32.
+Pages that had upcoming dated events in a browser: 16. Method 6 POSITIVE on 16 of 16. No known miss.
+Not checked: whether each POSITIVE page's dates are real events (the first weekly read shows that).
