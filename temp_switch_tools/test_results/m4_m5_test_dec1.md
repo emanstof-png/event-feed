@@ -131,3 +131,38 @@ D18|Sandy Spring Friends Meeting|https://dcquakers.org/meetings/sandy-spring|med
 D19|Maryland Buddhist Vihara|https://marylandbuddhistvihara.org/practices-and-events|meditation|recurring|weekly; sat; 17:00
 D20|Mindfulness Community (Washington Buddhist Vihara meetings)|https://mindfulnessdc.org/news-events|meditation|recurring|weekly; sun; 18:30-20:30
 ```
+
+## Follow-up, Dec 1 ~10:10pm: the stray dates, and the tool's rules against the Sheet's
+
+### What the stray dates were (checked live)
+
+- DC Contact Improv: "2026: Nov 29 and Dec 20 and 27 / 2027 Jan 1 and 3", a note about renting another studio. The page's main content is "every Sunday 2:00 to 5:00 pm".
+- Maryland Buddhist Vihara: "New Year Celebration 2027, January 1". A real one-off event on a page that is mainly a weekly schedule.
+- Mindfulness Community: 15 dates such as "Sunday January 18". With no year, the tool read them as 2027, but January 18 2027 is a Monday. They are old posts from January 2026, not upcoming.
+- Baila DC: "Thu Dec 10", "Thu Dec 17". Real ticketed dates; correct.
+
+The weekly Haiku reader for page text (`readers/haiku.py`) is told to take only events with a specific date and to ignore items without a date, so it would not pick up "every Wednesday 7:30pm".
+
+### Tool rules against the Sheet's rules (the 10 `recurring` rows)
+
+| ID | Organization | Sheet's rule | Tool's rule | Verdict |
+|---|---|---|---|---|
+| D11 | Ecstatic Dance DC | weekly thu 20:45 | weekly thu 20:45 | exact match |
+| D12 | Han Ma Um | monthly 1,3 thu 19:30 | none | page says "First & Third Thursdays, 7:30 p.m." on two lines; bug C fix gives an exact match |
+| D13 | Baila DC | monthly 1,3 thu 19:00 | none (method 4 has the dates) | page now lists Dec 10 and Dec 17 (2nd and 3rd Thursdays); the Sheet's rule looks out of date |
+| D14 | Mindfulness Practice Center of Fairfax | weekly tue-fri 07:00 | none | the Sheet's rule is not on this page (page shows a Thursday-evening class) |
+| D15 | Brookmont Church meditation | weekly sun 09:00 | weekly sun 09:00 (+2 other services) | match |
+| D16 | DC Contact Improv | weekly sun 14:00-17:00 | monthly 1st sun 14:00 + weekly sun 15:00 | close; bug D fix gives weekly sun 14:00 |
+| D17 | Arlington Meditation | weekly mon-fri 07:00 | none | page gone (404) |
+| D18 | Sandy Spring Friends | weekly sun 11:00 | weekly sun 09:00 (+3 more) | partial: page says "Other Sundays: 9am & 11am"; the tool keeps only the first time (bug E) |
+| D19 | Maryland Buddhist Vihara | weekly sat 17:00 | weekly wed 19:30 | tool is better: page says Saturday is "by arrangement" and "Every Wednesday 7:30-9:00 PM" |
+| D20 | Mindfulness Community | weekly sun 18:30 | none | the rule is not stated on this page; its dated posts are old |
+
+Today: 3 match (D11, D15, D19 better than the Sheet). After fixes C, D, E: 6 match or better (adds D12, D16, D18). 3 are page problems for the calendar-finding step (D13 out-of-date rule, D14 and D20 rule not on the page, D17 gone).
+
+New bug E (method 5): "9am & 11am" in one sentence keeps only 9am. Fix: keep every time in the sentence.
+
+### Proposed corrections for strays (not built)
+
+1. Method 4: a date written with a day name but no year ("Sunday January 18") only counts if the day name matches. Removes old posts.
+2. Method 4: when the page also states a repeating rule, and the rule would give more events in the next 3 weeks than the page has upcoming dates, method 4 says FALSE and the page goes on to method 5. Pages that are mainly a dated calendar (Har Shalom: 47 dates, 1 rule) stay with method 4. Pages that are mainly a weekly schedule (DC Contact Improv, Maryland Buddhist Vihara) go to method 5. Cost: a one-off event on a schedule page (the Vihara's New Year) is not read.
