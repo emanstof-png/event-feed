@@ -16,8 +16,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4 lxml icalendar recurring-ical-events feedparser anthropic tzdata
       - run: python check.py
+      # Dec 19: a pull request that changes code must also update STATUS.md
+      - if: github.event_name == 'pull_request'
+        run: python status_gate.py origin/${{ github.base_ref }}
