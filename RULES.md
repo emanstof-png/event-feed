@@ -17,6 +17,7 @@ script can; CI runs it on every push. The rest are on whoever is working.
 
 4. **Record the cheapest method that worked, not the strongest one.** html before stealth, feed
    before html. `fetch.py` falls back to the browser on its own when the cheap one fails.
+   (SPEC.md W2 now says the scan never chooses a method. That fallback is a known fault, and SPEC.md wins.)
 
 5. **UNTESTED is not EMPTY.** A feed the scouts could not reach (calendar.google.com,
    robots-disallowed routes, 5xx) is UNTESTED until GitHub Actions has tried it. EMPTY requires

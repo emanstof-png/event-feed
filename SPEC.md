@@ -76,3 +76,6 @@ One Google Sheet listing the upcoming events of chosen DC-area groups, refreshed
 4. What are the status words for a group's row (O8)?
 5. Must every row have a description, or may it be blank?
 6. Do the Itinerary copy and the Regulars tab belong in this spec?
+7. O2: a new group on a known web domain but a different page (a university's centers share one domain). Today it is kept. Drop it, or keep it?
+8. W10: one event listed by two different groups gives two rows today. Is that "the same event"?
+9. W3: the browser method runs a real browser, which sends a browser name. Is that allowed, or does W3 rule the browser method out?
