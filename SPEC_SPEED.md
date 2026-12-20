@@ -1,3 +1,5 @@
+> Old plan (Oct 24), already executed. This is not the product spec. The product spec is `SPEC.md`.
+
 # Spec: faster, more accurate scraping (Oct 24, approved by Eric)
 
 Goal: full scrape from ~30 min to 15 min or less on GitHub, with exact dates for as many sources as

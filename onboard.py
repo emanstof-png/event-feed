@@ -315,7 +315,7 @@ def fetch(url):
 
 def stealth_fetch(url):
     """Scrapling's stealth browser in a child process (it runs its own Playwright, which cannot share
-    this process's). Defeats most bot blocks (CLAUDE.md: 13 of 16). Never raises."""
+    this process's). Defeats most bot blocks (docs/CLAUDE_HISTORY.md: 13 of 16). Never raises."""
     import subprocess
     try:
         p = subprocess.run([sys.executable, os.path.abspath(__file__), "--stealth-fetch", url], capture_output=True, text=True, timeout=110)
