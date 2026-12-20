@@ -474,7 +474,7 @@ def pinned_page(row, url, br, deadline, log):
          "platform": bool(PLATFORM.search(urlparse(url).netloc)), "status": f["status"], "blocked": f["blocked"],
          "error": f["error"], "html": f["html"], "events": evs, "rendered": None}
     log(f"    pinned {url[:90]} -> {f['status']} blocked={f['blocked']} upcoming={sum(e['upcoming'] for e in evs)} (walk: {' > '.join(via)})")
-    if not any(e["upcoming"] for e in c["events"]) and not c["blocked"] and time.time() < deadline:   # a refused page gets no second try
+    if not any(e["upcoming"] for e in c["events"]) and page_outcome(c) == "ok" and time.time() < deadline:   # only a page that loaded is opened in the browser: a refusal gets no second try, an outage no browser
         rend = br.render(url)
         c["rendered"] = rend
         if rend["html"] and not rend["blocked"]:
@@ -509,6 +509,7 @@ def find_page(row, br, deadline, log):
     platform_org = bool(PLATFORM.search(gp.netloc))
     root = f"{gp.scheme}://{gp.netloc}/"
     cands, fetched = [], {}
+    refused = set()                                # registered domains that refused a page: nothing more is asked of them in this walk
 
     def known(url):
         k = canon(url)
@@ -531,10 +532,14 @@ def find_page(row, br, deadline, log):
             if from_home and not prev["from_home"]:
                 prev["from_home"], prev["via"] = True, via
             return None
+        if regdom(url) in refused:                 # a page on this site was refused: no second try, by any address
+            return None
         if len(fetched) >= MAX_FETCH or time.time() > deadline:
             return None
         f = fetch(url)
         fetched[url] = f
+        if f["blocked"]:                           # fetch's "refused": HTTP 401 / 403 / 429, a robots.txt keep-out or a challenge page
+            refused.update({regdom(url), regdom(f["final"] or url)})
         evs = events_from_html(f["html"], f["final"]) + jsonld_upcoming(f["html"], f["final"]) if f["html"] and not f["blocked"] else []
         c = {"url": f["final"] or url, "asked": url, "via": via, "from_home": from_home, "own": own, "platform": plat,
              "status": f["status"], "blocked": f["blocked"], "error": f["error"], "html": f["html"], "events": evs,
@@ -551,8 +556,8 @@ def find_page(row, br, deadline, log):
             visit(given, ["given address"], False, True, False)
         lvl1 = []
         home_links = links_of(home["html"], home["url"], org_dom) if home and home["html"] and not home["blocked"] else []
-        if home and not home_links and not home["blocked"] and time.time() < deadline:
-            rend = br.render(root)                 # menu built by JavaScript (a refused homepage is left alone)
+        if home and not home_links and page_outcome(home) == "ok" and regdom(root) not in refused and time.time() < deadline:
+            rend = br.render(root)                 # menu built by JavaScript (only a page that loaded, on a site that has refused nothing)
             if rend["html"] and not rend["blocked"]:
                 home["rendered"] = rend
                 home["events"] = rendered_events(rend, rend["final"])
@@ -585,6 +590,8 @@ def find_page(row, br, deadline, log):
         for c in order[:3]:
             if time.time() > deadline:
                 break
+            if page_outcome(c) != "ok" or regdom(c["asked"]) in refused:   # only pages that loaded, on a site that has refused nothing
+                continue
             rend = br.render(c["asked"])
             c["rendered"] = rend
             if rend["html"] and not rend["blocked"]:
@@ -661,11 +668,12 @@ def page_dates(page, br, cache, how):
 NO_DATES_NOTE = "title only: the page shows no readable dates"
 
 
-def matches(evs, page, br, cache):
+def matches(evs, page, br, cache, need=1):
     """Feed events that also appear on the event page: the title is in the page's text (SPEC, Proven) and the
-    event's date is one of the dates the page shows. The page as fetched is read first, then the page after a
-    browser load. When the page shows no readable date in either, the title alone decides and
-    cache["match_basis"] says so (it is "" otherwise)."""
+    event's date is one of the dates the page shows. The page as fetched is read first; when it gives fewer
+    than `need` events, the page after a browser load is read too and the longer list is returned (a calendar
+    the page builds by script may show 1 event as fetched and 3 once loaded). When the page shows no readable
+    date in either, the title alone decides and cache["match_basis"] says so (it is "" otherwise)."""
     cache["match_basis"] = ""
     def title_in(e, txt):
         return len(norm(e["title"])) >= 6 and norm(e["title"])[:24] in txt
@@ -673,11 +681,12 @@ def matches(evs, page, br, cache):
         return [e for e in evs if title_in(e, txt) and e["date"] in dates]
     raw_txt = page_text_norm(page, br, cache)
     m = hit(raw_txt, page_dates(page, br, cache, "raw"))
-    if m:
+    if m and len(m) >= need:
         return m
     rendered(page, br, cache)
     rend_txt = cache.get("rend", "")
-    m = hit(rend_txt, page_dates(page, br, cache, "rend"))
+    m_rend = hit(rend_txt, page_dates(page, br, cache, "rend"))
+    m = m_rend if len(m_rend) > len(m) else m      # whichever shows more of the feed's events; a tie keeps the page as fetched
     if m:
         return m
     if page_dates(page, br, cache, "raw") or page_dates(page, br, cache, "rend"):
@@ -847,16 +856,17 @@ def ladder(row, page, br, deadline, log, tried=None):
         try:
             evs = fn()
         except Exception as e:
-            record(n, method, clue, feed, err=f"error: {type(e).__name__}: {str(e)[:120]}")
+            kind = "refused" if is_refused(e) else "error"      # a 401 / 403 / 429 answer or a robots.txt keep-out is a refusal, never an error
+            record(n, method, clue, feed, err=f"{kind}: {type(e).__name__}: {str(e)[:120]}")
             return None
         up = [e for e in evs if e["upcoming"]]
         if not up:
             record(n, method, clue, feed, evs)
             return None
-        m = matches(up, page, br, cache)
+        shown = len([e for e in page.get("events", []) if e["upcoming"]])
+        m = matches(up, page, br, cache, need=2 if shown >= 2 else 1)
         record(n, method, clue, feed, evs, matched=m)
         if m:
-            shown = len([e for e in page.get("events", []) if e["upcoming"]])
             if len(m) < (2 if shown >= 2 else 1):      # SPEC, Proven: a page that shows 2+ upcoming events needs 2 matches
                 why = f"only {len(m)} feed event{'' if len(m) == 1 else 's'} match the page by date and title; the page shows {shown} upcoming"
                 tried[-1]["note"] = why

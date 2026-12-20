@@ -294,3 +294,96 @@ def test_script_error_record_keeps_the_steps_tried(monkeypatch, tmp_path):
     assert saved["verdict"] == "NEEDS_ERIC" and saved["why"].startswith("script error")
     assert [t["step"] for t in saved["tried"]] == [1, 2, 3, 4, 5]
     assert saved["pages_checked"]
+
+
+# ---- a feed that refuses is recorded as refused, any other failure as an error ----
+
+from readers.common import Refused
+
+
+def answered(status):
+    """The error requests raises when a site answers with this status."""
+    reply = requests.Response()
+    reply.status_code = status
+    return requests.HTTPError(f"{status} for {ICS}", response=reply)
+
+
+def first_step_result(monkeypatch, error):
+    def reader(method, feed, row):
+        raise error
+    monkeypatch.setattr(onboard, "reader_events", reader)
+    winner, tried, _ = onboard.ladder(ROW, three_on_page(), StubBrowser(), time.time() + 60, log)
+    assert winner is None and tried[0]["step"] == 1 and tried[0]["method"] == "ical"
+    return tried[0]["result"]
+
+
+@pytest.mark.parametrize("error", [answered(401), answered(403), answered(429), Refused(ICS)],
+                         ids=["401", "403", "429", "robots.txt keep-out"])
+def test_feed_that_refuses_is_recorded_as_refused(monkeypatch, error):
+    result = first_step_result(monkeypatch, error)
+    assert result.startswith("refused:"), result
+
+
+@pytest.mark.parametrize("error", [answered(500), answered(503), requests.ConnectionError("down"), requests.Timeout("slow"),
+                                   RuntimeError("boom")],
+                         ids=["500", "503", "connection error", "timeout", "other"])
+def test_feed_that_fails_for_any_other_reason_is_recorded_as_an_error(monkeypatch, error):
+    result = first_step_result(monkeypatch, error)
+    assert result.startswith("error:"), result
+
+
+# ---- a calendar the page builds by script: 1 event on the page as fetched, all 3 after a browser load ----
+
+class ScriptBrowser(StubBrowser):
+    """A browser whose page, once loaded, shows the lines it was given. It remembers each page it opened."""
+    def __init__(self, lines):
+        super().__init__()
+        self.lines, self.opened = lines, []
+
+    def render(self, url):
+        self.opened.append(url)
+        body = "".join(f"<li>{t}</li>" for t in self.lines)
+        return {"url": url, "final": url, "status": 200, "blocked": False, "html": f"<html><body><ul>{body}</ul></body></html>",
+                "frames": [], "calls": [], "error": "", "outcome": "ok"}
+
+
+def script_built_page():
+    """As fetched the page shows one of its events. Its reader, after a browser load, saw all three."""
+    return make_page([f"{CHESS} on {shown(3)}"], [event(t, n) for t, n in THREE])
+
+
+def three_feed_events():
+    return [event(t, n) for t, n in THREE]
+
+
+def test_feed_is_proven_when_the_browser_load_shows_the_events_the_page_as_fetched_does_not(monkeypatch):
+    br = ScriptBrowser([f"{t} on {shown(n)}" for t, n in THREE])
+    winner, tried, _ = climb(monkeypatch, script_built_page(), three_feed_events(), br)
+    assert winner and winner["method"] == "ical" and tried[0]["matched_page"] == 3
+    assert [e["title"] for e in winner["events"]] == [t for t, _ in THREE]
+    assert br.opened == [PAGE_URL], "the page is loaded in the browser once and the load is kept"
+
+
+def test_same_feed_is_not_proven_when_the_browser_load_shows_nothing_more(monkeypatch):
+    winner, tried, unsure = climb(monkeypatch, script_built_page(), three_feed_events(), StubBrowser())
+    assert winner is None and tried[0]["matched_page"] == 1
+    why = [u["why"] for u in ical_candidates(unsure)]
+    assert why and "only 1" in why[0] and "3 upcoming" in why[0], why
+
+
+def test_matches_gives_the_longer_list_when_the_page_as_fetched_gives_fewer_than_need(monkeypatch):
+    br = ScriptBrowser([f"{t} on {shown(n)}" for t, n in THREE])
+    got = onboard.matches(three_feed_events(), script_built_page(), br, {}, need=2)
+    assert [e["title"] for e in got] == [t for t, _ in THREE]
+
+
+def test_matches_keeps_the_page_as_fetched_when_the_browser_load_shows_less(monkeypatch):
+    br = ScriptBrowser([])
+    got = onboard.matches(three_feed_events(), script_built_page(), br, {}, need=2)
+    assert [e["title"] for e in got] == [CHESS]
+
+
+def test_matches_with_four_arguments_asks_for_one_and_does_not_open_the_browser_when_the_page_gives_it(monkeypatch):
+    br = ScriptBrowser([f"{t} on {shown(n)}" for t, n in THREE])
+    got = onboard.matches(three_feed_events(), script_built_page(), br, {})
+    assert [e["title"] for e in got] == [CHESS] and br.opened == []

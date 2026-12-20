@@ -122,7 +122,7 @@ def _render(browser, source):
                 texts.insert(0, _html_text(page.content()))
             # iframes that never loaded in place (lazy, cross-origin): open them directly, as before Oct 24
             for src in page.eval_on_selector_all("iframe[src]", "els => els.map(e => e.src)")[:4]:
-                if src.startswith("http") and src not in seen and time.time() - t0 < CAP - 15:
+                if src.startswith("http") and src not in seen and time.time() - t0 < CAP - 15 and robots_allows(src):   # a keep-out frame is not opened
                     sub = None
                     try:
                         sub = ctx.new_page()

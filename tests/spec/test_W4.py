@@ -287,3 +287,180 @@ def test_browser_does_not_open_a_page_robots_txt_keeps_out(monkeypatch):
     monkeypatch.setattr(onboard.Browser, "_start", lambda self: pytest.fail("the browser was started for a keep-out page"))
     rec = onboard.Browser().render(PAGE)
     assert rec["blocked"] is True and rec["outcome"] == "refused" and rec["html"] == ""
+
+
+# ---- onboarding makes no extra request after a refusal, and opens no browser for a page that did not load ----
+
+from collections import Counter
+from datetime import timedelta
+
+import find_site
+from readers import browser as browser_reader
+from readers import rss as rss_reader
+
+SITE = "https://refuses.example"
+CLUB = "https://club.example/"
+
+
+class SiteNet(Net):
+    """Net that can also serve a page body. pages[url] = html is sent with a 200. fallback, when set, is the answer
+    for every other page of the site (robots.txt stays missing)."""
+    def __init__(self):
+        super().__init__()
+        self.pages, self.fallback = {}, None
+
+    def send(self, method):
+        base = super().send(method)
+
+        def go(url, **kw):
+            if self.fallback is not None and url not in self.answers and not url.endswith("/robots.txt"):
+                self.answers[url] = [self.fallback]
+            r = base(url, **kw)
+            if r.status_code == 200 and url in self.pages:
+                r.text = self.pages[url]
+                r.content = r.text.encode()
+            return r
+        return go
+
+
+@pytest.fixture
+def site(monkeypatch):
+    n = SiteNet()
+    monkeypatch.setattr(requests, "get", n.send("GET"))
+    monkeypatch.setattr(requests, "post", n.send("POST"))
+    return n
+
+
+def site_walk(row_url, browser, pinned=False):
+    """Step 1 of onboarding (find_page) on a test site, with the browser given."""
+    row = {"row": 2, "name": "Test Group", "url": row_url, "category": "", "method": "none", "feed_url": "", "status": ""}
+    if pinned:
+        row["event_page"] = row_url
+    return onboard.find_page(row, browser, time.time() + 60, lambda *a: None)
+
+
+def pages_asked(net):
+    """Every request to a page, robots.txt left out, in the order they were made."""
+    return [url for _, url, _ in net.log if not url.endswith("/robots.txt")]
+
+
+def test_refused_homepage_means_the_given_address_on_that_site_is_never_requested(site):
+    site.answer(SITE + "/", 403)
+    browser = RecordingBrowser(403, "refused")
+    page, cands, reason = site_walk(SITE + "/events", browser)
+    assert pages_asked(site) == [SITE + "/"], f"asked after a refusal: {pages_asked(site)}"
+    assert browser.opened == []
+    assert page is None and reason == "blocked"
+
+
+def test_a_page_refused_on_a_site_ends_the_links_followed_on_that_site(site):
+    site.pages[SITE + "/"] = '<html><body><a href="/events">Events</a> <a href="/calendar">Calendar</a></body></html>'
+    site.answer(SITE + "/events", 403)
+    browser = RecordingBrowser(200, "ok")
+    site_walk(SITE + "/", browser)
+    assert pages_asked(site) == [SITE + "/", SITE + "/events"], f"asked after a refusal: {pages_asked(site)}"
+    assert browser.opened == []
+
+
+def test_a_site_that_refused_one_page_is_not_opened_in_the_browser_for_another(site):
+    site.answer(SITE + "/events", 403)               # the homepage answers 200 with a page that has no links
+    browser = RecordingBrowser(200, "ok")
+    site_walk(SITE + "/events", browser)
+    assert pages_asked(site) == [SITE + "/", SITE + "/events"]
+    assert browser.opened == [], f"opened in the browser after a refusal: {browser.opened}"
+
+
+@pytest.mark.parametrize("pinned", [False, True], ids=["site walk", "pinned page"])
+def test_a_site_that_answers_503_everywhere_never_opens_the_browser(site, pinned):
+    site.fallback = 503
+    browser = RecordingBrowser(503, "error")
+    page, cands, reason = site_walk(SITE + "/events", browser, pinned)
+    assert browser.opened == [], f"an outage was opened in the browser: {browser.opened}"
+    asked = Counter(pages_asked(site))
+    assert asked and all(n <= 2 for n in asked.values()), f"a page was asked more than twice: {dict(asked)}"
+    assert page is None and reason == "unreachable"
+
+
+@pytest.mark.parametrize("status,word", [(401, "refused"), (403, "refused"), (429, "refused"), (500, "error"), (503, "error")])
+def test_find_site_check_does_not_open_the_browser_for_a_page_that_did_not_load(site, status, word):
+    site.answer(CLUB, status)
+    browser = RecordingBrowser(200, "ok")
+    r = find_site.check(CLUB, "Club", browser, lambda *a: None)
+    assert browser.opened == [], f"a {status} page was opened in the browser"
+    assert r["ok"] is False and r["reason"].startswith(f"does not load (HTTP {status}") and word in r["reason"], r["reason"]
+    assert len(site.asked(CLUB)) == (2 if status >= 500 else 1)
+
+
+def test_find_site_check_does_not_open_the_browser_for_a_challenge_page(site):
+    site.pages[CLUB] = "<html><body>Just a moment... Checking your browser before accessing the site.</body></html>"
+    browser = RecordingBrowser(200, "ok")
+    r = find_site.check(CLUB, "Club", browser, lambda *a: None)
+    assert browser.opened == [] and r["ok"] is False and r["reason"].startswith("does not load (HTTP 200") and "refused" in r["reason"]
+
+
+def test_find_site_check_still_opens_the_browser_for_a_page_that_loaded_with_little_text(site):
+    browser = RecordingBrowser(200, "ok")
+    find_site.check(CLUB, "Club", browser, lambda *a: None)       # the test site answers 200 with a nearly empty page
+    assert browser.opened == [CLUB]
+
+
+def test_rss_reader_asks_for_the_feed_through_the_honest_get(monkeypatch):
+    feed_url, asked = "https://feeds.example/events.rss", []
+
+    def honest_get(url, **kw):
+        asked.append(url)
+        return types.SimpleNamespace(content=b"<rss></rss>", text="<rss></rss>", status_code=200)
+
+    def parse(arg, *a, **kw):
+        assert not isinstance(arg, str), f"feedparser was given an address to fetch by itself: {arg}"
+        return types.SimpleNamespace(entries=[{"title": "Chess Night", "published": "", "summary": "", "link": ""}])
+
+    def read_text(text, name, **kw):
+        return [common.event((common.today() + timedelta(days=3)).isoformat(), "Chess Night", name)]
+
+    monkeypatch.setattr(rss_reader, "get", honest_get, raising=False)
+    monkeypatch.setattr(rss_reader.feedparser, "parse", parse)
+    monkeypatch.setattr(rss_reader, "extract_events_from_text", read_text)
+    events = rss_reader.read({"name": "Test Group", "url": SITE + "/", "feed_url": feed_url})
+    assert asked == [feed_url]
+    assert [e["title"] for e in events] == ["Chess Night"]
+
+
+def test_browser_reader_does_not_open_an_iframe_that_robots_txt_keeps_out(monkeypatch):
+    main, open_frame, kept_out = SITE + "/events", "https://widgets.example/calendar", "https://kept-out.example/calendar"
+    opened = []
+
+    class FakePage:
+        def set_default_timeout(self, ms):
+            pass
+
+        def goto(self, url, **kw):
+            opened.append(url)
+            return types.SimpleNamespace(status=200)
+
+        def content(self):
+            return "<html><body>" + "Events are listed here every week. " * 5 + "</body></html>"
+
+        def eval_on_selector_all(self, selector, script):
+            return [open_frame, kept_out]
+
+        def close(self):
+            pass
+
+    class FakeContext:
+        def new_page(self):
+            return FakePage()
+
+        def close(self):
+            pass
+
+    class FakeBrowser:
+        def new_context(self, **kw):
+            return FakeContext()
+
+    monkeypatch.setattr(browser_reader, "robots_allows", lambda url: "kept-out" not in url)
+    monkeypatch.setattr(browser_reader, "_collect", lambda rep, texts, seen: (lambda page: page))
+    monkeypatch.setattr(browser_reader, "_settle", lambda page: None)
+    text, rep = browser_reader._render(FakeBrowser(), {"url": main, "name": "Test Group"})
+    assert opened == [main, open_frame], f"opened: {opened}"
+    assert rep["iframes"] == 1
