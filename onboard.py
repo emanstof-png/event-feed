@@ -644,15 +644,48 @@ def rendered(page, br, cache):
     return r
 
 
+def page_dates(page, br, cache, how):
+    """ISO dates the event page shows in its visible text (parse_dates; all three kinds of sureness count).
+    how is "raw" (the page as fetched) or "rend" (after a browser load)."""
+    key = how + "_dates"
+    if key not in cache:
+        if how == "raw":
+            txt = visible_text(page["html"])
+        else:
+            r = rendered(page, br, cache)
+            txt = "\n".join([visible_text(r["html"])] + [visible_text(f) for f in r["frames"]])
+        cache[key] = {d.isoformat() for d, _ in parse_dates(txt)}
+    return cache[key]
+
+
+NO_DATES_NOTE = "title only: the page shows no readable dates"
+
+
 def matches(evs, page, br, cache):
-    """Feed events that also appear on the event page (title found in its text)."""
-    def hit(txt):
-        return [e for e in evs if len(norm(e["title"])) >= 6 and norm(e["title"])[:24] in txt]
-    m = hit(page_text_norm(page, br, cache))
+    """Feed events that also appear on the event page: the title is in the page's text (SPEC, Proven) and the
+    event's date is one of the dates the page shows. The page as fetched is read first, then the page after a
+    browser load. When the page shows no readable date in either, the title alone decides and
+    cache["match_basis"] says so (it is "" otherwise)."""
+    cache["match_basis"] = ""
+    def title_in(e, txt):
+        return len(norm(e["title"])) >= 6 and norm(e["title"])[:24] in txt
+    def hit(txt, dates):
+        return [e for e in evs if title_in(e, txt) and e["date"] in dates]
+    raw_txt = page_text_norm(page, br, cache)
+    m = hit(raw_txt, page_dates(page, br, cache, "raw"))
     if m:
         return m
     rendered(page, br, cache)
-    return hit(cache.get("rend", ""))
+    rend_txt = cache.get("rend", "")
+    m = hit(rend_txt, page_dates(page, br, cache, "rend"))
+    if m:
+        return m
+    if page_dates(page, br, cache, "raw") or page_dates(page, br, cache, "rend"):
+        return []                                  # the page shows dates and none of them is this feed's
+    m = [e for e in evs if title_in(e, raw_txt)] or [e for e in evs if title_in(e, rend_txt)]
+    if m:
+        cache["match_basis"] = NO_DATES_NOTE
+    return m
 
 
 # Title check (Eric, Nov 30): a sample proves nothing if its "title" is a label, a category or a date line.
@@ -784,13 +817,15 @@ def json_events(data):
     return out
 
 
-def ladder(row, page, br, deadline, log):
-    """Step 3. Returns (winner or None, tried, unsure_candidates)."""
+def ladder(row, page, br, deadline, log, tried=None):
+    """Step 3. Returns (winner or None, tried, unsure_candidates). Every step is appended to `tried` as it is
+    recorded; pass the receipt's own list so a run that is stopped halfway still leaves its steps behind."""
     html, base = page["html"] or ((page.get("rendered") or {}).get("html") or ""), page["url"]
     soup = _soup(html)
     root = f"{urlparse(base).scheme}://{urlparse(base).netloc}"
     low = html.lower()
-    tried, unsure, cache = [], [], {}
+    tried = [] if tried is None else tried
+    unsure, cache = [], {}
 
     def record(n, method, clue, url, evs=None, err="", matched=None, note="", res=None):
         up = [e for e in (evs or []) if e["upcoming"]]
@@ -806,7 +841,7 @@ def ladder(row, page, br, deadline, log):
         conf = good_titles([e for e in evs if e["upcoming"] and e["confident"]])
         bad = [title_problem(e) for e in evs if e["upcoming"] and e["confident"] and title_problem(e)]
         return {"method": method, "feed_url": feed, "events": conf or [e for e in evs if e["upcoming"]], "clue": clue,
-                "confident": bool(conf), "title_problems": bad[:3]}
+                "confident": bool(conf), "title_problems": bad[:3], "notes": []}
 
     def try_feed(n, method, clue, feed, fn):
         try:
@@ -821,6 +856,13 @@ def ladder(row, page, br, deadline, log):
         m = matches(up, page, br, cache)
         record(n, method, clue, feed, evs, matched=m)
         if m:
+            shown = len([e for e in page.get("events", []) if e["upcoming"]])
+            if len(m) < (2 if shown >= 2 else 1):      # SPEC, Proven: a page that shows 2+ upcoming events needs 2 matches
+                why = f"only {len(m)} feed event{'' if len(m) == 1 else 's'} match the page by date and title; the page shows {shown} upcoming"
+                tried[-1]["note"] = why
+                log(f"      rejected: {why}")
+                unsure.append({**win(method, feed, m, clue), "why": why})
+                return None
             fits, why = feed_fits_page(up, page, br, cache)
             if not fits:
                 tried[-1]["note"] = why
@@ -828,11 +870,13 @@ def ladder(row, page, br, deadline, log):
                 unsure.append({**win(method, feed, m, clue), "why": why})
                 return None
             w = win(method, feed, m, clue)
+            if cache.get("match_basis"):
+                w["notes"].append(cache["match_basis"])
             if w["confident"]:
                 return w
             unsure.append({**w, "why": "matching events, but no real titles: " + "; ".join(w["title_problems"])})
             return None
-        unsure.append({**win(method, feed, up, clue), "why": "feed events not found on the event page"})
+        unsure.append({**win(method, feed, up, clue), "why": "feed events not found on the event page by date and title"})
         return None
 
     # clues live in the raw page; if the page only showed events after a browser load, its
@@ -1001,12 +1045,20 @@ def page_outcome(c):
     return "error"
 
 
-def onboard_one(L, row, br, log):
+SOFT_CHECK_NOTE = {"linked_from_org": "the events page is not linked from the organization's homepage",
+                   "a_list": "the events page does not show a list of events"}
+
+
+def onboard_one(L, row, br, log, progress=None):
+    """One group, Steps 1-3. If `progress` is a dict, the receipt under construction is put in progress["rec"]
+    at once, so a caller that stops this run (a timeout) can still save the steps recorded so far."""
     t0 = time.time()
     deadline = t0 + ORG_CAP
     rec = {"list": L, "row": row["row"], "name": row["name"], "org_url": row["url"], "checked": datetime.now(TZ).strftime("%Y-%m-%d %H:%M"),
            "verdict": "", "method": "none", "feed_url": "", "event_page": "", "linked_via": [], "checks": {}, "tried": [],
-           "samples": [], "upcoming": 0, "thin": False, "why": "", "candidates": [], "pages_checked": []}
+           "samples": [], "upcoming": 0, "thin": False, "why": "", "candidates": [], "pages_checked": [], "notes": []}
+    if isinstance(progress, dict):
+        progress["rec"] = rec
     page, cands, reason = find_page(row, br, deadline, log)
     rec["pages_checked"] = [{"url": c["url"], "via": " > ".join(c["via"]), "status": c["status"], "blocked": c["blocked"],
                              "outcome": page_outcome(c),
@@ -1026,7 +1078,7 @@ def onboard_one(L, row, br, log):
     if not checks["own_site"]:
         rec["verdict"], rec["why"] = "NEEDS_ERIC", "the only events found are on another site, not the org's own"
         return rec | {"seconds": round(time.time() - t0, 1)}
-    winner, tried, unsure = ladder(row, page, br, deadline, log)
+    winner, tried, unsure = ladder(row, page, br, deadline, log, tried=rec["tried"])
     rec["tried"] = tried
     rec["candidates"] = [{"method": u["method"], "feed_url": u["feed_url"], "why": u["why"], "clue": u["clue"],
                           "samples": sample(u["events"])} for u in unsure][:3]
@@ -1036,14 +1088,8 @@ def onboard_one(L, row, br, log):
         rec.update(method=winner["method"], feed_url=winner["feed_url"], samples=sample(evs),
                    upcoming=len([e for e in evs if e["upcoming"]]), clue=winner["clue"])
         rec["thin"] = rec["upcoming"] < 3
-        if soft:
-            rec["verdict"] = "UNSURE"
-            rec["why"] = "method works, but the page failed: " + ", ".join(soft)
-            rec["candidates"].insert(0, {"method": winner["method"], "feed_url": winner["feed_url"], "why": rec["why"],
-                                         "clue": winner["clue"], "samples": sample(evs)})
-            rec["method"], rec["feed_url"] = "none", ""
-        else:
-            rec["verdict"] = "PROVEN"
+        rec["verdict"] = "PROVEN"                     # a method that works is kept; the soft checks are only notes
+        rec["notes"] = [SOFT_CHECK_NOTE[k] for k in soft] + list(winner.get("notes", []))
     elif rec["candidates"]:
         rec["verdict"], rec["why"] = "UNSURE", rec["candidates"][0]["why"]
     elif not checks["future_dates"]:
@@ -1185,15 +1231,21 @@ def run(L, names, mode, br, log):
             raise TimeoutError(f"org took over {HARD_CAP}s")
         signal.signal(signal.SIGALRM, _alarm)
         signal.alarm(HARD_CAP)
+        progress = {}                             # onboard_one puts its receipt here as soon as it exists
         try:
-            rec = onboard_one(L, r, br, log)
+            rec = onboard_one(L, r, br, log, progress)
         except TimeoutError as e:
+            got = progress.get("rec", {})
             rec = {"list": L, "row": r["row"], "name": r["name"], "org_url": r["url"], "verdict": "NEEDS_ERIC",
-                   "method": "none", "feed_url": "", "why": f"timed out: {e}", "checked": datetime.now(TZ).strftime("%Y-%m-%d %H:%M")}
+                   "method": "none", "feed_url": "", "why": f"timed out: {e}", "outcome": "error",   # a timeout is an error, never a refusal
+                   "tried": got.get("tried", []), "pages_checked": got.get("pages_checked", []),
+                   "checked": datetime.now(TZ).strftime("%Y-%m-%d %H:%M")}
             br.close(); br.__init__()             # a stuck browser is replaced, not reused
         except Exception as e:
+            got = progress.get("rec", {})
             rec = {"list": L, "row": r["row"], "name": r["name"], "org_url": r["url"], "verdict": "NEEDS_ERIC",
                    "method": "none", "feed_url": "", "why": f"script error: {type(e).__name__}: {e}"[:300],
+                   "tried": got.get("tried", []), "pages_checked": got.get("pages_checked", []),
                    "trace": traceback.format_exc()[-1500:], "checked": datetime.now(TZ).strftime("%Y-%m-%d %H:%M")}
         finally:
             signal.alarm(0)

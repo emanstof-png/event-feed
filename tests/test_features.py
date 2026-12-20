@@ -54,7 +54,7 @@ import ast
 
 # Requirements that read BUILT or higher but have no test yet. This set may only shrink.
 # Their stage rests on earlier records, not on a test.
-NO_TEST_YET = {"O5", "O6"}
+NO_TEST_YET = {"O5"}
 SPEC_DIR = ROOT / "tests" / "spec"
 OFF_SWITCH = re.compile(r"\bskip(if)?\s*\(|mark\.skip|importorskip|SkipTest|xfail", re.I)
 
