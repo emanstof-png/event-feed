@@ -1,0 +1,15 @@
+# Requirement tests that fail on today's code. One per line: file::test name.
+# A requirement with a line here must read NOT BUILT in FEATURES.md.
+# When the code is fixed the test passes, the run turns red, and the line must be removed.
+# Never add a line to hide a test that used to pass.
+test_O7.py::test_non_proven_row_whose_receipt_says_proven_fails
+test_O8.py::test_word_that_only_starts_like_a_status_word_fails
+test_W2.py::test_group_with_no_method_is_reported_as_no_method
+test_W2.py::test_failed_or_empty_read_is_not_retried_with_another_method
+test_W3.py::test_requests_sent_by_the_readers_name_no_browser
+test_W3.py::test_run_path_source_has_no_browser_disguise
+test_W8.py::test_event_that_ended_an_hour_ago_is_left_out
+test_W9.py::test_childrens_class_is_removed
+test_W9.py::test_grief_support_group_is_removed
+test_W9.py::test_groups_own_business_meeting_is_removed
+test_W9.py::test_member_chore_is_removed
