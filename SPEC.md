@@ -51,9 +51,14 @@ One Google Sheet listing the upcoming events of chosen DC-area groups, refreshed
 ## Preferences (used by W9)
 - Banned: bars, drinks, happy hours, breweries, wine events, comedy, dance other than tango.
 - Skipped: grief support groups, disability support groups, a group's own business meetings, children's and teens' programs, member chores.
+- Not wanted: one-off shows, concerts, big public events.
 - Wanted: small recurring gatherings where people talk. Mostly free.
+- The rules live in `preferences.json`, read through `prefs.py`. `PREFERENCES.md` explains them. Do not relax them without Eric.
 
 ## Limits
+- Requests name us truthfully, under our own name. No disguised requests, no stealth browser.
+- A refusal (401, 403, 429) or a robots.txt keep-out ends that group for the run. No second try by another route.
+- Groups on `DO_NOT_SCRAPE.csv` are never fetched, rendered, searched for or re-added. A blocked row waits for its `recheck_after` date.
 - No Anthropic API key on GitHub.
 - No paid tools.
 - No step that needs many approvals from Eric.

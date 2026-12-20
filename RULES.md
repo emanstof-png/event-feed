@@ -45,9 +45,12 @@ Added Oct 18, 2:55am, after Eric found 166 empty links in the first feed:
 11. **Every feed row is clickable.** Link is the event's own URL, else the first link in its
     description, else the organization's calendar page. Never blank. *(checked on the last
     committed feed)*
-12. **No live fetching from chat.** Agents and scouts never WebFetch, search or browse an
+12. **No live fetching from chat, except one job.** Agents and scouts never WebFetch, search or browse an
     organization's site; each new domain is a permission prompt for Eric. GitHub jobs fetch and
     commit the text; agents read those files. *(checked: no brief may tell a scout to WebFetch)*
+    The one exception (Eric, Nov 30): finding a group's calendar pages. An Opus lead gives one group to each
+    Haiku reader, who opens the site's sitemap and menu with WebFetch and follows links it opened, never an
+    address it made up. No code reads pages for this, and GitHub is not involved. A refusal ends that group.
 
 Added Nov 29, after 125 think tanks were tagged "browser" from a guess:
 
