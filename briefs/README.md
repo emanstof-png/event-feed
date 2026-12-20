@@ -12,6 +12,6 @@ parse them without reading prose.
 | `ONBOARD_REVIEW.md` | approve or reject an UNSURE onboarding receipt (never picks a method) | receipts in `onboard/<list>/` | one `.review.json` per receipt |
 | `BLURB.md` | write a 5 to 10 word description per event | 40 lines of `feed_desc.csv` | `n<TAB>blurb` lines in a file |
 
-Run order for a manual feed: CLAUDE.md, "The manual run, step by step".
+Run order for a manual feed: docs/CLAUDE_HISTORY.md, "The manual run, step by step".
 
 Retired Nov 29: `retired/SCOUT_FIND.md`, `retired/VERIFY_LEAD.md` (guessed a method from saved pages). Onboarding is `onboard.py`.

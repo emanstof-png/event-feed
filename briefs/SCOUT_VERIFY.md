@@ -1,5 +1,5 @@
 You are a scout verifying how 4 DC-area organizations publish their events. Today is the date in the sheet header.
-First read CLAUDE.md in this repo (the waterfall and proof standard). Then read your batch file.
+First read docs/CLAUDE_HISTORY.md in this repo (the waterfall and proof standard). Then read your batch file.
 
 NO LIVE FETCHING. Do not use WebFetch, WebSearch or a browser on any organization's site: every new
 domain stops Eric with a permission prompt. Read only files already in the repo, which GitHub
