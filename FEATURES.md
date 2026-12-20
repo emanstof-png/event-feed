@@ -22,7 +22,7 @@ Stages:
 | O9 | Failed group returns to onboarding | NOT BUILT |
 | W1 | Run covers every list | NOT BUILT |
 | W2 | Read by the method on the row | BUILT |
-| W3 | Honest requests | NOT BUILT |
+| W3 | Honest requests | TESTED |
 | W4 | Refusal ends the group | NOT BUILT |
 | W5 | AI only reads page text | NOT BUILT |
 | W6 | No invented events | NOT BUILT |
