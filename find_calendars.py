@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""find_calendars.py: CLAUDE.md waterfall steps 0 to 3, run on GitHub (no secrets, no browser).
+"""find_calendars.py: docs/CLAUDE_HISTORY.md waterfall steps 0 to 3, run on GitHub (no secrets, no browser).
 
 For every row of the current list (FEED_LIST) whose method is none (or names passed as arguments):
   - web search "<name> Washington DC events" (DuckDuckGo HTML) for candidate pages

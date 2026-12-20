@@ -1,6 +1,6 @@
 name: Find calendars (no secrets)
 
-# CLAUDE.md waterfall steps 0-3 for every method=none row of the chosen list: web search,
+# docs/CLAUDE_HISTORY.md waterfall steps 0-3 for every method=none row of the chosen list: web search,
 # homepage, one-click events links, feed probes. Commits find/ + <prefix>find_log.csv.
 # Up to 75 s per source, one at a time: a 200-row census list needs up to ~250 min (timeout 300).
 on:

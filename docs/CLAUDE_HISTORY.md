@@ -1,4 +1,4 @@
-> Background only. These were the working rules and product notes until Dec 19. The working rules now live in CLAUDE.md and the product in SPEC.md. Nothing here overrides them.
+> Background only. These were the working rules and product notes until Dec 19. The working rules now live in CLAUDE.md and the product in SPEC.md. Nothing here overrides them. Where this file recommends a disguised request or the stealth browser, the Limits in SPEC.md win.
 
 # event-feed: rules for every agent working here
 
