@@ -11,7 +11,7 @@ One Google Sheet listing the upcoming events of chosen DC-area groups, refreshed
 - Group: one organization with its own row in a list.
 - List: main, elite, jewish, meditation, thinktanks.
 - Method: how a group's calendar is read. One of: calendar feed, RSS, page data, page text, repeating rule, browser.
-- Proven: the method returned at least 1 upcoming event, with a date and a title, that matches the group's own event page.
+- Proven: the method returned at least 1 upcoming event, with a date and a title, that matches the group's own event page by date and by title. When the page shows 2 or more upcoming events, 2 must match.
 - Refused: the site answered 401, 403 or 429, or its robots.txt disallows the page.
 - Master record: the Google Sheet "Event Calendars". It holds every group, its method and its status. Files in the repo mirror it.
 - Production: the Sources tabs and Feed tabs of that Sheet. Test tabs are separate.

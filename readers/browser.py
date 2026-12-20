@@ -1,19 +1,19 @@
-"""Method: browser / stealth. Renders the page with Scrapling's stealth browser (defeats
-JS-only pages, widgets, most bot blocks), reads every iframe (src and srcdoc) from the same
-render, pages forward once on month grids, then hands the text to Haiku. Slowest reader.
+"""Method: browser. Renders the page in a plain Playwright Chromium that sends our own user agent
+(readers.common.USER_AGENT), with no automation-hiding flags and no block solving. A page that
+answers 401, 403 or 429 is not read and not tried another way. Reads every iframe (src and srcdoc)
+from the same render, pages forward once on month grids, then hands the text to Haiku. Slowest reader.
 
 Speed rules (SPEC_SPEED Phase 2, Oct 24):
-- ONE browser session for the whole run, owned by one worker thread (Playwright's sync API is
+- ONE browser for the whole run, owned by one worker thread (Playwright's sync API is
   bound to the thread that started it). Every caller, including fetch.py's fallbacks from the
   parallel fast readers, queues here and waits at most CAP seconds.
 - No network_idle. After load, wait until the text stops growing (1.5s steady, 2.5s to 12s).
-- solve_cloudflare only when the first render is a challenge page; those pages get a second 45s.
 
 render_text(source) returns the text and a small report without calling Haiku, so a job
 with no API key can still prove what the browser sees (render_test.py)."""
 import queue, re, threading, time
 from concurrent.futures import Future, TimeoutError as FutTimeout
-from .common import in_window, dedupe
+from .common import in_window, dedupe, USER_AGENT, REFUSED_STATUSES, robots_allows
 
 CAP = 45          # seconds per source, hard
 SETTLE_MS = 12000 # after load: wait for the text to stop growing, at most this long
@@ -101,59 +101,77 @@ def _collect(rep, texts, seen):
     return act
 
 
-def _render(session, source):
+def _render(browser, source):
     rep = {"status": None, "chars": 0, "iframes": 0, "srcdoc": 0, "clicked_next": False, "error": "", "cloudflare": False}
     t0 = time.time()
-    def once(cf):
-        texts, seen = [], set()
-        page = session.fetch(source["url"], network_idle=False, wait=0, timeout=NAV_MS, solve_cloudflare=cf,
-                             page_action=_collect(rep, texts, seen))
-        rep["status"] = getattr(page, "status", None)
-        if "main" not in seen:
-            texts.insert(0, page.get_all_text())
-        # iframes that never loaded in place (lazy, cross-origin): open them directly, as before Oct 24
-        for src in page.css("iframe::attr(src)").getall()[:4]:
-            if src.startswith("http") and src not in seen and time.time() - t0 < CAP - 15:
-                try:
-                    texts.append(session.fetch(src, network_idle=False, wait=0, timeout=15000,
-                                               page_action=lambda p: (_settle(p), p)[1]).get_all_text())
-                    rep["iframes"] += 1
-                except Exception:
-                    pass
-        return texts
+    texts, seen = [], set()
+    if not robots_allows(source["url"]):        # robots.txt says keep out: the page is not opened at all
+        rep["error"] = "refused: robots.txt keep-out"
+        return "", rep
+    ctx = browser.new_context(user_agent=USER_AGENT, locale="en-US", viewport={"width": 1366, "height": 900})
     try:
-        texts = once(False)
-        if _CHALLENGE.search(" ".join(texts)[:3000]):
-            rep.update(cloudflare=True, iframes=0, srcdoc=0)
-            source["_challenge"] = True   # tells render_text to allow a second CAP for the solve
-            texts = once(True)
+        page = ctx.new_page()
+        page.set_default_timeout(NAV_MS)
+        resp = page.goto(source["url"], wait_until="domcontentloaded", timeout=NAV_MS)
+        rep["status"] = resp.status if resp else None
+        if rep["status"] in REFUSED_STATUSES:   # refused: nothing is read and no other route is tried
+            rep["error"] = f"refused: HTTP {rep['status']}"
+        else:
+            _collect(rep, texts, seen)(page)
+            if "main" not in seen:
+                texts.insert(0, _html_text(page.content()))
+            # iframes that never loaded in place (lazy, cross-origin): open them directly, as before Oct 24
+            for src in page.eval_on_selector_all("iframe[src]", "els => els.map(e => e.src)")[:4]:
+                if src.startswith("http") and src not in seen and time.time() - t0 < CAP - 15 and robots_allows(src):   # a keep-out frame is not opened
+                    sub = None
+                    try:
+                        sub = ctx.new_page()
+                        sub.goto(src, wait_until="domcontentloaded", timeout=15000)
+                        _settle(sub)
+                        texts.append(_html_text(sub.content()))
+                        rep["iframes"] += 1
+                    except Exception:
+                        pass
+                    finally:
+                        try:
+                            sub and sub.close()
+                        except Exception:
+                            pass
+            if _CHALLENGE.search(" ".join(texts)[:3000]):
+                rep["cloudflare"] = True   # a challenge page is reported, not solved
     except Exception as e:
         texts = []
         rep["error"] = f"{type(e).__name__}: {e}"[:300]
+    finally:
+        try:
+            ctx.close()
+        except Exception:
+            pass
     text = re.sub(r"\n\s*\n+", "\n\n", "\n\n----\n\n".join(t for t in texts if t))[:60000]
     rep["chars"] = len(text)
     return text, rep
 
 
 def _worker():
-    session = None
+    pw = browser = None
     while True:
         source, fut = _q.get()
         if not fut.set_running_or_notify_cancel():
             continue
         try:
-            if session is None:
-                from scrapling.fetchers import StealthySession   # inside try: a missing browser fails the source, not the thread
-                session = StealthySession(headless=True, timeout=NAV_MS, network_idle=False, retries=1, **_EXE)
-                session.start()
-            fut.set_result(_render(session, source))
+            if browser is None:
+                from playwright.sync_api import sync_playwright   # inside try: a missing browser fails the source, not the thread
+                pw = sync_playwright().start()
+                browser = pw.chromium.launch(headless=True, **_EXE)
+            fut.set_result(_render(browser, source))
         except Exception as e:
             fut.set_exception(e)
-            try:
-                session.close()
-            except Exception:
-                pass
-            session = None   # next source starts a fresh browser
+            for closer in (lambda: browser.close(), lambda: pw.stop()):
+                try:
+                    closer()
+                except Exception:
+                    pass
+            pw = browser = None   # next source starts a fresh browser
 
 
 def render_text(source, cap=CAP):
@@ -170,12 +188,7 @@ def render_text(source, cap=CAP):
     while not fut.running() and not fut.done() and time.time() - t0 < 600:
         time.sleep(0.2)
     try:
-        try:
-            return fut.result(timeout=cap)
-        except FutTimeout:
-            if not source.get("_challenge"):
-                raise
-            return fut.result(timeout=cap)   # Cloudflare challenge pages only: one more CAP (Art House 7 needs ~60s)
+        return fut.result(timeout=cap)
     except FutTimeout:
         fut.cancel()
         return "", {"status": None, "chars": 0, "iframes": 0, "srcdoc": 0, "clicked_next": False,

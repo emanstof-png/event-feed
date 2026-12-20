@@ -7,8 +7,8 @@ The waterfall stops at the first candidate that passes the check:
   3 chat        candidates from searches run in chat (the skill puts them in the queue)
 After 3, the group goes into onboard/needs_eric.csv (needs_eric.py) for Eric to fix himself.
 
-Every candidate gets the same check, in code: the page loads (plain fetch, then browser, then
-stealth), it is not a listing, news or social site, and the site's own identity (title, site
+Every candidate gets the same check, in code: the page loads (plain fetch, then our own
+browser), it is not a listing, news or social site, and the site's own identity (title, site
 name, first heading, domain) matches the group's name. A Meetup / Luma / Eventbrite organizer
 page counts only when no own site passes.
 Writes onboard/sites/<slug>.json: every candidate tried, from which step, and why it passed or failed.
@@ -90,14 +90,14 @@ def check(url, name, br, log):
         res["reason"] = "listing, news or social site, not the group's own"; return res
     f = ob.fetch(url); how = "plain"
     html, final, status = f["html"], f["final"], f["status"]
-    if f["blocked"] or not html or len(ob.visible_text(html)) < 200:
+    outcome = f.get("outcome") or ("refused" if f["blocked"] else "ok" if html and 0 < (status or 0) < 400 else "error")
+    if outcome != "ok":                         # refused (401/403/429, keep-out, challenge) or an outage: the browser is no second route
+        res.update(status=status, how=how)
+        res["reason"] = f"does not load (HTTP {status}, {outcome})"; return res
+    if not html or len(ob.visible_text(html)) < 200:   # the page loaded but says little: the browser may show more
         r = br.render(url); how = "browser"
         if r["html"] and not r["blocked"]:
             html, final, status = r["html"], r["final"], r["status"]
-        else:                                   # blocked, or failed to load both ways: try the stealth browser
-            st = ob.stealth_fetch(url); how = "stealth"
-            if st["html"] and not st["blocked"]:
-                html, status = st["html"], st["status"]
     res.update(status=status, how=how)
     if not html or (status or 0) >= 400:
         res["reason"] = f"does not load (HTTP {status})"; return res
