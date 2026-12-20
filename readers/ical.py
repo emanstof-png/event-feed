@@ -4,7 +4,9 @@ import re
 from .common import get, event, in_window, dedupe, clean_text
 import icalendar, recurring_ical_events
 from datetime import datetime, date
+from zoneinfo import ZoneInfo
 
+EASTERN = ZoneInfo("America/New_York")
 WINDOWS_TZ = {"Eastern Time (US & Canada)": "America/New_York", "Central Time (US & Canada)": "America/Chicago",
               "Mountain Time (US & Canada)": "America/Denver", "Pacific Time (US & Canada)": "America/Los_Angeles",
               "Eastern Standard Time": "America/New_York"}
@@ -49,6 +51,8 @@ def read(source, window_days=21):
     out = []
     for ev in recurring_ical_events.of(cal).between(lo, hi):
         start = ev.get("DTSTART").dt
+        if isinstance(start, datetime) and start.tzinfo is not None:
+            start = start.astimezone(EASTERN)   # a UTC feed must not put an evening event on the next day
         d = start.date() if isinstance(start, datetime) else start
         t = start.strftime("%H:%M") if isinstance(start, datetime) else ""
         out.append(event(d.isoformat(), clean_text(ev.get("SUMMARY", "")), source["name"], t,
