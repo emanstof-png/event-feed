@@ -28,3 +28,13 @@ def pytest_collection_modifyitems(config, items):
         if p.parent.name == "spec" and f"{p.name}::{name}" in known:
             item.add_marker(pytest.mark.xfail(reason="listed in tests/spec/expected_failures.txt",
                                               strict=True, raises=AssertionError))
+
+
+@pytest.fixture(autouse=True)
+def no_waiting_between_requests(monkeypatch):
+    """The fetch layer waits between requests to one host (and before a retry). Tests never wait."""
+    from readers import common
+    monkeypatch.setattr(common, "PAUSE_SECONDS", 0)
+    monkeypatch.setattr(common, "RETRY_BACKOFF", 0)
+    for table in (common._ROBOTS, common._next_slot):
+        table.clear()   # each test starts with no cached robots.txt and no pause history

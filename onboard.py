@@ -30,7 +30,7 @@ from urllib.parse import urljoin, urlparse, quote, parse_qs, urlunparse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lists
-from readers.common import get, request, TZ
+from readers.common import get, request, TZ, USER_AGENT, Refused, REFUSED_STATUSES, is_refused, robots_allows
 
 OUT = "onboard"
 HORIZON = 120          # days ahead that count as "upcoming"
@@ -38,7 +38,7 @@ FEED_WINDOW = 90       # window passed to the feed readers
 ORG_CAP = 180          # seconds per org: soft deadline checked between steps
 HARD_CAP = 300         # seconds per org: hard stop (SIGALRM); the receipt says it timed out
 MAX_FETCH = 14         # plain fetches per org in Step 1
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36"
+UA = USER_AGENT        # our own name on every request, plain and browser (SPEC W3)
 
 EVENTISH = re.compile(r"event|calendar|whats-?on|what-s-on|upcoming|schedule|programs?\b|programming|classes|workshops|"
                       r"meetups?|happenings|gatherings|sits|services|study|learning|tickets|sessions|sangha|practice|"
@@ -294,11 +294,17 @@ def schedule_sentences(text):
 # ---------------------------------------------------------------- fetching
 
 def fetch(url):
-    """Plain fetch (Chrome-like TLS, readers/common.get). Never raises."""
-    rec = {"url": url, "final": url, "status": None, "blocked": False, "html": "", "error": ""}
+    """Plain fetch under our own name (readers/common.get: robots.txt first, one retry for a 5xx or a timeout).
+    Never raises. "outcome" says how it ended: "refused" (HTTP 401, 403 or 429, a robots.txt keep-out, or a
+    challenge page: "blocked" is True), "error" (a 5xx, a timeout or any other failure to get a page) or "ok"."""
+    rec = {"url": url, "final": url, "status": None, "blocked": False, "html": "", "error": "", "outcome": "ok"}
+    kept_out = False
     try:
         r = get(url, timeout=25)
         rec.update(status=r.status_code, final=str(getattr(r, "url", url)), html=r.text or "")
+    except Refused as e:
+        kept_out = True
+        rec["error"] = f"{type(e).__name__}: {e.reason}"[:160]
     except Exception as e:
         resp = getattr(e, "response", None)
         rec["status"] = getattr(resp, "status_code", None)
@@ -309,39 +315,16 @@ def fetch(url):
             except Exception:
                 pass
     vis = visible_text(rec["html"])[:3000] if rec["html"] else ""
-    rec["blocked"] = rec["status"] in (401, 403, 406, 429, 503) or (len(vis) < 2500 and bool(CHALLENGE.search(vis)))
+    rec["blocked"] = kept_out or rec["status"] in REFUSED_STATUSES or (len(vis) < 2500 and bool(CHALLENGE.search(vis)))
+    rec["outcome"] = "refused" if rec["blocked"] else ("error" if rec["error"] or not rec["status"] or rec["status"] >= 400 else "ok")
     return rec
 
 
 def stealth_fetch(url):
-    """Scrapling's stealth browser in a child process (it runs its own Playwright, which cannot share
-    this process's). Defeats most bot blocks (docs/CLAUDE_HISTORY.md: 13 of 16). Never raises."""
-    import subprocess
-    try:
-        p = subprocess.run([sys.executable, os.path.abspath(__file__), "--stealth-fetch", url], capture_output=True, text=True, timeout=110)
-        out = json.loads(p.stdout.strip().splitlines()[-1]) if p.stdout.strip() else {}
-        if not out:
-            out = {"status": None, "html": "", "error": (p.stderr or "no output")[-200:]}
-    except Exception as e:
-        out = {"status": None, "html": "", "error": f"{type(e).__name__}: {e}"[:200]}
-    vis = visible_text(out.get("html") or "")[:3000]
-    out["blocked"] = out.get("status") in (401, 403, 429, 503) or not out.get("html") or (len(vis) < 2500 and bool(CHALLENGE.search(vis)))
-    out.setdefault("error", "")
-    return out
-
-
-def _stealth_child(url):
-    try:
-        from scrapling.fetchers import StealthySession
-        with StealthySession(headless=True, timeout=45000, network_idle=False, retries=1) as s:
-            page = s.fetch(url, network_idle=False, wait=4000, timeout=45000, solve_cloudflare=True)
-            html = getattr(page, "html_content", None) or ""
-            if not html:
-                b = getattr(page, "body", b"")
-                html = b.decode("utf-8", "replace") if isinstance(b, (bytes, bytearray)) else str(b or "")
-            print(json.dumps({"status": getattr(page, "status", None), "html": html[:1_500_000], "error": ""}))
-    except Exception as e:
-        print(json.dumps({"status": None, "html": "", "error": f"{type(e).__name__}: {e}"[:200]}))
+    """REMOVED ROUTE, kept only as a no-op. It never makes a request. tests/spec/test_O3.py still patches
+    this name (monkeypatch.setattr needs it to exist), and that test may not be edited here.
+    Delete this function together with that one line in the test."""
+    return {"status": None, "html": "", "error": "stealth fetch removed", "blocked": True, "outcome": "error"}
 
 
 class Browser:
@@ -354,15 +337,19 @@ class Browser:
         if self.b is None:
             from playwright.sync_api import sync_playwright
             self.pw = sync_playwright().start()
-            self.b = self.pw.chromium.launch(headless=True, args=["--disable-blink-features=AutomationControlled"])
+            self.b = self.pw.chromium.launch(headless=True)   # plain Chromium: no flags that hide it
 
     def render(self, url):
-        rec = {"url": url, "final": url, "status": None, "blocked": False, "html": "", "frames": [], "calls": [], "error": ""}
+        rec = {"url": url, "final": url, "status": None, "blocked": False, "html": "", "frames": [], "calls": [], "error": "",
+               "outcome": "error"}
+        if not robots_allows(url):                  # robots.txt says keep out: the page is not opened at all
+            rec.update(blocked=True, outcome="refused", error="Refused: robots.txt keep-out")
+            return rec
         try:
             self._start()
         except Exception as e:
             rec["error"] = f"no browser: {type(e).__name__}: {e}"[:200]; return rec
-        ctx = self.b.new_context(user_agent=UA, locale="en-US", viewport={"width": 1366, "height": 900})
+        ctx = self.b.new_context(user_agent=UA, locale="en-US", viewport={"width": 1366, "height": 900})   # our own name, not a browser's
         page = ctx.new_page()
         page.set_default_timeout(15000)
         done = []                                   # only finished requests: a streaming response never ends
@@ -416,7 +403,8 @@ class Browser:
             except Exception:
                 pass
         vis = visible_text(rec["html"])[:3000]
-        rec["blocked"] = rec["status"] in (401, 403, 429, 503) or (len(vis) < 2500 and bool(CHALLENGE.search(vis)))
+        rec["blocked"] = rec["status"] in REFUSED_STATUSES or (len(vis) < 2500 and bool(CHALLENGE.search(vis)))
+        rec["outcome"] = "refused" if rec["blocked"] else ("error" if rec["error"] or not rec["html"] or (rec["status"] or 0) >= 400 else "ok")
         return rec
 
     def close(self):
@@ -486,7 +474,7 @@ def pinned_page(row, url, br, deadline, log):
          "platform": bool(PLATFORM.search(urlparse(url).netloc)), "status": f["status"], "blocked": f["blocked"],
          "error": f["error"], "html": f["html"], "events": evs, "rendered": None}
     log(f"    pinned {url[:90]} -> {f['status']} blocked={f['blocked']} upcoming={sum(e['upcoming'] for e in evs)} (walk: {' > '.join(via)})")
-    if not any(e["upcoming"] for e in c["events"]) and time.time() < deadline:
+    if not any(e["upcoming"] for e in c["events"]) and not c["blocked"] and time.time() < deadline:   # a refused page gets no second try
         rend = br.render(url)
         c["rendered"] = rend
         if rend["html"] and not rend["blocked"]:
@@ -495,14 +483,10 @@ def pinned_page(row, url, br, deadline, log):
             if not c["html"]:
                 c["status"] = rend["status"]
         log(f"    render pinned page -> {rend['status']} blocked={rend['blocked']} upcoming={sum(e['upcoming'] for e in c['events'])}")
-    if c["blocked"] and time.time() < deadline:
-        st = stealth_fetch(url)
-        log(f"    stealth pinned page -> {st['status']} blocked={st['blocked']} {st['error'][:80]}")
-        if st["html"] and not st["blocked"]:
-            c.update(html=st["html"], blocked=False, status=st["status"], stealth=True)
-            c["events"] = events_from_html(st["html"], c["url"]) + jsonld_upcoming(st["html"], c["url"])
     if any(e["upcoming"] for e in c["events"]):
         return c, [c], "found"
+    if (c["status"] or 0) >= 500 and not (c["rendered"] or {}).get("html"):
+        return None, [c], "unreachable"             # a 5xx answer is an outage, not an empty events page
     txt = visible_text((c["rendered"] or {}).get("html") or c["html"])
     if txt and schedule_sentences(txt):
         c["schedule"] = schedule_sentences(txt)
@@ -567,8 +551,8 @@ def find_page(row, br, deadline, log):
             visit(given, ["given address"], False, True, False)
         lvl1 = []
         home_links = links_of(home["html"], home["url"], org_dom) if home and home["html"] and not home["blocked"] else []
-        if home and not home_links and time.time() < deadline:
-            rend = br.render(root)                 # menu built by JavaScript, or a blocked plain fetch
+        if home and not home_links and not home["blocked"] and time.time() < deadline:
+            rend = br.render(root)                 # menu built by JavaScript (a refused homepage is left alone)
             if rend["html"] and not rend["blocked"]:
                 home["rendered"] = rend
                 home["events"] = rendered_events(rend, rend["final"])
@@ -596,7 +580,7 @@ def find_page(row, br, deadline, log):
     with_up = [c for c in ok if any(e["upcoming"] for e in c["events"])]
     if not with_up and time.time() < deadline:
         # render the likeliest pages: events-ish paths first, then the given address, then home
-        order = sorted(ok + [c for c in cands if c["blocked"]],
+        order = sorted(ok,
                        key=lambda c: (not EVENTISH.search(urlparse(c["url"]).path), c["via"][0] != "given address", not c["from_home"]))
         for c in order[:3]:
             if time.time() > deadline:
@@ -613,16 +597,6 @@ def find_page(row, br, deadline, log):
                 break
         ok = [c for c in cands if c["events"] or (c["status"] and c["status"] < 400 and not c["blocked"])]
         with_up = [c for c in ok if any(e["upcoming"] for e in c["events"])]
-    if not with_up and cands and all(c["blocked"] for c in cands) and time.time() < deadline:
-        for c in [c for c in cands if c["via"][0] in ("given address", "given (organizer page)")] + [c for c in cands if c["via"] == ["homepage"]]:
-            st = stealth_fetch(c["asked"])
-            log(f"    stealth {c['asked'][:90]} -> {st['status']} blocked={st['blocked']} {st['error'][:80]}")
-            if st["html"] and not st["blocked"]:
-                c.update(html=st["html"], blocked=False, status=st["status"], stealth=True)
-                c["events"] = events_from_html(st["html"], c["url"]) + jsonld_upcoming(st["html"], c["url"])
-                ok.append(c)
-                if any(e["upcoming"] for e in c["events"]):
-                    with_up = [c]; break
     if with_up:
         return max(with_up, key=score), cands, "found"
     # schedule only?
@@ -829,8 +803,6 @@ def ladder(row, page, br, deadline, log):
         return up
 
     def win(method, feed, evs, clue):
-        if page.get("stealth") and method in ("html", "jsonld", "browser"):
-            method, clue = "stealth", clue + " (plain fetch blocked; read with the stealth browser)"
         conf = good_titles([e for e in evs if e["upcoming"] and e["confident"]])
         bad = [title_problem(e) for e in evs if e["upcoming"] and e["confident"] and title_problem(e)]
         return {"method": method, "feed_url": feed, "events": conf or [e for e in evs if e["upcoming"]], "clue": clue,
@@ -1017,6 +989,18 @@ def sample(evs):
     return [{k: e.get(k, "") for k in ("date", "time", "title", "link")} for e in evs[:3]]
 
 
+def page_outcome(c):
+    """How one page ended: "refused" (HTTP 401/403/429, robots.txt keep-out or a challenge page, and the
+    browser did not get it either), "ok" (it loaded, plain or in the browser) or "error" (it did not load:
+    a 5xx, a timeout or another failure). Never "refused" for an outage."""
+    if c["blocked"]:
+        return "refused"
+    r = c.get("rendered") or {}
+    if (c["html"] and 0 < (c["status"] or 0) < 400 and not c["error"]) or (r.get("html") and r.get("outcome") == "ok"):
+        return "ok"
+    return "error"
+
+
 def onboard_one(L, row, br, log):
     t0 = time.time()
     deadline = t0 + ORG_CAP
@@ -1025,11 +1009,12 @@ def onboard_one(L, row, br, log):
            "samples": [], "upcoming": 0, "thin": False, "why": "", "candidates": [], "pages_checked": []}
     page, cands, reason = find_page(row, br, deadline, log)
     rec["pages_checked"] = [{"url": c["url"], "via": " > ".join(c["via"]), "status": c["status"], "blocked": c["blocked"],
+                             "outcome": page_outcome(c),
                              "upcoming": sum(e["upcoming"] for e in c["events"]), "rendered": c["rendered"] is not None} for c in cands]
     if page is None:
         rec["verdict"] = "BLOCKED" if reason == "blocked" else "NEEDS_ERIC"
         rec["why"] = {"blocked": "the site refused every request, plain and browser",
-                      "unreachable": "no page loaded (errors or 4xx/5xx on every address)",
+                      "unreachable": "error: no page loaded (timeouts, 5xx or other errors on every address), not a refusal",
                       "no event page": "no events page of its own found within 2 clicks of the homepage"}[reason]
         return rec | {"seconds": round(time.time() - t0, 1)}
     rec["event_page"], rec["linked_via"] = page["url"], page["via"]
@@ -1096,21 +1081,16 @@ def run_tagged(row, br):
         elif m in ("html", "jsonld"):
             f = fetch(url)
             if f["blocked"]:
-                return "BLOCKED", [], f"HTTP {f['status']}"
-            if not f["html"]:
+                return "BLOCKED", [], f"HTTP {f['status']}" if f["status"] else f["error"]
+            if f["outcome"] == "error" or not f["html"]:
                 return "ERROR", [], f["error"] or f"HTTP {f['status']}"
             evs = jsonld_upcoming(f["html"], f["final"]) if m == "jsonld" else events_from_html(f["html"], f["final"])
-        elif m == "stealth":
-            st = stealth_fetch(feed if feed.startswith("http") else url)
-            if st["blocked"]:
-                return "BLOCKED", [], f"stealth: HTTP {st['status']} {st['error'][:80]}"
-            evs = events_from_html(st["html"], url) + jsonld_upcoming(st["html"], url)
-        elif m == "browser":
+        elif m in ("browser", "stealth"):         # a row still labelled stealth is read by the same honest browser
             r = br.render(feed if feed.startswith("http") else url)
             if r["blocked"]:
                 return "BLOCKED", [], f"HTTP {r['status']}"
-            if not r["html"]:
-                return "ERROR", [], r["error"]
+            if r["outcome"] == "error" or not r["html"]:
+                return "ERROR", [], r["error"] or f"HTTP {r['status']}"
             evs = rendered_events(r, r["final"])
         elif m == "recurring":
             from readers.recurring import read
@@ -1120,8 +1100,8 @@ def run_tagged(row, br):
             return "ERROR", [], f"method {m!r} cannot be tested"
     except Exception as e:
         st = getattr(getattr(e, "response", None), "status_code", None)
-        if st in (401, 403, 429, 503):
-            return "BLOCKED", [], f"HTTP {st}"
+        if is_refused(e):
+            return "BLOCKED", [], f"HTTP {st}" if st else str(e)[:150]
         return "ERROR", [], f"{type(e).__name__}: {str(e)[:150]}"
     up = [e for e in evs if e.get("upcoming")]
     if up:
@@ -1278,7 +1258,4 @@ def _allowed(L, rows):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) == 3 and sys.argv[1] == "--stealth-fetch":
-        _stealth_child(sys.argv[2])
-    else:
-        main()
+    main()

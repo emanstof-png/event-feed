@@ -7,8 +7,8 @@ The waterfall stops at the first candidate that passes the check:
   3 chat        candidates from searches run in chat (the skill puts them in the queue)
 After 3, the group goes into onboard/needs_eric.csv (needs_eric.py) for Eric to fix himself.
 
-Every candidate gets the same check, in code: the page loads (plain fetch, then browser, then
-stealth), it is not a listing, news or social site, and the site's own identity (title, site
+Every candidate gets the same check, in code: the page loads (plain fetch, then our own
+browser), it is not a listing, news or social site, and the site's own identity (title, site
 name, first heading, domain) matches the group's name. A Meetup / Luma / Eventbrite organizer
 page counts only when no own site passes.
 Writes onboard/sites/<slug>.json: every candidate tried, from which step, and why it passed or failed.
@@ -94,10 +94,8 @@ def check(url, name, br, log):
         r = br.render(url); how = "browser"
         if r["html"] and not r["blocked"]:
             html, final, status = r["html"], r["final"], r["status"]
-        else:                                   # blocked, or failed to load both ways: try the stealth browser
-            st = ob.stealth_fetch(url); how = "stealth"
-            if st["html"] and not st["blocked"]:
-                html, status = st["html"], st["status"]
+        elif f["blocked"]:                      # refused or a challenge page both ways: no third route, it "does not load"
+            html = ""
     res.update(status=status, how=how)
     if not html or (status or 0) >= 400:
         res["reason"] = f"does not load (HTTP {status})"; return res
