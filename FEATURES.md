@@ -23,7 +23,7 @@ Stages:
 | W1 | Run covers every list | NOT BUILT |
 | W2 | Read by the method on the row | BUILT |
 | W3 | Honest requests | NOT BUILT |
-| W4 | Refusal ends the group | NOT BUILT |
+| W4 | Refusal ends the group | DONE |
 | W5 | AI only reads page text | NOT BUILT |
 | W6 | No invented events | NOT BUILT |
 | W7 | Complete rows | NOT BUILT |
